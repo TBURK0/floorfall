@@ -1,0 +1,291 @@
+{
+  "schema": "floorfall-private-increment-v006",
+  "queueDone": 84,
+  "queueTotal": 129,
+  "baselineDone": 83,
+  "jobIds": [
+    "bld_hotel"
+  ],
+  "scope": "Exact Hotel R5 modular baseline KEEP; hero RETURN; seven actual 1920 previews, exact independent QA and archive receipt. No Studio/runtime/Git/push.",
+  "dependencies": [
+    {
+      "dependency": "snapshot",
+      "folder": "Floorfall-private-snapshot",
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde",
+      "archiveIndex": "SNAPSHOT_INCLUDED.jsonl"
+    },
+    {
+      "dependency": "v003",
+      "folder": "Floorfall-private-increment-v003",
+      "index": "progress/v003/index.json",
+      "sha256": "ba290795cab6460bf96dacab7290296ea67bd78af7eca7d165907c6dd1427ab6",
+      "archiveIndex": "snapshot_versions/v003/progress/v003/index.json"
+    },
+    {
+      "dependency": "v004",
+      "folder": "Floorfall-private-increment-v004",
+      "index": "progress/v004/index.json",
+      "sha256": "c48fc622d791971734cc9635c4322fc0334ad8d0b2d4557558d56e137e6f14ac",
+      "archiveIndex": "snapshot_versions/v004/progress/v004/index.json"
+    },
+    {
+      "dependency": "v005",
+      "folder": "Floorfall-private-increment-v005",
+      "index": "progress/v005/index.json",
+      "sha256": "969ef6e77438bef833068847ec29aff7b61966dbde7a4ac655e35a2d9e3dffac",
+      "archiveIndex": "snapshot_versions/v005/progress/v005/index.json"
+    }
+  ],
+  "canonicalLogicalFiles": 32,
+  "actual2kSidecars": 12,
+  "assetBound2kSidecars": 9,
+  "reviewOnly2kSidecars": 3,
+  "files": [
+    {
+      "channel": "canonical_baseline",
+      "bytes": 4672,
+      "sha256": "5ac024bc81571225dad3af21fa3a53029134213e4712f44fa4fc35804215f278",
+      "repoSource": "blender/dot_queue_out/bld_hotel/ART_REVIEW.md",
+      "path": "blender/dot_queue_out/bld_hotel/ART_REVIEW.md"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 23843,
+      "sha256": "268158e64bd4688e9b4c318a5dcf9912136df7cbc9ebc227376b536bdb062e62",
+      "repoSource": "blender/dot_queue_out/bld_hotel/build_lanternstep.py",
+      "path": "blender/dot_queue_out/bld_hotel/build_lanternstep.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 7935,
+      "sha256": "6f0cd274f3403f9b0addc6fbd1d3613ad6b1776464fe23eab2dff97c3afa2bea",
+      "repoSource": "blender/dot_queue_out/bld_hotel/CANONICAL_COPY_RECEIPT.json",
+      "path": "blender/dot_queue_out/bld_hotel/CANONICAL_COPY_RECEIPT.json"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1821,
+      "sha256": "7131547cb33aa2163a025114659e00fe150be658456664e2bd1c367c3f39c25e",
+      "repoSource": "blender/dot_queue_out/bld_hotel/CHANGES.md",
+      "path": "blender/dot_queue_out/bld_hotel/CHANGES.md"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1191340,
+      "sha256": "f5906aba3dc458f410319cffc5b3128951b98f010be535604744ba4bcbd46147",
+      "repoSource": "blender/dot_queue_out/bld_hotel/lantern_step_hotel_interior.fbx",
+      "path": "blender/dot_queue_out/bld_hotel/lantern_step_hotel_interior.fbx"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1457756,
+      "sha256": "89a68c09025c41f5a8a745f2c361a6bb5755b2fb27c61001caf251921948cefa",
+      "repoSource": "blender/dot_queue_out/bld_hotel/lantern_step_hotel_shell.fbx",
+      "path": "blender/dot_queue_out/bld_hotel/lantern_step_hotel_shell.fbx"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 723319,
+      "sha256": "9f5150fcb0fbeac805c4a5ecc793ad77f56daf936693c6bca7665b31b54ae95a",
+      "repoSource": "blender/dot_queue_out/bld_hotel/lantern_step_hotel.blend",
+      "path": "blender/dot_queue_out/bld_hotel/lantern_step_hotel.blend"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 33033,
+      "sha256": "13196b46f71cb132a5bafb9d5749415d472007ef84b1a8e5fc35c724ecd9a3d5",
+      "repoSource": "blender/dot_queue_out/bld_hotel/manifest.json",
+      "path": "blender/dot_queue_out/bld_hotel/manifest.json"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3204096,
+      "sha256": "e93e0b670623d8b26a20146738aefbca33afc479cba108558da7136d650ee0a6",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_detail_lobby_threshold.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_detail_lobby_threshold.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2768019,
+      "sha256": "2eb5a25b550a02f1e233b783cad77ea6f46ee8b78a3c49964e675625ae985baf",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_lobby_decision.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_lobby_decision.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2779629,
+      "sha256": "fc63b06036ecbd78871fe8786f0c93ddb296323a8c8bdb742ea33cab5e7fddb2",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_roof_plant_aerial.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_roof_plant_aerial.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2762090,
+      "sha256": "e06cff1cf3000a26c306d12a310e7a87be2dca4491907fc30733a91d62517373",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_stair_normal_eye.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_stair_normal_eye.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2565733,
+      "sha256": "bff9a92ec4e51d7ce1a95873b533bf3772b8430a4c7ad0d17724a0cd46c05ff4",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_stair_route_unoccluded.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_stair_route_unoccluded.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3134960,
+      "sha256": "0737c2ff13171930b7a19157b8a571fd8768de9eb022fd7e10257d491bb8361f",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_street_eye.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_street_eye.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2989274,
+      "sha256": "66d2a41d2ee2caea09ea9e29ffbc6b6a0da845be864c58e602121f3085ee0989",
+      "repoSource": "blender/dot_queue_out/bld_hotel/preview_wide_curbs_and_silhouette.png",
+      "path": "blender/dot_queue_out/bld_hotel/preview_wide_curbs_and_silhouette.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 4475,
+      "sha256": "31e4aa689e3c8de159ea2ed46dbd9432f9407b2cb1b4c37349b6aba4b5aff471",
+      "repoSource": "blender/dot_queue_out/bld_hotel/QA.txt",
+      "path": "blender/dot_queue_out/bld_hotel/QA.txt"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5950,
+      "sha256": "7dd2e2e0b2723b97bd45ddec6f274bb7a30f95b2c387bb311cdc7bffc15af9e5",
+      "repoSource": "blender/dot_queue_out/bld_hotel/render_exact_r5_additional_proof.py",
+      "path": "blender/dot_queue_out/bld_hotel/render_exact_r5_additional_proof.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5920,
+      "sha256": "106865df8a6b7635cd86fb4cfe59427a03049bc1d96441ef17ac7f402bacc217",
+      "repoSource": "blender/dot_queue_out/bld_hotel/render_exact_r5_maps.py",
+      "path": "blender/dot_queue_out/bld_hotel/render_exact_r5_maps.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5987,
+      "sha256": "72248c8cc9780989ff8eaeecf915e1762a314aead3668daba78e24c8876a861f",
+      "repoSource": "blender/dot_queue_out/bld_hotel/render_missing_r5_eevee.py",
+      "path": "blender/dot_queue_out/bld_hotel/render_missing_r5_eevee.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1293,
+      "sha256": "85ac53c54ef630eb58ddf9c08ab88e0ca9d6f7b44dc755e1417442f46cfbbfc0",
+      "repoSource": "blender/dot_queue_out/bld_hotel/SOURCE.md",
+      "path": "blender/dot_queue_out/bld_hotel/SOURCE.md"
+    },
+    {
+      "channel": "archive_note",
+      "bytes": 1549,
+      "sha256": "1f14bce09cc5076e2547efd2e2c67a838ed439f81de4e60de95e8d3ecb09ac2e",
+      "path": "progress/v006/README.md"
+    }
+  ],
+  "restoreAliases": [
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "bytes": 3810980,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "bytes": 1199035,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "bytes": 1491721,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/wet_cracked_asphalt_albedo.png",
+      "sha256": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e",
+      "bytes": 8986969,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/wet_cracked_asphalt_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "bytes": 9122344,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_hotel/wet_cracked_asphalt_roughness.png",
+      "sha256": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc",
+      "bytes": 3457072,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_roughness.png",
+      "channel": "canonical_baseline"
+    }
+  ],
+  "notes": "Index written last; exact physically present donor hashes and source/destination hashes verified. No hero acceptance."
+}
