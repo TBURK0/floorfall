@@ -1,0 +1,6406 @@
+{
+  "title": "Civic Registry Exchange",
+  "meters_per_unit": 1,
+  "Z_up": true,
+  "plot_m": [
+    48,
+    48
+  ],
+  "occupied_above_grade": 3,
+  "basement": true,
+  "floors_m": [
+    -3.65,
+    0,
+    3.65,
+    7.3
+  ],
+  "floor_height_m": 3.65,
+  "not_walkable": [
+    "service balconies",
+    "roof structures",
+    "scenic utility gantry"
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_Core_-1",
+      "xyz": [
+        5.58,
+        1.25,
+        -0.4299999999999997
+      ],
+      "aim": [
+        5.58,
+        -0.5,
+        -2.55
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_Core_0",
+      "xyz": [
+        5.58,
+        1.25,
+        3.22
+      ],
+      "aim": [
+        5.58,
+        -0.5,
+        1.1
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_Core_1",
+      "xyz": [
+        5.58,
+        1.25,
+        6.87
+      ],
+      "aim": [
+        5.58,
+        -0.5,
+        4.75
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_Core_2",
+      "xyz": [
+        5.58,
+        1.25,
+        10.414999160766602
+      ],
+      "aim": [
+        5.58,
+        -0.5,
+        8.4
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_StairLanding",
+      "xyz": [
+        8.65,
+        5.62,
+        6.87
+      ],
+      "aim": [
+        8.65,
+        1.6,
+        2.2
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_RegistryEntry",
+      "xyz": [
+        0.55,
+        -14.5,
+        2.594999876022339
+      ],
+      "aim": [
+        0.55,
+        -13.0,
+        1.1
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_PublicCounter",
+      "xyz": [
+        -6.7,
+        -6.2,
+        3.22
+      ],
+      "aim": [
+        -6.7,
+        -4.7,
+        1.13
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_RecordsRoom",
+      "xyz": [
+        -7.7,
+        -8.8,
+        -0.4299999999999997
+      ],
+      "aim": [
+        -8.2,
+        -10.0,
+        -2.55
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_UpperOffice",
+      "xyz": [
+        -7.2,
+        8.0,
+        6.87
+      ],
+      "aim": [
+        -8.0,
+        8.8,
+        4.75
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "name": "Office_-1_-7.0",
+      "xyz": [
+        -1.8,
+        -7.0,
+        -3.65
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_-1_6.1",
+      "xyz": [
+        -1.8,
+        6.1,
+        -3.65
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_0_6.1",
+      "xyz": [
+        -1.8,
+        6.1,
+        0.0
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_1_-7.0",
+      "xyz": [
+        -1.8,
+        -7.0,
+        3.65
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_1_6.1",
+      "xyz": [
+        -1.8,
+        6.1,
+        3.65
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_2_-7.0",
+      "xyz": [
+        -1.8,
+        -7.0,
+        7.3
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "Office_2_6.1",
+      "xyz": [
+        -1.8,
+        6.1,
+        7.3
+      ],
+      "width": 1.5,
+      "height": 2.34
+    },
+    {
+      "name": "PublicEntrance",
+      "xyz": [
+        0.55,
+        -13.4,
+        0
+      ],
+      "width": 2.36,
+      "height": 2.78
+    },
+    {
+      "name": "AdmissionsOpening-1.25",
+      "xyz": [
+        -1.25,
+        -10.05,
+        0
+      ],
+      "width": 2.5999999999999996,
+      "height": 2.48
+    },
+    {
+      "name": "AdmissionsOpening3.2",
+      "xyz": [
+        3.2,
+        -9.98,
+        0
+      ],
+      "width": 2.2799999999999994,
+      "height": 2.48
+    },
+    {
+      "name": "BankOffice_1_-7.0",
+      "xyz": [
+        -9.2,
+        -7.0,
+        3.65
+      ],
+      "width": 1.6,
+      "height": 2.36
+    },
+    {
+      "name": "BankOffice_1_6.1",
+      "xyz": [
+        -9.2,
+        6.1,
+        3.65
+      ],
+      "width": 1.6,
+      "height": 2.36
+    },
+    {
+      "name": "BankOffice_2_-7.0",
+      "xyz": [
+        -9.2,
+        -7.0,
+        7.3
+      ],
+      "width": 1.6,
+      "height": 2.36
+    },
+    {
+      "name": "BankOffice_2_6.1",
+      "xyz": [
+        -9.2,
+        6.1,
+        7.3
+      ],
+      "width": 1.6,
+      "height": 2.36
+    }
+  ],
+  "chest_slots": [
+    {
+      "name": "RecordsCache_-1_-7.0",
+      "xyz": [
+        -10.7,
+        -4.5,
+        -3.58
+      ]
+    },
+    {
+      "name": "RecordsCache_-1_6.1",
+      "xyz": [
+        -10.7,
+        8.6,
+        -3.58
+      ]
+    },
+    {
+      "name": "RecordsCache_0_-7.0",
+      "xyz": [
+        -10.7,
+        -4.5,
+        0.07
+      ]
+    },
+    {
+      "name": "RecordsCache_0_6.1",
+      "xyz": [
+        -10.7,
+        8.6,
+        0.07
+      ]
+    },
+    {
+      "name": "RecordsCache_1_-7.0",
+      "xyz": [
+        -10.7,
+        -4.5,
+        3.7199999999999998
+      ]
+    },
+    {
+      "name": "RecordsCache_1_6.1",
+      "xyz": [
+        -10.7,
+        8.6,
+        3.7199999999999998
+      ]
+    },
+    {
+      "name": "RecordsCache_2_-7.0",
+      "xyz": [
+        -10.7,
+        -4.5,
+        7.37
+      ]
+    },
+    {
+      "name": "RecordsCache_2_6.1",
+      "xyz": [
+        -10.7,
+        8.6,
+        7.37
+      ]
+    }
+  ],
+  "walking_paths": {
+    "flight_-1": [
+      [
+        8.65,
+        -3.57,
+        -3.65
+      ],
+      [
+        8.65,
+        -3.0625,
+        -3.484090909090909
+      ],
+      [
+        8.65,
+        -2.6875,
+        -3.3181818181818183
+      ],
+      [
+        8.65,
+        -2.3125,
+        -3.1522727272727273
+      ],
+      [
+        8.65,
+        -1.9375,
+        -2.9863636363636363
+      ],
+      [
+        8.65,
+        -1.5625,
+        -2.8204545454545453
+      ],
+      [
+        8.65,
+        -1.1875,
+        -2.6545454545454543
+      ],
+      [
+        8.65,
+        -0.8125,
+        -2.4886363636363633
+      ],
+      [
+        8.65,
+        -0.4375,
+        -2.3227272727272728
+      ],
+      [
+        8.65,
+        -0.0625,
+        -2.1568181818181817
+      ],
+      [
+        8.65,
+        0.3125,
+        -1.9909090909090907
+      ],
+      [
+        8.65,
+        0.6875,
+        -1.825
+      ],
+      [
+        8.65,
+        1.0625,
+        -1.6590909090909092
+      ],
+      [
+        8.65,
+        1.4375,
+        -1.4931818181818182
+      ],
+      [
+        8.65,
+        1.8125,
+        -1.3272727272727272
+      ],
+      [
+        8.65,
+        2.1875,
+        -1.1613636363636362
+      ],
+      [
+        8.65,
+        2.5625,
+        -0.9954545454545456
+      ],
+      [
+        8.65,
+        2.9375,
+        -0.8295454545454546
+      ],
+      [
+        8.65,
+        3.3125,
+        -0.6636363636363636
+      ],
+      [
+        8.65,
+        3.6875,
+        -0.497727272727273
+      ],
+      [
+        8.65,
+        4.0625,
+        -0.33181818181818157
+      ],
+      [
+        8.65,
+        4.4375,
+        -0.165909090909091
+      ],
+      [
+        8.65,
+        4.8125,
+        0.0
+      ],
+      [
+        8.65,
+        5.45,
+        0.0
+      ]
+    ],
+    "return_-1": [
+      [
+        8.65,
+        5.45,
+        -3.65
+      ],
+      [
+        5.58,
+        5.45,
+        -3.65
+      ],
+      [
+        5.58,
+        -3.9,
+        -3.65
+      ],
+      [
+        8.65,
+        -3.9,
+        -3.65
+      ],
+      [
+        8.65,
+        -3.57,
+        -3.65
+      ]
+    ],
+    "office_-1_-7.0": [
+      [
+        5.58,
+        -7.0,
+        -3.65
+      ],
+      [
+        -0.85,
+        -7.0,
+        -3.65
+      ],
+      [
+        -1.8,
+        -7.0,
+        -3.65
+      ],
+      [
+        -4.25,
+        -7.0,
+        -3.65
+      ]
+    ],
+    "office_-1_6.1": [
+      [
+        5.58,
+        6.1,
+        -3.65
+      ],
+      [
+        -0.85,
+        6.1,
+        -3.65
+      ],
+      [
+        -1.8,
+        6.1,
+        -3.65
+      ],
+      [
+        -4.25,
+        6.1,
+        -3.65
+      ]
+    ],
+    "flight_0": [
+      [
+        8.65,
+        -3.57,
+        0.0
+      ],
+      [
+        8.65,
+        -3.0625,
+        0.1659090909090909
+      ],
+      [
+        8.65,
+        -2.6875,
+        0.3318181818181818
+      ],
+      [
+        8.65,
+        -2.3125,
+        0.4977272727272727
+      ],
+      [
+        8.65,
+        -1.9375,
+        0.6636363636363636
+      ],
+      [
+        8.65,
+        -1.5625,
+        0.8295454545454546
+      ],
+      [
+        8.65,
+        -1.1875,
+        0.9954545454545454
+      ],
+      [
+        8.65,
+        -0.8125,
+        1.1613636363636364
+      ],
+      [
+        8.65,
+        -0.4375,
+        1.3272727272727272
+      ],
+      [
+        8.65,
+        -0.0625,
+        1.4931818181818182
+      ],
+      [
+        8.65,
+        0.3125,
+        1.6590909090909092
+      ],
+      [
+        8.65,
+        0.6875,
+        1.825
+      ],
+      [
+        8.65,
+        1.0625,
+        1.9909090909090907
+      ],
+      [
+        8.65,
+        1.4375,
+        2.1568181818181817
+      ],
+      [
+        8.65,
+        1.8125,
+        2.3227272727272728
+      ],
+      [
+        8.65,
+        2.1875,
+        2.4886363636363638
+      ],
+      [
+        8.65,
+        2.5625,
+        2.6545454545454543
+      ],
+      [
+        8.65,
+        2.9375,
+        2.8204545454545453
+      ],
+      [
+        8.65,
+        3.3125,
+        2.9863636363636363
+      ],
+      [
+        8.65,
+        3.6875,
+        3.152272727272727
+      ],
+      [
+        8.65,
+        4.0625,
+        3.3181818181818183
+      ],
+      [
+        8.65,
+        4.4375,
+        3.484090909090909
+      ],
+      [
+        8.65,
+        4.8125,
+        3.65
+      ],
+      [
+        8.65,
+        5.45,
+        3.65
+      ]
+    ],
+    "return_0": [
+      [
+        8.65,
+        5.45,
+        0.0
+      ],
+      [
+        5.58,
+        5.45,
+        0.0
+      ],
+      [
+        5.58,
+        -3.9,
+        0.0
+      ],
+      [
+        8.65,
+        -3.9,
+        0.0
+      ],
+      [
+        8.65,
+        -3.57,
+        0.0
+      ]
+    ],
+    "office_0_-7.0": [
+      [
+        5.58,
+        -7.0,
+        0.0
+      ],
+      [
+        -0.85,
+        -7.0,
+        0.0
+      ],
+      [
+        -1.8,
+        -7.0,
+        0.0
+      ],
+      [
+        -4.25,
+        -7.0,
+        0.0
+      ]
+    ],
+    "office_0_6.1": [
+      [
+        5.58,
+        6.1,
+        0.0
+      ],
+      [
+        -0.85,
+        6.1,
+        0.0
+      ],
+      [
+        -1.8,
+        6.1,
+        0.0
+      ],
+      [
+        -4.25,
+        6.1,
+        0.0
+      ]
+    ],
+    "flight_1": [
+      [
+        8.65,
+        -3.57,
+        3.65
+      ],
+      [
+        8.65,
+        -3.0625,
+        3.815909090909091
+      ],
+      [
+        8.65,
+        -2.6875,
+        3.9818181818181815
+      ],
+      [
+        8.65,
+        -2.3125,
+        4.1477272727272725
+      ],
+      [
+        8.65,
+        -1.9375,
+        4.3136363636363635
+      ],
+      [
+        8.65,
+        -1.5625,
+        4.4795454545454545
+      ],
+      [
+        8.65,
+        -1.1875,
+        4.6454545454545455
+      ],
+      [
+        8.65,
+        -0.8125,
+        4.8113636363636365
+      ],
+      [
+        8.65,
+        -0.4375,
+        4.977272727272727
+      ],
+      [
+        8.65,
+        -0.0625,
+        5.143181818181818
+      ],
+      [
+        8.65,
+        0.3125,
+        5.309090909090909
+      ],
+      [
+        8.65,
+        0.6875,
+        5.475
+      ],
+      [
+        8.65,
+        1.0625,
+        5.640909090909091
+      ],
+      [
+        8.65,
+        1.4375,
+        5.806818181818182
+      ],
+      [
+        8.65,
+        1.8125,
+        5.972727272727273
+      ],
+      [
+        8.65,
+        2.1875,
+        6.138636363636364
+      ],
+      [
+        8.65,
+        2.5625,
+        6.304545454545455
+      ],
+      [
+        8.65,
+        2.9375,
+        6.470454545454546
+      ],
+      [
+        8.65,
+        3.3125,
+        6.636363636363637
+      ],
+      [
+        8.65,
+        3.6875,
+        6.802272727272727
+      ],
+      [
+        8.65,
+        4.0625,
+        6.968181818181819
+      ],
+      [
+        8.65,
+        4.4375,
+        7.134090909090909
+      ],
+      [
+        8.65,
+        4.8125,
+        7.3
+      ],
+      [
+        8.65,
+        5.45,
+        7.3
+      ]
+    ],
+    "return_1": [
+      [
+        8.65,
+        5.45,
+        3.65
+      ],
+      [
+        5.58,
+        5.45,
+        3.65
+      ],
+      [
+        5.58,
+        -3.9,
+        3.65
+      ],
+      [
+        8.65,
+        -3.9,
+        3.65
+      ],
+      [
+        8.65,
+        -3.57,
+        3.65
+      ]
+    ],
+    "office_1_-7.0": [
+      [
+        5.58,
+        -7.0,
+        3.65
+      ],
+      [
+        -0.85,
+        -7.0,
+        3.65
+      ],
+      [
+        -1.8,
+        -7.0,
+        3.65
+      ],
+      [
+        -4.25,
+        -7.0,
+        3.65
+      ]
+    ],
+    "office_1_6.1": [
+      [
+        5.58,
+        6.1,
+        3.65
+      ],
+      [
+        -0.85,
+        6.1,
+        3.65
+      ],
+      [
+        -1.8,
+        6.1,
+        3.65
+      ],
+      [
+        -4.25,
+        6.1,
+        3.65
+      ]
+    ],
+    "return_2": [
+      [
+        8.65,
+        5.45,
+        7.3
+      ],
+      [
+        5.58,
+        5.45,
+        7.3
+      ],
+      [
+        5.58,
+        -3.9,
+        7.3
+      ],
+      [
+        8.65,
+        -3.9,
+        7.3
+      ],
+      [
+        8.65,
+        -3.57,
+        7.3
+      ]
+    ],
+    "office_2_-7.0": [
+      [
+        5.58,
+        -7.0,
+        7.3
+      ],
+      [
+        -0.85,
+        -7.0,
+        7.3
+      ],
+      [
+        -1.8,
+        -7.0,
+        7.3
+      ],
+      [
+        -4.25,
+        -7.0,
+        7.3
+      ]
+    ],
+    "office_2_6.1": [
+      [
+        5.58,
+        6.1,
+        7.3
+      ],
+      [
+        -0.85,
+        6.1,
+        7.3
+      ],
+      [
+        -1.8,
+        6.1,
+        7.3
+      ],
+      [
+        -4.25,
+        6.1,
+        7.3
+      ]
+    ],
+    "entry_to_stairs": [
+      [
+        0.55,
+        -14.4,
+        0
+      ],
+      [
+        0.55,
+        -13.1,
+        0
+      ],
+      [
+        0.55,
+        -10,
+        0
+      ],
+      [
+        5.58,
+        -10,
+        0
+      ],
+      [
+        5.58,
+        -3.9,
+        0
+      ],
+      [
+        8.65,
+        -3.9,
+        0
+      ],
+      [
+        8.65,
+        -3.57,
+        0
+      ]
+    ],
+    "admissions_checkin": [
+      [
+        0.55,
+        -10.75,
+        0
+      ],
+      [
+        -1.25,
+        -10.05,
+        0
+      ],
+      [
+        -3.7,
+        -10.05,
+        0
+      ],
+      [
+        -3.7,
+        -6.16,
+        0
+      ]
+    ],
+    "bank_office_1_-7.0": [
+      [
+        -4.25,
+        -7.0,
+        3.65
+      ],
+      [
+        -7.5,
+        -7.0,
+        3.65
+      ],
+      [
+        -9.2,
+        -7.0,
+        3.65
+      ],
+      [
+        -10.2,
+        -7.0,
+        3.65
+      ]
+    ],
+    "bank_office_1_6.1": [
+      [
+        -4.25,
+        6.1,
+        3.65
+      ],
+      [
+        -7.5,
+        6.1,
+        3.65
+      ],
+      [
+        -9.2,
+        6.1,
+        3.65
+      ],
+      [
+        -10.2,
+        6.1,
+        3.65
+      ]
+    ],
+    "bank_office_2_-7.0": [
+      [
+        -4.25,
+        -7.0,
+        7.3
+      ],
+      [
+        -7.5,
+        -7.0,
+        7.3
+      ],
+      [
+        -9.2,
+        -7.0,
+        7.3
+      ],
+      [
+        -10.2,
+        -7.0,
+        7.3
+      ]
+    ],
+    "bank_office_2_6.1": [
+      [
+        -4.25,
+        6.1,
+        7.3
+      ],
+      [
+        -7.5,
+        6.1,
+        7.3
+      ],
+      [
+        -9.2,
+        6.1,
+        7.3
+      ],
+      [
+        -10.2,
+        6.1,
+        7.3
+      ]
+    ]
+  },
+  "tread_samples": [
+    [
+      8.65,
+      -3.0625,
+      -3.484090909090909
+    ],
+    [
+      8.65,
+      -2.6875,
+      -3.3181818181818183
+    ],
+    [
+      8.65,
+      -2.3125,
+      -3.1522727272727273
+    ],
+    [
+      8.65,
+      -1.9375,
+      -2.9863636363636363
+    ],
+    [
+      8.65,
+      -1.5625,
+      -2.8204545454545453
+    ],
+    [
+      8.65,
+      -1.1875,
+      -2.6545454545454543
+    ],
+    [
+      8.65,
+      -0.8125,
+      -2.4886363636363633
+    ],
+    [
+      8.65,
+      -0.4375,
+      -2.3227272727272728
+    ],
+    [
+      8.65,
+      -0.0625,
+      -2.1568181818181817
+    ],
+    [
+      8.65,
+      0.3125,
+      -1.9909090909090907
+    ],
+    [
+      8.65,
+      0.6875,
+      -1.825
+    ],
+    [
+      8.65,
+      1.0625,
+      -1.6590909090909092
+    ],
+    [
+      8.65,
+      1.4375,
+      -1.4931818181818182
+    ],
+    [
+      8.65,
+      1.8125,
+      -1.3272727272727272
+    ],
+    [
+      8.65,
+      2.1875,
+      -1.1613636363636362
+    ],
+    [
+      8.65,
+      2.5625,
+      -0.9954545454545456
+    ],
+    [
+      8.65,
+      2.9375,
+      -0.8295454545454546
+    ],
+    [
+      8.65,
+      3.3125,
+      -0.6636363636363636
+    ],
+    [
+      8.65,
+      3.6875,
+      -0.497727272727273
+    ],
+    [
+      8.65,
+      4.0625,
+      -0.33181818181818157
+    ],
+    [
+      8.65,
+      4.4375,
+      -0.165909090909091
+    ],
+    [
+      8.65,
+      4.8125,
+      0.0
+    ],
+    [
+      8.65,
+      -3.0625,
+      0.1659090909090909
+    ],
+    [
+      8.65,
+      -2.6875,
+      0.3318181818181818
+    ],
+    [
+      8.65,
+      -2.3125,
+      0.4977272727272727
+    ],
+    [
+      8.65,
+      -1.9375,
+      0.6636363636363636
+    ],
+    [
+      8.65,
+      -1.5625,
+      0.8295454545454546
+    ],
+    [
+      8.65,
+      -1.1875,
+      0.9954545454545454
+    ],
+    [
+      8.65,
+      -0.8125,
+      1.1613636363636364
+    ],
+    [
+      8.65,
+      -0.4375,
+      1.3272727272727272
+    ],
+    [
+      8.65,
+      -0.0625,
+      1.4931818181818182
+    ],
+    [
+      8.65,
+      0.3125,
+      1.6590909090909092
+    ],
+    [
+      8.65,
+      0.6875,
+      1.825
+    ],
+    [
+      8.65,
+      1.0625,
+      1.9909090909090907
+    ],
+    [
+      8.65,
+      1.4375,
+      2.1568181818181817
+    ],
+    [
+      8.65,
+      1.8125,
+      2.3227272727272728
+    ],
+    [
+      8.65,
+      2.1875,
+      2.4886363636363638
+    ],
+    [
+      8.65,
+      2.5625,
+      2.6545454545454543
+    ],
+    [
+      8.65,
+      2.9375,
+      2.8204545454545453
+    ],
+    [
+      8.65,
+      3.3125,
+      2.9863636363636363
+    ],
+    [
+      8.65,
+      3.6875,
+      3.152272727272727
+    ],
+    [
+      8.65,
+      4.0625,
+      3.3181818181818183
+    ],
+    [
+      8.65,
+      4.4375,
+      3.484090909090909
+    ],
+    [
+      8.65,
+      4.8125,
+      3.65
+    ],
+    [
+      8.65,
+      -3.0625,
+      3.815909090909091
+    ],
+    [
+      8.65,
+      -2.6875,
+      3.9818181818181815
+    ],
+    [
+      8.65,
+      -2.3125,
+      4.1477272727272725
+    ],
+    [
+      8.65,
+      -1.9375,
+      4.3136363636363635
+    ],
+    [
+      8.65,
+      -1.5625,
+      4.4795454545454545
+    ],
+    [
+      8.65,
+      -1.1875,
+      4.6454545454545455
+    ],
+    [
+      8.65,
+      -0.8125,
+      4.8113636363636365
+    ],
+    [
+      8.65,
+      -0.4375,
+      4.977272727272727
+    ],
+    [
+      8.65,
+      -0.0625,
+      5.143181818181818
+    ],
+    [
+      8.65,
+      0.3125,
+      5.309090909090909
+    ],
+    [
+      8.65,
+      0.6875,
+      5.475
+    ],
+    [
+      8.65,
+      1.0625,
+      5.640909090909091
+    ],
+    [
+      8.65,
+      1.4375,
+      5.806818181818182
+    ],
+    [
+      8.65,
+      1.8125,
+      5.972727272727273
+    ],
+    [
+      8.65,
+      2.1875,
+      6.138636363636364
+    ],
+    [
+      8.65,
+      2.5625,
+      6.304545454545455
+    ],
+    [
+      8.65,
+      2.9375,
+      6.470454545454546
+    ],
+    [
+      8.65,
+      3.3125,
+      6.636363636363637
+    ],
+    [
+      8.65,
+      3.6875,
+      6.802272727272727
+    ],
+    [
+      8.65,
+      4.0625,
+      6.968181818181819
+    ],
+    [
+      8.65,
+      4.4375,
+      7.134090909090909
+    ],
+    [
+      8.65,
+      4.8125,
+      7.3
+    ]
+  ],
+  "triangle_chunks": {
+    "ArchiveFoundationSlab.001": 108,
+    "LateralCastWall_Chunk00": 864,
+    "BelowGradeFront.001": 108,
+    "RearCastWall_Chunk00": 3348,
+    "BearingColumn_Chunk00": 3456,
+    "StairTread_Chunk00": 7128,
+    "StairPost_Chunk00": 3888,
+    "StairStringer_Chunk00": 648,
+    "StairHandrail_Chunk00": 648,
+    "RegistrySpine_Chunk00": 2268,
+    "OfficeDoorJamb_Chunk00": 1512,
+    "OfficeDoorHead_Chunk00": 756,
+    "CacheSupport_Chunk00": 864,
+    "WestRoomDivider_Chunk00": 432,
+    "Housing_Lantern_Core_-1.001": 108,
+    "Lantern_Core_-1.001": 108,
+    "CeilingServiceRun_Chunk00": 544,
+    "SouthTransferSlab_Chunk00": 324,
+    "NorthTransferSlab_Chunk00": 324,
+    "WestTransfer_Chunk00": 324,
+    "EastTransfer_Chunk00": 324,
+    "WellGuardPost_Chunk00": 7776,
+    "WellGuardPost_Chunk01": 648,
+    "WellGuardRail_Chunk00": 1944,
+    "RearInsetGlazing_Chunk00": 972,
+    "Housing_Lantern_Core_0.001": 108,
+    "Lantern_Core_0.001": 108,
+    "Housing_Lantern_Core_1.001": 108,
+    "Lantern_Core_1.001": 108,
+    "FinalTopLandingGuardPost_Chunk00": 540,
+    "FinalTopLandingGuardRail_Chunk00": 324,
+    "Housing_Lantern_Core_2.001": 108,
+    "Lantern_Core_2.001": 108,
+    "EntryCheckinLeftPartition_Chunk00": 324,
+    "EntryCheckinRightPartition_Chunk00": 324,
+    "AdmissionJamb_Chunk00": 432,
+    "AdmissionHead_Chunk00": 216,
+    "OfficeBankPartition_Chunk00": 1296,
+    "OfficeBankJamb_Chunk00": 864,
+    "OfficeBankHead_Chunk00": 432,
+    "Housing_Lantern_StairLanding.001": 108,
+    "Lantern_StairLanding.001": 108,
+    "StreetFacade_Chunk00": 5076,
+    "RegistryWindow0_0DeepJamb_Chunk00": 216,
+    "RegistryWindow0_0SteelHead.001": 108,
+    "RegistryWindow0_0DeepSill.001": 108,
+    "RegistryWindow0_0ShutterBack.001": 108,
+    "RegistryWindow0_0ShutterLath_Chunk00": 1404,
+    "RegistryWindow0_0ShutterMotor.001": 108,
+    "LocalizedRunoffLine_Chunk00": 1512,
+    "RegistryWindow0_1DeepJamb_Chunk00": 216,
+    "RegistryWindow0_1SteelHead.001": 108,
+    "RegistryWindow0_1DeepSill.001": 108,
+    "RegistryWindow0_1RecessedPane_Chunk00": 324,
+    "RegistryWindow0_1Mullion.001": 108,
+    "RegistryWindow0_2DeepJamb_Chunk00": 216,
+    "RegistryWindow0_2SteelHead.001": 108,
+    "RegistryWindow0_3DeepJamb_Chunk00": 216,
+    "RegistryWindow0_3SteelHead.001": 108,
+    "RegistryWindow0_3DeepSill.001": 108,
+    "RegistryWindow0_3SealedDarkRecess.001": 108,
+    "RegistryWindow0_3BentMetalBoard_Chunk00": 432,
+    "RegistryWindow0_4DeepJamb_Chunk00": 216,
+    "RegistryWindow0_4SteelHead.001": 108,
+    "RegistryWindow0_4DeepSill.001": 108,
+    "RegistryWindow0_4RecessedPane_Chunk00": 324,
+    "RegistryWindow0_4Mullion.001": 108,
+    "CastTransferBand_Chunk00": 972,
+    "RegistryWindow1_0DeepJamb_Chunk00": 216,
+    "RegistryWindow1_0SteelHead.001": 108,
+    "RegistryWindow1_0DeepSill.001": 108,
+    "RegistryWindow1_0RecessedPane_Chunk00": 324,
+    "RegistryWindow1_0Mullion.001": 108,
+    "RegistryWindow1_1DeepJamb_Chunk00": 216,
+    "RegistryWindow1_1SteelHead.001": 108,
+    "RegistryWindow1_1DeepSill.001": 108,
+    "RegistryWindow1_1SealedDarkRecess.001": 108,
+    "RegistryWindow1_1BentMetalBoard_Chunk00": 432,
+    "RegistryWindow1_2DeepJamb_Chunk00": 216,
+    "RegistryWindow1_2SteelHead.001": 108,
+    "RegistryWindow1_2DeepSill.001": 108,
+    "RegistryWindow1_2RecessedPane_Chunk00": 324,
+    "RegistryWindow1_2Mullion.001": 108,
+    "RegistryWindow1_3DeepJamb_Chunk00": 216,
+    "RegistryWindow1_3SteelHead.001": 108,
+    "RegistryWindow1_3DeepSill.001": 108,
+    "RegistryWindow1_3RecessedPane_Chunk00": 324,
+    "RegistryWindow1_3Mullion.001": 108,
+    "RegistryWindow1_4DeepJamb_Chunk00": 216,
+    "RegistryWindow1_4SteelHead.001": 108,
+    "RegistryWindow1_4DeepSill.001": 108,
+    "RegistryWindow1_4ShutterBack.001": 108,
+    "RegistryWindow1_4ShutterLath_Chunk00": 1188,
+    "RegistryWindow1_4ShutterMotor.001": 108,
+    "RegistryWindow2_0DeepJamb_Chunk00": 216,
+    "RegistryWindow2_0SteelHead.001": 108,
+    "RegistryWindow2_0DeepSill.001": 108,
+    "RegistryWindow2_0SealedDarkRecess.001": 108,
+    "RegistryWindow2_0BentMetalBoard_Chunk00": 432,
+    "RegistryWindow2_1DeepJamb_Chunk00": 216,
+    "RegistryWindow2_1SteelHead.001": 108,
+    "RegistryWindow2_1DeepSill.001": 108,
+    "RegistryWindow2_1RecessedPane_Chunk00": 324,
+    "RegistryWindow2_1Mullion.001": 108,
+    "RegistryWindow2_2DeepJamb_Chunk00": 216,
+    "RegistryWindow2_2SteelHead.001": 108,
+    "RegistryWindow2_2DeepSill.001": 108,
+    "RegistryWindow2_2RecessedPane_Chunk00": 324,
+    "RegistryWindow2_2Mullion.001": 108,
+    "RegistryWindow2_3DeepJamb_Chunk00": 216,
+    "RegistryWindow2_3SteelHead.001": 108,
+    "RegistryWindow2_3DeepSill.001": 108,
+    "RegistryWindow2_3SealedDarkRecess.001": 108,
+    "RegistryWindow2_3BentMetalBoard_Chunk00": 432,
+    "RegistryWindow2_4DeepJamb_Chunk00": 216,
+    "RegistryWindow2_4SteelHead.001": 108,
+    "RegistryWindow2_4DeepSill.001": 108,
+    "RegistryWindow2_4RecessedPane_Chunk00": 324,
+    "RegistryWindow2_4Mullion.001": 108,
+    "GroundedCivicPier_Chunk00": 648,
+    "BearingPlatePatch_Chunk00": 1944,
+    "CivicThresholdCanopy.001": 108,
+    "CanopyFoot_Chunk00": 216,
+    "CanopyPier_Chunk00": 216,
+    "CanopyBrace_Chunk00": 216,
+    "Housing_Lantern_RegistryEntry.001": 108,
+    "Lantern_RegistryEntry.001": 108,
+    "ThresholdKickplate_Chunk00": 216,
+    "KickplateSeat_Chunk00": 432,
+    "Sign_RegistryLintel.001": 108,
+    "Sign_RegistryGlyph_Chunk00": 2592,
+    "Blade_Registry_0.001": 108,
+    "BladeWallSocket_Chunk00": 432,
+    "Blade_RegistryGlyph_Chunk00": 3456,
+    "Blade_Registry_1.001": 108,
+    "Sign_CivicDirectoryBackplate_Chunk00": 432,
+    "DirectoryStructuralSocket_Chunk00": 864,
+    "DirectoryBearingPad_Chunk00": 864,
+    "DirectoryMetalEdgeFrame_Chunk00": 864,
+    "Sign_DirectoryFadedHeader_Chunk00": 432,
+    "Sign_DirectoryGlyph_Chunk00": 2592,
+    "EntryCanopyServiceFascia.001": 108,
+    "CanopyFasciaScrew_Chunk00": 216,
+    "ServiceBalcony_Chunk00": 216,
+    "BalconyWallLedger_Chunk00": 216,
+    "LoadBracket_Chunk00": 648,
+    "ServiceBalconyGuardPost_Chunk00": 2052,
+    "ServiceBalconyGuardRail_Chunk00": 648,
+    "BalconyReturnPost_Chunk00": 1296,
+    "BalconyReturnRail_Chunk00": 1296,
+    "ScavengedGuardPanel_Chunk00": 1512,
+    "ACChassis_Chunk00": 540,
+    "ACFanRecess_Chunk00": 540,
+    "ACGrille_Chunk00": 3240,
+    "ACBearing_Chunk00": 1080,
+    "ACCondensate_Chunk00": 280,
+    "FacadeServiceRiser_Chunk00": 276,
+    "RiserBearingClamp_Chunk00": 1944,
+    "FacadeCableBundle_Chunk00": 1992,
+    "CableWallSocket_Chunk00": 1296,
+    "StructuralRoof.001": 108,
+    "MechanicalPlantPlinth.001": 108,
+    "AirHandlerFoot_Chunk00": 324,
+    "AirHandlerCasing_Chunk00": 324,
+    "AirHandlerRealLouver_Chunk00": 2268,
+    "AirHandlerFramePost_Chunk00": 648,
+    "AirHandlerFanDuct_Chunk00": 276,
+    "AirHandlerFanCap_Chunk00": 276,
+    "AirHandlerTie_Chunk00": 648,
+    "PlantCollectorDuct.001": 124,
+    "CollectorFoot_Chunk00": 324,
+    "CollectorBearingPost_Chunk00": 324,
+    "ExhaustPierFoot_Chunk00": 216,
+    "ExhaustTowerTube_Chunk00": 152,
+    "ExhaustRainCap_Chunk00": 152,
+    "ExhaustFlange_Chunk00": 456,
+    "ExhaustTowerBrace_Chunk00": 216,
+    "RoofPlantBearingPost_Chunk00": 1296,
+    "PlantPartialWall_Chunk00": 648,
+    "PlantSideWall_Chunk00": 648,
+    "ScavengedRoofSheet_Chunk00": 4968,
+    "RoofBearingRail_Chunk00": 648,
+    "TankFoot_Chunk00": 864,
+    "TankLeg_Chunk00": 864,
+    "TankBrace_Chunk00": 864,
+    "WeatherTank_Chunk00": 312,
+    "SteelTankBand_Chunk00": 936,
+    "TankCap_Chunk00": 312,
+    "TankDrain_Chunk00": 184,
+    "RoofHVACPad_Chunk00": 324,
+    "RoofHVACChassis_Chunk00": 324,
+    "HVACLouver_Chunk00": 1620,
+    "ExhaustDuct.001": 140,
+    "ExhaustFoot_Chunk00": 216,
+    "AntennaFoundation_Chunk00": 216,
+    "AntennaMast_Chunk00": 88,
+    "AntennaElement_Chunk00": 648,
+    "MastGuy_Chunk00": 1328,
+    "BrokenRoofParapet_Chunk00": 432,
+    "RepairedParapetCap_Chunk00": 432,
+    "ExposedRoofRebar_Chunk00": 1296,
+    "RootedPlanter_Chunk00": 432,
+    "PlanterWetSoil_Chunk00": 432,
+    "LivingIvyStem_Chunk00": 1440,
+    "LivingIvyStem_Chunk01": 1440,
+    "LivingIvyStem_Chunk02": 1440,
+    "LivingIvyStem_Chunk03": 1440,
+    "LivingIvyStem_Chunk04": 900,
+    "IvyLeaf_Chunk00": 144,
+    "IvyLeaf_Chunk01": 144,
+    "IvyLeaf_Chunk02": 144,
+    "IvyLeaf_Chunk03": 144,
+    "IvyLeaf_Chunk04": 144,
+    "IvyLeaf_Chunk05": 144,
+    "IvyLeaf_Chunk06": 144,
+    "IvyLeaf_Chunk07": 144,
+    "IvyLeaf_Chunk08": 144,
+    "IvyLeaf_Chunk09": 36,
+    "RegistrationCounterPanel_Chunk00": 324,
+    "CounterRemovableKickplate_Chunk00": 324,
+    "CounterFrontAccessPanel_Chunk00": 1296,
+    "CounterPanelBolt_Chunk00": 2592,
+    "RegistrationCounterWorktop_Chunk00": 324,
+    "CounterFootChannel_Chunk00": 324,
+    "CounterScreenStanchion_Chunk00": 648,
+    "CounterUpperScreen_Chunk00": 324,
+    "CounterGlassWing_Chunk00": 648,
+    "DocumentPassTray_Chunk00": 324,
+    "TerminalFoot_Chunk00": 1188,
+    "TerminalColumn_Chunk00": 1188,
+    "DeadTerminalHousing_Chunk00": 1188,
+    "DarkLCD_Chunk00": 1188,
+    "TerminalVent_Chunk00": 4752,
+    "TerminalCable_Chunk00": 484,
+    "ChairSeat_Chunk00": 2268,
+    "ChairBack_Chunk00": 2268,
+    "ChairLeg_Chunk00": 7776,
+    "ChairLeg_Chunk01": 1296,
+    "ChairBackSupport_Chunk00": 4536,
+    "ScatteredPaperFolio_Chunk00": 1296,
+    "DocumentTraySide_Chunk00": 648,
+    "CardReaderSeat_Chunk00": 324,
+    "CardReaderScreen_Chunk00": 324,
+    "ReaderDeadButton_Chunk00": 972,
+    "Sign_CounterTicket_Chunk00": 324,
+    "Sign_CounterGlyph_Chunk00": 972,
+    "QueueStanchion_Chunk00": 264,
+    "StanchionFoot_Chunk00": 456,
+    "QueueRail_Chunk00": 324,
+    "Housing_Lantern_PublicCounter.001": 108,
+    "Lantern_PublicCounter.001": 108,
+    "TicketKioskGroundFoot.001": 108,
+    "TicketKioskColumn.001": 108,
+    "TicketKioskConsole.001": 108,
+    "TicketKioskRecessedDeadScreen.001": 108,
+    "TicketDispenserSlot.001": 108,
+    "TicketKioskButton_Chunk00": 432,
+    "PublicNoticeBacking_Chunk00": 324,
+    "NoticeFrameSide_Chunk00": 648,
+    "NoticeWornPage_Chunk00": 972,
+    "NoticeFadedGlyphLine_Chunk00": 3888,
+    "Housing_Lantern_RecordsRoom.001": 108,
+    "Lantern_RecordsRoom.001": 108,
+    "Housing_Lantern_UpperOffice.001": 108,
+    "Lantern_UpperOffice.001": 108,
+    "DeskTop_Chunk00": 864,
+    "DeskFrameLeg_Chunk00": 3456,
+    "DrawerCabinet_Chunk00": 864,
+    "FileDrawerFace_Chunk00": 2592,
+    "DrawerPull_Chunk00": 2592,
+    "DeadKeyboard_Chunk00": 864,
+    "KeyboardKey_Chunk00": 7776,
+    "KeyboardKey_Chunk01": 2592,
+    "StampedPaperStack_Chunk00": 864,
+    "RecordsRackLeg_Chunk00": 6912,
+    "RecordsRackShelf_Chunk00": 6912,
+    "FileArchiveBox_Chunk00": 7776,
+    "FileArchiveBox_Chunk01": 7776,
+    "FileArchiveBox_Chunk02": 7776,
+    "FileArchiveBox_Chunk03": 2592,
+    "FadedArchiveLabel_Chunk00": 7776,
+    "FadedArchiveLabel_Chunk01": 7776,
+    "FadedArchiveLabel_Chunk02": 7776,
+    "FadedArchiveLabel_Chunk03": 2592,
+    "MeetingTableTop_Chunk00": 432,
+    "MeetingTableLeg_Chunk00": 1728,
+    "ArchiveRackFoot_Chunk00": 6912,
+    "ArchiveRackUpright_Chunk00": 6912,
+    "ArchiveBankShelf_Chunk00": 3456,
+    "ArchiveBoundFolder_Chunk00": 7776,
+    "ArchiveBoundFolder_Chunk01": 7776,
+    "ArchiveBoundFolder_Chunk02": 7776,
+    "ArchiveBoundFolder_Chunk03": 7776,
+    "ArchiveBoundFolder_Chunk04": 7776,
+    "ArchiveBoundFolder_Chunk05": 7776,
+    "ArchiveBoundFolder_Chunk06": 7776,
+    "ArchiveBoundFolder_Chunk07": 7776,
+    "ArchiveBoundFolder_Chunk08": 7776,
+    "ArchiveBoundFolder_Chunk09": 7776,
+    "ArchiveBoundFolder_Chunk10": 7776,
+    "ArchiveBoundFolder_Chunk11": 7776,
+    "ArchiveBoundFolder_Chunk12": 7776,
+    "ArchiveBoundFolder_Chunk13": 7776,
+    "ArchiveBoundFolder_Chunk14": 7776,
+    "ArchiveBoundFolder_Chunk15": 7776,
+    "ArchiveFolderSpineLabel_Chunk00": 7776,
+    "ArchiveFolderSpineLabel_Chunk01": 7776,
+    "ArchiveFolderSpineLabel_Chunk02": 7776,
+    "ArchiveFolderSpineLabel_Chunk03": 7776,
+    "ArchiveFolderSpineLabel_Chunk04": 7776,
+    "ArchiveFolderSpineLabel_Chunk05": 7776,
+    "ArchiveFolderSpineLabel_Chunk06": 7776,
+    "ArchiveFolderSpineLabel_Chunk07": 7776,
+    "ArchiveFolderSpineLabel_Chunk08": 7776,
+    "ArchiveFolderSpineLabel_Chunk09": 7776,
+    "ArchiveFolderSpineLabel_Chunk10": 7776,
+    "ArchiveFolderSpineLabel_Chunk11": 7776,
+    "ArchiveFolderSpineLabel_Chunk12": 7776,
+    "ArchiveFolderSpineLabel_Chunk13": 7776,
+    "ArchiveFolderSpineLabel_Chunk14": 7776,
+    "ArchiveFolderSpineLabel_Chunk15": 7776,
+    "ArchiveFolderFingerPull_Chunk00": 7776,
+    "ArchiveFolderFingerPull_Chunk01": 7776,
+    "ArchiveFolderFingerPull_Chunk02": 7776,
+    "ArchiveFolderFingerPull_Chunk03": 7776,
+    "ArchiveFolderFingerPull_Chunk04": 4320,
+    "ArchiveShelfDivision_Chunk00": 7776,
+    "ArchiveShelfDivision_Chunk01": 2592,
+    "RackEndBearingPanel_Chunk00": 1728,
+    "ArchiveVerticalCabinet_Chunk00": 432,
+    "ArchiveDrawerFace_Chunk00": 2592,
+    "ArchiveDrawerHandle_Chunk00": 2592,
+    "ArchiveDrawerLabel_Chunk00": 2592,
+    "ArchiveCabinetFoot_Chunk00": 864,
+    "RegistrySidewalk.001": 108,
+    "BuriedDrainTrough_Chunk00": 216,
+    "DrainTroughSoil_Chunk00": 216,
+    "DrainTroughRootStem_Chunk00": 340,
+    "DrainTroughLeaf_Chunk00": 68,
+    "BrokenCurbBlock_Chunk00": 2052,
+    "CC0_Supply_Crates_1_I000.001": 12347,
+    "CC0_Supply_Crates_2_I001.001": 10476,
+    "CC0_Supply_Crates_3_I002.001": 4705,
+    "CC0_Junk_Bags_1_I003.001": 9216,
+    "CC0_Junk_Bags_2_I004.001": 9492,
+    "CC0_Supply_Crates_1_I005.001": 12347,
+    "CC0_Supply_Crates_2_I006.001": 10476,
+    "CC0_Supply_Crates_3_I007.001": 4705,
+    "CC0_Junk_Bags_1_I008.001": 9216,
+    "CC0_Junk_Bags_2_I009.001": 9492,
+    "CC0_Supply_Crates_1_I010.001": 12347,
+    "CC0_Supply_Crates_2_I011.001": 10476,
+    "CC0_Supply_Crates_3_I012.001": 4705,
+    "CC0_Supply_Crates_1_I013.001": 12347,
+    "CC0_Supply_Crates_2_I014.001": 10476,
+    "CC0_Supply_Crates_3_I015.001": 4705,
+    "CC0_Supply_Crates_1_I016.001": 12347,
+    "CC0_Supply_Crates_2_I017.001": 10476,
+    "CC0_Supply_Crates_3_I018.001": 4705,
+    "CC0_Supply_Crates_1_I019.001": 12347,
+    "CC0_Supply_Crates_2_I020.001": 10476,
+    "CC0_Supply_Crates_3_I021.001": 4705,
+    "CC0_Junk_Bags_1_I022.001": 9216,
+    "CC0_Junk_Bags_2_I023.001": 9492,
+    "CC0_Supply_Crates_1_I024.001": 12347,
+    "CC0_Supply_Crates_2_I025.001": 10476,
+    "CC0_Supply_Crates_3_I026.001": 4705,
+    "CC0_Junk_Bags_1_I027.001": 9216,
+    "CC0_Junk_Bags_2_I028.001": 9492,
+    "CC0_Supply_Crates_1_I029.001": 12347,
+    "CC0_Supply_Crates_2_I030.001": 10476,
+    "CC0_Supply_Crates_3_I031.001": 4705,
+    "LampMount_Corrected_shell": 24,
+    "LampMount_Corrected_interior": 192
+  },
+  "maps": [
+    {
+      "file": "worn_painted_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "worn_painted_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_painted_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_albedo.png",
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rusted_corrugated_metal_normal_gl.png",
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_roughness.png",
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "dirty_glass_cracked_albedo.png",
+      "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "dirty_glass_cracked_normal_gl.png",
+      "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "dirty_glass_cracked_roughness.png",
+      "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "broken_terrazzo_floor_albedo.png",
+      "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "broken_terrazzo_floor_normal_gl.png",
+      "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "broken_terrazzo_floor_roughness.png",
+      "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rotted_wood_planks_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rotted_wood_planks_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rotted_wood_planks_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_roughness.png",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "native_bindings": {
+    "Reclaimed painted panel": [
+      {
+        "file": "worn_painted_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Oxidized steel": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Rusted corrugation": [
+      {
+        "file": "rusted_corrugated_metal_albedo.png",
+        "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_normal_gl.png",
+        "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_roughness.png",
+        "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Opaque damaged service window backed pane": [
+      {
+        "file": "dirty_glass_cracked_albedo.png",
+        "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "dirty_glass_cracked_normal_gl.png",
+        "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "dirty_glass_cracked_roughness.png",
+        "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Damp cast concrete": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Institutional charcoal service composite": [
+      {
+        "file": "futuristic_composite_albedo.png",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "futuristic_composite_normal_gl.png",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "futuristic_composite_roughness.png",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Ribbed precast cement": [
+      {
+        "file": "ribbed_precast_albedo.png",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_normal_gl.png",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_roughness.png",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Broken civic aggregate terrazzo": [
+      {
+        "file": "broken_terrazzo_floor_albedo.png",
+        "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "broken_terrazzo_floor_normal_gl.png",
+        "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "broken_terrazzo_floor_roughness.png",
+        "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Water-stained plaster": [
+      {
+        "file": "water_stained_plaster_albedo.png",
+        "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "water_stained_plaster_normal_gl.png",
+        "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "water_stained_plaster_roughness.png",
+        "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Retrieved shutter boards": [
+      {
+        "file": "rotted_wood_planks_albedo.png",
+        "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_normal_gl.png",
+        "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_roughness.png",
+        "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ]
+  },
+  "donor_mesh_placements": [
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I000",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I001",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I002",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_1",
+      "tag": "CC0_Junk_Bags_1_I003",
+      "role": "interior",
+      "at": [
+        -11.8,
+        11.6,
+        3.65
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.385,
+          -0.315,
+          0.00385
+        ],
+        [
+          0.385,
+          0.315,
+          0.43577
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_2",
+      "tag": "CC0_Junk_Bags_2_I004",
+      "role": "interior",
+      "at": [
+        -11.8,
+        11.6,
+        3.65
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.37479,
+          -0.27738,
+          0.0
+        ],
+        [
+          0.17528,
+          0.3032,
+          0.64
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I005",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        7.3
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I006",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        7.3
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I007",
+      "role": "interior",
+      "at": [
+        -11.7,
+        -11.55,
+        7.3
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_1",
+      "tag": "CC0_Junk_Bags_1_I008",
+      "role": "interior",
+      "at": [
+        -11.8,
+        11.6,
+        7.3
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.385,
+          -0.315,
+          0.00385
+        ],
+        [
+          0.385,
+          0.315,
+          0.43577
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_2",
+      "tag": "CC0_Junk_Bags_2_I009",
+      "role": "interior",
+      "at": [
+        -11.8,
+        11.6,
+        7.3
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.37479,
+          -0.27738,
+          0.0
+        ],
+        [
+          0.17528,
+          0.3032,
+          0.64
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I010",
+      "role": "interior",
+      "at": [
+        -12.05,
+        -6.15,
+        -3.65
+      ],
+      "rotation_z": 0.1,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I011",
+      "role": "interior",
+      "at": [
+        -12.05,
+        -6.15,
+        -3.65
+      ],
+      "rotation_z": 0.1,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I012",
+      "role": "interior",
+      "at": [
+        -12.05,
+        -6.15,
+        -3.65
+      ],
+      "rotation_z": 0.1,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I013",
+      "role": "interior",
+      "at": [
+        -11.7,
+        7.14,
+        -3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I014",
+      "role": "interior",
+      "at": [
+        -11.7,
+        7.14,
+        -3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I015",
+      "role": "interior",
+      "at": [
+        -11.7,
+        7.14,
+        -3.65
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I016",
+      "role": "interior",
+      "at": [
+        -7.0,
+        -12.18,
+        -3.65
+      ],
+      "rotation_z": 0.31,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I017",
+      "role": "interior",
+      "at": [
+        -7.0,
+        -12.18,
+        -3.65
+      ],
+      "rotation_z": 0.31,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I018",
+      "role": "interior",
+      "at": [
+        -7.0,
+        -12.18,
+        -3.65
+      ],
+      "rotation_z": 0.31,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I019",
+      "role": "interior",
+      "at": [
+        -6.8,
+        11.75,
+        -3.65
+      ],
+      "rotation_z": -0.32,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I020",
+      "role": "interior",
+      "at": [
+        -6.8,
+        11.75,
+        -3.65
+      ],
+      "rotation_z": -0.32,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I021",
+      "role": "interior",
+      "at": [
+        -6.8,
+        11.75,
+        -3.65
+      ],
+      "rotation_z": -0.32,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_1",
+      "tag": "CC0_Junk_Bags_1_I022",
+      "role": "interior",
+      "at": [
+        -7.0,
+        -1.85,
+        -3.65
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.385,
+          -0.315,
+          0.00385
+        ],
+        [
+          0.385,
+          0.315,
+          0.43577
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_2",
+      "tag": "CC0_Junk_Bags_2_I023",
+      "role": "interior",
+      "at": [
+        -7.0,
+        -1.85,
+        -3.65
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.37479,
+          -0.27738,
+          0.0
+        ],
+        [
+          0.17528,
+          0.3032,
+          0.64
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I024",
+      "role": "interior",
+      "at": [
+        -11.8,
+        -2.1,
+        0
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I025",
+      "role": "interior",
+      "at": [
+        -11.8,
+        -2.1,
+        0
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I026",
+      "role": "interior",
+      "at": [
+        -11.8,
+        -2.1,
+        0
+      ],
+      "rotation_z": 1.5707963267948966,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_1",
+      "tag": "CC0_Junk_Bags_1_I027",
+      "role": "shell",
+      "at": [
+        -11.8,
+        -14.450000000000001,
+        0
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.385,
+          -0.315,
+          0.00385
+        ],
+        [
+          0.385,
+          0.315,
+          0.43577
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Junk_Bags_2",
+      "tag": "CC0_Junk_Bags_2_I028",
+      "role": "shell",
+      "at": [
+        -11.8,
+        -14.450000000000001,
+        0
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.37479,
+          -0.27738,
+          0.0
+        ],
+        [
+          0.17528,
+          0.3032,
+          0.64
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_1",
+      "tag": "CC0_Supply_Crates_1_I029",
+      "role": "shell",
+      "at": [
+        9.7,
+        -14.32,
+        0
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_2",
+      "tag": "CC0_Supply_Crates_2_I030",
+      "role": "shell",
+      "at": [
+        9.7,
+        -14.32,
+        0
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    },
+    {
+      "mesh": "Supply_Crates_3",
+      "tag": "CC0_Supply_Crates_3_I031",
+      "role": "shell",
+      "at": [
+        9.7,
+        -14.32,
+        0
+      ],
+      "rotation_z": 0,
+      "local_bounds": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "from": "caretaker_camp_kit.fbx"
+    }
+  ],
+  "support_sites": [
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.2,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.2,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -9.8,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -9.8,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.3,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.3,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.8999999999999995,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.8999999999999995,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -4.4,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -4.4,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -4.0,
+        -3.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -4.0,
+        -3.54,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.459999999999999,
+        -12.22,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.459999999999999,
+        -11.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.06,
+        -12.22,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.06,
+        -11.88,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.459999999999999,
+        -11.44,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.459999999999999,
+        -11.1,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.06,
+        -11.44,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -11.06,
+        -11.1,
+        0
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        -10.629999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        -10.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        -10.629999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        -10.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        -9.59,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        -9.25,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        -9.59,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        -9.25,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        -10.249999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        -9.69,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        -10.249999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        -9.69,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        -9.209999999999999,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        -8.87,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        -9.209999999999999,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        -8.87,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        -8.73,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        -8.27,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        -8.73,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        -8.27,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        8.270000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        8.83,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        8.270000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        8.83,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        9.31,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        9.65,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        9.31,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        9.65,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        8.650000000000002,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        9.21,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        8.650000000000002,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        9.21,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        9.690000000000001,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        10.030000000000001,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        9.690000000000001,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        10.030000000000001,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        10.17,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        10.63,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        10.17,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        10.63,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        2.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        2.53,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        2.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        2.53,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        10.67,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        11.13,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        10.67,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        11.13,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        -12.530000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        -12.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        -12.530000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        -12.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        -12.530000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        -12.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        -12.530000000000001,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        -12.07,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        11.419999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        11.879999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        11.419999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        11.879999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        11.419999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        11.879999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        11.419999999999998,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        11.879999999999999,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        -3.5500000000000003,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        -2.65,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        -3.5500000000000003,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        -2.65,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -4.18,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -3.84,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -4.18,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -3.84,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -2.36,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -2.02,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -2.36,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -2.02,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        2.65,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        3.5500000000000003,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        2.65,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        3.5500000000000003,
+        3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        2.02,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        2.36,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        2.02,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        2.36,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        3.84,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        4.18,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        3.84,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        4.18,
+        3.65
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        -10.629999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        -10.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        -10.629999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        -10.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        -9.59,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        -9.25,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        -9.59,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        -9.25,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        -10.249999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        -9.69,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        -10.249999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        -9.69,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        -9.209999999999999,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        -8.87,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        -9.209999999999999,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        -8.87,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        -8.73,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        -8.27,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        -8.73,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        -8.27,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        8.270000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -8.514,
+        8.83,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        8.270000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -7.086,
+        8.83,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        9.31,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -8.0,
+        9.65,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        9.31,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -7.6,
+        9.65,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        8.650000000000002,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -11.422,
+        9.21,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        8.650000000000002,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "DeskFrameLeg",
+      "xyz": [
+        -10.078,
+        9.21,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        9.690000000000001,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.95,
+        10.030000000000001,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        9.690000000000001,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -10.55,
+        10.030000000000001,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        10.17,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -12.5,
+        10.63,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        10.17,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -11.399999999999999,
+        10.63,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        2.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        2.53,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        2.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        2.53,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        10.67,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.6,
+        11.13,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        10.67,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.5,
+        11.13,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        -12.530000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        -12.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        -12.530000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        -12.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        -12.530000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        -12.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        -12.530000000000001,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        -12.07,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        11.419999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -5.95,
+        11.879999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        11.419999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -4.8500000000000005,
+        11.879999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        11.419999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -7.6,
+        11.879999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        11.419999999999998,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "RecordsRackLeg",
+      "xyz": [
+        -6.5,
+        11.879999999999999,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        -3.5500000000000003,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        -2.65,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        -3.5500000000000003,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        -2.65,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -4.18,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -3.84,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -4.18,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -3.84,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -2.36,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        -2.02,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -2.36,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        -2.02,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        2.65,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -6.6,
+        3.5500000000000003,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        2.65,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "MeetingTableLeg",
+      "xyz": [
+        -5.5,
+        3.5500000000000003,
+        7.3
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        2.02,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        2.36,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        2.02,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        2.36,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        3.84,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -6.25,
+        4.18,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        3.84,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ChairLeg",
+      "xyz": [
+        -5.85,
+        4.18,
+        7.3
+      ],
+      "gap_tol": 0.055
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -11.93,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -10.91,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -9.89,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -8.87,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -11.93,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -10.91,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -9.89,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -8.87,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -11.729999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -10.709999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -9.689999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -8.669999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -11.729999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -10.709999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -9.689999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -8.669999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -5.13,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -4.109999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -3.09,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        -2.07,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -5.13,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -4.109999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -3.09,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        -2.07,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -5.13,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -4.109999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -3.09,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        -2.07,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -5.13,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -4.109999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -3.09,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        -2.07,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        1.8699999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        2.8899999999999997,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        3.91,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        4.93,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        1.8699999999999999,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        2.8899999999999997,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        3.91,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        4.93,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        1.7699999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        2.79,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        3.8099999999999996,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        4.83,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        1.7699999999999998,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        2.79,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        3.8099999999999996,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        4.83,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        8.770000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        9.790000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        10.810000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -12.03,
+        11.830000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        8.770000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        9.790000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        10.810000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -11.17,
+        11.830000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        8.770000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        9.790000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        10.810000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.93,
+        11.830000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        8.770000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        9.790000000000001,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        10.810000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    },
+    {
+      "kind": "ArchiveRackFoot",
+      "xyz": [
+        -8.07,
+        11.830000000000002,
+        -3.65
+      ],
+      "gap_tol": 0.035
+    }
+  ],
+  "file_folder_seats": [
+    {
+      "xyz": [
+        -11.82,
+        -11.465,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -10.445,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -9.424999999999999,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        -11.465,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -10.445,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -11.465,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -10.445,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -9.424999999999999,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        -11.465,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -9.424999999999999,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -11.264999999999999,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -10.245,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -9.225,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -11.264999999999999,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -10.245,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -11.264999999999999,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -10.245,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -9.225,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -11.264999999999999,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -9.225,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        -4.665,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -3.645,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -2.625,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        -4.665,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -3.645,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -4.665,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -3.645,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        -2.625,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        -4.665,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        -2.625,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -4.665,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -3.645,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -2.625,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -4.665,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -3.645,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -4.665,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -3.645,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        -2.625,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        -4.665,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        -2.625,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        2.335,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        3.355,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        4.375,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        2.335,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        3.355,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        2.335,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        3.355,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        4.375,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        2.335,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        4.375,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        2.235,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        3.255,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        4.275,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        2.235,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        3.255,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        2.235,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        3.255,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        4.275,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        2.235,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        4.275,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        9.235000000000001,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        10.255,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        11.275,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        9.235000000000001,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        10.255,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        9.235000000000001,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        10.255,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -11.82,
+        11.275,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -11.82,
+        9.235000000000001,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -11.82,
+        11.275,
+        -1.965
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        9.235000000000001,
+        -3.405
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        10.255,
+        -3.405
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        11.275,
+        -3.405
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        9.235000000000001,
+        -2.925
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        10.255,
+        -2.925
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        9.235000000000001,
+        -2.445
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        10.255,
+        -2.445
+      ],
+      "height": 0.32499999999999996
+    },
+    {
+      "xyz": [
+        -8.72,
+        11.275,
+        -2.445
+      ],
+      "height": 0.36
+    },
+    {
+      "xyz": [
+        -8.72,
+        9.235000000000001,
+        -1.965
+      ],
+      "height": 0.29
+    },
+    {
+      "xyz": [
+        -8.72,
+        11.275,
+        -1.965
+      ],
+      "height": 0.36
+    }
+  ],
+  "review_context_excluded": true,
+  "physical_correction": {
+    "actual_partition_component": [
+      [
+        -8.75,
+        -7.0,
+        -7.68,
+        56
+      ]
+    ],
+    "measured_host_posts": [
+      {
+        "mesh": "Lantern_Core_-1",
+        "role": "interior",
+        "xyz": [
+          5.399999923706055,
+          1.25,
+          -0.25950000566244125
+        ],
+        "height": 0.061000002980232226,
+        "actual_host_z": -0.23000000417232513
+      },
+      {
+        "mesh": "Lantern_Core_-1",
+        "role": "interior",
+        "xyz": [
+          5.759999923706054,
+          1.25,
+          -0.25950000566244125
+        ],
+        "height": 0.061000002980232226,
+        "actual_host_z": -0.23000000417232513
+      },
+      {
+        "mesh": "Lantern_Core_0",
+        "role": "interior",
+        "xyz": [
+          5.399999923706055,
+          1.25,
+          3.3905000524520874
+        ],
+        "height": 0.061000047683715586,
+        "actual_host_z": 3.4200000762939453
+      },
+      {
+        "mesh": "Lantern_Core_0",
+        "role": "interior",
+        "xyz": [
+          5.759999923706054,
+          1.25,
+          3.3905000524520874
+        ],
+        "height": 0.061000047683715586,
+        "actual_host_z": 3.4200000762939453
+      },
+      {
+        "mesh": "Lantern_Core_1",
+        "role": "interior",
+        "xyz": [
+          5.399999923706055,
+          1.25,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      },
+      {
+        "mesh": "Lantern_Core_1",
+        "role": "interior",
+        "xyz": [
+          5.759999923706054,
+          1.25,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      },
+      {
+        "mesh": "Lantern_Core_2",
+        "role": "interior",
+        "xyz": [
+          5.399999923706055,
+          1.25,
+          10.60299979019165
+        ],
+        "height": 0.09599965667724497,
+        "actual_host_z": 10.649999618530273
+      },
+      {
+        "mesh": "Lantern_Core_2",
+        "role": "interior",
+        "xyz": [
+          5.759999923706054,
+          1.25,
+          10.60299979019165
+        ],
+        "height": 0.09599965667724497,
+        "actual_host_z": 10.649999618530273
+      },
+      {
+        "mesh": "Lantern_StairLanding",
+        "role": "interior",
+        "xyz": [
+          8.469999618530274,
+          5.619999885559082,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      },
+      {
+        "mesh": "Lantern_StairLanding",
+        "role": "interior",
+        "xyz": [
+          8.829999618530273,
+          5.619999885559082,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      },
+      {
+        "mesh": "Lantern_RegistryEntry",
+        "role": "shell",
+        "xyz": [
+          0.37000001192092896,
+          -14.5,
+          2.782999976158142
+        ],
+        "height": 0.09599989509582496,
+        "actual_host_z": 2.8299999237060547
+      },
+      {
+        "mesh": "Lantern_RegistryEntry",
+        "role": "shell",
+        "xyz": [
+          0.7300000119209289,
+          -14.5,
+          2.782999976158142
+        ],
+        "height": 0.09599989509582496,
+        "actual_host_z": 2.8299999237060547
+      },
+      {
+        "mesh": "Lantern_PublicCounter",
+        "role": "interior",
+        "xyz": [
+          -6.879999809265136,
+          -6.199999809265137,
+          3.3905000524520874
+        ],
+        "height": 0.061000047683715586,
+        "actual_host_z": 3.4200000762939453
+      },
+      {
+        "mesh": "Lantern_PublicCounter",
+        "role": "interior",
+        "xyz": [
+          -6.519999809265137,
+          -6.199999809265137,
+          3.3905000524520874
+        ],
+        "height": 0.061000047683715586,
+        "actual_host_z": 3.4200000762939453
+      },
+      {
+        "mesh": "Lantern_RecordsRoom",
+        "role": "interior",
+        "xyz": [
+          -7.879999809265136,
+          -8.800000190734863,
+          -0.25949999821186065
+        ],
+        "height": 0.06100001788139342,
+        "actual_host_z": -0.22999998927116394
+      },
+      {
+        "mesh": "Lantern_RecordsRoom",
+        "role": "interior",
+        "xyz": [
+          -7.519999809265137,
+          -8.800000190734863,
+          -0.25949999821186065
+        ],
+        "height": 0.06100001788139342,
+        "actual_host_z": -0.22999998927116394
+      },
+      {
+        "mesh": "Lantern_UpperOffice",
+        "role": "interior",
+        "xyz": [
+          -7.379999809265136,
+          8.0,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      },
+      {
+        "mesh": "Lantern_UpperOffice",
+        "role": "interior",
+        "xyz": [
+          -7.019999809265137,
+          8.0,
+          7.0405000286102295
+        ],
+        "height": 0.061000286102295576,
+        "actual_host_z": 7.070000171661377
+      }
+    ],
+    "light_position_delta_z": {
+      "Lantern_Core_2": -0.10500083923339842,
+      "Lantern_RegistryEntry": -0.10500012397766112
+    },
+    "initial_raw_qa_sha256": "491bd5af635667f76c7c8917ada04ac5d04f527b7bea61a2b09f9c4fa576b85b"
+  }
+}

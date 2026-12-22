@@ -1,0 +1,466 @@
+{
+  "schema": "floorfall-private-increment-v014",
+  "queueDone": 95,
+  "queueTotal": 129,
+  "baselineDone": 94,
+  "jobIds": [
+    "bld_government_office"
+  ],
+  "scope": "Original Civic Registry government office, bounded modular asset KEEP only; HERO RETURN 40/100. Seven genuine 1920 previews, 30 actual bound 2K production maps, initial exact FAIL and physical correction fresh PASS. Severe 899360 triangle runtime LOD debt; no Studio/playable/runtime acceptance.",
+  "dependencies": [
+    {
+      "dependency": "snapshot",
+      "folder": "Floorfall-private-snapshot",
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "archiveIndex": "SNAPSHOT_INCLUDED.jsonl",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde"
+    },
+    {
+      "dependency": "v002",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v002",
+      "index": "INCREMENT.jsonl",
+      "archiveIndex": "snapshot_versions/v002/INCREMENT.jsonl",
+      "sha256": "90a17075de5ed6bb789769958f9992135a251046ffc733d57866aecf67b9c323"
+    },
+    {
+      "dependency": "v004",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v004",
+      "index": "progress/v004/index.json",
+      "archiveIndex": "snapshot_versions/v004/progress/v004/index.json",
+      "sha256": "c48fc622d791971734cc9635c4322fc0334ad8d0b2d4557558d56e137e6f14ac"
+    }
+  ],
+  "sourceReceipts": [
+    {
+      "jobId": "bld_government_office",
+      "candidate": "candidate_civic_registry_r2_exact",
+      "rootReceipt": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "receiptSha256": "d0d28a7ccaff834287750b935fea328d2e5750ce59d112ec455403a7e92d7eca",
+      "technicalSha256": "c51fa8f459abfbf1045e1cbfa40abcee42945f26de2eab6cc2e2c630ded2c661",
+      "technicalState": "PASS independent exact corrected shell/interior reimport, unchanged thresholds",
+      "rawInitialFailSha256": "491bd5af635667f76c7c8917ada04ac5d04f527b7bea61a2b09f9c4fa576b85b",
+      "rawTechnicalState": "FAIL original partition offset interference and two light mount gaps/degenerate bevels; preserved",
+      "exactShellSha256": "477329113914f9c65bd0d22ac1ae0e51c19eec4e135bcf80676c18ea6b6da33a",
+      "exactInteriorSha256": "3a456f4dcd6cc8643ba3e968f6a1d7d00199b9de08b999052e3d3ad521ad7257",
+      "exactNativeSha256": "7976efc0844ca7aeb50f8521afc108053ce4ad79f48422bb7e1e0e051322436f",
+      "reviewNativeExcludedSha256": "113b440b3fe5c55acda2b03f6fa6fac9238b192b9d011d68aae22417d2cf1bd2",
+      "canonicalLogicalFiles": 53,
+      "actual1920Previews": 7,
+      "actualBound2kProductionSidecars": 30,
+      "hero": "RETURN 40/100; bounded modular asset KEEP only",
+      "totalTris": 899360,
+      "maxTrisPerChunk": 12347,
+      "meshCount": 374,
+      "playableIntegration": "NOT accepted; severe runtime LOD, streaming, collision and performance validation required"
+    }
+  ],
+  "canonicalLogicalFiles": 53,
+  "files": [
+    {
+      "path": "blender/dot_queue_out/bld_government_office/ART_REVIEW.md",
+      "repoSource": "blender/dot_queue_out/bld_government_office/ART_REVIEW.md",
+      "channel": "canonical_baseline",
+      "sha256": "9662a4cd7cb9f303e312e3cf13c6401803a2954ff49326d0b4a67ac94e84c896",
+      "bytes": 5089
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "repoSource": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "channel": "canonical_baseline",
+      "sha256": "d0d28a7ccaff834287750b935fea328d2e5750ce59d112ec455403a7e92d7eca",
+      "bytes": 15651
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/CHANGES.md",
+      "repoSource": "blender/dot_queue_out/bld_government_office/CHANGES.md",
+      "channel": "canonical_baseline",
+      "sha256": "123c5901325f7156cddfd52908b2de8228ebf45bef1785269a24f0fc576c13fc",
+      "bytes": 4621
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/QA_INDEPENDENT.json",
+      "repoSource": "blender/dot_queue_out/bld_government_office/QA_INDEPENDENT.json",
+      "channel": "canonical_baseline",
+      "sha256": "c51fa8f459abfbf1045e1cbfa40abcee42945f26de2eab6cc2e2c630ded2c661",
+      "bytes": 196165
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/QA_INITIAL_FAIL.json",
+      "repoSource": "blender/dot_queue_out/bld_government_office/QA_INITIAL_FAIL.json",
+      "channel": "canonical_baseline",
+      "sha256": "491bd5af635667f76c7c8917ada04ac5d04f527b7bea61a2b09f9c4fa576b85b",
+      "bytes": 201276
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/SOURCE.md",
+      "repoSource": "blender/dot_queue_out/bld_government_office/SOURCE.md",
+      "channel": "canonical_baseline",
+      "sha256": "8e398aa9803768637cdb3f7a656487ffa1cf0844bbb60c1f1788ce938855006d",
+      "bytes": 2816
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/build_civic_registry_exact.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/build_civic_registry_exact.py",
+      "channel": "canonical_baseline",
+      "sha256": "8e1d869540e416a552c63594fbbfbb1ea85e48d86a15ea8cb9e365de78d954a4",
+      "bytes": 56764
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/civic_registry_corrected.blend",
+      "repoSource": "blender/dot_queue_out/bld_government_office/civic_registry_corrected.blend",
+      "channel": "canonical_baseline",
+      "sha256": "7976efc0844ca7aeb50f8521afc108053ce4ad79f48422bb7e1e0e051322436f",
+      "bytes": 13199148
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/civic_registry_corrected_interior.fbx",
+      "repoSource": "blender/dot_queue_out/bld_government_office/civic_registry_corrected_interior.fbx",
+      "channel": "canonical_baseline",
+      "sha256": "3a456f4dcd6cc8643ba3e968f6a1d7d00199b9de08b999052e3d3ad521ad7257",
+      "bytes": 16870604
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/civic_registry_corrected_shell.fbx",
+      "repoSource": "blender/dot_queue_out/bld_government_office/civic_registry_corrected_shell.fbx",
+      "channel": "canonical_baseline",
+      "sha256": "477329113914f9c65bd0d22ac1ae0e51c19eec4e135bcf80676c18ea6b6da33a",
+      "bytes": 4011612
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/correct_civic_partition_lamps.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/correct_civic_partition_lamps.py",
+      "channel": "canonical_baseline",
+      "sha256": "f13e7afdf2cba85fabe2e55ddacdce54009cf33a0240612cd526693e9ff65790",
+      "bytes": 7149
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/manifest.json",
+      "repoSource": "blender/dot_queue_out/bld_government_office/manifest.json",
+      "channel": "canonical_baseline",
+      "sha256": "a7d2c1de056a76dc9830fc0c6714dd3e3b10c41ced709c3cd2cf4e3c6999b984",
+      "bytes": 121520
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_archive_basement.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_archive_basement.png",
+      "channel": "canonical_baseline",
+      "sha256": "a525ed45ba5c91f8d94be32267e3fb4bdf39fdf21ca2759f3efaebb13749f2a6",
+      "bytes": 3242810
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_entry_detail.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_entry_detail.png",
+      "channel": "canonical_baseline",
+      "sha256": "a189a4a8abdec038d0b9d84d0a9d54dd5c4c33d638ee50f6d51d3c12a034bc4c",
+      "bytes": 2964525
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_registry_counter.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_registry_counter.png",
+      "channel": "canonical_baseline",
+      "sha256": "2c6d4413c82866fb0e740ca31ba8592fcb881adea565e53aaa23b5cd0be6732a",
+      "bytes": 3087025
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_stair_route.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_stair_route.png",
+      "channel": "canonical_baseline",
+      "sha256": "819aa1d3cc0d7a18fb2a08ab14de86db4c673d176d0153bd8938f45b4cd6e9c9",
+      "bytes": 3735989
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_street_eye.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_street_eye.png",
+      "channel": "canonical_baseline",
+      "sha256": "7a3581bfb9ca4e11c6960d29661f01b55b188473c0b5b79a5a91bc9d79bba178",
+      "bytes": 3078996
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_upper_office.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_upper_office.png",
+      "channel": "canonical_baseline",
+      "sha256": "fc861db74249d1a7b3bac087e0cc664d1cfef46eace71cab5d4436ec9ec5d8ca",
+      "bytes": 3228744
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/preview_r2_wide_plot.png",
+      "repoSource": "blender/dot_queue_out/bld_government_office/preview_r2_wide_plot.png",
+      "channel": "canonical_baseline",
+      "sha256": "8a4ffbd70e89b006fd9cedab48f28bdc2383412d8380ffcf85dc505fce990026",
+      "bytes": 2814930
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/render_civic_corrected.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/render_civic_corrected.py",
+      "channel": "canonical_baseline",
+      "sha256": "17b8ed82d196eac5056212666d0ceebb1def6844789a42468f05dbce26e80820",
+      "bytes": 1750
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/render_civic_r2_preview.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/render_civic_r2_preview.py",
+      "channel": "canonical_baseline",
+      "sha256": "38e166773eaafb5f16437bb3b6852c6ea8c07da846bcddfbf48c229ed5e06a96",
+      "bytes": 51482
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/validate_civic_corrected.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/validate_civic_corrected.py",
+      "channel": "canonical_baseline",
+      "sha256": "b7dab7b263fadca8a6c1f5c94f693c04c62068746d42b08c8df4f860f6b0c6fe",
+      "bytes": 11233
+    },
+    {
+      "path": "blender/dot_queue_out/bld_government_office/validate_civic_exact.py",
+      "repoSource": "blender/dot_queue_out/bld_government_office/validate_civic_exact.py",
+      "channel": "canonical_baseline",
+      "sha256": "8e17f0b4b64a00725a52cdeb38a7acadc1e3f2a6e903ad453b3098621afc50f7",
+      "bytes": 11185
+    }
+  ],
+  "restoreAliases": [
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/broken_terrazzo_floor_albedo.png",
+      "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+      "bytes": 9413697,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_broken_terrazzo_floor/broken_terrazzo_floor_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/broken_terrazzo_floor_normal_gl.png",
+      "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+      "bytes": 9211841,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_broken_terrazzo_floor/broken_terrazzo_floor_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/broken_terrazzo_floor_roughness.png",
+      "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+      "bytes": 1831237,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_broken_terrazzo_floor/broken_terrazzo_floor_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/dirty_glass_cracked_albedo.png",
+      "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0",
+      "bytes": 1046842,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_dirty_glass_cracked/dirty_glass_cracked_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/dirty_glass_cracked_normal_gl.png",
+      "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178",
+      "bytes": 347129,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_dirty_glass_cracked/dirty_glass_cracked_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/dirty_glass_cracked_roughness.png",
+      "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7",
+      "bytes": 768644,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_dirty_glass_cracked/dirty_glass_cracked_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "bytes": 3810980,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "bytes": 1199035,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "bytes": 1491721,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "bytes": 6321549,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "bytes": 10655546,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "bytes": 1913412,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rotted_wood_planks_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "bytes": 6346412,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rotted_wood_planks_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "bytes": 7133779,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rotted_wood_planks_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "bytes": 1527560,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rusted_corrugated_metal_albedo.png",
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "bytes": 7318517,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/rusted_corrugated_metal_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rusted_corrugated_metal_normal_gl.png",
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "bytes": 21768278,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/rusted_corrugated_metal_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/rusted_corrugated_metal_roughness.png",
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "bytes": 1611563,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/rusted_corrugated_metal_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "bytes": 5171144,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "bytes": 26447974,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "bytes": 1592170,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/worn_painted_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "bytes": 4281131,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/worn_painted_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "bytes": 5727689,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_government_office/worn_painted_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "bytes": 2048757,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "channel": "canonical_baseline"
+    }
+  ],
+  "notes": [
+    "Only verified indexed physical prior payloads serve as exact hash aliases; no alias chains. All canonical copies independently byte verified against source stage, inventory and receipt. Seven actual previews copied physically, not aliases. Review-only native and initial rejected models omitted. No reference-board photos or unrelated data."
+  ]
+}

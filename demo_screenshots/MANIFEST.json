@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 94,
+  "queue_done_cutoff": 95,
   "queue_total": 129,
-  "eligible_finished_jobs": 75,
-  "image_count": 131,
+  "eligible_finished_jobs": 76,
+  "image_count": 134,
   "jobs_by_kind": {
-    "building": 25,
+    "building": 26,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 3
   },
   "images_by_kind": {
-    "building": 75,
+    "building": 78,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -93,6 +93,11 @@
       "source": "v013",
       "physical_index_path": "snapshot_versions/v013/progress/v013/index.json",
       "sha256": "9649ff6bcfb6794792ce5c3b2abde2292bc1ba183b4e6fd7975a153776f183ab"
+    },
+    {
+      "source": "v014",
+      "physical_index_path": "snapshot_versions/v014/progress/v014/index.json",
+      "sha256": "35ff90ce64ec5fe30cd001c266e56d89f8968755f4466bca8061d4ad6c6e6abf"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -116,7 +121,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 35,
+  "unfinished_at_cutoff": 34,
   "images": [
     {
       "version": "v007",
@@ -1999,9 +2004,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical bounded modular building baseline; HERO RETURN 48/100; 474 meshes, 92481 tris, 33 actual bound 2K maps; 3 stage-only review maps excluded from production FBX; runtime collision/performance/LOD validation required; no Studio runtime acceptance"
+    },
+    {
+      "version": "v014",
+      "source_path": "snapshot_versions/v014/blender/dot_queue_out/bld_government_office/preview_r2_street_eye.png",
+      "source_index": "snapshot_versions/v014/progress/v014/index.json",
+      "sha256": "7a3581bfb9ca4e11c6960d29661f01b55b188473c0b5b79a5a91bc9d79bba178",
+      "bytes": 3078996,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "d0d28a7ccaff834287750b935fea328d2e5750ce59d112ec455403a7e92d7eca",
+      "job_id": "bld_government_office",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_government_office/preview_r2_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 40/100; severe 899360 triangle and 374 mesh runtime LOD/streaming debt; 30 actual 2K bound maps; runtime collider/performance validation required; no playable integration/Studio acceptance"
+    },
+    {
+      "version": "v014",
+      "source_path": "snapshot_versions/v014/blender/dot_queue_out/bld_government_office/preview_r2_wide_plot.png",
+      "source_index": "snapshot_versions/v014/progress/v014/index.json",
+      "sha256": "8a4ffbd70e89b006fd9cedab48f28bdc2383412d8380ffcf85dc505fce990026",
+      "bytes": 2814930,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "d0d28a7ccaff834287750b935fea328d2e5750ce59d112ec455403a7e92d7eca",
+      "job_id": "bld_government_office",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_government_office/preview_r2_wide_plot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 40/100; severe 899360 triangle and 374 mesh runtime LOD/streaming debt; 30 actual 2K bound maps; runtime collider/performance validation required; no playable integration/Studio acceptance"
+    },
+    {
+      "version": "v014",
+      "source_path": "snapshot_versions/v014/blender/dot_queue_out/bld_government_office/preview_r2_archive_basement.png",
+      "source_index": "snapshot_versions/v014/progress/v014/index.json",
+      "sha256": "a525ed45ba5c91f8d94be32267e3fb4bdf39fdf21ca2759f3efaebb13749f2a6",
+      "bytes": 3242810,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_government_office/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "d0d28a7ccaff834287750b935fea328d2e5750ce59d112ec455403a7e92d7eca",
+      "job_id": "bld_government_office",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_government_office/preview_r2_archive_basement.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 40/100; severe 899360 triangle and 374 mesh runtime LOD/streaming debt; 30 actual 2K bound maps; runtime collider/performance validation required; no playable integration/Studio acceptance"
     }
   ],
-  "readme_sha256": "08dba3a30260088dbf7fb5105b86ff3db47643efb0d32e6b3138aa6a4f93fdd8",
+  "readme_sha256": "7b4e756bcb9d80923db5deb29ecc4de573fe2fdbcd21ec0869bc9e4cc267574f",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
