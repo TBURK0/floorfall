@@ -1,0 +1,1713 @@
+{
+  "fbx_sha256": "1c8aad845c10911903b91a2abac2ac31371521076319e8af0f5a6d74f4716926",
+  "mesh_count": 6180,
+  "total_triangles": 393649,
+  "max_triangles": 12740,
+  "bounds_m": [
+    [
+      -12.000002,
+      -24.000002,
+      -0.36
+    ],
+    [
+      12.000002,
+      24.000002,
+      15.6
+    ]
+  ],
+  "uv_degenerate_count": 0,
+  "geom_degenerate_count": 0,
+  "uv_missing_count": 0,
+  "uv_examples": [],
+  "geom_examples": [],
+  "route": [
+    {
+      "x": -0.4,
+      "direction": -1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    },
+    {
+      "x": -0.4,
+      "direction": 1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    },
+    {
+      "x": 0.8,
+      "direction": -1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    },
+    {
+      "x": 0.8,
+      "direction": 1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    },
+    {
+      "x": 2.0,
+      "direction": -1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    },
+    {
+      "x": 2.0,
+      "direction": 1,
+      "samples": 187,
+      "failure": [],
+      "sweep_failure": []
+    }
+  ],
+  "steps": [
+    {
+      "xyz": [
+        -1.2,
+        -4.32,
+        0.19
+      ],
+      "support": "CoachAccessIndependentTread_00",
+      "z_hit": 0.1899999976158142,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.2,
+        -4,
+        0.19
+      ],
+      "support": "CoachAccessIndependentTread_00",
+      "z_hit": 0.1899999976158142,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.2,
+        -3.68,
+        0.19
+      ],
+      "support": "CoachAccessIndependentTread_00",
+      "z_hit": 0.1899999976158142,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.44,
+        -4.32,
+        0.38
+      ],
+      "support": "CoachAccessIndependentTread_01",
+      "z_hit": 0.3799999952316284,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.44,
+        -4,
+        0.38
+      ],
+      "support": "CoachAccessIndependentTread_01",
+      "z_hit": 0.3799999952316284,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.44,
+        -3.68,
+        0.38
+      ],
+      "support": "CoachAccessIndependentTread_01",
+      "z_hit": 0.3799999952316284,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.68,
+        -4.32,
+        0.5700000000000001
+      ],
+      "support": "CoachAccessIndependentTread_02",
+      "z_hit": 0.5699999928474426,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.68,
+        -4,
+        0.5700000000000001
+      ],
+      "support": "CoachAccessIndependentTread_02",
+      "z_hit": 0.5699999928474426,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.68,
+        -3.68,
+        0.5700000000000001
+      ],
+      "support": "CoachAccessIndependentTread_02",
+      "z_hit": 0.5699999928474426,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.92,
+        -4.32,
+        0.76
+      ],
+      "support": "CoachAccessIndependentTread_03",
+      "z_hit": 0.7599999904632568,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.92,
+        -4,
+        0.76
+      ],
+      "support": "CoachAccessIndependentTread_03",
+      "z_hit": 0.7599999904632568,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.92,
+        -3.68,
+        0.76
+      ],
+      "support": "CoachAccessIndependentTread_03",
+      "z_hit": 0.7599999904632568,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.16,
+        -4.32,
+        0.95
+      ],
+      "support": "CoachAccessIndependentTread_04",
+      "z_hit": 0.949999988079071,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.16,
+        -4,
+        0.95
+      ],
+      "support": "CoachAccessIndependentTread_04",
+      "z_hit": 0.949999988079071,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.16,
+        -3.68,
+        0.95
+      ],
+      "support": "CoachAccessIndependentTread_04",
+      "z_hit": 0.949999988079071,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.4,
+        -4.32,
+        1.033
+      ],
+      "support": "RetiredCoach_Unpowered original railcar shell and inter_c7ee11a",
+      "z_hit": 1.0329999923706055,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.4,
+        -4,
+        1.033
+      ],
+      "support": "RetiredCoach_Unpowered original railcar shell and inter_c7ee11a",
+      "z_hit": 1.0329999923706055,
+      "head_blocked": null,
+      "ok": true
+    },
+    {
+      "xyz": [
+        -2.4,
+        -3.68,
+        1.033
+      ],
+      "support": "RetiredCoach_Unpowered original railcar shell and inter_c7ee11a",
+      "z_hit": 1.0329999923706055,
+      "head_blocked": null,
+      "ok": true
+    }
+  ],
+  "coach_aperture": [
+    {
+      "y": -4.32,
+      "z": 1.2,
+      "blocked": null
+    },
+    {
+      "y": -4.32,
+      "z": 1.6,
+      "blocked": null
+    },
+    {
+      "y": -4.32,
+      "z": 2.1,
+      "blocked": null
+    },
+    {
+      "y": -4.32,
+      "z": 2.65,
+      "blocked": null
+    },
+    {
+      "y": -4.32,
+      "z": 2.95,
+      "blocked": null
+    },
+    {
+      "y": -4,
+      "z": 1.2,
+      "blocked": null
+    },
+    {
+      "y": -4,
+      "z": 1.6,
+      "blocked": null
+    },
+    {
+      "y": -4,
+      "z": 2.1,
+      "blocked": null
+    },
+    {
+      "y": -4,
+      "z": 2.65,
+      "blocked": null
+    },
+    {
+      "y": -4,
+      "z": 2.95,
+      "blocked": null
+    },
+    {
+      "y": -3.68,
+      "z": 1.2,
+      "blocked": null
+    },
+    {
+      "y": -3.68,
+      "z": 1.6,
+      "blocked": null
+    },
+    {
+      "y": -3.68,
+      "z": 2.1,
+      "blocked": null
+    },
+    {
+      "y": -3.68,
+      "z": 2.65,
+      "blocked": null
+    },
+    {
+      "y": -3.68,
+      "z": 2.95,
+      "blocked": null
+    }
+  ],
+  "static_support_geometry": [
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        -20.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        -16.5
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        -11.1
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        -8.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999854564667
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        -4
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900004506111145
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        0.0
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900004506111145
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        4.8
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900001525878906
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        8.1
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -4.365,
+        12.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        -20.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        -16.5
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        -11.1
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        -8.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999854564667
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        -4
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900004506111145
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        0.0
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900001525878906
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        4.8
+      ],
+      "visible_surface_ok": true,
+      "z": 0.30900001525878906
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        8.1
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "sample_xy": [
+        -2.935,
+        12.2
+      ],
+      "visible_surface_ok": true,
+      "z": 0.3089999556541443
+    },
+    {
+      "tag": "retired_scene",
+      "ground_min_z": -0.000499999150633812,
+      "grounding_ok": true
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        4.985,
+        0.0
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        4.985,
+        2.3
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        4.985,
+        4.6
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        4.985,
+        7.0
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        4.985,
+        9.1
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        6.415,
+        0.0
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        6.415,
+        2.3
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        6.415,
+        4.6
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        6.415,
+        7.0
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "sample_xy": [
+        6.415,
+        9.1
+      ],
+      "visible_surface_ok": true,
+      "z": 1.2289999723434448
+    },
+    {
+      "tag": "stored_wagon_scene",
+      "ground_min_z": -0.00920000672340393,
+      "grounding_ok": true
+    },
+    {
+      "tag": "stored_wagon_pier",
+      "y": 0.8199999999999998,
+      "support_ok": true,
+      "z": 0.6118000149726868
+    },
+    {
+      "tag": "stored_wagon_pier",
+      "y": 8.379999999999999,
+      "support_ok": true,
+      "z": 0.6118000149726868
+    }
+  ],
+  "light_markers": [
+    {
+      "mesh": "Lantern_LoadingBay_Lens",
+      "center": [
+        -8.920000076293945,
+        -9.800000190734863,
+        3.0250000953674316
+      ],
+      "marker": [
+        -8.92,
+        -9.8,
+        3.004
+      ],
+      "ok": true,
+      "materials": [
+        "glow_a"
+      ]
+    },
+    {
+      "mesh": "Lantern_Underpass_Lens",
+      "center": [
+        2.0999999046325684,
+        14.699999809265137,
+        5.414999961853027
+      ],
+      "marker": [
+        2.1,
+        14.7,
+        5.394
+      ],
+      "ok": true,
+      "materials": [
+        "glow_a"
+      ]
+    }
+  ],
+  "image_bindings": {
+    "Actual corrugated iron": [
+      {
+        "file": "rusted_corrugated_metal_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rusted_corrugated_metal_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rusted_corrugated_metal_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rusted_corrugated_metal_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Metallic"
+        ],
+        "ok": true
+      }
+    ],
+    "Bank dirt and aggregate": [
+      {
+        "file": "rubble_gravel_dirt_ground_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Concrete": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Faded damp desaturated rolling-stock liveries": [
+      {
+        "file": "rolling_enamel_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rolling_enamel_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rolling_enamel_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Faded damp desaturated rolling-stock liveries.001": [
+      {
+        "file": "rolling_enamel_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rolling_enamel_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rolling_enamel_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Fibrous weathered bark": [
+      {
+        "file": "root_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "root_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "root_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Gravel and wet dirt": [
+      {
+        "file": "rubble_gravel_dirt_ground_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Ivy/Moss wet cutout": [
+      {
+        "file": "vines_moss_atlas_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "vines_moss_atlas_opacity.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Alpha"
+        ],
+        "ok": true
+      },
+      {
+        "file": "vines_moss_atlas_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "vines_moss_atlas_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Localized rivets and railway spalling": [
+      {
+        "file": "steel_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "steel_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "steel_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Localized rivets and railway spalling.001": [
+      {
+        "file": "steel_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "steel_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "steel_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Moss runoff cement": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "No-markings photographed raised grounds": [
+      {
+        "file": "masonry_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "masonry_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "masonry_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "No-markings photographed raised grounds.001": [
+      {
+        "file": "masonry_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "masonry_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "masonry_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Old moss cement": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Original verified crate atlas": [
+      {
+        "file": "crate_01_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "crate_01_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "crate_01_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Oxidized planter": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Raw original scanned asphalt": [
+      {
+        "file": "asphalt02_calibrated_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "asphalt02_raw_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "asphalt02_raw_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Recovered composite": [
+      {
+        "file": "futuristic_composite_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "futuristic_composite_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "futuristic_composite_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      },
+      {
+        "file": "futuristic_composite_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Metallic"
+        ],
+        "ok": true
+      }
+    ],
+    "Ribbed weathered precast": [
+      {
+        "file": "ribbed_precast_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "ribbed_precast_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "ribbed_precast_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Rusted_Steel": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Rusty plate": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Metallic"
+        ],
+        "ok": true
+      }
+    ],
+    "Sodden later sleepers and rotted load deck": [
+      {
+        "file": "wood_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wood_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wood_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Sodden later sleepers and rotted load deck.001": [
+      {
+        "file": "wood_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wood_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wood_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Streaked cement finish": [
+      {
+        "file": "water_stained_plaster_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "water_stained_plaster_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "water_stained_plaster_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Wet_Asphalt": [
+      {
+        "file": "wet_cracked_asphalt_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wet_cracked_asphalt_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "wet_cracked_asphalt_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      }
+    ],
+    "Worn faded plate": [
+      {
+        "file": "worn_painted_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "targets": [
+          "Base Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Color"
+        ],
+        "ok": true
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Roughness"
+        ],
+        "ok": true
+      },
+      {
+        "file": "worn_painted_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "targets": [
+          "Metallic"
+        ],
+        "ok": true
+      }
+    ]
+  },
+  "actual_bound_file_count": 56,
+  "missing_native_image_links": [],
+  "bad_maps": [],
+  "missing_mandatory_pbr": [],
+  "brick_materials": [],
+  "nonmesh_light_count": 0,
+  "pass": true
+}

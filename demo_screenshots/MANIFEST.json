@@ -1,20 +1,22 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 89,
+  "queue_done_cutoff": 90,
   "queue_total": 129,
-  "eligible_finished_jobs": 70,
-  "image_count": 116,
+  "eligible_finished_jobs": 71,
+  "image_count": 119,
   "jobs_by_kind": {
     "building": 23,
     "kit": 8,
     "material": 17,
-    "prop": 22
+    "prop": 22,
+    "outdoor": 1
   },
   "images_by_kind": {
     "building": 69,
     "kit": 8,
     "material": 17,
-    "prop": 22
+    "prop": 22,
+    "outdoor": 3
   },
   "source_dependencies": [
     {
@@ -71,6 +73,11 @@
       "source": "v009",
       "physical_index_path": "snapshot_versions/v009/progress/v009/index.json",
       "sha256": "1ddcfd6cabbc95a5b82f200727ea4b00d9b7f910017c53b46d47ac9e29b02904"
+    },
+    {
+      "source": "v010",
+      "physical_index_path": "snapshot_versions/v010/progress/v010/index.json",
+      "sha256": "acf269768995f8ebc2807a6e0dc01933bdc98bb9ff8720b7ac228a8cc32504ab"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -94,7 +101,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 40,
+  "unfinished_at_cutoff": 39,
   "images": [
     {
       "version": "v007",
@@ -1737,9 +1744,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical modular building baseline; HERO RETURN / further art rework; significant runtime LOD debt (497731 tris, 82 chunks); no Studio runtime acceptance"
+    },
+    {
+      "version": "v010",
+      "source_path": "snapshot_versions/v010/blender/dot_queue_out/bld_rail_siding/preview_siding_eye.png",
+      "source_index": "snapshot_versions/v010/progress/v010/index.json",
+      "sha256": "4b188d4aff3f19dddb6718cd673b7cc5c5a714aac1933e7916938fed63905356",
+      "bytes": 3316920,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_rail_siding/QA_INDEPENDENT.json",
+      "canonical_receipt_sha256": "8b78993da01d8320ead0a9570013f46b4913233e49b5778aff2e61fd69c43df3",
+      "job_id": "bld_rail_siding",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_rail_siding/preview_siding_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~55/100; severe runtime fragment/LOD debt (6180 meshes, 393649 tris), playable integration blocked pending chunk consolidation and LOD review; no Studio runtime acceptance"
+    },
+    {
+      "version": "v010",
+      "source_path": "snapshot_versions/v010/blender/dot_queue_out/bld_rail_siding/preview_wide_rooftop.png",
+      "source_index": "snapshot_versions/v010/progress/v010/index.json",
+      "sha256": "86832977678235f39d24a174ac1003c610ad5fd2c80ab1ee80311d7fef1a8c29",
+      "bytes": 3468695,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_rail_siding/QA_INDEPENDENT.json",
+      "canonical_receipt_sha256": "8b78993da01d8320ead0a9570013f46b4913233e49b5778aff2e61fd69c43df3",
+      "job_id": "bld_rail_siding",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_rail_siding/preview_wide_rooftop.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~55/100; severe runtime fragment/LOD debt (6180 meshes, 393649 tris), playable integration blocked pending chunk consolidation and LOD review; no Studio runtime acceptance"
+    },
+    {
+      "version": "v010",
+      "source_path": "snapshot_versions/v010/blender/dot_queue_out/bld_rail_siding/preview_coach_detail.png",
+      "source_index": "snapshot_versions/v010/progress/v010/index.json",
+      "sha256": "af5fb5c302c794a4951120e3d99a3269fbed2e7990874f7f6fd4dacdcb5bf92d",
+      "bytes": 3337637,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_rail_siding/QA_INDEPENDENT.json",
+      "canonical_receipt_sha256": "8b78993da01d8320ead0a9570013f46b4913233e49b5778aff2e61fd69c43df3",
+      "job_id": "bld_rail_siding",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_rail_siding/preview_coach_detail.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~55/100; severe runtime fragment/LOD debt (6180 meshes, 393649 tris), playable integration blocked pending chunk consolidation and LOD review; no Studio runtime acceptance"
     }
   ],
-  "readme_sha256": "bac8cc7bde77192b240404b14a228b03373d03cc3e735e835f077cf3375318e8",
+  "readme_sha256": "fb9bc511bc9cd03c00430621e86c456de9e756e5f54f8980875301bfefd79a92",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
