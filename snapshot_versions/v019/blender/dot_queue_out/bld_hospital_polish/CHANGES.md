@@ -1,0 +1,7 @@
+# Wardline Hospital R4 exact modular baseline
+
+Preserved original Hospital source and canonical untouched. R4 authored layered frontage and transfer shelter, grit/curb dressing, stocked medical shelving, privacy screen and seated furniture, supported pump equipment, pale-yellow practical fixtures, rooftop plant, and preserved original routes. The successful exact successor restored every one of 10 original wheelchairs, constrained donor mesh LOD, repaired a degenerate UV/geometry face, verified 85 canonical recipe rows, and replaced obsolete encoded-space tint derivatives with 11 distinct scene-linear corrected albedo names. Historical error receipts retained.
+
+Independent fresh actual FBX reimport: PASS zero failures; 1817 mesh chunks, 456350 total triangles, max 13900 chunk; 31730 route probes including outward and return, 2.49 minimum clearance; 63 treads, 25 doors, 4 caches, 175 donor supports; 1913 material-link receipts, 137 source map records. 136 primary/donor map bindings; generator auxiliary spec separate. Original manifest text is intentionally byte-for-byte export snapshot marked pending reimport; actual QA receipt and this document supersede that status.
+
+9 exact native full 1920x1080 renders, independently reviewed: modular baseline approved, hero RETURN 49. Historical blockouts/rejected previews remain unchanged. No new physical/art changes during exact-normalization or promotion, no Studio/performance/runtime claim, 1059 context-stage meshes are render-only. Original Hospital and held Clinic left untouched.

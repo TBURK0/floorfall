@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 100,
+  "queue_done_cutoff": 101,
   "queue_total": 129,
-  "eligible_finished_jobs": 81,
-  "image_count": 149,
+  "eligible_finished_jobs": 82,
+  "image_count": 152,
   "jobs_by_kind": {
-    "building": 29,
+    "building": 30,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 5
   },
   "images_by_kind": {
-    "building": 87,
+    "building": 90,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -118,6 +118,11 @@
       "source": "v018",
       "physical_index_path": "snapshot_versions/v018/progress/v018/index.json",
       "sha256": "95b9325e9645995067b8c3a26bf6b5242d486fae1374ca732472caa1c5625a1d"
+    },
+    {
+      "source": "v019",
+      "physical_index_path": "snapshot_versions/v019/progress/v019/index.json",
+      "sha256": "c6060dbb7bc8569285403a9f85c9c13b3cd939c8f514fbc5ad0d4502999e7cd6"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -141,7 +146,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 29,
+  "unfinished_at_cutoff": 28,
   "images": [
     {
       "version": "v007",
@@ -2312,9 +2317,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical annular memorial modular site KEEP only; HERO RETURN 43/100; 280484 triangles / 327 meshes, 56 actual bound 2K maps, actual support/socket seating successor and strict semantic QA PASS; red scrap physically verified corroded metal, donor Masonry moss concrete, no brick. Generic background, artificial foliage, weak wetness remain, no runtime/playable/Studio approval."
+    },
+    {
+      "version": "v019",
+      "source_path": "snapshot_versions/v019/blender/dot_queue_out/bld_hospital_polish/preview_r4_exact_street_triage.png",
+      "source_index": "snapshot_versions/v019/progress/v019/index.json",
+      "sha256": "ef226bf2589a2286097e2dd24291e893a06e14ed244e46aa3de4cf46efedba11",
+      "bytes": 3367143,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_hospital_polish/CANONICAL_RECEIPT.json",
+      "canonical_receipt_sha256": "5c14298f1b2c865cbff75b46aa3a73c8f01e57d2ae976046b2d748a562925202",
+      "job_id": "bld_hospital_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_hospital_polish/preview_r4_exact_street_triage.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Wardline Hospital modular baseline ONLY; HERO RETURN49/100. Strict actual fresh paired FBX reimport PASS, 456350 triangles/1817 mesh chunks/max13900, 31730 actual route probes, 63 treads, 175 supports; 136 actual primary/donor bound maps, 1 native auxiliary, correct scene-linear tint. Empty floors, generic context, weak foliage/road reflections and broad roof remain. 1059 surrounding review-only stage meshes not exported; no Studio/runtime/hero approval."
+    },
+    {
+      "version": "v019",
+      "source_path": "snapshot_versions/v019/blender/dot_queue_out/bld_hospital_polish/preview_r4_exact_roof_wide.png",
+      "source_index": "snapshot_versions/v019/progress/v019/index.json",
+      "sha256": "99054ad63237ad24affc31e7eee842b7eee55d0c677859e3d5c7f75559c79c03",
+      "bytes": 3290494,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_hospital_polish/CANONICAL_RECEIPT.json",
+      "canonical_receipt_sha256": "5c14298f1b2c865cbff75b46aa3a73c8f01e57d2ae976046b2d748a562925202",
+      "job_id": "bld_hospital_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_hospital_polish/preview_r4_exact_roof_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Wardline Hospital modular baseline ONLY; HERO RETURN49/100. Strict actual fresh paired FBX reimport PASS, 456350 triangles/1817 mesh chunks/max13900, 31730 actual route probes, 63 treads, 175 supports; 136 actual primary/donor bound maps, 1 native auxiliary, correct scene-linear tint. Empty floors, generic context, weak foliage/road reflections and broad roof remain. 1059 surrounding review-only stage meshes not exported; no Studio/runtime/hero approval."
+    },
+    {
+      "version": "v019",
+      "source_path": "snapshot_versions/v019/blender/dot_queue_out/bld_hospital_polish/preview_r4_exact_isolation_ward.png",
+      "source_index": "snapshot_versions/v019/progress/v019/index.json",
+      "sha256": "3990e79ebc9dda379c6005ec6bc730be65397352006b76080c888e1021879b9f",
+      "bytes": 3198119,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_hospital_polish/CANONICAL_RECEIPT.json",
+      "canonical_receipt_sha256": "5c14298f1b2c865cbff75b46aa3a73c8f01e57d2ae976046b2d748a562925202",
+      "job_id": "bld_hospital_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_hospital_polish/preview_r4_exact_isolation_ward.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Wardline Hospital modular baseline ONLY; HERO RETURN49/100. Strict actual fresh paired FBX reimport PASS, 456350 triangles/1817 mesh chunks/max13900, 31730 actual route probes, 63 treads, 175 supports; 136 actual primary/donor bound maps, 1 native auxiliary, correct scene-linear tint. Empty floors, generic context, weak foliage/road reflections and broad roof remain. 1059 surrounding review-only stage meshes not exported; no Studio/runtime/hero approval."
     }
   ],
-  "readme_sha256": "dd201481b7d52004963f47bd949bfbfe088f91858b4012cb6225f9846d59c0cc",
+  "readme_sha256": "f55ec94e6f3cdf3458ebabb0b977de2467a10f05b576036789923791ef846187",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

@@ -1,0 +1,1309 @@
+[
+  {
+    "material": "DampCement",
+    "channel": "Base Color",
+    "recipe": [
+      "concrete_wall_007_diff_2k.jpg",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.4699999988079071,
+          0.550000011920929,
+          0.46000000834465027
+        ]
+      ]
+    ],
+    "source_sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+    "local_name": "ward_base_color_1015ac5d5b5c72.png"
+  },
+  {
+    "material": "DampCement",
+    "channel": "Roughness",
+    "recipe": [
+      "concrete_wall_007_rough_2k.jpg",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.6700000166893005
+      ]
+    ],
+    "source_sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+    "local_name": "ward_roughness_092e02a7a89381.png"
+  },
+  {
+    "material": "DryPaleCement",
+    "channel": "Base Color",
+    "recipe": [
+      "concrete_wall_005_diff_2k.jpg",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.8500000238418579,
+          0.8100000023841858,
+          0.7200000286102295
+        ]
+      ]
+    ],
+    "source_sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+    "local_name": "ward_base_color_6f60b966d83110.png"
+  },
+  {
+    "material": "DryPaleCement",
+    "channel": "Roughness",
+    "recipe": [
+      "concrete_wall_005_rough_2k.jpg",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.9599999785423279
+      ]
+    ],
+    "source_sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+    "local_name": "ward_roughness_679252fd1615d9.png"
+  },
+  {
+    "material": "FadedOlivePanel",
+    "channel": "Base Color",
+    "recipe": [
+      "futuristic_composite_albedo.png",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.6700000166893005,
+          0.7799999713897705,
+          0.6200000047683716
+        ]
+      ]
+    ],
+    "source_sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+    "local_name": "ward_base_color_28ed315550bd49.png"
+  },
+  {
+    "material": "FadedOlivePanel",
+    "channel": "Roughness",
+    "recipe": [
+      "futuristic_composite_roughness.png",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.8199999928474426
+      ]
+    ],
+    "source_sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+    "local_name": "ward_roughness_f475c68ed1afd4.png"
+  },
+  {
+    "material": "MutedPanelBrown",
+    "channel": "Base Color",
+    "recipe": [
+      "worn_painted_albedo.png",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.6800000071525574,
+          0.47999998927116394,
+          0.36000001430511475
+        ]
+      ]
+    ],
+    "source_sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "local_name": "ward_base_color_1ac048c9f254b2.png"
+  },
+  {
+    "material": "MutedPanelBrown",
+    "channel": "Roughness",
+    "recipe": [
+      "worn_painted_roughness.png",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.8999999761581421
+      ]
+    ],
+    "source_sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+    "local_name": "ward_roughness_c487cde3e1e5e1.png"
+  },
+  {
+    "material": "SootCement",
+    "channel": "Base Color",
+    "recipe": [
+      "concrete_wall_007_diff_2k.jpg",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.5799999833106995,
+          0.5699999928474426,
+          0.5099999904632568
+        ]
+      ]
+    ],
+    "source_sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+    "local_name": "ward_base_color_e41a6fc4625c62.png"
+  },
+  {
+    "material": "SootCement",
+    "channel": "Roughness",
+    "recipe": [
+      "concrete_wall_007_rough_2k.jpg",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.8999999761581421
+      ]
+    ],
+    "source_sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+    "local_name": "ward_roughness_a51c4d6fb7fb04.png"
+  },
+  {
+    "material": "WetAsphalt",
+    "channel": "Base Color",
+    "recipe": [
+      "input_diff.png",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.23999999463558197,
+          0.27000001072883606,
+          0.24500000476837158
+        ]
+      ]
+    ],
+    "source_sha256": "0f33cc1f8142bc1c19858b95f694dbf3a7be99a3c385462b1729cf65804af1d3",
+    "local_name": "ward_base_color_fb3c7a17734663.png"
+  },
+  {
+    "material": "WetAsphalt",
+    "channel": "Roughness",
+    "recipe": [
+      "input_rough.png",
+      "Color",
+      [
+        "MULTIPLY",
+        0,
+        0.47999998927116394
+      ]
+    ],
+    "source_sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+    "local_name": "ward_roughness_5f3e7776aceaa4.png"
+  },
+  {
+    "material": "covered_car",
+    "channel": "Roughness",
+    "recipe": [
+      "covered_car_metal-covered_car_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085",
+    "local_name": "ward_roughness_0ece827a1a5083.png"
+  },
+  {
+    "material": "covered_car",
+    "channel": "Metallic",
+    "recipe": [
+      "covered_car_metal-covered_car_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085",
+    "local_name": "ward_metallic_23ba2a1e2ac4ec.png"
+  },
+  {
+    "material": "covered_car.001",
+    "channel": "Roughness",
+    "recipe": [
+      "covered_car_metal-covered_car_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085",
+    "local_name": "ward_roughness_0ece827a1a5083.png"
+  },
+  {
+    "material": "covered_car.001",
+    "channel": "Metallic",
+    "recipe": [
+      "covered_car_metal-covered_car_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085",
+    "local_name": "ward_metallic_23ba2a1e2ac4ec.png"
+  },
+  {
+    "material": "drawer_cabinet",
+    "channel": "Roughness",
+    "recipe": [
+      "drawer_cabinet_metallic.png-drawer_cabinet_roughness.png",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "8f8eefaaadcee247204c5658c2f4d9cac598222336918b01eb48e4190317788c",
+    "local_name": "ward_roughness_3222df158e3ad6.png"
+  },
+  {
+    "material": "drawer_cabinet",
+    "channel": "Metallic",
+    "recipe": [
+      "drawer_cabinet_metallic.png-drawer_cabinet_roughness.png",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "8f8eefaaadcee247204c5658c2f4d9cac598222336918b01eb48e4190317788c",
+    "local_name": "ward_metallic_ff88915bc3a9c3.png"
+  },
+  {
+    "material": "fern_02",
+    "channel": "Roughness",
+    "recipe": [
+      "fern_02_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7",
+    "local_name": "ward_roughness_b0dc58a9a6064e.png"
+  },
+  {
+    "material": "fern_02",
+    "channel": "Metallic",
+    "recipe": [
+      "fern_02_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "fern_02",
+    "channel": "Alpha",
+    "recipe": [
+      "fern_02_diff-fern_02_alpha",
+      "Alpha",
+      [
+        "LESS_THAN",
+        0,
+        0.5
+      ],
+      [
+        "SUBTRACT",
+        1,
+        1.0
+      ]
+    ],
+    "source_sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029",
+    "uniform": 1.0,
+    "binding": "constant proof, no albedo steal"
+  },
+  {
+    "material": "industrial_storage_cart",
+    "channel": "Roughness",
+    "recipe": [
+      "industrial_storage_cart_metal-industrial_storage_cart_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "956ee8d02021aba0b5fdbf393029b0aaabd7d29076caa3a5678e394f79adcca1",
+    "local_name": "ward_roughness_0f7f50e3626da7.png"
+  },
+  {
+    "material": "industrial_storage_cart",
+    "channel": "Metallic",
+    "recipe": [
+      "industrial_storage_cart_metal-industrial_storage_cart_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "956ee8d02021aba0b5fdbf393029b0aaabd7d29076caa3a5678e394f79adcca1",
+    "local_name": "ward_metallic_9f2be0fec5c97b.png"
+  },
+  {
+    "material": "lambert1",
+    "channel": "Roughness",
+    "recipe": [
+      "wheelchair_01_metal.png-wheelchair_01_rough.png",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "29f5b9aab6d63ca1a218f8e34d03a78e9c92e8d643a8728978882223139c9192",
+    "local_name": "ward_roughness_31b1dd8960d70e.png"
+  },
+  {
+    "material": "lambert1",
+    "channel": "Metallic",
+    "recipe": [
+      "wheelchair_01_metal.png-wheelchair_01_rough.png",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "29f5b9aab6d63ca1a218f8e34d03a78e9c92e8d643a8728978882223139c9192",
+    "local_name": "ward_metallic_50a064ab8a9691.png"
+  },
+  {
+    "material": "medical_box",
+    "channel": "Base Color",
+    "recipe": [
+      "medical_box_diff",
+      "Color",
+      [
+        "hsv_saturation_value",
+        0.550000011920929,
+        0.8799999952316284,
+        1.0
+      ]
+    ],
+    "source_sha256": "64627e4be15f9a83a2d160b62e54bb9963f225c2312671b3d6d82928f7de19a9",
+    "local_name": "ward_base_color_8f02ff87891538.png"
+  },
+  {
+    "material": "medical_box",
+    "channel": "Roughness",
+    "recipe": [
+      "medical_box_metal-medical_box_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "eb61c506d05506fabd141a1a0caa130e305f81bb75847ab5dba7eaf621ad49c4",
+    "local_name": "ward_roughness_f04a4625b8c8a8.png"
+  },
+  {
+    "material": "medical_box",
+    "channel": "Metallic",
+    "recipe": [
+      "medical_box_metal-medical_box_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "eb61c506d05506fabd141a1a0caa130e305f81bb75847ab5dba7eaf621ad49c4",
+    "local_name": "ward_metallic_b1fb0323fafee5.png"
+  },
+  {
+    "material": "metal_trash_can",
+    "channel": "Roughness",
+    "recipe": [
+      "metal_trash_can_metal-metal_trash_can_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+    "local_name": "ward_roughness_caac4d2ab78dae.png"
+  },
+  {
+    "material": "metal_trash_can",
+    "channel": "Metallic",
+    "recipe": [
+      "metal_trash_can_metal-metal_trash_can_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+    "local_name": "ward_metallic_d99731689739dc.png"
+  },
+  {
+    "material": "metal_trash_can_rust",
+    "channel": "Roughness",
+    "recipe": [
+      "metal_trash_can_rust_metal-metal_trash_can_rust_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+    "local_name": "ward_roughness_8acaaef59711c1.png"
+  },
+  {
+    "material": "metal_trash_can_rust",
+    "channel": "Metallic",
+    "recipe": [
+      "metal_trash_can_rust_metal-metal_trash_can_rust_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+    "local_name": "ward_metallic_c24058f0c0a774.png"
+  },
+  {
+    "material": "metal_trash_can_rust.001",
+    "channel": "Roughness",
+    "recipe": [
+      "metal_trash_can_rust_metal-metal_trash_can_rust_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+    "local_name": "ward_roughness_8acaaef59711c1.png"
+  },
+  {
+    "material": "metal_trash_can_rust.001",
+    "channel": "Metallic",
+    "recipe": [
+      "metal_trash_can_rust_metal-metal_trash_can_rust_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+    "local_name": "ward_metallic_c24058f0c0a774.png"
+  },
+  {
+    "material": "military_crate_m_01",
+    "channel": "Roughness",
+    "recipe": [
+      "old_military_crate_metal-old_military_crate_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "7b3a94f18f15783d9940fe4bd25316e8daffd0bdcbdfbe3e234b3cbb636bf5da",
+    "local_name": "ward_roughness_645749371e4da6.png"
+  },
+  {
+    "material": "military_crate_m_01",
+    "channel": "Metallic",
+    "recipe": [
+      "old_military_crate_metal-old_military_crate_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "7b3a94f18f15783d9940fe4bd25316e8daffd0bdcbdfbe3e234b3cbb636bf5da",
+    "local_name": "ward_metallic_0db0a49d77c6b7.png"
+  },
+  {
+    "material": "modular_airduct_rectangular_01_parts01",
+    "channel": "Roughness",
+    "recipe": [
+      "modular_airduct_rectangular_01_parts01_metal.png-modular_airduct_rectangular_01_parts01_rough.png",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "8225a69b7a5cb20e0e091899955b5765c82cdea781ffd28da51d7a5cc3d12ddd",
+    "local_name": "ward_roughness_eac2e7270fc179.png"
+  },
+  {
+    "material": "modular_airduct_rectangular_01_parts01",
+    "channel": "Metallic",
+    "recipe": [
+      "modular_airduct_rectangular_01_parts01_metal.png-modular_airduct_rectangular_01_parts01_rough.png",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "8225a69b7a5cb20e0e091899955b5765c82cdea781ffd28da51d7a5cc3d12ddd",
+    "local_name": "ward_metallic_f86bae15f9dd65.png"
+  },
+  {
+    "material": "modular_airduct_rectangular_01_parts02",
+    "channel": "Roughness",
+    "recipe": [
+      "modular_airduct_rectangular_01_parts02_metal-modular_airduct_rectangular_01_parts02_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "718ee754ffb882cff87d3470b641b94d6c09ed62a51fe81575149321cf104278",
+    "local_name": "ward_roughness_4dcf0e82dc1cc9.png"
+  },
+  {
+    "material": "modular_airduct_rectangular_01_parts02",
+    "channel": "Metallic",
+    "recipe": [
+      "modular_airduct_rectangular_01_parts02_metal-modular_airduct_rectangular_01_parts02_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "718ee754ffb882cff87d3470b641b94d6c09ed62a51fe81575149321cf104278",
+    "local_name": "ward_metallic_087538d6e6bd14.png"
+  },
+  {
+    "material": "modular_industrial_pipes_01_group01",
+    "channel": "Roughness",
+    "recipe": [
+      "modular_industrial_pipes_01_group01_metal-modular_industrial_pipes_01_group01_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "7fff7d4604491eeb7531ad5f7520517015c72ec7316d1e865d62f23f976dfed6",
+    "local_name": "ward_roughness_2329b961aa11a7.png"
+  },
+  {
+    "material": "modular_industrial_pipes_01_group01",
+    "channel": "Metallic",
+    "recipe": [
+      "modular_industrial_pipes_01_group01_metal-modular_industrial_pipes_01_group01_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "7fff7d4604491eeb7531ad5f7520517015c72ec7316d1e865d62f23f976dfed6",
+    "local_name": "ward_metallic_31fdf3369ae2bb.png"
+  },
+  {
+    "material": "modular_industrial_pipes_01_group02",
+    "channel": "Roughness",
+    "recipe": [
+      "modular_industrial_pipes_01_group02_metal-modular_industrial_pipes_01_group02_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "4c65dcb651a3d345517fa93ad7c6e48f2388f4e8bb347446f70317c16049867b",
+    "local_name": "ward_roughness_a4c10adc50e9e5.png"
+  },
+  {
+    "material": "modular_industrial_pipes_01_group02",
+    "channel": "Metallic",
+    "recipe": [
+      "modular_industrial_pipes_01_group02_metal-modular_industrial_pipes_01_group02_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "4c65dcb651a3d345517fa93ad7c6e48f2388f4e8bb347446f70317c16049867b",
+    "local_name": "ward_metallic_f64b21444f6566.png"
+  },
+  {
+    "material": "modular_urban_apartments_facade_objects",
+    "channel": "Base Color",
+    "recipe": [
+      "modular_urban_apartments_facade_objects_diff-modular_urban_apartments_facade_objects_alpha",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.800000011920929,
+          0.8299999833106995,
+          0.7799999713897705
+        ]
+      ]
+    ],
+    "source_sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+    "local_name": "ward_base_color_6972e42611a3a5.png"
+  },
+  {
+    "material": "modular_urban_apartments_facade_objects",
+    "channel": "Roughness",
+    "recipe": [
+      "modular_urban_apartments_facade_objects_metal-modular_urban_apartments_facade_objects_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+    "local_name": "ward_roughness_2218bdd6e9c526.png"
+  },
+  {
+    "material": "modular_urban_apartments_facade_objects",
+    "channel": "Metallic",
+    "recipe": [
+      "modular_urban_apartments_facade_objects_metal-modular_urban_apartments_facade_objects_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+    "local_name": "ward_metallic_51405486b86bde.png"
+  },
+  {
+    "material": "nettle_plant",
+    "channel": "Roughness",
+    "recipe": [
+      "nettle_plant_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "8fb33e5e939b4e089f08c867bf449d9e27aa32af94990c3cad1a89dcabd44f14",
+    "local_name": "ward_roughness_1e5bcfea878e43.png"
+  },
+  {
+    "material": "nettle_plant",
+    "channel": "Metallic",
+    "recipe": [
+      "nettle_plant_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "8fb33e5e939b4e089f08c867bf449d9e27aa32af94990c3cad1a89dcabd44f14",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "nettle_plant",
+    "channel": "Alpha",
+    "recipe": [
+      "nettle_plant_diff-nettle_plant_alpha",
+      "Alpha",
+      [
+        "LESS_THAN",
+        0,
+        0.5
+      ],
+      [
+        "SUBTRACT",
+        1,
+        1.0
+      ]
+    ],
+    "source_sha256": "7172a9971818a18a7cb7ebaa144d9d2313b83d2a6180c9582000f7260542ea7b",
+    "uniform": 1.0,
+    "binding": "constant proof, no albedo steal"
+  },
+  {
+    "material": "old_bed_frame",
+    "channel": "Base Color",
+    "recipe": [
+      "old_bed_frame_diff",
+      "Color",
+      [
+        "uniform_vertex_color",
+        "",
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        7866
+      ],
+      [
+        "mix_multiply",
+        1.0,
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    ],
+    "source_sha256": "eb9929f07eb43f530562a6ba05d0653f937474ab76e0e5dccea40ec64744a6e0",
+    "local_name": "old_bed_frame_diff_1k.jpg"
+  },
+  {
+    "material": "old_bed_frame",
+    "channel": "Roughness",
+    "recipe": [
+      "old_bed_frame_metal-old_bed_frame_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "c1f265ff346ede024bd869f7aaab9421212ebc9bedd4e0478cf0c2bec9dd315e",
+    "local_name": "ward_roughness_ae5ca79c8cf47f.png"
+  },
+  {
+    "material": "old_bed_frame",
+    "channel": "Metallic",
+    "recipe": [
+      "old_bed_frame_metal-old_bed_frame_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "c1f265ff346ede024bd869f7aaab9421212ebc9bedd4e0478cf0c2bec9dd315e",
+    "local_name": "ward_metallic_14cd0f18274dd0.png"
+  },
+  {
+    "material": "old_military_compressor",
+    "channel": "Roughness",
+    "recipe": [
+      "old_military_compressor_metal-old_military_compressor_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "41a93c81e36e45073de5985de94afde0bcd83ce68c00cea2f5398aafe015e4d2",
+    "local_name": "ward_roughness_5338dce37d93d2.png"
+  },
+  {
+    "material": "old_military_compressor",
+    "channel": "Metallic",
+    "recipe": [
+      "old_military_compressor_metal-old_military_compressor_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "41a93c81e36e45073de5985de94afde0bcd83ce68c00cea2f5398aafe015e4d2",
+    "local_name": "ward_metallic_249f835e74d40b.png"
+  },
+  {
+    "material": "old_military_compressor_glass",
+    "channel": "Roughness",
+    "recipe": [
+      "old_military_compressor_metal-old_military_compressor_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "41a93c81e36e45073de5985de94afde0bcd83ce68c00cea2f5398aafe015e4d2",
+    "local_name": "ward_roughness_5338dce37d93d2.png"
+  },
+  {
+    "material": "old_military_compressor_glass",
+    "channel": "Metallic",
+    "recipe": [
+      "old_military_compressor_metal-old_military_compressor_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "41a93c81e36e45073de5985de94afde0bcd83ce68c00cea2f5398aafe015e4d2",
+    "local_name": "ward_metallic_249f835e74d40b.png"
+  },
+  {
+    "material": "old_military_compressor_glass",
+    "channel": "Alpha",
+    "recipe": [
+      "old_military_compressor_diff",
+      "Alpha"
+    ],
+    "source_sha256": "cb02b7b02cee27c7f04187be26b9a9079a58725353c56726c939b051178424a4",
+    "uniform": 1.0,
+    "binding": "constant proof, no albedo steal"
+  },
+  {
+    "material": "painted_wooden_chair_01",
+    "channel": "Roughness",
+    "recipe": [
+      "painted_wooden_chair_01_metal-painted_wooden_chair_01_rough.png",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e",
+    "local_name": "ward_roughness_1ff9788eee41fc.png"
+  },
+  {
+    "material": "painted_wooden_chair_01",
+    "channel": "Metallic",
+    "recipe": [
+      "painted_wooden_chair_01_metal-painted_wooden_chair_01_rough.png",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e",
+    "local_name": "ward_metallic_34a59e62ee7499.png"
+  },
+  {
+    "material": "plastic_bottle_gallon",
+    "channel": "Roughness",
+    "recipe": [
+      "plastic_bottle_gallon_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "9586b0b81719f6a97213f59682822331e77dbf5291b29869413ee526b18403d4",
+    "local_name": "ward_roughness_d7d40d4a972357.png"
+  },
+  {
+    "material": "plastic_bottle_gallon",
+    "channel": "Metallic",
+    "recipe": [
+      "plastic_bottle_gallon_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "9586b0b81719f6a97213f59682822331e77dbf5291b29869413ee526b18403d4",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "plastic_crate_02",
+    "channel": "Base Color",
+    "recipe": [
+      "plastic_crate_02_diff-plastic_crate_02_opacity",
+      "Color",
+      [
+        "mix_multiply",
+        1.0,
+        [
+          1.0,
+          0.40816283226013184,
+          0.0
+        ]
+      ],
+      [
+        "hsv_saturation_value",
+        0.550000011920929,
+        0.8799999952316284,
+        1.0
+      ]
+    ],
+    "source_sha256": "f153478d5f44f39ab27a967850caac27b35ee8f04185d0d4eaf7ad501742fb15",
+    "local_name": "ward_base_color_61b62a8b457eca.png"
+  },
+  {
+    "material": "plastic_crate_02",
+    "channel": "Roughness",
+    "recipe": [
+      "plastic_crate_02_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "f0c667358c7afd46be37b40c30435b63ae3dba8432b45c507f3298fc6f163418",
+    "local_name": "ward_roughness_ed83279cac2e6e.png"
+  },
+  {
+    "material": "plastic_crate_02",
+    "channel": "Metallic",
+    "recipe": [
+      "plastic_crate_02_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "f0c667358c7afd46be37b40c30435b63ae3dba8432b45c507f3298fc6f163418",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "plastic_crate_02",
+    "channel": "Alpha",
+    "recipe": [
+      "plastic_crate_02_diff-plastic_crate_02_opacity",
+      "Alpha"
+    ],
+    "source_sha256": "f153478d5f44f39ab27a967850caac27b35ee8f04185d0d4eaf7ad501742fb15",
+    "uniform": 1.0,
+    "binding": "constant proof, no albedo steal"
+  },
+  {
+    "material": "portable_generator",
+    "channel": "Roughness",
+    "recipe": [
+      "portable_generator_metal-portable_generator_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2",
+    "local_name": "ward_roughness_76cfdd377c0481.png"
+  },
+  {
+    "material": "portable_generator",
+    "channel": "Metallic",
+    "recipe": [
+      "portable_generator_metal-portable_generator_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2",
+    "local_name": "ward_metallic_4710189b1afe98.png"
+  },
+  {
+    "material": "portable_generator_glass",
+    "channel": "Roughness",
+    "recipe": [
+      "portable_generator_metal-portable_generator_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2",
+    "local_name": "ward_roughness_76cfdd377c0481.png"
+  },
+  {
+    "material": "portable_generator_glass",
+    "channel": "Metallic",
+    "recipe": [
+      "portable_generator_metal-portable_generator_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2",
+    "local_name": "ward_metallic_4710189b1afe98.png"
+  },
+  {
+    "material": "portable_generator_glass",
+    "channel": "Alpha",
+    "recipe": [
+      "portable_generator_diff",
+      "Alpha"
+    ],
+    "source_sha256": "32acc300105a2df2290d872889b24e1b29ff1ca2c56c0a0cf8fbba0c5966a063",
+    "uniform": 1.0,
+    "binding": "constant proof, no albedo steal"
+  },
+  {
+    "material": "rollershutter_window_01",
+    "channel": "Base Color",
+    "recipe": [
+      "rollershutter_window_01_diff",
+      "Color",
+      [
+        "mixrgb_multiply",
+        1.0,
+        [
+          0.4300000071525574,
+          0.49000000953674316,
+          0.46000000834465027
+        ]
+      ]
+    ],
+    "source_sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1",
+    "local_name": "ward_base_color_725e3a06dde7b5.png"
+  },
+  {
+    "material": "rollershutter_window_01",
+    "channel": "Roughness",
+    "recipe": [
+      "rollershutter_window_01_metal-rollershutter_window_01_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "6596dc7f190e8720bbc65a598da09128837261c28aba77daf965368e32c0c8a1",
+    "local_name": "ward_roughness_1b80e6bc0be010.png"
+  },
+  {
+    "material": "rollershutter_window_01",
+    "channel": "Metallic",
+    "recipe": [
+      "rollershutter_window_01_metal-rollershutter_window_01_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "6596dc7f190e8720bbc65a598da09128837261c28aba77daf965368e32c0c8a1",
+    "local_name": "ward_metallic_683f8ad077ec9d.png"
+  },
+  {
+    "material": "root_cluster_01",
+    "channel": "Roughness",
+    "recipe": [
+      "root_cluster_01_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "493dde9d58cd89366af63277148bcdfef50e3df9167ce965742eecd111cbd798",
+    "local_name": "ward_roughness_c13634353cbff6.png"
+  },
+  {
+    "material": "root_cluster_01",
+    "channel": "Metallic",
+    "recipe": [
+      "root_cluster_01_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "493dde9d58cd89366af63277148bcdfef50e3df9167ce965742eecd111cbd798",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "steel_frame_shelves_01",
+    "channel": "Roughness",
+    "recipe": [
+      "steel_frame_shelves_01_metal-steel_frame_shelves_01_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "858629eeaa8f68ddb4fc1a813afe6ed988ded3d6d49184ec45a14611760f0bb3",
+    "local_name": "ward_roughness_49300d9c13652f.png"
+  },
+  {
+    "material": "steel_frame_shelves_01",
+    "channel": "Metallic",
+    "recipe": [
+      "steel_frame_shelves_01_metal-steel_frame_shelves_01_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "858629eeaa8f68ddb4fc1a813afe6ed988ded3d6d49184ec45a14611760f0bb3",
+    "local_name": "ward_metallic_90f426ad001429.png"
+  },
+  {
+    "material": "trashbag",
+    "channel": "Roughness",
+    "recipe": [
+      "trashbag_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+    "local_name": "ward_roughness_40fa283803cc20.png"
+  },
+  {
+    "material": "trashbag",
+    "channel": "Metallic",
+    "recipe": [
+      "trashbag_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ],
+      [
+        "MULTIPLY",
+        0,
+        0.0
+      ]
+    ],
+    "source_sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+    "uniform": 0.0,
+    "binding": "exact scalar proof, no redundant uniform texture"
+  },
+  {
+    "material": "wooden_crate_01",
+    "channel": "Base Color",
+    "recipe": [
+      "wooden_crate_01_diff",
+      "Color",
+      [
+        "hsv_saturation_value",
+        0.550000011920929,
+        0.8799999952316284,
+        1.0
+      ]
+    ],
+    "source_sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+    "local_name": "ward_base_color_7299fcace9cc9a.png"
+  },
+  {
+    "material": "wooden_crate_01",
+    "channel": "Roughness",
+    "recipe": [
+      "wooden_crate_01_metal-wooden_crate_01_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+    "local_name": "ward_roughness_040170b53bf59c.png"
+  },
+  {
+    "material": "wooden_crate_01",
+    "channel": "Metallic",
+    "recipe": [
+      "wooden_crate_01_metal-wooden_crate_01_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+    "local_name": "ward_metallic_5183738e7befae.png"
+  },
+  {
+    "material": "wooden_crate_02",
+    "channel": "Roughness",
+    "recipe": [
+      "wooden_crate_02_metal-wooden_crate_02_rough",
+      "Color",
+      [
+        "channel",
+        1
+      ]
+    ],
+    "source_sha256": "a76af97005a66fe8c7cdcabf20174f06813e6a6d5cd9502157c93a57f3c89d5a",
+    "local_name": "ward_roughness_d6c5d54df35e4a.png"
+  },
+  {
+    "material": "wooden_crate_02",
+    "channel": "Metallic",
+    "recipe": [
+      "wooden_crate_02_metal-wooden_crate_02_rough",
+      "Color",
+      [
+        "channel",
+        2
+      ]
+    ],
+    "source_sha256": "a76af97005a66fe8c7cdcabf20174f06813e6a6d5cd9502157c93a57f3c89d5a",
+    "local_name": "ward_metallic_74cf0023cfe06c.png"
+  }
+]
