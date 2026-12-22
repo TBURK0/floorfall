@@ -1,0 +1,25 @@
+{
+  "job": "bld_detached_house",
+  "source_stage": "candidate_spindle_squat_r2_export",
+  "art_gate": "bounded modular KEEP; hero RETURN 48/100",
+  "runtime": "not tested",
+  "copy_policy": "exact independent non-overwriting byte copies; no hardlinks",
+  "all_files_verified": true,
+  "production_bound_map_count": 33,
+  "stage_only_review_maps": [
+    "asphalt02_calibrated_albedo.png",
+    "asphalt02_raw_normal_gl.png",
+    "asphalt02_raw_roughness.png"
+  ],
+  "stage_map_purpose": "actual native review scene asphalt maps, excluded from shell/interior FBX",
+  "payload_files": 59,
+  "payload_bytes": 293682105,
+  "sha_inventory_sha256": "d9cee36f87f9344f7cc2fc93372973686a5c148af86577c4a94410b41f63b785",
+  "qa_sha256": "81fa439b731b4fd36b7f7dc2a3246fd40bb3ace8788600ba5d67a815012790ab",
+  "gallery_pins": {
+    "preview_r2_street.png": "d58d3a3f9eb1e1481fb27ce88669db51f1cc23881d331bd3cea08a16c5633a7c",
+    "preview_r2_wide.png": "f191537912b5c3cb5e31cdc2386ee53ee94768cc177cafe8dc7af0086e23a0aa",
+    "preview_r2_repair_bench.png": "bfa8c8ef422bed552f49b9d4f76304a292d85864a735c5af75f525f46a3ec304"
+  },
+  "free_gib": 19.942276000976562
+}

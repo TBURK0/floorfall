@@ -1,0 +1,12 @@
+# Original Spindle Court R1 source stage
+- Reinterpret detached house as 7.7m-wide two-storey lodging insert with 3.42m floor-to-floor, physically registered doors/actual stair and two route-connected rooms. Seed 509 no basement by original 55% probability. No V2 files read or changed.
+- Real structural wall/shaft/slab generation from dimensions, narrow supported scenic facade decks, guards, patch panelling, held-open entry, double-sided glyph signs, rooftop tilted tin utility lean-to, actual tank, antenna and rooted vines.
+- Vetted actual CC0 bed, CRT/desk, stock crates, cable junk, bags, original cold stove, actual stocked shelves and drawer carcass; sparse visible pale-yellow mounted fixtures, no hidden ambient interior glow.
+- Context-only deeper alley with asymmetrical neighbor bays, wrapped rear skyline, real supported cross-alley flyover, physical cable spans, damp ash/cracks/gutters and clutter outside walkable paths.
+- Source AST only; cheap seven 640x360 EEVEE views 2-thread default after slot. Optional --full separate normalized FBX/native export-only, independent exact QA then pinned 1920 required. No Blender launch, no canonical acceptance.
+
+R2 original source preflight: retained actual institutional lintel and dead shutter utility bay, cast frame, side bearing pipe and original glyphs, direct exact low hall tool bench B visible near threshold replaces excessive cable module, corrected physical bed/CRT orientation, mounted bench task light, actual rooted courtyard stage utility cabinet and crate clusters; raw Rail CC0 road maps exact hash. Camera includes complete frontage, threshold and stair, separate CRT and actual repair bench views. No exports/save API in this blockout-only candidate. Read-only R1 and actual references reviewed; no Blender invocation.
+
+R2 exact standalone export stage: no design alterations from nine actual root-reviewed 640 R2 images. Direct source texture reads and independent unique actual bound copy, normalized evaluated mesh surface with capped precision weld/UV repair only. No texture edits or hardlink use. Exact QA and 1920 visual gate before promotion. Hero RETURN ~48/100; bounded modular only.
+
+Exact R2 completed: native/FBX pinned, independent fresh QA PASS, ten 1920x1080 actual native renders verified; normalized geometry and source-map receipt retained. Bounded modular art gate KEEP, hero RETURN 48/100. Three stage-only asphalt maps span native preview context only. No Studio/runtime. See ART_REVIEW.md and QA_INDEPENDENT.json for qualification.

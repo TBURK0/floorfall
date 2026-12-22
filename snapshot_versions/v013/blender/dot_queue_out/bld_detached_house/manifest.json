@@ -1,0 +1,467 @@
+{
+  "id": "bld_detached_house",
+  "stage": "Spindle Court R2 exact export-only candidate; independent fresh certification required",
+  "units": "meters Z up",
+  "plot_m": [
+    24,
+    24
+  ],
+  "pivot_m": [
+    0,
+    0,
+    0
+  ],
+  "occupied_floors": 2,
+  "basement_draw": {
+    "seed": 509,
+    "roll": 0.704750342398153,
+    "threshold": 0.55,
+    "authored": false
+  },
+  "triangles_evaluated": {
+    "shell": 34098,
+    "interior": 58383
+  },
+  "normalization": {
+    "shell": {
+      "geo_removed": 0,
+      "uv_repaired": 96
+    },
+    "interior": {
+      "geo_removed": 0,
+      "uv_repaired": 0
+    }
+  },
+  "routes_for_offline_probe": {
+    "entry_to_stair": [
+      [
+        -0.855,
+        -6.3,
+        0
+      ],
+      [
+        -0.855,
+        -4.52,
+        0
+      ],
+      [
+        2.39,
+        -4.52,
+        0
+      ],
+      [
+        2.39,
+        -4.04,
+        0
+      ]
+    ],
+    "entry_to_ground_room": [
+      [
+        -0.855,
+        -6.3,
+        0
+      ],
+      [
+        -0.855,
+        -4.52,
+        0
+      ],
+      [
+        -0.855,
+        1.75,
+        0
+      ],
+      [
+        0.1,
+        2.6,
+        0
+      ],
+      [
+        0.1,
+        4.7,
+        0
+      ]
+    ],
+    "upper_landing_to_bed": [
+      [
+        2.39,
+        2.55,
+        3.42
+      ],
+      [
+        0.1,
+        2.55,
+        3.42
+      ],
+      [
+        0.1,
+        4.8,
+        3.42
+      ]
+    ]
+  },
+  "kit_modules": {
+    "Bedroll_Bunk": {
+      "group": "interior",
+      "anchor_m": [
+        -2.15,
+        4.62,
+        3.42
+      ],
+      "rotation_z": 1.5707963267948966
+    },
+    "CRT_Salvage": {
+      "group": "interior",
+      "anchor_m": [
+        -2.38,
+        4.73,
+        0
+      ],
+      "rotation_z": 1.5707963267948966
+    },
+    "Supply_Crates": {
+      "group": "interior",
+      "anchor_m": [
+        2.1,
+        4.8,
+        0
+      ],
+      "rotation_z": 0.08
+    },
+    "Junk_Bags": {
+      "group": "shell",
+      "anchor_m": [
+        -2.98,
+        -6.19,
+        0
+      ],
+      "rotation_z": 0.31
+    },
+    "Stove_Cold": {
+      "group": "interior",
+      "anchor_m": [
+        -2.93,
+        1.61,
+        0
+      ],
+      "rotation_z": 0.0
+    }
+  },
+  "kit_used_maps": [
+    "camp_concrete_albedo.png",
+    "camp_concrete_normal_gl.png",
+    "camp_concrete_roughness.png",
+    "camp_plaster_albedo.png",
+    "camp_plaster_normal_gl.png",
+    "camp_plaster_roughness.png",
+    "camp_steel_albedo.png",
+    "camp_steel_normal_gl.png",
+    "camp_steel_roughness.png",
+    "camp_worn_albedo.png",
+    "camp_worn_normal_gl.png",
+    "camp_worn_roughness.png",
+    "hallbench_diamond_albedo.png",
+    "hallbench_diamond_normal_gl.png",
+    "hallbench_diamond_roughness.png",
+    "hallbench_flathead_screwdriver_albedo.jpg",
+    "hallbench_flathead_screwdriver_normal_gl.exr",
+    "hallbench_flathead_screwdriver_roughness.exr",
+    "hallbench_wood_albedo.png",
+    "hallbench_wood_normal_gl.png",
+    "hallbench_wood_roughness.png",
+    "hallbench_wooden_hammer_01_albedo.jpg",
+    "hallbench_wooden_hammer_01_normal_gl.exr",
+    "hallbench_wooden_hammer_01_roughness.exr"
+  ],
+  "bench_mesh_names": [
+    "flathead_screwdriver grounded retained source tool",
+    "B_low_flat_repair_table_and_plate_backstop",
+    "wooden_hammer_01 grounded retained source tool",
+    "B_ajar_catch_tray_pile_and_stained_cloth"
+  ],
+  "stage_excluded_from_fbx": true,
+  "bound_texture_receipt": "BOUND_TEXTURES.json",
+  "doors": [
+    {
+      "name": "Rear room 0",
+      "center_m": [
+        0.1,
+        3.08,
+        0
+      ],
+      "normal_axis": "Y",
+      "clear_m": [
+        1.82,
+        2.355
+      ]
+    },
+    {
+      "name": "Rear room 3.42",
+      "center_m": [
+        0.1,
+        3.08,
+        3.42
+      ],
+      "normal_axis": "Y",
+      "clear_m": [
+        1.82,
+        2.355
+      ]
+    },
+    {
+      "name": "South lane threshold",
+      "center_m": [
+        -0.855,
+        -5.5,
+        0
+      ],
+      "normal_axis": "Y",
+      "clear_m": [
+        1.71,
+        2.335
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "name": "East stair ground to upper",
+      "tread_centers_m": [
+        [
+          2.39,
+          -3.35,
+          0.18
+        ],
+        [
+          2.39,
+          -3.0500000000000003,
+          0.36
+        ],
+        [
+          2.39,
+          -2.75,
+          0.54
+        ],
+        [
+          2.39,
+          -2.45,
+          0.72
+        ],
+        [
+          2.39,
+          -2.1500000000000004,
+          0.8999999999999999
+        ],
+        [
+          2.39,
+          -1.85,
+          1.08
+        ],
+        [
+          2.39,
+          -1.5500000000000003,
+          1.26
+        ],
+        [
+          2.39,
+          -1.25,
+          1.44
+        ],
+        [
+          2.39,
+          -0.9500000000000002,
+          1.6199999999999999
+        ],
+        [
+          2.39,
+          -0.6500000000000004,
+          1.7999999999999998
+        ],
+        [
+          2.39,
+          -0.3500000000000001,
+          1.98
+        ],
+        [
+          2.39,
+          -0.050000000000000266,
+          2.16
+        ],
+        [
+          2.39,
+          0.24999999999999956,
+          2.34
+        ],
+        [
+          2.39,
+          0.5499999999999998,
+          2.52
+        ],
+        [
+          2.39,
+          0.8500000000000001,
+          2.6999999999999997
+        ],
+        [
+          2.39,
+          1.15,
+          2.88
+        ],
+        [
+          2.39,
+          1.4499999999999997,
+          3.06
+        ],
+        [
+          2.39,
+          1.7499999999999996,
+          3.2399999999999998
+        ],
+        [
+          2.39,
+          2.0499999999999994,
+          3.42
+        ]
+      ],
+      "riser_m": 0.18,
+      "run_m": 0.3,
+      "clear_width_m": 1.82,
+      "landings_m": [
+        [
+          2.39,
+          -4.04,
+          0
+        ],
+        [
+          2.39,
+          2.55,
+          3.42
+        ]
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "name": "Lantern_threshold pale-yellow diffuse lens",
+      "position_m": [
+        -0.855,
+        -6.03,
+        2.34
+      ],
+      "target_m": [
+        -0.85,
+        -4.46,
+        0.49
+      ],
+      "power_w": 165,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_stair arrival pale-yellow diffuse lens",
+      "position_m": [
+        0.65,
+        -3.75,
+        3.04
+      ],
+      "target_m": [
+        2.39,
+        -2.45,
+        0.82
+      ],
+      "power_w": 150,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_ground cooking nook pale-yellow diffuse lens",
+      "position_m": [
+        -2.87,
+        1.05,
+        2.98
+      ],
+      "target_m": [
+        -2.93,
+        1.08,
+        0.6
+      ],
+      "power_w": 175,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_ground rear bench pale-yellow diffuse lens",
+      "position_m": [
+        -2.37,
+        4.73,
+        3.05
+      ],
+      "target_m": [
+        -2.38,
+        4.7,
+        0.95
+      ],
+      "power_w": 165,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_upper bed pale-yellow diffuse lens",
+      "position_m": [
+        -2.16,
+        4.61,
+        6.65
+      ],
+      "target_m": [
+        -2.15,
+        4.62,
+        3.9299999999999997
+      ],
+      "power_w": 185,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_upper landing pale-yellow diffuse lens",
+      "position_m": [
+        1.02,
+        2.52,
+        6.64
+      ],
+      "target_m": [
+        2.4,
+        2.1,
+        3.62
+      ],
+      "power_w": 110,
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_entry repair bench pale-yellow diffuse lens",
+      "position_m": [
+        -3.06,
+        -3.9,
+        3.02
+      ],
+      "target_m": [
+        -3.06,
+        -3.88,
+        0.89
+      ],
+      "power_w": 120,
+      "palette": "pale yellow"
+    }
+  ],
+  "chest_slots": [
+    {
+      "position_m": [
+        0.55,
+        5.28,
+        0
+      ],
+      "room": "Ground stock room"
+    },
+    {
+      "position_m": [
+        0.55,
+        5.1,
+        3.42
+      ],
+      "room": "Upper lodging"
+    }
+  ]
+}

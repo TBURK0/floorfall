@@ -1,0 +1,3381 @@
+{
+  "mesh": {
+    "shell": {
+      "sha256": "73f6891a5820801b2788339adcc96731b51918d113d78d8a33b2d179ee2da1f9",
+      "objects": 349,
+      "triangles": 34098,
+      "max_triangles": 9492,
+      "world_bounds": [
+        [
+          -4.1925,
+          -6.855,
+          -0.2
+        ],
+        [
+          4.395,
+          6.28,
+          9.68
+        ]
+      ]
+    },
+    "interior": {
+      "sha256": "bc59d6516cf610d8c9f6a85ab6645d7abc3e011c664e81160825e109c078bb5a",
+      "objects": 125,
+      "triangles": 58383,
+      "max_triangles": 12347,
+      "world_bounds": [
+        [
+          -3.850001,
+          -5.5,
+          -0.26
+        ],
+        [
+          3.85,
+          6.12,
+          6.86
+        ]
+      ]
+    }
+  },
+  "routes": {
+    "entry_to_stair out": {
+      "samples": 105,
+      "sweeps": 27,
+      "minimum_head_m": 2.313,
+      "failures": []
+    },
+    "entry_to_stair back": {
+      "samples": 105,
+      "sweeps": 27,
+      "minimum_head_m": 2.313,
+      "failures": []
+    },
+    "entry_to_ground_room out": {
+      "samples": 207,
+      "sweeps": 36,
+      "minimum_head_m": 2.313,
+      "failures": []
+    },
+    "entry_to_ground_room back": {
+      "samples": 207,
+      "sweeps": 36,
+      "minimum_head_m": 2.313,
+      "failures": []
+    },
+    "upper_landing_to_bed out": {
+      "samples": 84,
+      "sweeps": 18,
+      "minimum_head_m": 2.39,
+      "failures": []
+    },
+    "upper_landing_to_bed back": {
+      "samples": 84,
+      "sweeps": 18,
+      "minimum_head_m": 2.39,
+      "failures": []
+    },
+    "East stair ground to upper out": {
+      "samples": 189,
+      "sweeps": 180,
+      "minimum_head_m": 3.16,
+      "failures": []
+    },
+    "East stair ground to upper back": {
+      "samples": 189,
+      "sweeps": 180,
+      "minimum_head_m": 3.16,
+      "failures": []
+    }
+  },
+  "treads": [
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        1.87,
+        -3.42,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        1.87,
+        -3.2800000000000002,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        2.39,
+        -3.42,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        2.39,
+        -3.2800000000000002,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        2.91,
+        -3.42,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 1,
+      "p": [
+        2.91,
+        -3.2800000000000002,
+        0.18
+      ],
+      "support": "East stair actual tread",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        1.87,
+        -3.12,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        1.87,
+        -2.9800000000000004,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        2.39,
+        -3.12,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        2.39,
+        -2.9800000000000004,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        2.91,
+        -3.12,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 2,
+      "p": [
+        2.91,
+        -2.9800000000000004,
+        0.36
+      ],
+      "support": "East stair actual tread.001",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        1.87,
+        -2.82,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        1.87,
+        -2.68,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        2.39,
+        -2.82,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        2.39,
+        -2.68,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        2.91,
+        -2.82,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 3,
+      "p": [
+        2.91,
+        -2.68,
+        0.54
+      ],
+      "support": "East stair actual tread.002",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        1.87,
+        -2.52,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        1.87,
+        -2.3800000000000003,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        2.39,
+        -2.52,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        2.39,
+        -2.3800000000000003,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        2.91,
+        -2.52,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 4,
+      "p": [
+        2.91,
+        -2.3800000000000003,
+        0.72
+      ],
+      "support": "East stair actual tread.003",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        1.87,
+        -2.22,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        1.87,
+        -2.0800000000000005,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        2.39,
+        -2.22,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        2.39,
+        -2.0800000000000005,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        2.91,
+        -2.22,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 5,
+      "p": [
+        2.91,
+        -2.0800000000000005,
+        0.8999999999999999
+      ],
+      "support": "East stair actual tread.004",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        1.87,
+        -1.9200000000000002,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        1.87,
+        -1.78,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        2.39,
+        -1.9200000000000002,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        2.39,
+        -1.78,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        2.91,
+        -1.9200000000000002,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 6,
+      "p": [
+        2.91,
+        -1.78,
+        1.08
+      ],
+      "support": "East stair actual tread.005",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        1.87,
+        -1.6200000000000003,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        1.87,
+        -1.4800000000000002,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        2.39,
+        -1.6200000000000003,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        2.39,
+        -1.4800000000000002,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        2.91,
+        -1.6200000000000003,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 7,
+      "p": [
+        2.91,
+        -1.4800000000000002,
+        1.26
+      ],
+      "support": "East stair actual tread.006",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        1.87,
+        -1.32,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        1.87,
+        -1.18,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        2.39,
+        -1.32,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        2.39,
+        -1.18,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        2.91,
+        -1.32,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 8,
+      "p": [
+        2.91,
+        -1.18,
+        1.44
+      ],
+      "support": "East stair actual tread.007",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        1.87,
+        -1.0200000000000002,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        1.87,
+        -0.8800000000000001,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        2.39,
+        -1.0200000000000002,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        2.39,
+        -0.8800000000000001,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        2.91,
+        -1.0200000000000002,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 9,
+      "p": [
+        2.91,
+        -0.8800000000000001,
+        1.6199999999999999
+      ],
+      "support": "East stair actual tread.008",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        1.87,
+        -0.7200000000000004,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        1.87,
+        -0.5800000000000003,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        2.39,
+        -0.7200000000000004,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        2.39,
+        -0.5800000000000003,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        2.91,
+        -0.7200000000000004,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 10,
+      "p": [
+        2.91,
+        -0.5800000000000003,
+        1.7999999999999998
+      ],
+      "support": "East stair actual tread.009",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        1.87,
+        -0.4200000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        1.87,
+        -0.2800000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        2.39,
+        -0.4200000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        2.39,
+        -0.2800000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        2.91,
+        -0.4200000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 11,
+      "p": [
+        2.91,
+        -0.2800000000000001,
+        1.98
+      ],
+      "support": "East stair actual tread.010",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        1.87,
+        -0.12000000000000027,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        1.87,
+        0.01999999999999974,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        2.39,
+        -0.12000000000000027,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        2.39,
+        0.01999999999999974,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        2.91,
+        -0.12000000000000027,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 12,
+      "p": [
+        2.91,
+        0.01999999999999974,
+        2.16
+      ],
+      "support": "East stair actual tread.011",
+      "head_m": 4.5,
+      "head_object": null,
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        1.87,
+        0.17999999999999955,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        1.87,
+        0.31999999999999956,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        2.39,
+        0.17999999999999955,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        2.39,
+        0.31999999999999956,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        2.91,
+        0.17999999999999955,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 13,
+      "p": [
+        2.91,
+        0.31999999999999956,
+        2.34
+      ],
+      "support": "East stair actual tread.012",
+      "head_m": 4.5,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        1.87,
+        0.4799999999999998,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        1.87,
+        0.6199999999999999,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        2.39,
+        0.4799999999999998,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        2.39,
+        0.6199999999999999,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        2.91,
+        0.4799999999999998,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 14,
+      "p": [
+        2.91,
+        0.6199999999999999,
+        2.52
+      ],
+      "support": "East stair actual tread.013",
+      "head_m": 4.32,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        1.87,
+        0.78,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        1.87,
+        0.9200000000000002,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        2.39,
+        0.78,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        2.39,
+        0.9200000000000002,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        2.91,
+        0.78,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 15,
+      "p": [
+        2.91,
+        0.9200000000000002,
+        2.6999999999999997
+      ],
+      "support": "East stair actual tread.014",
+      "head_m": 4.14,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        1.87,
+        1.0799999999999998,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        1.87,
+        1.22,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        2.39,
+        1.0799999999999998,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        2.39,
+        1.22,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        2.91,
+        1.0799999999999998,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 16,
+      "p": [
+        2.91,
+        1.22,
+        2.88
+      ],
+      "support": "East stair actual tread.015",
+      "head_m": 3.96,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        1.87,
+        1.3799999999999997,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        1.87,
+        1.5199999999999998,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        2.39,
+        1.3799999999999997,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        2.39,
+        1.5199999999999998,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        2.91,
+        1.3799999999999997,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 17,
+      "p": [
+        2.91,
+        1.5199999999999998,
+        3.06
+      ],
+      "support": "East stair actual tread.016",
+      "head_m": 3.78,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        1.87,
+        1.6799999999999995,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        1.87,
+        1.8199999999999996,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        2.39,
+        1.6799999999999995,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        2.39,
+        1.8199999999999996,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        2.91,
+        1.6799999999999995,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 18,
+      "p": [
+        2.91,
+        1.8199999999999996,
+        3.2399999999999998
+      ],
+      "support": "East stair actual tread.017",
+      "head_m": 3.6,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        1.87,
+        1.9799999999999993,
+        3.42
+      ],
+      "support": "East stair actual tread.018",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        1.87,
+        2.119999999999999,
+        3.42
+      ],
+      "support": "East stair top bridge supported",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        2.39,
+        1.9799999999999993,
+        3.42
+      ],
+      "support": "East stair actual tread.018",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        2.39,
+        2.119999999999999,
+        3.42
+      ],
+      "support": "East stair top bridge supported",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        2.91,
+        1.9799999999999993,
+        3.42
+      ],
+      "support": "East stair actual tread.018",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "stair": "East stair ground to upper",
+      "index": 19,
+      "p": [
+        2.91,
+        2.119999999999999,
+        3.42
+      ],
+      "support": "East stair top bridge supported",
+      "head_m": 3.42,
+      "head_object": "Real roof supporting slab",
+      "pass": true
+    }
+  ],
+  "doors": [
+    {
+      "name": "Rear room 0",
+      "clear_m": [
+        1.82,
+        2.355
+      ],
+      "failures": [],
+      "pass": true
+    },
+    {
+      "name": "Rear room 3.42",
+      "clear_m": [
+        1.82,
+        2.355
+      ],
+      "failures": [],
+      "pass": true
+    },
+    {
+      "name": "South lane threshold",
+      "clear_m": [
+        1.71,
+        2.335
+      ],
+      "failures": [],
+      "pass": true
+    }
+  ],
+  "stash": [
+    {
+      "room": "Ground stock room",
+      "p": [
+        0.55,
+        5.28,
+        0
+      ],
+      "support": "Ground structural supported slab",
+      "head_m": 3.159999839961529,
+      "pass": true
+    },
+    {
+      "room": "Upper lodging",
+      "p": [
+        0.55,
+        5.1,
+        3.42
+      ],
+      "support": "Upper floor structural deck",
+      "head_m": 3.419999599456787,
+      "pass": true
+    }
+  ],
+  "lights": [
+    {
+      "marker": [
+        -0.8550000190734863,
+        -6.03000020980835,
+        2.3399999141693115
+      ],
+      "nearest": "Lantern_threshold pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        0.6499999761581421,
+        -3.75,
+        3.0399999618530273
+      ],
+      "nearest": "Lantern_stair arrival pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        -2.869999885559082,
+        1.0499999523162842,
+        2.9800000190734863
+      ],
+      "nearest": "Lantern_ground cooking nook pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        -2.369999885559082,
+        4.730000019073486,
+        3.049999952316284
+      ],
+      "nearest": "Lantern_ground rear bench pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        -2.1600000858306885,
+        4.610000133514404,
+        6.650000095367432
+      ],
+      "nearest": "Lantern_upper bed pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        1.0199999809265137,
+        2.5199999809265137,
+        6.639999866485596
+      ],
+      "nearest": "Lantern_upper landing pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    },
+    {
+      "marker": [
+        -3.059999942779541,
+        -3.9000000953674316,
+        3.0199999809265137
+      ],
+      "nearest": "Lantern_entry repair bench pale-yellow diffuse lens",
+      "delta_m": 0.0,
+      "materials": [
+        "Pale yellow practical diffuser.001"
+      ],
+      "actual_dimensions_m": [
+        0.3100000023841858,
+        0.18000000715255737,
+        0.0560000017285347
+      ],
+      "actual_emission": [
+        {
+          "material": "Pale yellow practical diffuser.001",
+          "color": [
+            0.8199999928474426,
+            0.6800000071525574,
+            0.4300000071525574,
+            1.0
+          ],
+          "strength": 1.100000023841858,
+          "linked": false
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "mounted_checks": [
+    {
+      "name": "grounded east pole",
+      "p": [
+        3.31,
+        -6.58,
+        0
+      ],
+      "support": "Sidewalk salvage ledge.001",
+      "pass": true
+    },
+    {
+      "name": "grounded west pole",
+      "p": [
+        -3.36,
+        -6.58,
+        0
+      ],
+      "support": "Sidewalk salvage ledge",
+      "pass": true
+    },
+    {
+      "name": "roof lean-to west post",
+      "p": [
+        -2.88,
+        1.73,
+        7.1
+      ],
+      "support": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "name": "roof lean-to east post",
+      "p": [
+        -0.64,
+        4.15,
+        7.1
+      ],
+      "support": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "name": "tank actual footing",
+      "p": [
+        1.73,
+        -1.22,
+        7.1
+      ],
+      "support": "Real roof supporting slab",
+      "pass": true
+    },
+    {
+      "name": "tank other footing",
+      "p": [
+        2.89,
+        -0.04,
+        7.1
+      ],
+      "support": "Real roof supporting slab",
+      "pass": true
+    }
+  ],
+  "texture_bindings": [
+    {
+      "role": "shell",
+      "material": "Corroded fabricated steel",
+      "image": "camp_steel_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Corroded fabricated steel",
+      "image": "camp_steel_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Corroded fabricated steel",
+      "image": "camp_steel_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Rain stained corrugated salvage",
+      "image": "rusted_corrugated_metal_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Rain stained corrugated salvage",
+      "image": "rusted_corrugated_metal_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Rain stained corrugated salvage",
+      "image": "rusted_corrugated_metal_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Ribbed cast cement repair",
+      "image": "ribbed_precast_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Ribbed cast cement repair",
+      "image": "ribbed_precast_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Ribbed cast cement repair",
+      "image": "ribbed_precast_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Weathered mossy poured concrete",
+      "image": "camp_concrete_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Weathered mossy poured concrete",
+      "image": "camp_concrete_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Weathered mossy poured concrete",
+      "image": "camp_concrete_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn",
+      "image": "camp_worn_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn",
+      "image": "camp_worn_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn",
+      "image": "camp_worn_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn dark green painted sheet",
+      "image": "camp_worn_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn dark green painted sheet",
+      "image": "camp_worn_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "shell",
+      "material": "Worn dark green painted sheet",
+      "image": "camp_worn_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Concrete",
+      "image": "camp_concrete_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Concrete",
+      "image": "camp_concrete_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Concrete",
+      "image": "camp_concrete_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Corroded fabricated steel.001",
+      "image": "camp_steel_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Corroded fabricated steel.001",
+      "image": "camp_steel_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Corroded fabricated steel.001",
+      "image": "camp_steel_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Damp stained ceramic",
+      "image": "stained_ceramic_tile_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Damp stained ceramic",
+      "image": "stained_ceramic_tile_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Damp stained ceramic",
+      "image": "stained_ceramic_tile_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Diamond",
+      "image": "hallbench_diamond_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Diamond",
+      "image": "hallbench_diamond_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Diamond",
+      "image": "hallbench_diamond_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Fungal reclaimed boards",
+      "image": "hallbench_wood_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Fungal reclaimed boards",
+      "image": "hallbench_wood_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Fungal reclaimed boards",
+      "image": "hallbench_wood_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Interior cement plaster stained damp",
+      "image": "camp_plaster_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Interior cement plaster stained damp",
+      "image": "camp_plaster_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Interior cement plaster stained damp",
+      "image": "camp_plaster_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Masonry",
+      "image": "camp_concrete_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Masonry",
+      "image": "camp_concrete_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Masonry",
+      "image": "camp_concrete_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Plaster",
+      "image": "camp_plaster_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Plaster",
+      "image": "camp_plaster_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Plaster",
+      "image": "camp_plaster_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel",
+      "image": "camp_steel_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel",
+      "image": "camp_steel_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel",
+      "image": "camp_steel_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel.001",
+      "image": "camp_steel_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel.001",
+      "image": "camp_steel_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Steel.001",
+      "image": "camp_steel_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Weathered mossy poured concrete.001",
+      "image": "camp_concrete_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Weathered mossy poured concrete.001",
+      "image": "camp_concrete_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Weathered mossy poured concrete.001",
+      "image": "camp_concrete_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Wood",
+      "image": "hallbench_wood_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Wood",
+      "image": "hallbench_wood_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Wood",
+      "image": "hallbench_wood_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn dark green painted sheet.001",
+      "image": "camp_worn_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn dark green painted sheet.001",
+      "image": "camp_worn_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn dark green painted sheet.001",
+      "image": "camp_worn_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.001",
+      "image": "camp_worn_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.001",
+      "image": "camp_worn_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.001",
+      "image": "camp_worn_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.002",
+      "image": "camp_worn_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.002",
+      "image": "camp_worn_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "Worn.002",
+      "image": "camp_worn_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "flathead_screwdriver",
+      "image": "hallbench_flathead_screwdriver_albedo.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "flathead_screwdriver",
+      "image": "hallbench_flathead_screwdriver_normal_gl.exr",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "flathead_screwdriver",
+      "image": "hallbench_flathead_screwdriver_roughness.exr",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "wooden_hammer_01",
+      "image": "hallbench_wooden_hammer_01_albedo.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "wooden_hammer_01",
+      "image": "hallbench_wooden_hammer_01_normal_gl.exr",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    },
+    {
+      "role": "interior",
+      "material": "wooden_hammer_01",
+      "image": "hallbench_wooden_hammer_01_roughness.exr",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "local_exists": true
+    }
+  ],
+  "donor_support": [
+    {
+      "group": "Bedroll_Bunk",
+      "bounds": [
+        [
+          -2.5950000286102295,
+          3.5949997901916504,
+          3.4200000762939453
+        ],
+        [
+          -1.5640010833740234,
+          5.644999980926514,
+          4.079999923706055
+        ]
+      ],
+      "base_delta_m": 7.629394538355427e-08,
+      "probes": [
+        {
+          "p": [
+            -2.0795,
+            4.62,
+            3.42
+          ],
+          "support": "Upper floor structural deck"
+        },
+        {
+          "p": [
+            -2.3888,
+            4.005,
+            3.42
+          ],
+          "support": "Upper floor structural deck"
+        },
+        {
+          "p": [
+            -2.3888,
+            5.235,
+            3.42
+          ],
+          "support": "Upper floor structural deck"
+        },
+        {
+          "p": [
+            -1.7702,
+            4.005,
+            3.42
+          ],
+          "support": "Upper floor structural deck"
+        },
+        {
+          "p": [
+            -1.7702,
+            5.235,
+            3.42
+          ],
+          "support": "Upper floor structural deck"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "CRT_Salvage",
+      "bounds": [
+        [
+          -2.7300000190734863,
+          3.9050002098083496,
+          0.0
+        ],
+        [
+          -2.000000238418579,
+          5.563869476318359,
+          1.524999976158142
+        ]
+      ],
+      "base_delta_m": 0.0,
+      "probes": [
+        {
+          "p": [
+            -2.365,
+            4.7344,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.584,
+            4.2368,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.584,
+            5.2321,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.146,
+            4.2368,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.146,
+            5.2321,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Supply_Crates",
+      "bounds": [
+        [
+          1.7537287473678589,
+          4.562826633453369,
+          0.0
+        ],
+        [
+          3.4306793212890625,
+          5.18349027633667,
+          0.5
+        ]
+      ],
+      "base_delta_m": 0.0,
+      "probes": [
+        {
+          "p": [
+            2.5922,
+            4.8732,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            2.0891,
+            4.687,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            2.0891,
+            5.0594,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            3.0953,
+            4.687,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            3.0953,
+            5.0594,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Junk_Bags",
+      "bounds": [
+        [
+          -3.423487424850464,
+          -6.559687614440918,
+          0.0
+        ],
+        [
+          -2.6270461082458496,
+          -5.913600444793701,
+          0.6399999856948853
+        ]
+      ],
+      "base_delta_m": 0.0,
+      "probes": [
+        {
+          "p": [
+            -3.0253,
+            -6.2366,
+            0
+          ],
+          "support": "Sidewalk salvage ledge"
+        },
+        {
+          "p": [
+            -3.2642,
+            -6.4305,
+            0
+          ],
+          "support": "Sidewalk salvage ledge"
+        },
+        {
+          "p": [
+            -3.2642,
+            -6.0428,
+            0
+          ],
+          "support": "Sidewalk salvage ledge"
+        },
+        {
+          "p": [
+            -2.7863,
+            -6.4305,
+            0
+          ],
+          "support": "Sidewalk salvage ledge"
+        },
+        {
+          "p": [
+            -2.7863,
+            -6.0428,
+            0
+          ],
+          "support": "Sidewalk salvage ledge"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Stove_Cold",
+      "bounds": [
+        [
+          -3.470885992050171,
+          -0.8235377073287964,
+          -0.008044511079788208
+        ],
+        [
+          -2.0941944122314453,
+          1.8980001211166382,
+          0.9149999618530273
+        ]
+      ],
+      "base_delta_m": -0.008044511079788208,
+      "probes": [
+        {
+          "p": [
+            -2.7825,
+            0.5372,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -3.1955,
+            -0.2792,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -3.1955,
+            1.3537,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.3695,
+            -0.2792,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.3695,
+            1.3537,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "independent_bench_B",
+      "bounds": [
+        [
+          -3.4519999027252197,
+          -4.730000019073486,
+          -1.862645149230957e-09
+        ],
+        [
+          -2.667999744415283,
+          -3.069999933242798,
+          1.1725000143051147
+        ]
+      ],
+      "base_delta_m": -1.862645149230957e-09,
+      "probes": [
+        {
+          "p": [
+            -3.06,
+            -3.9,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -3.2952,
+            -4.398,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -3.2952,
+            -3.402,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.8248,
+            -4.398,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        },
+        {
+          "p": [
+            -2.8248,
+            -3.402,
+            0
+          ],
+          "support": "Ground structural supported slab"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "texture_source_receipt_verified": true,
+  "structural_closed_solids": [
+    {
+      "name": "Concrete slab anchored lean-to post",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Concrete slab anchored lean-to post.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Concrete slab anchored lean-to post.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Concrete slab anchored lean-to post.003",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Flush sheltered landing apron",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground frontage cut portal",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground frontage cut portal lintel",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground frontage cut portal.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground poured concrete partywall",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground poured concrete partywall.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Hood wall bearing compression bracket",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Hood wall bearing compression bracket.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Real roof supporting slab",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Rear cement enclosure",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Rear cement enclosure.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Scenic load compression bracket",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Scenic load compression bracket.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Scenic load compression bracket.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Scenic load compression bracket.003",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Sidewalk salvage ledge",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Sidewalk salvage ledge.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper setback poured partywall",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper setback poured partywall.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face lintel",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face lintel.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face sill",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face sill.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper stepped weathered residential face.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.003",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.004",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.005",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.006",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.007",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.008",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.009",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.010",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.011",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.012",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.013",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.014",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.015",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.016",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.017",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair actual tread.018",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair physical bearing stringer",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "East stair physical bearing stringer.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ground structural supported slab",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition lintel",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition lintel.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Private room partition.003",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper floor structural deck",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper floor structural deck.001",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper floor structural deck.002",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Upper floor structural deck.003",
+      "open_edges": 0,
+      "nonmanifold_edges": 0
+    }
+  ],
+  "structural_boundary_failures": [],
+  "geo_zero_count": 0,
+  "uv_zero_count": 0,
+  "missing_uv_meshes": [],
+  "geo_zero_examples": [],
+  "uv_zero_examples": [],
+  "bad_textures": [],
+  "distinct_bound_maps": [
+    "camp_concrete_albedo.png",
+    "camp_concrete_normal_gl.png",
+    "camp_concrete_roughness.png",
+    "camp_plaster_albedo.png",
+    "camp_plaster_normal_gl.png",
+    "camp_plaster_roughness.png",
+    "camp_steel_albedo.png",
+    "camp_steel_normal_gl.png",
+    "camp_steel_roughness.png",
+    "camp_worn_albedo.png",
+    "camp_worn_normal_gl.png",
+    "camp_worn_roughness.png",
+    "hallbench_diamond_albedo.png",
+    "hallbench_diamond_normal_gl.png",
+    "hallbench_diamond_roughness.png",
+    "hallbench_flathead_screwdriver_albedo.jpg",
+    "hallbench_flathead_screwdriver_normal_gl.exr",
+    "hallbench_flathead_screwdriver_roughness.exr",
+    "hallbench_wood_albedo.png",
+    "hallbench_wood_normal_gl.png",
+    "hallbench_wood_roughness.png",
+    "hallbench_wooden_hammer_01_albedo.jpg",
+    "hallbench_wooden_hammer_01_normal_gl.exr",
+    "hallbench_wooden_hammer_01_roughness.exr",
+    "ribbed_precast_albedo.png",
+    "ribbed_precast_normal_gl.png",
+    "ribbed_precast_roughness.png",
+    "rusted_corrugated_metal_albedo.png",
+    "rusted_corrugated_metal_normal_gl.png",
+    "rusted_corrugated_metal_roughness.png",
+    "stained_ceramic_tile_albedo.png",
+    "stained_ceramic_tile_normal_gl.png",
+    "stained_ceramic_tile_roughness.png"
+  ],
+  "pass": true
+}

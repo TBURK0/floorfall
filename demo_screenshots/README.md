@@ -1,6 +1,6 @@
 # Floorfall — canonical demo screenshots
 
-Private, source-faithful gallery at queue cutoff **93/129**. Includes all 74 eligible finished jobs, 128 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
+Private, source-faithful gallery at queue cutoff **94/129**. Includes all 75 eligible finished jobs, 131 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
 
 See [MANIFEST.json](MANIFEST.json) for each source path, version, exact SHA-256, dimensions and size. The gallery is an evidence index, not the game model export.
 
@@ -88,9 +88,11 @@ Add only independently approved canonical previews and their exact source/index 
 
 | bld_vacant_lot | outdoor - Modular static baseline; HERO RETURN 44/100; 180 chunks / 252840 tris; runtime collider and performance/LOD validation needed | [gate eye (1920x1080)](bld_vacant_lot/preview_r2_gate_eye.png) / [wide lot (1920x1080)](bld_vacant_lot/preview_r2_wide_lot.png) / [collapse detail (1920x1080)](bld_vacant_lot/preview_r2_collapse_detail.png) | v012 |
 
+| bld_detached_house | building - Modular baseline; HERO RETURN 48/100; 474 meshes / 92481 tris; runtime collision/performance/LOD validation needed | [street (1920x1080)](bld_detached_house/preview_r2_street.png) / [wide (1920x1080)](bld_detached_house/preview_r2_wide.png) / [repair bench (1920x1080)](bld_detached_house/preview_r2_repair_bench.png) | v013 |
+
 ## Excluded source records (19 already file-counted)
 
-Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 36 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
+Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 35 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
 
 - mat_peeling_painted_brick
 - prop_bed_frame_mattress

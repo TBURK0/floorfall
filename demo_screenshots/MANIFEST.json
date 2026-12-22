@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 93,
+  "queue_done_cutoff": 94,
   "queue_total": 129,
-  "eligible_finished_jobs": 74,
-  "image_count": 128,
+  "eligible_finished_jobs": 75,
+  "image_count": 131,
   "jobs_by_kind": {
-    "building": 24,
+    "building": 25,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 3
   },
   "images_by_kind": {
-    "building": 72,
+    "building": 75,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -88,6 +88,11 @@
       "source": "v012",
       "physical_index_path": "snapshot_versions/v012/progress/v012/index.json",
       "sha256": "b86c45a25ddd4cf1ec56b7c4ad8629c2c8b3d41909c8d6f9a96c789b9c24c602"
+    },
+    {
+      "source": "v013",
+      "physical_index_path": "snapshot_versions/v013/progress/v013/index.json",
+      "sha256": "9649ff6bcfb6794792ce5c3b2abde2292bc1ba183b4e6fd7975a153776f183ab"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -111,7 +116,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 36,
+  "unfinished_at_cutoff": 35,
   "images": [
     {
       "version": "v007",
@@ -1946,9 +1951,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical modular static outdoor baseline; HERO RETURN 44/100; 180 mesh chunks, 252840 tris, 67 actual 2K maps; playable integration requires runtime collider and performance/LOD verification; no Studio runtime acceptance"
+    },
+    {
+      "version": "v013",
+      "source_path": "snapshot_versions/v013/blender/dot_queue_out/bld_detached_house/preview_r2_street.png",
+      "source_index": "snapshot_versions/v013/progress/v013/index.json",
+      "sha256": "d58d3a3f9eb1e1481fb27ce88669db51f1cc23881d331bd3cea08a16c5633a7c",
+      "bytes": 3015410,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_detached_house/CANONICAL_COPY.json",
+      "canonical_receipt_sha256": "9a9c32389d579925d29807309de9b9a5067dc73c0a8fae2295b660e036b800cd",
+      "job_id": "bld_detached_house",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_detached_house/preview_r2_street.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 48/100; 474 meshes, 92481 tris, 33 actual bound 2K maps; 3 stage-only review maps excluded from production FBX; runtime collision/performance/LOD validation required; no Studio runtime acceptance"
+    },
+    {
+      "version": "v013",
+      "source_path": "snapshot_versions/v013/blender/dot_queue_out/bld_detached_house/preview_r2_wide.png",
+      "source_index": "snapshot_versions/v013/progress/v013/index.json",
+      "sha256": "f191537912b5c3cb5e31cdc2386ee53ee94768cc177cafe8dc7af0086e23a0aa",
+      "bytes": 3193325,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_detached_house/CANONICAL_COPY.json",
+      "canonical_receipt_sha256": "9a9c32389d579925d29807309de9b9a5067dc73c0a8fae2295b660e036b800cd",
+      "job_id": "bld_detached_house",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_detached_house/preview_r2_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 48/100; 474 meshes, 92481 tris, 33 actual bound 2K maps; 3 stage-only review maps excluded from production FBX; runtime collision/performance/LOD validation required; no Studio runtime acceptance"
+    },
+    {
+      "version": "v013",
+      "source_path": "snapshot_versions/v013/blender/dot_queue_out/bld_detached_house/preview_r2_repair_bench.png",
+      "source_index": "snapshot_versions/v013/progress/v013/index.json",
+      "sha256": "bfa8c8ef422bed552f49b9d4f76304a292d85864a735c5af75f525f46a3ec304",
+      "bytes": 3289828,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_detached_house/CANONICAL_COPY.json",
+      "canonical_receipt_sha256": "9a9c32389d579925d29807309de9b9a5067dc73c0a8fae2295b660e036b800cd",
+      "job_id": "bld_detached_house",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_detached_house/preview_r2_repair_bench.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular building baseline; HERO RETURN 48/100; 474 meshes, 92481 tris, 33 actual bound 2K maps; 3 stage-only review maps excluded from production FBX; runtime collision/performance/LOD validation required; no Studio runtime acceptance"
     }
   ],
-  "readme_sha256": "303e1047deb206460882ab91c106625da65424e2976c56e52fd3bc9c02e5e5e6",
+  "readme_sha256": "08dba3a30260088dbf7fb5105b86ff3db47643efb0d32e6b3138aa6a4f93fdd8",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
