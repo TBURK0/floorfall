@@ -1,0 +1,530 @@
+{
+  "unit": "meter",
+  "axis": "Z up, atlas axes retained",
+  "use": "snap grouped numbered chunks together at shared anchor on 0.05m placement grid; retain same group rotation. Laundry anchor aligns to host wall: attach other hook on same wall plane 2.89m along +X; host wall not included. Recommended hulls not supplied or validated. Source mesh, not transferred FBX verification.",
+  "objects": {
+    "Bedroll_Bunk": {
+      "group": "Bedroll_Bunk",
+      "anchor_atlas_m": [
+        -3.0,
+        1.7000000476837158,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -1.025,
+          -0.586,
+          0.0
+        ],
+        [
+          1.025,
+          0.445,
+          0.66
+        ]
+      ],
+      "materials": [
+        "Plaster",
+        "WoodFlat",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "CRT_Salvage": {
+      "group": "CRT_Salvage",
+      "anchor_atlas_m": [
+        2.799999952316284,
+        2.059999942779541,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.825,
+          -0.38,
+          0.0
+        ],
+        [
+          0.83387,
+          0.35,
+          1.525
+        ]
+      ],
+      "materials": [
+        "Dark",
+        "Plaster",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Cable_Junk_1": {
+      "group": "Cable_Junk",
+      "anchor_atlas_m": [
+        2.380000114440918,
+        2.559999942779541,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.10186,
+          -0.21,
+          -0.0
+        ],
+        [
+          0.32,
+          0.21,
+          0.96
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Cable_Junk_2": {
+      "group": "Cable_Junk",
+      "anchor_atlas_m": [
+        2.380000114440918,
+        2.559999942779541,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.19477,
+          -0.07174,
+          0.0
+        ],
+        [
+          0.22156,
+          0.00059,
+          0.95603
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Cable_Junk_3": {
+      "group": "Cable_Junk",
+      "anchor_atlas_m": [
+        2.380000114440918,
+        2.559999942779541,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.32,
+          -0.13899,
+          0.0
+        ],
+        [
+          -0.12627,
+          0.00059,
+          0.83323
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Cable_Junk_4": {
+      "group": "Cable_Junk",
+      "anchor_atlas_m": [
+        2.380000114440918,
+        2.559999942779541,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.30689,
+          -0.10177,
+          0.28959
+        ],
+        [
+          -0.26162,
+          0.00042,
+          0.76984
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Supply_Crates_1": {
+      "group": "Supply_Crates",
+      "anchor_atlas_m": [
+        1.899999976158142,
+        -1.659999966621399,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.34,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9159,
+          0.235,
+          0.5
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Supply_Crates_2": {
+      "group": "Supply_Crates",
+      "anchor_atlas_m": [
+        1.899999976158142,
+        -1.659999966621399,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          0.5993,
+          -0.245,
+          0.0
+        ],
+        [
+          1.31802,
+          0.285,
+          0.42907
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Supply_Crates_3": {
+      "group": "Supply_Crates",
+      "anchor_atlas_m": [
+        1.899999976158142,
+        -1.659999966621399,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          1.00142,
+          -0.19632,
+          0.0
+        ],
+        [
+          1.325,
+          0.04703,
+          0.42857
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Junk_Bags_1": {
+      "group": "Junk_Bags",
+      "anchor_atlas_m": [
+        3.240000009536743,
+        -2.4100000858306885,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.385,
+          -0.315,
+          0.00385
+        ],
+        [
+          0.385,
+          0.315,
+          0.43577
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Junk_Bags_2": {
+      "group": "Junk_Bags",
+      "anchor_atlas_m": [
+        3.240000009536743,
+        -2.4100000858306885,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.37479,
+          -0.27738,
+          0.0
+        ],
+        [
+          0.17528,
+          0.3032,
+          0.64
+        ]
+      ],
+      "materials": [
+        "Worn"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Stove_Cold": {
+      "group": "Stove_Cold",
+      "anchor_atlas_m": [
+        -3.359999895095825,
+        0.11999999731779099,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.54089,
+          -2.43354,
+          -0.00804
+        ],
+        [
+          0.83581,
+          0.288,
+          0.875
+        ]
+      ],
+      "materials": [
+        "Concrete",
+        "Dark",
+        "Steel",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Barricade": {
+      "group": "Barricade",
+      "anchor_atlas_m": [
+        -1.4900000095367432,
+        3.3499999046325684,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.60652,
+          -0.20424,
+          0.0
+        ],
+        [
+          0.65255,
+          0.16424,
+          1.29517
+        ]
+      ],
+      "materials": [
+        "Concrete",
+        "Steel",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Shrine": {
+      "group": "Shrine",
+      "anchor_atlas_m": [
+        -2.9200000762939453,
+        3.1500000953674316,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.715,
+          -0.33,
+          0.0
+        ],
+        [
+          0.755,
+          0.33,
+          1.69
+        ]
+      ],
+      "materials": [
+        "Panel",
+        "Plaster",
+        "Ribbed",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    },
+    "Tarp_Canopy": {
+      "group": "Tarp_Canopy",
+      "anchor_atlas_m": [
+        -3.890000104904175,
+        -0.3100000023841858,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.0395,
+          -0.038,
+          0.0
+        ],
+        [
+          2.8695,
+          0.86435,
+          2.42802
+        ]
+      ],
+      "materials": [
+        "Steel",
+        "WoodFlat"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Laundry": {
+      "group": "Laundry",
+      "anchor_atlas_m": [
+        -3.890000104904175,
+        3.9100000858306885,
+        2.569999933242798
+      ],
+      "local_bounds_m": [
+        [
+          -0.024,
+          -0.34,
+          -0.77996
+        ],
+        [
+          2.914,
+          -0.0,
+          0.024
+        ]
+      ],
+      "materials": [
+        "Dark",
+        "Steel",
+        "WoodFlat"
+      ],
+      "collision_policy": "visual only; do not auto collide"
+    },
+    "Rack_Dead": {
+      "group": "Rack_Dead",
+      "anchor_atlas_m": [
+        2.690000057220459,
+        3.4200000762939453,
+        0.0
+      ],
+      "local_bounds_m": [
+        [
+          -0.6,
+          -0.32,
+          0.0
+        ],
+        [
+          0.6,
+          0.32,
+          1.765
+        ]
+      ],
+      "materials": [
+        "Panel",
+        "Steel",
+        "Worn"
+      ],
+      "collision_policy": "author simple hulls against physical body; do not use whole bounds as collision"
+    }
+  },
+  "materials": {
+    "Concrete": {
+      "queue_source": "mat_mossy_concrete_wall",
+      "donor": "https://polyhaven.com/a/concrete_moss",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "concrete_albedo.png",
+        "normal_gl": "concrete_normal_gl.png",
+        "roughness": "concrete_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Worn": {
+      "queue_source": "mat_painted_metal_panel_worn",
+      "donor": "https://polyhaven.com/a/green_metal_rust",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "worn_albedo.png",
+        "normal_gl": "worn_normal_gl.png",
+        "roughness": "worn_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Steel": {
+      "queue_source": "mat_corroded_steel_plate",
+      "donor": "https://polyhaven.com/a/rusty_metal_sheet",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "steel_albedo.png",
+        "normal_gl": "steel_normal_gl.png",
+        "roughness": "steel_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Ribbed": {
+      "queue_source": "mat_ribbed_precast_cement_cladding",
+      "donor": "https://polyhaven.com/a/ribbed_concrete_wall",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "ribbed_albedo.png",
+        "normal_gl": "ribbed_normal_gl.png",
+        "roughness": "ribbed_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Panel": {
+      "queue_source": "mat_futuristic_composite_wall_panels",
+      "donor": "https://ambientcg.com/view?id=MetalPlates016A",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "panel_albedo.png",
+        "normal_gl": "panel_normal_gl.png",
+        "roughness": "panel_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Metal": {
+      "queue_source": "mat_perforated_and_plate_metal_panels",
+      "donor": "https://polyhaven.com/a/factory_wall",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "metal_albedo.png",
+        "normal_gl": "metal_normal_gl.png",
+        "roughness": "metal_roughness.png"
+      },
+      "state": "pack sidecar, not used by authored export polygons"
+    },
+    "Plaster": {
+      "queue_source": "mat_water_stained_plaster",
+      "donor": "https://polyhaven.com/a/plastered_wall",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "plaster_albedo.png",
+        "normal_gl": "plaster_normal_gl.png",
+        "roughness": "plaster_roughness.png"
+      },
+      "state": "used by authored export polygons"
+    },
+    "Road": {
+      "queue_source": "mat_wet_cracked_asphalt",
+      "donor": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0 1.0",
+      "maps": {
+        "albedo": "road_albedo.png",
+        "normal_gl": "road_normal_gl.png",
+        "roughness": "road_roughness.png"
+      },
+      "state": "pack sidecar, not used by authored export polygons"
+    },
+    "Dark": {
+      "type": "original constant material",
+      "maps": {}
+    },
+    "WoodFlat": {
+      "type": "original constant material",
+      "maps": {}
+    }
+  }
+}

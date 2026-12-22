@@ -1,0 +1,1927 @@
+{
+  "mode": "fresh shell and interior FBX import, original .blend not loaded; sample tests only, no player runtime",
+  "scene_world_bounds_xyz": [
+    [
+      0.065,
+      -0.32,
+      -1.82
+    ],
+    [
+      24.0,
+      24.0,
+      13.25
+    ]
+  ],
+  "native_sha256": "22bdf7838a4b3109a6ecb86e416c489561197c8b83d4b7984b5b375b89f6d473",
+  "sources": {
+    "garage_shell_r4": {
+      "sha256": "2f64fe66e4771993bdeaec50dd94b1f6c2a194e5ed45b90c16c41dce65fc7f07",
+      "mesh_count": 670,
+      "max_mesh_triangles": 108,
+      "total_triangles": 52968,
+      "role_samples": [
+        "AC_AnchoredWallBracket",
+        "AC_AnchoredWallBracket.001",
+        "AC_AnchoredWallBracket.002",
+        "AC_AnchoredWallBracket.003",
+        "AC_CondensateDrop",
+        "AC_CondensateDrop.001",
+        "AC_CondensateDrop.002",
+        "AC_CondensateDrop.003",
+        "AC_Louver",
+        "AC_Louver.001",
+        "AC_Louver.002",
+        "AC_Louver.003",
+        "AC_Louver.004",
+        "AC_Louver.005",
+        "AC_Louver.006",
+        "AC_Louver.007",
+        "AC_Louver.008",
+        "AC_Louver.009",
+        "AC_Louver.010",
+        "AC_Louver.011",
+        "AC_Louver.012",
+        "AC_Louver.013",
+        "AC_Louver.014",
+        "AC_Louver.015"
+      ]
+    },
+    "garage_interior_r4": {
+      "sha256": "2a3a969c7a4d561e45c6e38c9898aafe7e14499b9ec57f013d8a1b5bb2177967",
+      "mesh_count": 165,
+      "max_mesh_triangles": 108,
+      "total_triangles": 11996,
+      "role_samples": [
+        "Bench_Leg",
+        "Bench_Leg.001",
+        "Bench_Leg.002",
+        "Bench_Leg.003",
+        "InteriorStair_ConcealedTreadCrossSeat",
+        "InteriorStair_ConcealedTreadCrossSeat.001",
+        "InteriorStair_ConcealedTreadCrossSeat.002",
+        "InteriorStair_ConcealedTreadCrossSeat.003",
+        "InteriorStair_ConcealedTreadCrossSeat.004",
+        "InteriorStair_ConcealedTreadCrossSeat.005",
+        "InteriorStair_ConcealedTreadCrossSeat.006",
+        "InteriorStair_ConcealedTreadCrossSeat.007",
+        "InteriorStair_ConcealedTreadCrossSeat.008",
+        "InteriorStair_ConcealedTreadCrossSeat.009",
+        "InteriorStair_ConcealedTreadCrossSeat.010",
+        "InteriorStair_ConcealedTreadCrossSeat.011",
+        "InteriorStair_ConcealedTreadCrossSeat.012",
+        "InteriorStair_ConcealedTreadCrossSeat.013",
+        "InteriorStair_ConcealedTreadCrossSeat.014",
+        "InteriorStair_ConcealedTreadCrossSeat.015",
+        "InteriorStair_ConcealedTreadCrossSeat.016",
+        "InteriorStair_ConcealedTreadCrossSeat.017",
+        "InteriorStair_ConcealedTreadCrossSeat.018",
+        "InteriorStair_ConcealedTreadCrossSeat.019"
+      ]
+    }
+  },
+  "maps": {
+    "corroded_steel_plate_albedo.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    "corroded_steel_plate_albedo.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    "corroded_steel_plate_normal_gl.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    "corroded_steel_plate_normal_gl.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    "corroded_steel_plate_roughness.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    "corroded_steel_plate_roughness.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\corroded_steel_plate_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    "futuristic_composite_albedo.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    "futuristic_composite_albedo.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    "futuristic_composite_normal_gl.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    "futuristic_composite_normal_gl.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    "futuristic_composite_roughness.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    "futuristic_composite_roughness.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\futuristic_composite_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    "mossy_concrete_albedo.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    "mossy_concrete_albedo.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_albedo.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    "mossy_concrete_normal_gl.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    "mossy_concrete_normal_gl.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_normal_gl.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    "mossy_concrete_roughness.png": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    "mossy_concrete_roughness.png.001": {
+      "file": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_garage_v2_rework\\candidate_world_art_r4\\review_outputs\\textures\\mossy_concrete_roughness.png",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "exists": true,
+      "within_export_textures": true,
+      "hash": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    }
+  },
+  "checks": {
+    "every_step_supported": true,
+    "body_and_top_no_hit": true,
+    "pit_bottom_all": true,
+    "closed_gate_all": true,
+    "ramp_top_all_within_4cm": true,
+    "grade_all": true,
+    "maps_all_found_2k": false
+  },
+  "steps": [
+    {
+      "i": 0,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread",
+        [
+          16.22,
+          13.66,
+          0.1727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 0,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread",
+        [
+          16.55,
+          13.66,
+          0.1727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 0,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread",
+        [
+          16.88,
+          13.66,
+          0.1727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 1,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.001",
+        [
+          16.22,
+          13.925,
+          0.3455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 1,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.001",
+        [
+          16.55,
+          13.925,
+          0.3455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 1,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.001",
+        [
+          16.88,
+          13.925,
+          0.3455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 2,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.002",
+        [
+          16.22,
+          14.19,
+          0.5182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 2,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.002",
+        [
+          16.55,
+          14.19,
+          0.5182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 2,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.002",
+        [
+          16.88,
+          14.19,
+          0.5182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 3,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.003",
+        [
+          16.22,
+          14.455,
+          0.6909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 3,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.003",
+        [
+          16.55,
+          14.455,
+          0.6909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 3,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.003",
+        [
+          16.88,
+          14.455,
+          0.6909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 4,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.004",
+        [
+          16.22,
+          14.72,
+          0.8636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 4,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.004",
+        [
+          16.55,
+          14.72,
+          0.8636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 4,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.004",
+        [
+          16.88,
+          14.72,
+          0.8636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 5,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.005",
+        [
+          16.22,
+          14.985,
+          1.0364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 5,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.005",
+        [
+          16.55,
+          14.985,
+          1.0364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 5,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.005",
+        [
+          16.88,
+          14.985,
+          1.0364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 6,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.006",
+        [
+          16.22,
+          15.25,
+          1.2091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 6,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.006",
+        [
+          16.55,
+          15.25,
+          1.2091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 6,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.006",
+        [
+          16.88,
+          15.25,
+          1.2091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 7,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.007",
+        [
+          16.22,
+          15.515,
+          1.3818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 7,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.007",
+        [
+          16.55,
+          15.515,
+          1.3818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 7,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.007",
+        [
+          16.88,
+          15.515,
+          1.3818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 8,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.008",
+        [
+          16.22,
+          15.78,
+          1.5545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 8,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.008",
+        [
+          16.55,
+          15.78,
+          1.5545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 8,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.008",
+        [
+          16.88,
+          15.78,
+          1.5545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 9,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.009",
+        [
+          16.22,
+          16.045,
+          1.7273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 9,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.009",
+        [
+          16.55,
+          16.045,
+          1.7273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 9,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.009",
+        [
+          16.88,
+          16.045,
+          1.7273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 10,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.010",
+        [
+          16.22,
+          16.31,
+          1.9
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 10,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.010",
+        [
+          16.55,
+          16.31,
+          1.9
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 10,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.010",
+        [
+          16.88,
+          16.31,
+          1.9
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 11,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.011",
+        [
+          16.22,
+          16.575,
+          2.0727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 11,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.011",
+        [
+          16.55,
+          16.575,
+          2.0727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 11,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.011",
+        [
+          16.88,
+          16.575,
+          2.0727
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 12,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.012",
+        [
+          16.22,
+          16.84,
+          2.2455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 12,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.012",
+        [
+          16.55,
+          16.84,
+          2.2455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 12,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.012",
+        [
+          16.88,
+          16.84,
+          2.2455
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 13,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.013",
+        [
+          16.22,
+          17.105,
+          2.4182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 13,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.013",
+        [
+          16.55,
+          17.105,
+          2.4182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 13,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.013",
+        [
+          16.88,
+          17.105,
+          2.4182
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 14,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.014",
+        [
+          16.22,
+          17.37,
+          2.5909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 14,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.014",
+        [
+          16.55,
+          17.37,
+          2.5909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 14,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.014",
+        [
+          16.88,
+          17.37,
+          2.5909
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 15,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.015",
+        [
+          16.22,
+          17.635,
+          2.7636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 15,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.015",
+        [
+          16.55,
+          17.635,
+          2.7636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 15,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.015",
+        [
+          16.88,
+          17.635,
+          2.7636
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 16,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.016",
+        [
+          16.22,
+          17.9,
+          2.9364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 16,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.016",
+        [
+          16.55,
+          17.9,
+          2.9364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 16,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.016",
+        [
+          16.88,
+          17.9,
+          2.9364
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 17,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.017",
+        [
+          16.22,
+          18.165,
+          3.1091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 17,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.017",
+        [
+          16.55,
+          18.165,
+          3.1091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 17,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.017",
+        [
+          16.88,
+          18.165,
+          3.1091
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 18,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.018",
+        [
+          16.22,
+          18.43,
+          3.2818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 18,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.018",
+        [
+          16.55,
+          18.43,
+          3.2818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 18,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.018",
+        [
+          16.88,
+          18.43,
+          3.2818
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 19,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.019",
+        [
+          16.22,
+          18.695,
+          3.4545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 19,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.019",
+        [
+          16.55,
+          18.695,
+          3.4545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 19,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.019",
+        [
+          16.88,
+          18.695,
+          3.4545
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 20,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.020",
+        [
+          16.22,
+          18.96,
+          3.6273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 20,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.020",
+        [
+          16.55,
+          18.96,
+          3.6273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 20,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.020",
+        [
+          16.88,
+          18.96,
+          3.6273
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 21,
+      "x": 16.22,
+      "foot": [
+        "Interior_Caged_Stair_Tread.021",
+        [
+          16.22,
+          19.225,
+          3.8
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 21,
+      "x": 16.55,
+      "foot": [
+        "Interior_Caged_Stair_Tread.021",
+        [
+          16.55,
+          19.225,
+          3.8
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    },
+    {
+      "i": 21,
+      "x": 16.88,
+      "foot": [
+        "Interior_Caged_Stair_Tread.021",
+        [
+          16.88,
+          19.225,
+          3.8
+        ]
+      ],
+      "upper_2p1m_sweep": null,
+      "body_forward_20cm": []
+    }
+  ],
+  "pit": [
+    [
+      "Pit_DrainBed",
+      [
+        13.18,
+        13.5,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.18,
+        14.75,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.18,
+        15.85,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.18,
+        16.56,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.55,
+        13.5,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.55,
+        14.75,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.55,
+        15.85,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.55,
+        16.56,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.9,
+        13.5,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.9,
+        14.75,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.9,
+        15.85,
+        -1.58
+      ]
+    ],
+    [
+      "Pit_DrainBed",
+      [
+        13.9,
+        16.56,
+        -1.58
+      ]
+    ]
+  ],
+  "gate": [
+    [
+      "PitGuard_SouthGateClosed",
+      [
+        13.26,
+        13.181,
+        0.47
+      ]
+    ],
+    [
+      "PitGuard_SouthGateClosed.001",
+      [
+        13.26,
+        13.181,
+        1.02
+      ]
+    ],
+    [
+      "PitGuard_SouthGateClosed",
+      [
+        13.54,
+        13.181,
+        0.47
+      ]
+    ],
+    [
+      "PitGuard_SouthGateClosed.001",
+      [
+        13.54,
+        13.181,
+        1.02
+      ]
+    ],
+    [
+      "PitGuard_SouthGateClosed",
+      [
+        13.82,
+        13.181,
+        0.47
+      ]
+    ],
+    [
+      "PitGuard_SouthGateClosed.001",
+      [
+        13.82,
+        13.181,
+        1.02
+      ]
+    ]
+  ],
+  "ramp": [
+    {
+      "xy": [
+        19.45,
+        1.9
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          1.9,
+          0.0075
+        ]
+      ],
+      "nominal_m": 0.0075,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        20.45,
+        1.9
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          1.9,
+          0.0075
+        ]
+      ],
+      "nominal_m": 0.0075,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        21.45,
+        1.9
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          1.9,
+          0.0075
+        ]
+      ],
+      "nominal_m": 0.0075,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        19.45,
+        2.25
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          2.25,
+          0.0954
+        ]
+      ],
+      "nominal_m": 0.0954,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        20.45,
+        2.25
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          2.25,
+          0.0954
+        ]
+      ],
+      "nominal_m": 0.0954,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        21.45,
+        2.25
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          2.25,
+          0.0954
+        ]
+      ],
+      "nominal_m": 0.0954,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        19.45,
+        3
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          3.0,
+          0.2838
+        ]
+      ],
+      "nominal_m": 0.2838,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        20.45,
+        3
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          3.0,
+          0.2838
+        ]
+      ],
+      "nominal_m": 0.2838,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        21.45,
+        3
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          3.0,
+          0.2838
+        ]
+      ],
+      "nominal_m": 0.2838,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        19.45,
+        5
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          5.0,
+          0.7861
+        ]
+      ],
+      "nominal_m": 0.7861,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        20.45,
+        5
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          5.0,
+          0.7861
+        ]
+      ],
+      "nominal_m": 0.7861,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        21.45,
+        5
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          5.0,
+          0.7861
+        ]
+      ],
+      "nominal_m": 0.7861,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        19.45,
+        8
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          8.0,
+          1.5396
+        ]
+      ],
+      "nominal_m": 1.5396,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        20.45,
+        8
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          8.0,
+          1.5396
+        ]
+      ],
+      "nominal_m": 1.5396,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        21.45,
+        8
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          8.0,
+          1.5396
+        ]
+      ],
+      "nominal_m": 1.5396,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        19.45,
+        11
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          11.0,
+          2.2931
+        ]
+      ],
+      "nominal_m": 2.2931,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        20.45,
+        11
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          11.0,
+          2.2931
+        ]
+      ],
+      "nominal_m": 2.2931,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        21.45,
+        11
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          11.0,
+          2.2931
+        ]
+      ],
+      "nominal_m": 2.2931,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        19.45,
+        13
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          13.0,
+          2.7954
+        ]
+      ],
+      "nominal_m": 2.7954,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        20.45,
+        13
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          13.0,
+          2.7954
+        ]
+      ],
+      "nominal_m": 2.7954,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        21.45,
+        13
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          13.0,
+          2.7954
+        ]
+      ],
+      "nominal_m": 2.7954,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        19.45,
+        15
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          15.0,
+          3.2977
+        ]
+      ],
+      "nominal_m": 3.2977,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        20.45,
+        15
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          15.0,
+          3.2977
+        ]
+      ],
+      "nominal_m": 3.2977,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        21.45,
+        15
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          15.0,
+          3.2977
+        ]
+      ],
+      "nominal_m": 3.2977,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        19.45,
+        16.92
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          19.45,
+          16.92,
+          3.7799
+        ]
+      ],
+      "nominal_m": 3.7799,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        20.45,
+        16.92
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          20.45,
+          16.92,
+          3.7799
+        ]
+      ],
+      "nominal_m": 3.7799,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        21.45,
+        16.92
+      ],
+      "actual": [
+        "Vehicle_Ramp_ContinuousToDeck",
+        [
+          21.45,
+          16.92,
+          3.7799
+        ]
+      ],
+      "nominal_m": 3.7799,
+      "error_m": -0.0
+    },
+    {
+      "xy": [
+        19.45,
+        17.06
+      ],
+      "actual": [
+        "L1_Deck_TrueSlab.005",
+        [
+          19.45,
+          17.06,
+          3.8
+        ]
+      ],
+      "nominal_m": 3.8,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        20.45,
+        17.06
+      ],
+      "actual": [
+        "L1_Deck_TrueSlab.005",
+        [
+          20.45,
+          17.06,
+          3.8
+        ]
+      ],
+      "nominal_m": 3.8,
+      "error_m": 0.0
+    },
+    {
+      "xy": [
+        21.45,
+        17.06
+      ],
+      "actual": [
+        "L1_Deck_TrueSlab.005",
+        [
+          21.45,
+          17.06,
+          3.8
+        ]
+      ],
+      "nominal_m": 3.8,
+      "error_m": 0.0
+    }
+  ],
+  "grade": [
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        14.58,
+        13.5,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        14.58,
+        14.75,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        14.58,
+        15.85,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        14.58,
+        16.56,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        15.11,
+        13.5,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        15.11,
+        14.75,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        15.11,
+        15.85,
+        0.0
+      ]
+    ],
+    [
+      "PitFlank_SlabReturn.001",
+      [
+        15.11,
+        16.56,
+        0.0
+      ]
+    ],
+    [
+      "Grade_EastContinuousSupport",
+      [
+        22.75,
+        13.5,
+        0.0
+      ]
+    ],
+    [
+      "Grade_EastContinuousSupport",
+      [
+        22.75,
+        14.75,
+        0.0
+      ]
+    ],
+    [
+      "Grade_EastContinuousSupport",
+      [
+        22.75,
+        15.85,
+        0.0
+      ]
+    ],
+    [
+      "Grade_EastContinuousSupport",
+      [
+        22.75,
+        16.56,
+        -0.0
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+# Sources
+
+- ttk-01.jpg: https://hajimete.myvoxels.com/images/ttk-testing/01.jpg
+- ttk-02.jpg: https://republicadg.com.br/wp-content/uploads/2026/06/ttk-testing-controls-1024x576.jpg
+- ttk-03.jpg: https://staticg.sportskeeda.com/editor/2026/06/9cd93-17818676248470-1920.jpg?w=640
+- ttk-04.jpg: https://gamersrd.com/wp-content/uploads/2026/07/Shooter-tactico-TTK-hecho-en-Roblox-supera-los-7-millones-de-jugadores.jpg
+- ttk-05.jpg: https://www.geeklando.com.br/wp-content/uploads/2026/06/ttk-testing-first-person-shooter-hand-holding-pistol.jpg
+- ttk-07.jpg: https://tr.rbxcdn.com/180DAY-0b6d34c2adbe2128c3a8ae6b2a50cc27/768/432/Image/Png/noFilter
+- ttk-08.jpg: https://tr.rbxcdn.com/180DAY-6efbc6516b312d3818fbc53989ca2e99/768/432/Image/Png/noFilter
+- readyornot-01.webp: https://cdn.xsolla.net/landings/readyornotgame/v-20231213-03/images/wenderly_hills_hotel_1_1920.webp
+- readyornot-02.jpg: https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/03/ready-or-not-a-new-america-guide-24.jpg
+- readyornot-03.jpg: https://clouddosage.com/wp-content/uploads/2026/03/Ready-1024x576.jpg
+- readyornot-04.jpg: https://clan.akamai.steamstatic.com/images//36750080/58cd3a5273ed4c0bc4d6b844642887564ad0cb95.jpg
+- readyornot-05.jpg: https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/03/ready-or-not-a-new-america-guide-33.jpg
+- readyornot-06.webp: https://cdn.xsolla.net/landings/readyornotgame/v-20231213-03/images/twisted_nerve_1_1600.webp
+- cyberpunk-02.png: https://www.pichauarena.com.br/wp-content/uploads/2023/04/andre-revolution-cyberpunk-2077-overdrive-screenshot-003-2048x1152.png.webp
+- cyberpunk-03.png: https://www.kitguru.net/wp-content/uploads/2023/09/Cyberpunk-2077-Screenshot-2023.09.21-09.37.36.31-2048x1152.png
+- cyberpunk-05.webp: https://files.vgtimes.com/gallery/thumb/147503/1600542678_6831.webp
+- cyberpunk-06.jpg: https://gfxcourses.stanford.edu/cs348k/spring23content/media/intro/images/slide_012.jpg
+- insurgency-01.png: https://newworldinteractive.com/wp-content/uploads/2022/03/highresscreenshot00040.png
+- insurgency-04.jpg: https://static1.thegamerimages.com/wordpress/wp-content/uploads/2021/10/Insurgency-Sandstorm-Maps-Tell.jpg
+- insurgency-05.png: https://www.gamegrin.com/assets/Uploads/2020/06/18/_resampled/resizedimage640360-138.png
+- city-01.jpg: https://cdn.80.lv/api/upload/content/16/images/681240639311d/widen_920x0.jpg
+- city-02.png: https://d3stdg5so273ei.cloudfront.net/JIN86/2024-11-22/994427/3840xAUTO/A2_FinalComp-JIN86.png
+- city-03.jpg: https://www.vga4a.com/wp-content/uploads/Liquid-Swords-triple-A-game-screenshots-1-scaled.jpg
+- city-04.png: https://gameoscope.fr/image/large/spider-man/spider-man-46.png
+- city-05.webp: https://files.vgtimes.com/posts/2019-06/1561824739_ss_0d5d4bed09b7a950efc849a698f6f10f2428bbc4.1920x1080.webp
+- stray-01.jpg: https://www.savingcontent.com/wp-content/uploads/2022/07/stray_screen-08.jpg
+- stray-02.jpg: https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2022/07/Stray-Midtown-Featured-01.jpg
+- stray-03.png: https://images7.alphacoders.com/125/thumb-1920-1259413.png
+- ghostrunner-01.jpg: https://images3.alphacoders.com/117/thumb-1920-1179135.jpg
+- ghostrunner-02.png: https://www.gamespot.com/wp-content/uploads/original/1578/15789366/3572592-ghostrunner_screenshot_01.png
+- ghostrunner-03.jpg: https://gameranx.com/wp-content/uploads/2022/04/Ghostrunner-1024x576.jpg

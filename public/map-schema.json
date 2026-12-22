@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "0.1.0",
+  "title": "Outside the Wall — Ring/Grid World Schema",
+  "note": "Filler weights are editable draft percentages, not a previously agreed final distribution. Essentials are guaranteed per ring.",
+  "grid": {
+    "diameter": 51,
+    "tileMeters": 24,
+    "activeRadius": 24
+  },
+  "roads": {
+    "radialSpokes": 8,
+    "spokeHalfWidth": 0.85,
+    "ringRadii": [
+      4.5,
+      10.5,
+      16.7,
+      21.1
+    ],
+    "ringHalfWidth": 0.78
+  },
+  "generation": {
+    "essentialMinSpacingCells": 3.1,
+    "neighborhoodCoherence": 0.3
+  },
+  "objectives": {
+    "signalCores": 3,
+    "capitolBeacons": 1,
+    "hauntEvents": 1,
+    "approxSpecialPOIs": 18
+  },
+  "rings": [
+    {
+      "id": "capitol",
+      "label": "Capitol Beacon",
+      "description": "Final beacon repair/defense plaza",
+      "maxRadius": 3.5,
+      "color": "#edbe85",
+      "essential": [
+        {
+          "type": "capitol_beacon",
+          "count": 1,
+          "center": true
+        }
+      ],
+      "filler": [
+        {
+          "type": "government_office",
+          "percent": 35
+        },
+        {
+          "type": "civic_plaza",
+          "percent": 25
+        },
+        {
+          "type": "security_checkpoint",
+          "percent": 20
+        },
+        {
+          "type": "monument",
+          "percent": 20
+        }
+      ]
+    },
+    {
+      "id": "vertical",
+      "label": "Vertical City",
+      "description": "Dense towers and elevated routes",
+      "maxRadius": 10.3,
+      "color": "#9d91d5",
+      "essential": [
+        {
+          "type": "signal_core",
+          "count": 1
+        },
+        {
+          "type": "city_landmark",
+          "count": 1
+        },
+        {
+          "type": "hospital",
+          "count": 1
+        },
+        {
+          "type": "transit_hub",
+          "count": 1
+        },
+        {
+          "type": "data_center",
+          "count": 1
+        }
+      ],
+      "filler": [
+        {
+          "type": "apartment_tower",
+          "percent": 26
+        },
+        {
+          "type": "office_tower",
+          "percent": 24
+        },
+        {
+          "type": "retail_block",
+          "percent": 16
+        },
+        {
+          "type": "hotel",
+          "percent": 10
+        },
+        {
+          "type": "parking_structure",
+          "percent": 9
+        },
+        {
+          "type": "plaza",
+          "percent": 8
+        },
+        {
+          "type": "construction_site",
+          "percent": 7
+        }
+      ]
+    },
+    {
+      "id": "industrial",
+      "label": "Industrial / Warehouses",
+      "description": "Factories, depots, storage and salvage",
+      "maxRadius": 16.6,
+      "color": "#80b9b0",
+      "essential": [
+        {
+          "type": "signal_core",
+          "count": 1
+        },
+        {
+          "type": "industrial_landmark",
+          "count": 1
+        },
+        {
+          "type": "warehouse_hub",
+          "count": 1
+        },
+        {
+          "type": "power_substation",
+          "count": 1
+        },
+        {
+          "type": "factory",
+          "count": 1
+        },
+        {
+          "type": "fuel_depot",
+          "count": 1
+        }
+      ],
+      "filler": [
+        {
+          "type": "small_warehouse",
+          "percent": 34
+        },
+        {
+          "type": "workshop",
+          "percent": 20
+        },
+        {
+          "type": "light_factory",
+          "percent": 14
+        },
+        {
+          "type": "storage_yard",
+          "percent": 12
+        },
+        {
+          "type": "industrial_office",
+          "percent": 8
+        },
+        {
+          "type": "rail_siding",
+          "percent": 7
+        },
+        {
+          "type": "vacant_lot",
+          "percent": 5
+        }
+      ]
+    },
+    {
+      "id": "neighborhood",
+      "label": "Outer Neighborhoods",
+      "description": "Residential player spawn ring with local services",
+      "maxRadius": 24,
+      "color": "#85aa88",
+      "essential": [
+        {
+          "type": "signal_core",
+          "count": 1
+        },
+        {
+          "type": "neighborhood_landmark",
+          "count": 1
+        },
+        {
+          "type": "clinic",
+          "count": 1
+        },
+        {
+          "type": "grocery",
+          "count": 1
+        },
+        {
+          "type": "safehouse",
+          "count": 1
+        },
+        {
+          "type": "garage",
+          "count": 1
+        }
+      ],
+      "filler": [
+        {
+          "type": "detached_house",
+          "percent": 42
+        },
+        {
+          "type": "rowhouse",
+          "percent": 16
+        },
+        {
+          "type": "corner_store",
+          "percent": 10
+        },
+        {
+          "type": "lowrise_apartment",
+          "percent": 10
+        },
+        {
+          "type": "small_park",
+          "percent": 7
+        },
+        {
+          "type": "parking_lot",
+          "percent": 6
+        },
+        {
+          "type": "boarded_building",
+          "percent": 5
+        },
+        {
+          "type": "community_center",
+          "percent": 4
+        }
+      ]
+    }
+  ]
+}

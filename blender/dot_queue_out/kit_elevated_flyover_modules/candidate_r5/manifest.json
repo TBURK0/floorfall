@@ -1,0 +1,121 @@
+{
+  "status": "staged_unreviewed",
+  "unit": "meter",
+  "axis": "Z up, X travel",
+  "modules": [
+    {
+      "file": "flyover_straight.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        8
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "flyover_straight_bearing_alt.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        8
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "flyover_high_landing.fbx",
+      "entry": [
+        0,
+        0,
+        10.4
+      ],
+      "exit": [
+        24,
+        0,
+        10.4
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ],
+      "footing_z_m": 0
+    },
+    {
+      "file": "flyover_ramp.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        10.4
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ],
+      "grade_at_portals": 0.0,
+      "max_grade": 0.11162790697674418,
+      "rise_m": 2.4,
+      "transition_m_each": 2.0,
+      "horizontal_landing_m_each": 0.25,
+      "closed_portals_x_m": [
+        0,
+        24
+      ],
+      "join_test": "not run"
+    }
+  ],
+  "width_m": 10,
+  "portal_seam_insert": {
+    "file": "flyover_portal_seam_insert.fbx",
+    "width_m": 9,
+    "length_m": 0.1,
+    "align_top_to_portal": true,
+    "one_per_join": true,
+    "skin_recess_each_m": 0.05
+  },
+  "runtime_lights": [],
+  "preview_lighting": "Blender only"
+}

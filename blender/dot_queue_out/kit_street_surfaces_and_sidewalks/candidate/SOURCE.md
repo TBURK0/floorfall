@@ -1,0 +1,7 @@
+# Street Surface Set
+
+Original local geometry; reused verified 2K PBR from approved queue material outputs. Provider originals, all Poly Haven CC0 1.0: https://polyhaven.com/a/asphalt_02 (Road A, B, tram inlay); https://polyhaven.com/a/concrete_moss (damp sidewalk and wet slab collar); https://polyhaven.com/a/ribbed_concrete_wall (curb); https://polyhaven.com/a/rusty_metal_sheet (manhole cover, grate and rail). License https://polyhaven.com/license. Powered by Poly Haven. No other donor assets copied.
+
+Assembly: metric Z-up; FBX is a mesh atlas. Road variants use 6 by 8 m pitch; the module centers are separated 8 m in X for inspection. Don't treat those atlas coordinates as adjacent road placement. Named curb/sidewalk parts are separate; the narrow longitudinal transition is curb geometry, not an accessibility-compliant crossing. Puddle and marking pieces are independent overlay geometry, not decal images; disable collision on import. Gauge 1.52 m is fictional asset spacing, not a railway design spec. Fallback simple materials for overlays; the four core surfaces each have 2048 albedo/normal/roughness sidecars.
+
+Visual target references 9.jpg and 10.webp: broken small wet areas under actual curbs, road paint leaving the darker walking line legible, close concrete versus metal, paired recessed rails. No reference pixels or brick in outputs. Standalone Blender preview, no game engine. 

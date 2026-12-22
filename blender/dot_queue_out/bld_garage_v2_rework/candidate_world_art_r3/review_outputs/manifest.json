@@ -1,0 +1,122 @@
+{
+  "id": "bld_garage_v2_rework",
+  "status": "R3 review candidate only",
+  "units": "meter",
+  "z_up": true,
+  "mesh_count": 694,
+  "materials": [
+    "textures\\corroded_steel_plate_albedo.png",
+    "textures\\corroded_steel_plate_normal_gl.png",
+    "textures\\corroded_steel_plate_roughness.png",
+    "textures\\futuristic_composite_albedo.png",
+    "textures\\futuristic_composite_normal_gl.png",
+    "textures\\futuristic_composite_roughness.png",
+    "textures\\mossy_concrete_albedo.png",
+    "textures\\mossy_concrete_normal_gl.png",
+    "textures\\mossy_concrete_roughness.png"
+  ],
+  "markers": [
+    {
+      "name": "InspectionPit_SouthLadder",
+      "xyz": [
+        13.550000190734863,
+        13.069999694824219,
+        0.0
+      ],
+      "kind": "maintenance ladder behind default-closed gate; not route"
+    },
+    {
+      "name": "InspectionPit_GuardedEastBypass",
+      "xyz": [
+        15.170000076293945,
+        15.0,
+        0.0
+      ],
+      "kind": "ground bypass; verify width and avatar collision"
+    },
+    {
+      "name": "GroundEntry_DoorBay",
+      "xyz": [
+        7.699999809265137,
+        0.10000000149011612,
+        0.0
+      ],
+      "kind": "door"
+    },
+    {
+      "name": "RampLow_2mClear_Check",
+      "xyz": [
+        20.450000762939453,
+        1.899999976158142,
+        0.0
+      ],
+      "kind": "ramp"
+    },
+    {
+      "name": "RampUpperLanding",
+      "xyz": [
+        20.450000762939453,
+        17.100000381469727,
+        3.799999952316284
+      ],
+      "kind": "ramp"
+    },
+    {
+      "name": "InteriorStairBase",
+      "xyz": [
+        16.549999237060547,
+        13.479999542236328,
+        0.0
+      ],
+      "kind": "stair"
+    },
+    {
+      "name": "InteriorStairTop",
+      "xyz": [
+        16.549999237060547,
+        19.450000762939453,
+        3.799999952316284
+      ],
+      "kind": "stair"
+    },
+    {
+      "name": "SalvageSlot_RearBench",
+      "xyz": [
+        12.699999809265137,
+        9.800000190734863,
+        1.0099999904632568
+      ],
+      "kind": "chest-slot"
+    },
+    {
+      "name": "Light_ServiceBayPaleYellow",
+      "xyz": [
+        7.699999809265137,
+        1.2000000476837158,
+        2.990000009536743
+      ],
+      "kind": "pale-yellow fixture"
+    },
+    {
+      "name": "Office_DoorNorth_1mBy2p2m",
+      "xyz": [
+        2.8399999141693115,
+        19.6200008392334,
+        0.0
+      ],
+      "kind": "door"
+    },
+    {
+      "name": "Office_DeskSalvageSlot",
+      "xyz": [
+        2.7200000286102295,
+        16.360000610351562,
+        0.9599999785423279
+      ],
+      "kind": "chest-slot"
+    }
+  ],
+  "qa_asset": "route_probes.json",
+  "source_native": "garage_body_r3.blend",
+  "triangles_evaluated": 55176
+}

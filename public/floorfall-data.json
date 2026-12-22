@@ -1,0 +1,63 @@
+{
+  "items": {
+    "scrap":{"name":"Scrap","weight":0.25},"parts":{"name":"Mechanical parts","weight":0.75},"boards":{"name":"Electronics","weight":0.5},"battery":{"name":"Power cell","weight":0.5},"bioflesh":{"name":"Bioflesh","weight":0.25},"medkit":{"name":"Medkit","weight":0.5},
+    "dust":{"name":"Crystal dust","weight":0.1,"energy":1},"fragment":{"name":"Crystal fragment","weight":0.2,"energy":4},"chunk":{"name":"Crystal chunk","weight":0.3,"energy":16},"refined":{"name":"Refined crystal","weight":0.5,"energy":64},"mega":{"name":"Mega crystal","weight":1,"energy":128},
+    "syringe":{"name":"Heat syringe","weight":0.25},"ammo":{"name":"Pulse rounds","weight":0.03},"rifle":{"name":"Pulse rifle","weight":4,"slot":"weapon"},"tool":{"name":"Salvage tool","weight":2,"slot":"tool"},"boots":{"name":"Impulse boots","weight":2,"slot":"mobility"},"shield":{"name":"Energy shield","weight":3,"slot":"utility"},
+    "robotCore":{"name":"Overclocked robot core","weight":1,"rare":true},
+    "jetTurbine":{"name":"Jet turbine","weight":1.5,"rare":true},
+    "gravityLens":{"name":"Gravity lens","weight":1,"rare":true},
+    "springLegs":{"name":"Spring legs","weight":1,"slot":"legs","bodyMod":{"stats":{"jump":1.25},"charged":{"jump":1.5}}},
+    "sprintServos":{"name":"Sprint servos","weight":1,"slot":"legs","bodyMod":{"stats":{"speed":1.15},"charged":{"speed":1.3}}},
+    "plateArmor":{"name":"Plate armor","weight":2,"slot":"torso","bodyMod":{"stats":{"damage":0.75,"speed":0.95},"charged":{"damage":0.75}}},
+    "gripClaws":{"name":"Grip claws","weight":1,"slot":"arms","bodyMod":{"stats":{"cling":2},"charged":{"cling":"unlimited"}}},
+    "servoExo":{"name":"Servo exo-frame · legs + arms","weight":3,"slot":"legs","covers":["arms"],"bodyMod":{"stats":{"speed":1.3},"charged":{"speed":1.5}}},
+    "jetPack":{"name":"Jet pack · midair bursts","weight":2.5,"slot":"mobility","bodyMod":{"stats":{"jetBursts":3},"charged":{"jetBursts":5}}},
+    "gravBoots":{"name":"Grav boots · double jump","weight":1.5,"slot":"legs","bodyMod":{"stats":{"airJumps":1},"charged":{"airJumps":2,"jump":1.15}}},
+    "springLegsCharged":{"name":"Charged spring legs","weight":1,"slot":"legs","variantOf":"springLegs"},
+    "sprintServosCharged":{"name":"Charged sprint servos","weight":1,"slot":"legs","variantOf":"sprintServos"},
+    "plateArmorCharged":{"name":"Charged plate armor","weight":2,"slot":"torso","variantOf":"plateArmor"},
+    "gripClawsCharged":{"name":"Charged grip claws","weight":1,"slot":"arms","variantOf":"gripClaws"},
+    "servoExoCharged":{"name":"Charged servo exo-frame","weight":3,"slot":"legs","covers":["arms"],"variantOf":"servoExo"},
+    "jetPackCharged":{"name":"Charged jet pack","weight":2.5,"slot":"mobility","variantOf":"jetPack"},
+    "gravBootsCharged":{"name":"Charged grav boots","weight":1.5,"slot":"legs","variantOf":"gravBoots"}
+  },
+  "entries": [
+    {"id":"warehouse-access-panel","name":"Warehouse rear access panel","building":"small_warehouse","kind":"panel","tool":"tool","cost":{"scrap":2},"reach":3,"box":{"id":"warehouse-access-blocker","x":30,"z":-8.75,"w":3,"d":0.3125,"yMin":0,"yMax":4.8}},
+    {"id":"workshop-maintenance-door","name":"Workshop maintenance door","building":"workshop","kind":"door","cost":{"battery":1},"reach":3,"box":{"id":"workshop-maintenance-blocker","x":22.5,"z":33.75,"w":3,"d":0.3125,"yMin":0,"yMax":4.8}},
+    {"id":"capitol-service-hatch","name":"Capitol rear service hatch","building":"capitol_beacon","kind":"hatch","tool":"tool","cost":{"parts":1},"reach":3,"box":{"id":"capitol-service-blocker","x":-110,"z":134,"w":2.4,"d":0.25,"yMin":0,"yMax":4.8}}
+  ],
+  "heals": {
+    "syringe": {"name":"Heat syringe (quick heal)","amount":25},
+    "medkit": {"name":"Medkit (large heal)","amount":60}
+  },
+  "npcRules": {
+    "zombie": {"aggro":14,"leash":18,"patience":3,"range":1.8,"speed":3.8,"damage":18,"reloadMs":900,"burst":1},
+    "gang": {"aggro":22,"leash":26,"patience":4,"range":18,"speed":2.8,"damage":9,"reloadMs":1400,"burst":1},
+    "robot": {"aggro":20,"leash":24,"patience":4,"range":14,"speed":2.2,"damage":6,"cadenceMs":500,"reloadMs":2200,"burst":3},
+    "human": {"aggro":16,"leash":20,"patience":3,"range":14,"speed":2.6,"damage":7,"reloadMs":1600,"burst":1}
+  },
+  "recipes": {
+    "fragment":{"name":"Refine fragment","cost":{"dust":4},"output":{"fragment":1},"category":"crystal","quick":false,"seconds":3},"chunk":{"name":"Compress chunk","cost":{"fragment":4},"output":{"chunk":1},"category":"crystal","quick":false,"seconds":4},"refined":{"name":"Refine crystal","cost":{"chunk":4},"output":{"refined":1},"category":"crystal","quick":false,"seconds":5},"mega":{"name":"Fuse Mega Crystal","cost":{"refined":2},"output":{"mega":1},"category":"crystal","quick":false,"seconds":6},
+    "syringe":{"name":"Heat syringe","cost":{"dust":8,"bioflesh":1},"output":{"syringe":1},"category":"misc","quick":true,"seconds":3},
+    "medkit":{"name":"Medkit (large heal)","cost":{"bioflesh":3,"scrap":1},"output":{"medkit":1},"category":"misc","quick":true,"seconds":4},"ammo":{"name":"20 pulse rounds","cost":{"scrap":8},"output":{"ammo":20},"category":"weapons","quick":true,"seconds":2},"rifle":{"name":"Pulse rifle","cost":{"scrap":12,"parts":3,"boards":2},"output":{"rifle":1},"category":"weapons","quick":false,"seconds":6},"boots":{"name":"Impulse boots","cost":{"parts":5,"boards":2,"chunk":1},"output":{"boots":1},"category":"gear","quick":false,"seconds":5},"shield":{"name":"Shield armor","cost":{"scrap":8,"boards":4,"chunk":1},"output":{"shield":1},"category":"gear","quick":false,"seconds":5},
+    "housing":{"name":"Reactor housing · back carry","cost":{"scrap":20,"parts":6},"component":"housing","category":"machines","quick":false,"seconds":10},"engine":{"name":"Engine block · hand carry","cost":{"scrap":16,"parts":8,"boards":2},"component":"engine","category":"machines","quick":false,"seconds":12},"beaconHousing":{"name":"Beacon housing · TWO carriers","cost":{"scrap":24,"parts":10,"boards":4},"component":"beaconHousing","category":"machines","quick":false,"seconds":15},
+    "tool":{"name":"Salvage tool","cost":{"scrap":6,"parts":1},"output":{"tool":1},"category":"gear","quick":true,"seconds":3},
+    "springLegs":{"name":"Spring legs","cost":{"parts":2,"scrap":1},"output":{"springLegs":1},"category":"gear","quick":false,"seconds":5},
+    "sprintServos":{"name":"Sprint servos","cost":{"parts":1,"boards":1,"battery":1},"output":{"sprintServos":1},"category":"gear","quick":false,"seconds":5},
+    "plateArmor":{"name":"Plate armor","cost":{"scrap":3},"output":{"plateArmor":1},"category":"gear","quick":false,"seconds":5},
+    "gripClaws":{"name":"Grip claws","cost":{"scrap":2,"parts":1},"output":{"gripClaws":1},"category":"gear","quick":false,"seconds":5},
+    "servoExo":{"name":"Servo exo-frame · legs + arms","cost":{"robotCore":1,"scrap":3,"battery":1},"output":{"servoExo":1},"category":"gear","quick":false,"seconds":10},
+    "jetPack":{"name":"Jet pack · needs Jet turbine","cost":{"jetTurbine":1,"battery":2},"output":{"jetPack":1},"category":"gear","quick":false,"seconds":8},
+    "gravBoots":{"name":"Grav boots · needs Gravity lens","cost":{"gravityLens":1,"parts":2},"output":{"gravBoots":1},"category":"gear","quick":false,"seconds":8}
+  },
+  "bodyCost":{"scrap":8,"parts":2,"boards":1,"dust":8},
+  "objectives": {
+    "ascension":{"name":"Ascension machine","cost":{"scrap":28,"parts":12,"boards":8,"mega":2},"components":["housing","engine"],"seconds":30},
+    "beacon":{"name":"Capital Beacon","cost":{"scrap":32,"parts":10,"boards":10,"mega":1},"components":["beaconHousing"],"seconds":45}
+  },
+  "components":{"housing":{"name":"Reactor housing","carry":"back"},"engine":{"name":"Engine block","carry":"hands"},"beaconHousing":{"name":"Beacon core housing","carry":"two"}},
+  "capacity":48,"startingCrystal":160,"coreChargeCost":{"dust":8,"battery":1},
+  "classes":{"basic":{"name":"Basic","largeSlots":3},"crafter":{"name":"Crafter","largeSlots":5},"fighter":{"name":"Fighter","largeSlots":4},"acrobat":{"name":"Acrobat","largeSlots":2}},
+  "holdHeartbeatMs": 2000,
+  "chamberHoldSeconds":2.5,"bodyBuildSeconds":5
+}

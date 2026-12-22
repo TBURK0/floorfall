@@ -1,0 +1,1625 @@
+{
+ "room": "Apartment_Ruined",
+ "units": "studs",
+ "studs_per_metre_for_props": 3.33,
+ "frame": "Roblox: +Y up; Blender (x,y,z) -> Roblox (x, z, -y); origin = room floor centre at (0,0,0)",
+ "fbx": "Apartment_Ruined.fbx",
+ "total_tris": 66208,
+ "parts": [
+  {
+   "name": "Apartment_Ruined_apt_floor",
+   "material": "apt_floor",
+   "tris": 12,
+   "maps": {
+    "color": "textures/apt_floor_albedo.png",
+    "roughness": "textures/apt_floor_roughness.png",
+    "normal": "textures/apt_floor_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.0,
+    -1.0,
+    -15.0
+   ],
+   "bbox_max": [
+    19.0,
+    0.0,
+    15.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_ceiling",
+   "material": "apt_ceiling",
+   "tris": 576,
+   "maps": {
+    "color": "textures/apt_ceiling_albedo.png",
+    "roughness": "textures/apt_ceiling_roughness.png",
+    "normal": "textures/apt_ceiling_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.0,
+    0.024,
+    -15.0
+   ],
+   "bbox_max": [
+    19.0,
+    12.0,
+    15.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_wall",
+   "material": "apt_wall",
+   "tris": 3386,
+   "maps": {
+    "color": "textures/apt_wall_albedo.png",
+    "roughness": "textures/apt_wall_roughness.png",
+    "normal": "textures/apt_wall_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.0,
+    0.0,
+    -15.0
+   ],
+   "bbox_max": [
+    19.0,
+    11.0,
+    15.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_trim",
+   "material": "apt_trim",
+   "tris": 3888,
+   "maps": {
+    "color": "textures/apt_trim_albedo.png",
+    "roughness": "textures/apt_trim_roughness.png",
+    "normal": "textures/apt_trim_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.12,
+    -0.225,
+    -15.15
+   ],
+   "bbox_max": [
+    19.12,
+    8.95,
+    15.275
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_wall_bed",
+   "material": "apt_wall_bed",
+   "tris": 432,
+   "maps": {
+    "color": "textures/apt_wall_bed_albedo.png",
+    "roughness": "textures/apt_wall_bed_roughness.png",
+    "normal": "textures/apt_wall_bed_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    1.7,
+    0.0,
+    -14.0
+   ],
+   "bbox_max": [
+    19.0,
+    11.0,
+    14.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_debris",
+   "material": "apt_debris",
+   "tris": 1560,
+   "maps": {
+    "color": "textures/apt_debris_albedo.png",
+    "roughness": "textures/apt_debris_roughness.png",
+    "normal": "textures/apt_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -17.615,
+    -0.485,
+    -8.293
+   ],
+   "bbox_max": [
+    -5.969,
+    1.526,
+    12.942
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_rebar",
+   "material": "apt_rebar",
+   "tris": 36,
+   "maps": {
+    "color": "textures/apt_rebar_albedo.png",
+    "roughness": "textures/apt_rebar_roughness.png",
+    "normal": "textures/apt_rebar_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -15.146,
+    8.891,
+    4.054
+   ],
+   "bbox_max": [
+    -8.894,
+    11.909,
+    11.646
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_moss_strip",
+   "material": "apt_moss_strip",
+   "tris": 10,
+   "maps": {
+    "color": "textures/apt_moss_strip_albedo.png",
+    "roughness": "textures/apt_moss_strip_roughness.png",
+    "normal": "textures/apt_moss_strip_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.0,
+    0.0,
+    -14.0
+   ],
+   "bbox_max": [
+    18.0,
+    3.2,
+    14.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_stain_strip",
+   "material": "apt_stain_strip",
+   "tris": 10,
+   "maps": {
+    "color": "textures/apt_stain_strip_albedo.png",
+    "roughness": "textures/apt_stain_strip_roughness.png",
+    "normal": "textures/apt_stain_strip_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.0,
+    6.5,
+    -14.0
+   ],
+   "bbox_max": [
+    18.0,
+    11.0,
+    14.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_apt_leaves",
+   "material": "apt_leaves",
+   "tris": 8,
+   "maps": {
+    "color": "textures/apt_leaves_albedo.png",
+    "roughness": "textures/apt_leaves_roughness.png",
+    "normal": "textures/apt_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.58,
+    0.03,
+    -13.838
+   ],
+   "bbox_max": [
+    13.45,
+    0.035,
+    14.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_weed_plant_02__weed_plant_02",
+   "material": "weed_plant_02__weed_plant_02",
+   "tris": 5432,
+   "maps": {
+    "color": "textures/weed_plant_02__weed_plant_02_albedo.png",
+    "roughness": "textures/weed_plant_02__weed_plant_02_roughness.png",
+    "normal": "textures/weed_plant_02__weed_plant_02_normal.png",
+    "metalness": "textures/weed_plant_02__weed_plant_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.221,
+    0.0,
+    -10.839
+   ],
+   "bbox_max": [
+    11.477,
+    12.51,
+    10.485
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_ivy_leaves",
+   "material": "ivy_leaves",
+   "tris": 380,
+   "maps": {
+    "color": "textures/ivy_leaves_albedo.png",
+    "roughness": "textures/ivy_leaves_roughness.png",
+    "normal": "textures/ivy_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.941,
+    1.674,
+    5.621
+   ],
+   "bbox_max": [
+    -9.568,
+    12.068,
+    10.673
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_sofa_02__sofa_02",
+   "material": "sofa_02__sofa_02",
+   "tris": 2728,
+   "maps": {
+    "color": "textures/sofa_02__sofa_02_albedo.png",
+    "roughness": "textures/sofa_02__sofa_02_roughness.png",
+    "normal": "textures/sofa_02__sofa_02_normal.png",
+    "metalness": "textures/sofa_02__sofa_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.009,
+    0.0,
+    -10.862
+   ],
+   "bbox_max": [
+    -2.991,
+    2.363,
+    -8.138
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_wooden_table_02__wooden_table_02",
+   "material": "wooden_table_02__wooden_table_02",
+   "tris": 196,
+   "maps": {
+    "color": "textures/wooden_table_02__wooden_table_02_albedo.png",
+    "roughness": "textures/wooden_table_02__wooden_table_02_roughness.png",
+    "normal": "textures/wooden_table_02__wooden_table_02_normal.png",
+    "metalness": "textures/wooden_table_02__wooden_table_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -7.889,
+    0.0,
+    -5.176
+   ],
+   "bbox_max": [
+    -4.111,
+    2.662,
+    -2.824
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_painted_wooden_chair_01__painted_wooden_chair_01",
+   "material": "painted_wooden_chair_01__painted_wooden_chair_01",
+   "tris": 724,
+   "maps": {
+    "color": "textures/painted_wooden_chair_01__painted_wooden_chair_01_albedo.png",
+    "roughness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_roughness.png",
+    "normal": "textures/painted_wooden_chair_01__painted_wooden_chair_01_normal.png",
+    "metalness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -3.319,
+    1.2,
+    -3.899
+   ],
+   "bbox_max": [
+    -1.881,
+    4.385,
+    -2.101
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_painted_wooden_chair_02__painted_wooden_chair_02",
+   "material": "painted_wooden_chair_02__painted_wooden_chair_02",
+   "tris": 1246,
+   "maps": {
+    "color": "textures/painted_wooden_chair_02__painted_wooden_chair_02_albedo.png",
+    "roughness": "textures/painted_wooden_chair_02__painted_wooden_chair_02_roughness.png",
+    "normal": "textures/painted_wooden_chair_02__painted_wooden_chair_02_normal.png",
+    "metalness": "textures/painted_wooden_chair_02__painted_wooden_chair_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.065,
+    0.0,
+    -3.602
+   ],
+   "bbox_max": [
+    -7.935,
+    4.208,
+    -1.398
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_wooden_bookshelf_worn__wooden_bookshelf_worn",
+   "material": "wooden_bookshelf_worn__wooden_bookshelf_worn",
+   "tris": 4000,
+   "maps": {
+    "color": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_albedo.png",
+    "roughness": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_roughness.png",
+    "normal": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_normal.png",
+    "metalness": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.888,
+    -0.0,
+    -9.968
+   ],
+   "bbox_max": [
+    -14.312,
+    6.871,
+    -8.032
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_television_02__television_02",
+   "material": "television_02__television_02",
+   "tris": 2310,
+   "maps": {
+    "color": "textures/television_02__television_02_albedo.png",
+    "roughness": "textures/television_02__television_02_roughness.png",
+    "normal": "textures/television_02__television_02_normal.png",
+    "metalness": "textures/television_02__television_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -4.166,
+    0.0,
+    -13.183
+   ],
+   "bbox_max": [
+    -2.834,
+    1.37,
+    -12.017
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_cardboard_box_01__cardboard_box_01",
+   "material": "cardboard_box_01__cardboard_box_01",
+   "tris": 3998,
+   "maps": {
+    "color": "textures/cardboard_box_01__cardboard_box_01_albedo.png",
+    "roughness": "textures/cardboard_box_01__cardboard_box_01_roughness.png",
+    "normal": "textures/cardboard_box_01__cardboard_box_01_normal.png",
+    "metalness": "textures/cardboard_box_01__cardboard_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -16.645,
+    0.001,
+    0.141
+   ],
+   "bbox_max": [
+    -15.085,
+    3.11,
+    2.086
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_can_rusted__can_rusted",
+   "material": "can_rusted__can_rusted",
+   "tris": 1598,
+   "maps": {
+    "color": "textures/can_rusted__can_rusted_albedo.png",
+    "roughness": "textures/can_rusted__can_rusted_roughness.png",
+    "normal": "textures/can_rusted__can_rusted_normal.png",
+    "metalness": "textures/can_rusted__can_rusted_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -5.207,
+    -0.0,
+    -3.807
+   ],
+   "bbox_max": [
+    -0.792,
+    3.104,
+    6.206
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_trashbag__trashbag",
+   "material": "trashbag__trashbag",
+   "tris": 4998,
+   "maps": {
+    "color": "textures/trashbag__trashbag_albedo.png",
+    "roughness": "textures/trashbag__trashbag_roughness.png",
+    "normal": "textures/trashbag__trashbag_normal.png",
+    "metalness": "textures/trashbag__trashbag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -1.879,
+    0.0,
+    -12.371
+   ],
+   "bbox_max": [
+    5.879,
+    1.914,
+    12.772
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_pull_chain_light_socket__pull_chain_light_socket",
+   "material": "pull_chain_light_socket__pull_chain_light_socket",
+   "tris": 2499,
+   "maps": {
+    "color": "textures/pull_chain_light_socket__pull_chain_light_socket_albedo.png",
+    "roughness": "textures/pull_chain_light_socket__pull_chain_light_socket_roughness.png",
+    "normal": "textures/pull_chain_light_socket__pull_chain_light_socket_normal.png",
+    "metalness": "textures/pull_chain_light_socket__pull_chain_light_socket_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.183,
+    10.999,
+    -4.183
+   ],
+   "bbox_max": [
+    -5.817,
+    11.551,
+    -3.817
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_old_bed_frame__old_bed_frame",
+   "material": "old_bed_frame__old_bed_frame",
+   "tris": 6000,
+   "maps": {
+    "color": "textures/old_bed_frame__old_bed_frame_albedo.png",
+    "roughness": "textures/old_bed_frame__old_bed_frame_roughness.png",
+    "normal": "textures/old_bed_frame__old_bed_frame_normal.png",
+    "metalness": "textures/old_bed_frame__old_bed_frame_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    10.494,
+    -0.011,
+    -9.333
+   ],
+   "bbox_max": [
+    13.506,
+    4.0,
+    -2.667
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_painted_wooden_cabinet__painted_wooden_cabinet",
+   "material": "painted_wooden_cabinet__painted_wooden_cabinet",
+   "tris": 2227,
+   "maps": {
+    "color": "textures/painted_wooden_cabinet__painted_wooden_cabinet_albedo.png",
+    "roughness": "textures/painted_wooden_cabinet__painted_wooden_cabinet_roughness.png",
+    "normal": "textures/painted_wooden_cabinet__painted_wooden_cabinet_normal.png",
+    "metalness": "textures/painted_wooden_cabinet__painted_wooden_cabinet_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    14.411,
+    0.0,
+    4.973
+   ],
+   "bbox_max": [
+    18.389,
+    3.936,
+    7.027
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_vintage_suitcase__vintage_suitcase_02",
+   "material": "vintage_suitcase__vintage_suitcase_02",
+   "tris": 1500,
+   "maps": {
+    "color": "textures/vintage_suitcase__vintage_suitcase_02_albedo.png",
+    "roughness": "textures/vintage_suitcase__vintage_suitcase_02_roughness.png",
+    "normal": "textures/vintage_suitcase__vintage_suitcase_02_normal.png",
+    "metalness": "textures/vintage_suitcase__vintage_suitcase_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    5.323,
+    -0.007,
+    1.603
+   ],
+   "bbox_max": [
+    10.39,
+    1.892,
+    2.398
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_fern_02__fern_02",
+   "material": "fern_02__fern_02",
+   "tris": 10000,
+   "maps": {
+    "color": "textures/fern_02__fern_02_albedo.png",
+    "roughness": "textures/fern_02__fern_02_roughness.png",
+    "normal": "textures/fern_02__fern_02_normal.png",
+    "metalness": "textures/fern_02__fern_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -16.456,
+    -0.005,
+    0.915
+   ],
+   "bbox_max": [
+    16.301,
+    1.414,
+    14.67
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_nettle_plant__nettle_plant",
+   "material": "nettle_plant__nettle_plant",
+   "tris": 4000,
+   "maps": {
+    "color": "textures/nettle_plant__nettle_plant_albedo.png",
+    "roughness": "textures/nettle_plant__nettle_plant_roughness.png",
+    "normal": "textures/nettle_plant__nettle_plant_normal.png",
+    "metalness": "textures/nettle_plant__nettle_plant_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.623,
+    0.601,
+    8.858
+   ],
+   "bbox_max": [
+    -10.377,
+    1.253,
+    9.146
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_moss_01__moss_01",
+   "material": "moss_01__moss_01",
+   "tris": 612,
+   "maps": {
+    "color": "textures/moss_01__moss_01_albedo.png",
+    "roughness": "textures/moss_01__moss_01_roughness.png",
+    "normal": "textures/moss_01__moss_01_normal.png",
+    "metalness": "textures/moss_01__moss_01_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -17.038,
+    0.0,
+    12.127
+   ],
+   "bbox_max": [
+    17.338,
+    0.202,
+    12.673
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_puddle",
+   "material": "puddle",
+   "tris": 6,
+   "maps": {
+    "color": "textures/puddle_albedo.png",
+    "roughness": "textures/puddle_roughness.png",
+    "normal": "textures/puddle_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.785,
+    0.04,
+    -3.144
+   ],
+   "bbox_max": [
+    11.082,
+    0.04,
+    13.411
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_glow_a",
+   "material": "glow_a",
+   "tris": 336,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.18,
+    8.52,
+    -4.18
+   ],
+   "bbox_max": [
+    12.18,
+    10.38,
+    4.18
+   ],
+   "collide": false
+  },
+  {
+   "name": "Apartment_Ruined_vintage_suitcase__vintage_suitcase_01",
+   "material": "vintage_suitcase__vintage_suitcase_01",
+   "tris": 1500,
+   "maps": {
+    "color": "textures/vintage_suitcase__vintage_suitcase_01_albedo.png",
+    "roughness": "textures/vintage_suitcase__vintage_suitcase_01_roughness.png",
+    "normal": "textures/vintage_suitcase__vintage_suitcase_01_normal.png",
+    "metalness": "textures/vintage_suitcase__vintage_suitcase_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    8.368,
+    -0.007,
+    1.603
+   ],
+   "bbox_max": [
+    10.69,
+    1.892,
+    2.398
+   ],
+   "collide": false
+  }
+ ],
+ "colliders": [
+  {
+   "name": "floor",
+   "kind": "box",
+   "center": [
+    0,
+    -0.5,
+    0
+   ],
+   "size": [
+    38.0,
+    1,
+    30.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_a",
+   "kind": "box",
+   "center": [
+    5,
+    11.5,
+    0
+   ],
+   "size": [
+    28,
+    1,
+    30
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_b",
+   "kind": "box",
+   "center": [
+    -14,
+    11.5,
+    -5
+   ],
+   "size": [
+    10,
+    1,
+    20
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_0",
+   "kind": "box",
+   "center": [
+    -16.5,
+    5.5,
+    14.5
+   ],
+   "size": [
+    5.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_1",
+   "kind": "box",
+   "center": [
+    -11.0,
+    1.75,
+    14.5
+   ],
+   "size": [
+    6,
+    3.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_2",
+   "kind": "box",
+   "center": [
+    -11.0,
+    9.75,
+    14.5
+   ],
+   "size": [
+    6,
+    2.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_3",
+   "kind": "box",
+   "center": [
+    -1.5,
+    5.5,
+    14.5
+   ],
+   "size": [
+    13,
+    11.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_4",
+   "kind": "box",
+   "center": [
+    8.0,
+    1.75,
+    14.5
+   ],
+   "size": [
+    6,
+    3.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_5",
+   "kind": "box",
+   "center": [
+    8.0,
+    9.75,
+    14.5
+   ],
+   "size": [
+    6,
+    2.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_6",
+   "kind": "box",
+   "center": [
+    15.0,
+    5.5,
+    14.5
+   ],
+   "size": [
+    8.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_0",
+   "kind": "box",
+   "center": [
+    -15.0,
+    5.5,
+    -14.5
+   ],
+   "size": [
+    8.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_1",
+   "kind": "box",
+   "center": [
+    -8.5,
+    9.25,
+    -14.5
+   ],
+   "size": [
+    5,
+    3.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_2",
+   "kind": "box",
+   "center": [
+    6.5,
+    5.5,
+    -14.5
+   ],
+   "size": [
+    25.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_W_0",
+   "kind": "box",
+   "center": [
+    -18.5,
+    5.5,
+    -0.0
+   ],
+   "size": [
+    28.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_0",
+   "kind": "box",
+   "center": [
+    18.5,
+    5.5,
+    -0.0
+   ],
+   "size": [
+    28.0,
+    11.0,
+    1.0
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_P_0",
+   "kind": "box",
+   "center": [
+    2.0,
+    5.5,
+    5.5
+   ],
+   "size": [
+    17.0,
+    11.0,
+    0.6
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_P_1",
+   "kind": "box",
+   "center": [
+    2.0,
+    9.25,
+    -5.5
+   ],
+   "size": [
+    5,
+    3.5,
+    0.6
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_P_2",
+   "kind": "box",
+   "center": [
+    2.0,
+    5.5,
+    -11.0
+   ],
+   "size": [
+    6.0,
+    11.0,
+    0.6
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "slab_fallen",
+   "kind": "box",
+   "center": [
+    -11.5,
+    1.2,
+    7.5
+   ],
+   "size": [
+    7,
+    0.9,
+    5
+   ],
+   "yaw": 24,
+   "yaw_deg_about_up": 24
+  },
+  {
+   "name": "sofa_02_0",
+   "kind": "box",
+   "center": [
+    -6,
+    1.181,
+    -9.5
+   ],
+   "size": [
+    6.017867088317871,
+    2.362598180770874,
+    2.723112106323242
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_table_02_1",
+   "kind": "box",
+   "center": [
+    -6,
+    1.331,
+    -4
+   ],
+   "size": [
+    3.7776074409484863,
+    2.662477731704712,
+    2.351062536239624
+   ],
+   "yaw": 8,
+   "yaw_deg_about_up": 8
+  },
+  {
+   "name": "painted_wooden_chair_02_3",
+   "kind": "box",
+   "center": [
+    -9,
+    2.104,
+    -2.5
+   ],
+   "size": [
+    2.129167079925537,
+    4.208357334136963,
+    2.2047858238220215
+   ],
+   "yaw": -20,
+   "yaw_deg_about_up": -20
+  },
+  {
+   "name": "wooden_bookshelf_worn_4",
+   "kind": "box",
+   "center": [
+    -16.6,
+    3.436,
+    -9
+   ],
+   "size": [
+    4.575259208679199,
+    6.871262073516846,
+    1.9357357025146484
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "cardboard_box_01_6",
+   "kind": "box",
+   "center": [
+    -16,
+    0.568,
+    1
+   ],
+   "size": [
+    1.2892853021621704,
+    1.136803388595581,
+    1.716526746749878
+   ],
+   "yaw": 12,
+   "yaw_deg_about_up": 12
+  },
+  {
+   "name": "old_bed_frame_12",
+   "kind": "box",
+   "center": [
+    12,
+    2.006,
+    -6
+   ],
+   "size": [
+    3.0125105381011963,
+    4.011188983917236,
+    6.666163444519043
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "painted_wooden_cabinet_13",
+   "kind": "box",
+   "center": [
+    16.4,
+    1.968,
+    6
+   ],
+   "size": [
+    3.9782662391662598,
+    3.935626268386841,
+    2.053396701812744
+   ],
+   "yaw": -90,
+   "yaw_deg_about_up": -90
+  }
+ ],
+ "lights": [
+  {
+   "name": "lamp_living",
+   "pos": [
+    -6,
+    8.7,
+    -4
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 2.44
+  },
+  {
+   "name": "lamp_bed",
+   "pos": [
+    12,
+    10.2,
+    4
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.78
+  }
+ ],
+ "doors": [
+  {
+   "name": "front_door",
+   "center": [
+    -8.5,
+    3.75,
+    -14.5
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 0,
+   "leads_to": "corridor"
+  },
+  {
+   "name": "bedroom_door",
+   "center": [
+    2,
+    3.75,
+    -5.5
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 90,
+   "leads_to": "bedroom"
+  }
+ ],
+ "spawn": {
+  "pos": [
+   -7.5,
+   0,
+   -12
+  ],
+  "yaw": 180
+ },
+ "props": [
+  {
+   "asset": "sofa_02",
+   "pos": [
+    -6,
+    0,
+    -9.5
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    6.017867088317871,
+    2.723112106323242,
+    2.362598180770874
+   ]
+  },
+  {
+   "asset": "wooden_table_02",
+   "pos": [
+    -6,
+    0,
+    -4
+   ],
+   "yaw": 8,
+   "dims_studs": [
+    3.7776074409484863,
+    2.351062536239624,
+    2.662477731704712
+   ]
+  },
+  {
+   "asset": "painted_wooden_chair_01",
+   "pos": [
+    -2.6,
+    1.2,
+    -3
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.437732219696045,
+    1.797614574432373,
+    3.1850852966308594
+   ]
+  },
+  {
+   "asset": "painted_wooden_chair_02",
+   "pos": [
+    -9,
+    0,
+    -2.5
+   ],
+   "yaw": -20,
+   "dims_studs": [
+    2.129167079925537,
+    2.2047858238220215,
+    4.208357334136963
+   ]
+  },
+  {
+   "asset": "wooden_bookshelf_worn",
+   "pos": [
+    -16.6,
+    0,
+    -9
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    4.575259208679199,
+    1.9357357025146484,
+    6.871262073516846
+   ]
+  },
+  {
+   "asset": "television_02",
+   "pos": [
+    -3.5,
+    0,
+    -12.6
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.331162452697754,
+    1.1661456823349,
+    1.3700112104415894
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -16,
+    0,
+    1
+   ],
+   "yaw": 12,
+   "dims_studs": [
+    1.2892853021621704,
+    1.716526746749878,
+    1.136803388595581
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -15.6,
+    2.2,
+    1.4
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    1.0314282178878784,
+    1.3732213973999023,
+    0.9094427227973938
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -5,
+    2.6,
+    -3.6
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.4148706793785095,
+    0.4130450487136841,
+    0.5041733980178833
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -1,
+    0,
+    6
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    0.4148706793785095,
+    0.4130450487136841,
+    0.5041733980178833
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -1,
+    0,
+    -11.6
+   ],
+   "yaw": 60,
+   "dims_studs": [
+    1.75847327709198,
+    1.5431597232818604,
+    1.913662314414978
+   ]
+  },
+  {
+   "asset": "pull_chain_light_socket",
+   "pos": [
+    -6,
+    11.0,
+    -4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.36670464277267456,
+    0.3666362762451172,
+    0.5515332818031311
+   ]
+  },
+  {
+   "asset": "old_bed_frame",
+   "pos": [
+    12,
+    0,
+    -6
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.0125105381011963,
+    6.666163444519043,
+    4.011188983917236
+   ]
+  },
+  {
+   "asset": "painted_wooden_cabinet",
+   "pos": [
+    16.4,
+    0,
+    6
+   ],
+   "yaw": -90,
+   "dims_studs": [
+    3.9782662391662598,
+    2.053396701812744,
+    3.935626268386841
+   ]
+  },
+  {
+   "asset": "vintage_suitcase",
+   "pos": [
+    8,
+    0,
+    2
+   ],
+   "yaw": 25,
+   "dims_studs": [
+    5.366586685180664,
+    0.7950198650360107,
+    1.8985447883605957
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    5,
+    0,
+    12
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.75847327709198,
+    1.5431597232818604,
+    1.913662314414978
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -9,
+    0,
+    11.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    6.571378707885742,
+    5.741981029510498,
+    1.4188913106918335
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -13.5,
+    0,
+    3.5
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    5.914240837097168,
+    5.167782783508301,
+    1.277002215385437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -4.5,
+    0,
+    12
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    5.257102966308594,
+    4.593585014343262,
+    1.135113000869751
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    14,
+    0,
+    12
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    4.5999650955200195,
+    4.0193867683410645,
+    0.9932239055633545
+   ]
+  },
+  {
+   "asset": "nettle_plant",
+   "pos": [
+    -12,
+    0.6,
+    9
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.245523452758789,
+    0.2876390516757965,
+    0.6524466872215271
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -7,
+    0,
+    10
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    7.077545166015625,
+    0.9689264297485352,
+    0.24974660575389862
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    9,
+    0,
+    -10.5
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    4.954281806945801,
+    0.6782485246658325,
+    0.1748226284980774
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -16.5,
+    0,
+    12.5
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.075223684310913,
+    0.14695720374584198,
+    0.20163805782794952
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -13,
+    0,
+    12.2
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.075223684310913,
+    0.14695720374584198,
+    0.20163805782794952
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    16.8,
+    0,
+    12.6
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.075223684310913,
+    0.14695720374584198,
+    0.20163805782794952
+   ]
+  }
+ ],
+ "notes": [
+  "Collapsed ceiling hole at Roblox (-12, 11, 8): open to the floor above; keep a collider-free shaft or cap it above.",
+  "West wall blast hole at (-19, 4.5, -6) is visual only: wall collider is solid.",
+  "Visual MeshParts: CanCollide=false; build collision from 'colliders' as invisible anchored Parts.",
+  "Shell parts use world-space tiling UVs (uv_tiles): textures must repeat (default MeshPart wrap).",
+  "Recreate lights as PointLight (pale yellow) at 'lights'; glow_a parts are tiny bulbs only."
+ ]
+}

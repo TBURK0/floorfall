@@ -1,0 +1,10725 @@
+{
+ "room": "grocery",
+ "units": "studs",
+ "studs_per_metre_for_props": 3.33,
+ "frame": "Roblox: +Y up; Blender (x,y,z) -> Roblox (x, z, -y); origin = room floor centre at (0,0,0)",
+ "fbx": "grocery.fbx",
+ "total_tris": 128403,
+ "parts": [
+  {
+   "name": "grocery_gr_panel",
+   "material": "gr_panel",
+   "tris": 4076,
+   "maps": {
+    "color": "textures/gr_panel_albedo.png",
+    "roughness": "textures/gr_panel_roughness.png",
+    "normal": "textures/gr_panel_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -35.7,
+    0.0,
+    -29.7
+   ],
+   "bbox_max": [
+    35.7,
+    39.896,
+    29.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_roof",
+   "material": "fk_roof",
+   "tris": 416,
+   "maps": {
+    "color": "textures/fk_roof_albedo.png",
+    "roughness": "textures/fk_roof_roughness.png",
+    "normal": "textures/fk_roof_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -35.7,
+    36.2,
+    -29.7
+   ],
+   "bbox_max": [
+    35.7,
+    36.5,
+    29.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dark",
+   "material": "fk_dark",
+   "tris": 444,
+   "maps": {
+    "color": "textures/fk_dark_albedo.png",
+    "roughness": "textures/fk_dark_roughness.png",
+    "normal": "textures/fk_dark_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.495,
+    9.08,
+    -28.178
+   ],
+   "bbox_max": [
+    33.505,
+    44.8,
+    33.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_rust",
+   "material": "fk_rust",
+   "tris": 3042,
+   "maps": {
+    "color": "textures/fk_rust_albedo.png",
+    "roughness": "textures/fk_rust_roughness.png",
+    "normal": "textures/fk_rust_normal.png",
+    "metalness": "textures/fk_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -36.6,
+    0.0,
+    -27.634
+   ],
+   "bbox_max": [
+    35.1,
+    59.8,
+    36.023
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_trim",
+   "material": "fk_trim",
+   "tris": 2076,
+   "maps": {
+    "color": "textures/fk_trim_albedo.png",
+    "roughness": "textures/fk_trim_roughness.png",
+    "normal": "textures/fk_trim_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -36.5,
+    0.0,
+    -15.939
+   ],
+   "bbox_max": [
+    36.5,
+    48.91,
+    33.1
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_wood",
+   "material": "fk_wood",
+   "tris": 1356,
+   "maps": {
+    "color": "textures/fk_wood_albedo.png",
+    "roughness": "textures/fk_wood_roughness.png",
+    "normal": "textures/fk_wood_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.495,
+    0.8,
+    28.1
+   ],
+   "bbox_max": [
+    35.6,
+    33.97,
+    32.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_glass",
+   "material": "fk_glass",
+   "tris": 516,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.075,
+    17.23,
+    28.45
+   ],
+   "bbox_max": [
+    33.085,
+    33.55,
+    28.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_curtain",
+   "material": "fk_curtain",
+   "tris": 72,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.075,
+    17.23,
+    28.35
+   ],
+   "bbox_max": [
+    9.454,
+    33.55,
+    28.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_shutter",
+   "material": "fk_shutter",
+   "tris": 84,
+   "maps": {
+    "color": "textures/fk_shutter_albedo.png",
+    "roughness": "textures/fk_shutter_roughness.png",
+    "normal": "textures/fk_shutter_normal.png",
+    "metalness": "textures/fk_shutter_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -18.833,
+    0.8,
+    29.15
+   ],
+   "bbox_max": [
+    34.7,
+    22.97,
+    29.8
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_awn_b",
+   "material": "fk_awn_b",
+   "tris": 96,
+   "maps": {
+    "color": "textures/fk_awn_b_albedo.png",
+    "roughness": "textures/fk_awn_b_roughness.png",
+    "normal": "textures/fk_awn_b_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.633,
+    9.2,
+    29.952
+   ],
+   "bbox_max": [
+    35.5,
+    12.199,
+    34.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_fascia_S_-15_0_758",
+   "material": "fk_fascia_S_-15_0_758",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_-15_0_758_albedo.png",
+    "roughness": "textures/fk_fascia_S_-15_0_758_roughness.png",
+    "normal": "textures/fk_fascia_S_-15_0_758_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -19.633,
+    13.3,
+    30.42
+   ],
+   "bbox_max": [
+    -12.1,
+    15.6,
+    30.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_fascia_S_-7_0_758",
+   "material": "fk_fascia_S_-7_0_758",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_-7_0_758_albedo.png",
+    "roughness": "textures/fk_fascia_S_-7_0_758_roughness.png",
+    "normal": "textures/fk_fascia_S_-7_0_758_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.7,
+    13.3,
+    30.42
+   ],
+   "bbox_max": [
+    -4.167,
+    15.6,
+    30.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_conc",
+   "material": "fk_conc",
+   "tris": 120,
+   "maps": {
+    "color": "textures/fk_conc_albedo.png",
+    "roughness": "textures/fk_conc_roughness.png",
+    "normal": "textures/fk_conc_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -11.021,
+    0.0,
+    -25.683
+   ],
+   "bbox_max": [
+    27.567,
+    49.51,
+    33.3
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_plank",
+   "material": "fk_plank",
+   "tris": 108,
+   "maps": {
+    "color": "textures/fk_plank_albedo.png",
+    "roughness": "textures/fk_plank_roughness.png",
+    "normal": "textures/fk_plank_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -29.0,
+    15.95,
+    29.647
+   ],
+   "bbox_max": [
+    10.547,
+    31.823,
+    34.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_fascia_S_7_0_758",
+   "material": "fk_fascia_S_7_0_758",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_7_0_758_albedo.png",
+    "roughness": "textures/fk_fascia_S_7_0_758_roughness.png",
+    "normal": "textures/fk_fascia_S_7_0_758_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    4.167,
+    13.3,
+    30.42
+   ],
+   "bbox_max": [
+    11.7,
+    15.6,
+    30.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_awn_c",
+   "material": "fk_awn_c",
+   "tris": 24,
+   "maps": {
+    "color": "textures/fk_awn_c_albedo.png",
+    "roughness": "textures/fk_awn_c_roughness.png",
+    "normal": "textures/fk_awn_c_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    12.1,
+    9.2,
+    29.952
+   ],
+   "bbox_max": [
+    19.633,
+    12.199,
+    34.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_fascia_S_15_0_758",
+   "material": "fk_fascia_S_15_0_758",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_15_0_758_albedo.png",
+    "roughness": "textures/fk_fascia_S_15_0_758_roughness.png",
+    "normal": "textures/fk_fascia_S_15_0_758_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    12.1,
+    13.3,
+    30.42
+   ],
+   "bbox_max": [
+    19.633,
+    15.6,
+    30.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_fascia_S_31_0_758",
+   "material": "fk_fascia_S_31_0_758",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_31_0_758_albedo.png",
+    "roughness": "textures/fk_fascia_S_31_0_758_roughness.png",
+    "normal": "textures/fk_fascia_S_31_0_758_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    27.967,
+    13.3,
+    30.42
+   ],
+   "bbox_max": [
+    35.5,
+    15.6,
+    30.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_rubber",
+   "material": "fk_rubber",
+   "tris": 216,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -31.884,
+    6.828,
+    -18.717
+   ],
+   "bbox_max": [
+    27.567,
+    50.4,
+    32.94
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_emit_1.00_0.84_0.52_3",
+   "material": "fk_emit_1.00_0.84_0.52_3",
+   "tris": 12,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -17.123,
+    17.23,
+    27.8
+   ],
+   "bbox_max": [
+    -14.61,
+    22.55,
+    27.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_stain_a",
+   "material": "fk_dec_stain_a",
+   "tris": 76,
+   "maps": {
+    "color": "textures/fk_dec_stain_a_albedo.png",
+    "roughness": "textures/fk_dec_stain_a_roughness.png",
+    "normal": "textures/fk_dec_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -36.5,
+    -6.851,
+    -29.75
+   ],
+   "bbox_max": [
+    35.75,
+    35.5,
+    30.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_stain_b",
+   "material": "fk_dec_stain_b",
+   "tris": 54,
+   "maps": {
+    "color": "textures/fk_dec_stain_b_albedo.png",
+    "roughness": "textures/fk_dec_stain_b_roughness.png",
+    "normal": "textures/fk_dec_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -35.75,
+    -10.291,
+    -29.75
+   ],
+   "bbox_max": [
+    35.75,
+    35.5,
+    29.8
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_patch_a",
+   "material": "fk_dec_patch_a",
+   "tris": 8,
+   "maps": {
+    "color": "textures/fk_dec_patch_a_albedo.png",
+    "roughness": "textures/fk_dec_patch_a_roughness.png",
+    "normal": "textures/fk_dec_patch_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -16.64,
+    2.704,
+    29.77
+   ],
+   "bbox_max": [
+    11.778,
+    20.4,
+    29.77
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_patch_b",
+   "material": "fk_dec_patch_b",
+   "tris": 12,
+   "maps": {
+    "color": "textures/fk_dec_patch_b_albedo.png",
+    "roughness": "textures/fk_dec_patch_b_roughness.png",
+    "normal": "textures/fk_dec_patch_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.455,
+    6.315,
+    29.77
+   ],
+   "bbox_max": [
+    33.105,
+    26.295,
+    29.77
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_grime",
+   "material": "fk_dec_grime",
+   "tris": 14,
+   "maps": {
+    "color": "textures/fk_dec_grime_albedo.png",
+    "roughness": "textures/fk_dec_grime_roughness.png",
+    "normal": "textures/fk_dec_grime_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -25.372,
+    4.066,
+    29.77
+   ],
+   "bbox_max": [
+    30.88,
+    27.754,
+    29.77
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_dec_moss",
+   "material": "fk_dec_moss",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_dec_moss_albedo.png",
+    "roughness": "textures/fk_dec_moss_roughness.png",
+    "normal": "textures/fk_dec_moss_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -35.7,
+    0.8,
+    29.78
+   ],
+   "bbox_max": [
+    35.7,
+    8.0,
+    29.78
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_floor",
+   "material": "gr_floor",
+   "tris": 12,
+   "maps": {
+    "color": "textures/gr_floor_albedo.png",
+    "roughness": "textures/gr_floor_roughness.png",
+    "normal": "textures/gr_floor_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -35.7,
+    -1.0,
+    -13.5
+   ],
+   "bbox_max": [
+    35.7,
+    0.0,
+    29.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_floor_store",
+   "material": "gr_floor_store",
+   "tris": 12,
+   "maps": {
+    "color": "textures/gr_floor_store_albedo.png",
+    "roughness": "textures/gr_floor_store_roughness.png",
+    "normal": "textures/gr_floor_store_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -35.7,
+    -1.0,
+    -29.7
+   ],
+   "bbox_max": [
+    35.7,
+    0.0,
+    -13.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_roof",
+   "material": "gr_roof",
+   "tris": 2292,
+   "maps": {
+    "color": "textures/gr_roof_albedo.png",
+    "roughness": "textures/gr_roof_roughness.png",
+    "normal": "textures/gr_roof_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -35.7,
+    0.733,
+    -29.7
+   ],
+   "bbox_max": [
+    35.7,
+    14.5,
+    29.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_wall_low",
+   "material": "gr_wall_low",
+   "tris": 544,
+   "maps": {
+    "color": "textures/gr_wall_low_albedo.png",
+    "roughness": "textures/gr_wall_low_roughness.png",
+    "normal": "textures/gr_wall_low_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.65,
+    0.0,
+    -27.9
+   ],
+   "bbox_max": [
+    34.65,
+    4.0,
+    27.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_wall_up",
+   "material": "gr_wall_up",
+   "tris": 1202,
+   "maps": {
+    "color": "textures/gr_wall_up_albedo.png",
+    "roughness": "textures/gr_wall_up_roughness.png",
+    "normal": "textures/gr_wall_up_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.65,
+    0.0,
+    -28.0
+   ],
+   "bbox_max": [
+    34.65,
+    13.0,
+    27.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_rust",
+   "material": "gr_rust",
+   "tris": 2060,
+   "maps": {
+    "color": "textures/gr_rust_albedo.png",
+    "roughness": "textures/gr_rust_roughness.png",
+    "normal": "textures/gr_rust_normal.png",
+    "metalness": "textures/gr_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.125,
+    -0.225,
+    -17.65
+   ],
+   "bbox_max": [
+    34.125,
+    12.85,
+    28.125
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_curb",
+   "material": "gr_curb",
+   "tris": 1296,
+   "maps": {
+    "color": "textures/gr_curb_albedo.png",
+    "roughness": "textures/gr_curb_roughness.png",
+    "normal": "textures/gr_curb_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.65,
+    0.0,
+    -28.0
+   ],
+   "bbox_max": [
+    34.65,
+    0.6,
+    -13.38
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_debris",
+   "material": "gr_debris",
+   "tris": 7920,
+   "maps": {
+    "color": "textures/gr_debris_albedo.png",
+    "roughness": "textures/gr_debris_roughness.png",
+    "normal": "textures/gr_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.732,
+    -0.448,
+    -24.3
+   ],
+   "bbox_max": [
+    34.024,
+    3.04,
+    30.964
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_ctile",
+   "material": "gr_ctile",
+   "tris": 576,
+   "maps": {
+    "color": "textures/gr_ctile_albedo.png",
+    "roughness": "textures/gr_ctile_roughness.png",
+    "normal": "textures/gr_ctile_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.938,
+    7.986,
+    -11.925
+   ],
+   "bbox_max": [
+    33.925,
+    11.56,
+    27.928
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_dark",
+   "material": "gr_dark",
+   "tris": 4048,
+   "maps": {
+    "color": "textures/gr_dark_albedo.png",
+    "roughness": "textures/gr_dark_roughness.png",
+    "normal": "textures/gr_dark_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.089,
+    1.535,
+    -20.069
+   ],
+   "bbox_max": [
+    33.41,
+    13.0,
+    27.51
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_caged_hanging_light__caged_hanging_light",
+   "material": "caged_hanging_light__caged_hanging_light",
+   "tris": 4000,
+   "maps": {
+    "color": "textures/caged_hanging_light__caged_hanging_light_albedo.png",
+    "roughness": "textures/caged_hanging_light__caged_hanging_light_roughness.png",
+    "normal": "textures/caged_hanging_light__caged_hanging_light_normal.png",
+    "metalness": "textures/caged_hanging_light__caged_hanging_light_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -22.94,
+    8.6,
+    -20.527
+   ],
+   "bbox_max": [
+    -10.06,
+    11.898,
+    8.524
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_glow_a",
+   "material": "glow_a",
+   "tris": 336,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -21.18,
+    9.02,
+    -20.18
+   ],
+   "bbox_max": [
+    -11.82,
+    10.18,
+    8.18
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_steel_frame_shelves_01__steel_frame_shelves_01",
+   "material": "steel_frame_shelves_01__steel_frame_shelves_01",
+   "tris": 15750,
+   "maps": {
+    "color": "textures/steel_frame_shelves_01__steel_frame_shelves_01_albedo.png",
+    "roughness": "textures/steel_frame_shelves_01__steel_frame_shelves_01_roughness.png",
+    "normal": "textures/steel_frame_shelves_01__steel_frame_shelves_01_normal.png",
+    "metalness": "textures/steel_frame_shelves_01__steel_frame_shelves_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.328,
+    -0.011,
+    -27.784
+   ],
+   "bbox_max": [
+    25.118,
+    8.325,
+    13.991
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_long_life_food__long_life_food",
+   "material": "long_life_food__long_life_food",
+   "tris": 9450,
+   "maps": {
+    "color": "textures/long_life_food__long_life_food_albedo.png",
+    "roughness": "textures/long_life_food__long_life_food_roughness.png",
+    "normal": "textures/long_life_food__long_life_food_normal.png",
+    "metalness": "textures/long_life_food__long_life_food_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.536,
+    0.0,
+    -17.672
+   ],
+   "bbox_max": [
+    33.578,
+    6.541,
+    25.932
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_cardboard_box_01__cardboard_box_01",
+   "material": "cardboard_box_01__cardboard_box_01",
+   "tris": 7476,
+   "maps": {
+    "color": "textures/cardboard_box_01__cardboard_box_01_albedo.png",
+    "roughness": "textures/cardboard_box_01__cardboard_box_01_roughness.png",
+    "normal": "textures/cardboard_box_01__cardboard_box_01_normal.png",
+    "metalness": "textures/cardboard_box_01__cardboard_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.442,
+    -0.028,
+    -27.806
+   ],
+   "bbox_max": [
+    33.278,
+    6.891,
+    23.01
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_plastic_bottle_gallon__plastic_bottle_gallon",
+   "material": "plastic_bottle_gallon__plastic_bottle_gallon",
+   "tris": 3960,
+   "maps": {
+    "color": "textures/plastic_bottle_gallon__plastic_bottle_gallon_albedo.png",
+    "roughness": "textures/plastic_bottle_gallon__plastic_bottle_gallon_roughness.png",
+    "normal": "textures/plastic_bottle_gallon__plastic_bottle_gallon_normal.png",
+    "metalness": "textures/plastic_bottle_gallon__plastic_bottle_gallon_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.625,
+    0.0,
+    -11.618
+   ],
+   "bbox_max": [
+    32.358,
+    6.89,
+    24.925
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_russian_food_cans_01__russian_food_cans_01",
+   "material": "russian_food_cans_01__russian_food_cans_01",
+   "tris": 2700,
+   "maps": {
+    "color": "textures/russian_food_cans_01__russian_food_cans_01_albedo.png",
+    "roughness": "textures/russian_food_cans_01__russian_food_cans_01_roughness.png",
+    "normal": "textures/russian_food_cans_01__russian_food_cans_01_normal.png",
+    "metalness": "textures/russian_food_cans_01__russian_food_cans_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.667,
+    0.001,
+    -20.365
+   ],
+   "bbox_max": [
+    33.594,
+    6.072,
+    26.159
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_can_rusted__can_rusted",
+   "material": "can_rusted__can_rusted",
+   "tris": 4000,
+   "maps": {
+    "color": "textures/can_rusted__can_rusted_albedo.png",
+    "roughness": "textures/can_rusted__can_rusted_roughness.png",
+    "normal": "textures/can_rusted__can_rusted_normal.png",
+    "metalness": "textures/can_rusted__can_rusted_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.449,
+    0.005,
+    -20.669
+   ],
+   "bbox_max": [
+    33.693,
+    6.452,
+    23.215
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_wooden_display_shelves_01__wooden_display_shelves_01",
+   "material": "wooden_display_shelves_01__wooden_display_shelves_01",
+   "tris": 7200,
+   "maps": {
+    "color": "textures/wooden_display_shelves_01__wooden_display_shelves_01_albedo.png",
+    "roughness": "textures/wooden_display_shelves_01__wooden_display_shelves_01_roughness.png",
+    "normal": "textures/wooden_display_shelves_01__wooden_display_shelves_01_normal.png",
+    "metalness": "textures/wooden_display_shelves_01__wooden_display_shelves_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.764,
+    0.004,
+    -21.993
+   ],
+   "bbox_max": [
+    33.764,
+    5.178,
+    10.793
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_industrial_storage_cart__industrial_storage_cart",
+   "material": "industrial_storage_cart__industrial_storage_cart",
+   "tris": 1800,
+   "maps": {
+    "color": "textures/industrial_storage_cart__industrial_storage_cart_albedo.png",
+    "roughness": "textures/industrial_storage_cart__industrial_storage_cart_roughness.png",
+    "normal": "textures/industrial_storage_cart__industrial_storage_cart_normal.png",
+    "metalness": "textures/industrial_storage_cart__industrial_storage_cart_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.242,
+    -0.023,
+    16.466
+   ],
+   "bbox_max": [
+    6.855,
+    5.198,
+    25.534
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_rebar",
+   "material": "gr_rebar",
+   "tris": 48,
+   "maps": {
+    "color": "textures/gr_rebar_albedo.png",
+    "roughness": "textures/gr_rebar_roughness.png",
+    "normal": "textures/gr_rebar_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    14.12,
+    1.826,
+    0.051
+   ],
+   "bbox_max": [
+    19.791,
+    5.774,
+    4.946
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_puddle",
+   "material": "puddle",
+   "tris": 18,
+   "maps": {
+    "color": "textures/puddle_albedo.png",
+    "roughness": "textures/puddle_roughness.png",
+    "normal": "textures/puddle_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -28.75,
+    0.04,
+    -24.245
+   ],
+   "bbox_max": [
+    31.758,
+    0.052,
+    28.161
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_moss_floor",
+   "material": "gr_moss_floor",
+   "tris": 2,
+   "maps": {
+    "color": "textures/gr_moss_floor_albedo.png",
+    "roughness": "textures/gr_moss_floor_roughness.png",
+    "normal": "textures/gr_moss_floor_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    8.0,
+    0.03,
+    -3.0
+   ],
+   "bbox_max": [
+    24.0,
+    0.03,
+    9.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_leaves",
+   "material": "gr_leaves",
+   "tris": 12,
+   "maps": {
+    "color": "textures/gr_leaves_albedo.png",
+    "roughness": "textures/gr_leaves_roughness.png",
+    "normal": "textures/gr_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.348,
+    0.034,
+    -26.598
+   ],
+   "bbox_max": [
+    19.606,
+    0.037,
+    27.157
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_weed_plant_02__weed_plant_02",
+   "material": "weed_plant_02__weed_plant_02",
+   "tris": 972,
+   "maps": {
+    "color": "textures/weed_plant_02__weed_plant_02_albedo.png",
+    "roughness": "textures/weed_plant_02__weed_plant_02_roughness.png",
+    "normal": "textures/weed_plant_02__weed_plant_02_normal.png",
+    "metalness": "textures/weed_plant_02__weed_plant_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.749,
+    3.888,
+    -22.236
+   ],
+   "bbox_max": [
+    21.535,
+    13.314,
+    5.306
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_ivy_leaves",
+   "material": "ivy_leaves",
+   "tris": 1080,
+   "maps": {
+    "color": "textures/ivy_leaves_albedo.png",
+    "roughness": "textures/ivy_leaves_roughness.png",
+    "normal": "textures/ivy_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -7.498,
+    3.092,
+    -23.132
+   ],
+   "bbox_max": [
+    22.48,
+    13.024,
+    6.204
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fern_02__fern_02",
+   "material": "fern_02__fern_02",
+   "tris": 6000,
+   "maps": {
+    "color": "textures/fern_02__fern_02_albedo.png",
+    "roughness": "textures/fern_02__fern_02_roughness.png",
+    "normal": "textures/fern_02__fern_02_normal.png",
+    "metalness": "textures/fern_02__fern_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -35.936,
+    -0.015,
+    -25.563
+   ],
+   "bbox_max": [
+    35.955,
+    1.735,
+    28.557
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_trashbag__trashbag",
+   "material": "trashbag__trashbag",
+   "tris": 3289,
+   "maps": {
+    "color": "textures/trashbag__trashbag_albedo.png",
+    "roughness": "textures/trashbag__trashbag_roughness.png",
+    "normal": "textures/trashbag__trashbag_normal.png",
+    "metalness": "textures/trashbag__trashbag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.821,
+    -0.026,
+    -12.796
+   ],
+   "bbox_max": [
+    31.782,
+    1.99,
+    27.439
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_plastic_crate_01__plastic_crate_01",
+   "material": "plastic_crate_01__plastic_crate_01",
+   "tris": 2610,
+   "maps": {
+    "color": "textures/plastic_crate_01__plastic_crate_01_albedo.png",
+    "roughness": "textures/plastic_crate_01__plastic_crate_01_roughness.png",
+    "normal": "textures/plastic_crate_01__plastic_crate_01_normal.png",
+    "metalness": "textures/plastic_crate_01__plastic_crate_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.498,
+    -0.0,
+    23.823
+   ],
+   "bbox_max": [
+    -32.202,
+    1.73,
+    26.877
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_plastic_crate_02__plastic_crate_02",
+   "material": "plastic_crate_02__plastic_crate_02",
+   "tris": 5100,
+   "maps": {
+    "color": "textures/plastic_crate_02__plastic_crate_02_albedo.png",
+    "roughness": "textures/plastic_crate_02__plastic_crate_02_roughness.png",
+    "normal": "textures/plastic_crate_02__plastic_crate_02_normal.png",
+    "metalness": "textures/plastic_crate_02__plastic_crate_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.242,
+    0.012,
+    -27.624
+   ],
+   "bbox_max": [
+    12.384,
+    6.601,
+    26.775
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_grime",
+   "material": "gr_grime",
+   "tris": 14,
+   "maps": {
+    "color": "textures/gr_grime_albedo.png",
+    "roughness": "textures/gr_grime_roughness.png",
+    "normal": "textures/gr_grime_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -31.0,
+    0.025,
+    -26.598
+   ],
+   "bbox_max": [
+    34.964,
+    0.03,
+    24.967
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_wood",
+   "material": "gr_wood",
+   "tris": 936,
+   "maps": {
+    "color": "textures/gr_wood_albedo.png",
+    "roughness": "textures/gr_wood_roughness.png",
+    "normal": "textures/gr_wood_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.9,
+    0.0,
+    -26.136
+   ],
+   "bbox_max": [
+    24.874,
+    8.5,
+    26.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_wooden_crate_02__wooden_crate_02",
+   "material": "wooden_crate_02__wooden_crate_02",
+   "tris": 6800,
+   "maps": {
+    "color": "textures/wooden_crate_02__wooden_crate_02_albedo.png",
+    "roughness": "textures/wooden_crate_02__wooden_crate_02_roughness.png",
+    "normal": "textures/wooden_crate_02__wooden_crate_02_normal.png",
+    "metalness": "textures/wooden_crate_02__wooden_crate_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -23.881,
+    0.001,
+    -27.434
+   ],
+   "bbox_max": [
+    21.381,
+    3.195,
+    26.934
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_barrel_03__barrel_03",
+   "material": "barrel_03__barrel_03",
+   "tris": 2800,
+   "maps": {
+    "color": "textures/barrel_03__barrel_03_albedo.png",
+    "roughness": "textures/barrel_03__barrel_03_roughness.png",
+    "normal": "textures/barrel_03__barrel_03_normal.png",
+    "metalness": "textures/barrel_03__barrel_03_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -34.07,
+    -0.0,
+    -27.663
+   ],
+   "bbox_max": [
+    21.555,
+    3.105,
+    17.762
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_metal_office_desk__metal_office_desk",
+   "material": "metal_office_desk__metal_office_desk",
+   "tris": 2000,
+   "maps": {
+    "color": "textures/metal_office_desk__metal_office_desk_albedo.png",
+    "roughness": "textures/metal_office_desk__metal_office_desk_roughness.png",
+    "normal": "textures/metal_office_desk__metal_office_desk_normal.png",
+    "metalness": "textures/metal_office_desk__metal_office_desk_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    26.17,
+    0.0,
+    -26.077
+   ],
+   "bbox_max": [
+    32.83,
+    2.622,
+    -22.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_painted_wooden_chair_01__painted_wooden_chair_01",
+   "material": "painted_wooden_chair_01__painted_wooden_chair_01",
+   "tris": 724,
+   "maps": {
+    "color": "textures/painted_wooden_chair_01__painted_wooden_chair_01_albedo.png",
+    "roughness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_roughness.png",
+    "normal": "textures/painted_wooden_chair_01__painted_wooden_chair_01_normal.png",
+    "metalness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    28.581,
+    0.0,
+    -23.499
+   ],
+   "bbox_max": [
+    30.019,
+    3.185,
+    -21.701
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_wooden_bookshelf_worn__wooden_bookshelf_worn",
+   "material": "wooden_bookshelf_worn__wooden_bookshelf_worn",
+   "tris": 1800,
+   "maps": {
+    "color": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_albedo.png",
+    "roughness": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_roughness.png",
+    "normal": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_normal.png",
+    "metalness": "textures/wooden_bookshelf_worn__wooden_bookshelf_worn_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    21.712,
+    -0.0,
+    -28.068
+   ],
+   "bbox_max": [
+    26.287,
+    6.871,
+    -26.132
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_moss_a",
+   "material": "gr_moss_a",
+   "tris": 12,
+   "maps": {
+    "color": "textures/gr_moss_a_albedo.png",
+    "roughness": "textures/gr_moss_a_roughness.png",
+    "normal": "textures/gr_moss_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.9,
+    0.0,
+    -27.9
+   ],
+   "bbox_max": [
+    33.9,
+    2.745,
+    27.58
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_moss_b",
+   "material": "gr_moss_b",
+   "tris": 26,
+   "maps": {
+    "color": "textures/gr_moss_b_albedo.png",
+    "roughness": "textures/gr_moss_b_roughness.png",
+    "normal": "textures/gr_moss_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.9,
+    0.0,
+    -27.78
+   ],
+   "bbox_max": [
+    33.9,
+    3.352,
+    27.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_stain_a",
+   "material": "gr_stain_a",
+   "tris": 36,
+   "maps": {
+    "color": "textures/gr_stain_a_albedo.png",
+    "roughness": "textures/gr_stain_a_roughness.png",
+    "normal": "textures/gr_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.9,
+    6.53,
+    -27.9
+   ],
+   "bbox_max": [
+    33.9,
+    15.319,
+    27.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_stain_b",
+   "material": "gr_stain_b",
+   "tris": 10,
+   "maps": {
+    "color": "textures/gr_stain_b_albedo.png",
+    "roughness": "textures/gr_stain_b_roughness.png",
+    "normal": "textures/gr_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.9,
+    6.518,
+    -27.9
+   ],
+   "bbox_max": [
+    33.85,
+    15.228,
+    14.498
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_shutter_metal",
+   "material": "gr_shutter_metal",
+   "tris": 204,
+   "maps": {
+    "color": "textures/gr_shutter_metal_albedo.png",
+    "roughness": "textures/gr_shutter_metal_roughness.png",
+    "normal": "textures/gr_shutter_metal_normal.png",
+    "metalness": "textures/gr_shutter_metal_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.9,
+    -0.001,
+    -13.229
+   ],
+   "bbox_max": [
+    21.75,
+    9.5,
+    27.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_tarp",
+   "material": "gr_tarp",
+   "tris": 336,
+   "maps": {
+    "color": "textures/gr_tarp_albedo.png",
+    "roughness": "textures/gr_tarp_roughness.png",
+    "normal": "textures/gr_tarp_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -34.874,
+    0.0,
+    -11.55
+   ],
+   "bbox_max": [
+    31.048,
+    10.358,
+    26.95
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_rollershutter_door__rollershutter_door",
+   "material": "rollershutter_door__rollershutter_door",
+   "tris": 1104,
+   "maps": {
+    "color": "textures/rollershutter_door__rollershutter_door_albedo.png",
+    "roughness": "textures/rollershutter_door__rollershutter_door_roughness.png",
+    "normal": "textures/rollershutter_door__rollershutter_door_normal.png",
+    "metalness": "textures/rollershutter_door__rollershutter_door_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -24.607,
+    4.4,
+    -3.6
+   ],
+   "bbox_max": [
+    -19.393,
+    11.193,
+    19.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_gr_signboard",
+   "material": "gr_signboard",
+   "tris": 96,
+   "maps": {
+    "color": "textures/gr_signboard_albedo.png",
+    "roughness": "textures/gr_signboard_roughness.png",
+    "normal": "textures/gr_signboard_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -31.85,
+    0.5,
+    -13.19
+   ],
+   "bbox_max": [
+    33.59,
+    11.5,
+    27.69
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_cloth_a",
+   "material": "fk_cloth_a",
+   "tris": 60,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.979,
+    19.868,
+    32.8
+   ],
+   "bbox_max": [
+    22.219,
+    44.11,
+    32.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_tin",
+   "material": "fk_tin",
+   "tris": 140,
+   "maps": {
+    "color": "textures/fk_tin_albedo.png",
+    "roughness": "textures/fk_tin_roughness.png",
+    "normal": "textures/fk_tin_normal.png",
+    "metalness": "textures/fk_tin_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -14.963,
+    16.51,
+    -13.765
+   ],
+   "bbox_max": [
+    28.067,
+    61.429,
+    34.54
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_cloth_b",
+   "material": "fk_cloth_b",
+   "tris": 36,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.811,
+    41.748,
+    32.8
+   ],
+   "bbox_max": [
+    -5.583,
+    44.11,
+    32.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_cloth_d",
+   "material": "fk_cloth_d",
+   "tris": 48,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.679,
+    31.216,
+    32.8
+   ],
+   "bbox_max": [
+    26.711,
+    44.11,
+    32.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_cloth_c",
+   "material": "fk_cloth_c",
+   "tris": 12,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    25.024,
+    41.775,
+    32.8
+   ],
+   "bbox_max": [
+    25.75,
+    44.11,
+    32.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_exterior_aircon_unit__exterior_aircon_unit_rusted_02",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_rusted_02",
+   "tris": 75,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -37.025,
+    18.919,
+    28.919
+   ],
+   "bbox_max": [
+    5.287,
+    32.96,
+    30.775
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_grate",
+   "material": "fk_grate",
+   "tris": 180,
+   "maps": {
+    "color": "textures/fk_grate_albedo.png",
+    "roughness": "textures/fk_grate_roughness.png",
+    "normal": "textures/fk_grate_normal.png",
+    "metalness": "textures/fk_grate_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -30.0,
+    15.35,
+    29.85
+   ],
+   "bbox_max": [
+    12.5,
+    26.65,
+    34.3
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Sign_grocery",
+   "material": "Sign_grocery",
+   "tris": 2,
+   "maps": {
+    "color": "textures/Sign_grocery_albedo.png",
+    "roughness": "textures/Sign_grocery_roughness.png",
+    "normal": "textures/Sign_grocery_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -4.5,
+    23.5,
+    33.26
+   ],
+   "bbox_max": [
+    12.5,
+    29.5,
+    33.26
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Sign_grocery_glow",
+   "material": "Sign_grocery_glow",
+   "tris": 2,
+   "maps": {
+    "color": "textures/Sign_grocery_glow_albedo.png",
+    "roughness": "textures/Sign_grocery_glow_roughness.png",
+    "normal": "textures/Sign_grocery_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -4.5,
+    23.5,
+    33.32
+   ],
+   "bbox_max": [
+    12.5,
+    29.5,
+    33.32
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Blade_bladeA",
+   "material": "Blade_bladeA",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_bladeA_albedo.png",
+    "roughness": "textures/Blade_bladeA_roughness.png",
+    "normal": "textures/Blade_bladeA_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.28,
+    16.5,
+    31.0
+   ],
+   "bbox_max": [
+    -17.72,
+    24.5,
+    34.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Blade_bladeA_glow",
+   "material": "Blade_bladeA_glow",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_bladeA_glow_albedo.png",
+    "roughness": "textures/Blade_bladeA_glow_roughness.png",
+    "normal": "textures/Blade_bladeA_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.34,
+    16.5,
+    31.0
+   ],
+   "bbox_max": [
+    -17.66,
+    24.5,
+    34.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Blade_bladeB",
+   "material": "Blade_bladeB",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_bladeB_albedo.png",
+    "roughness": "textures/Blade_bladeB_roughness.png",
+    "normal": "textures/Blade_bladeB_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    23.72,
+    16.0,
+    31.0
+   ],
+   "bbox_max": [
+    24.28,
+    23.0,
+    34.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_Blade_bladeB_glow",
+   "material": "Blade_bladeB_glow",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_bladeB_glow_albedo.png",
+    "roughness": "textures/Blade_bladeB_glow_roughness.png",
+    "normal": "textures/Blade_bladeB_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    23.66,
+    16.0,
+    31.0
+   ],
+   "bbox_max": [
+    24.34,
+    23.0,
+    34.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_fk_emit_1.00_0.84_0.52_1.6",
+   "material": "fk_emit_1.00_0.84_0.52_1.6",
+   "tris": 160,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -5.0,
+    9.96,
+    30.7
+   ],
+   "bbox_max": [
+    5.0,
+    12.04,
+    32.3
+   ],
+   "collide": false
+  },
+  {
+   "name": "grocery_exterior_aircon_unit__exterior_aircon_unit_rusted_01",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_rusted_01",
+   "tris": 2175,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -37.025,
+    18.895,
+    28.875
+   ],
+   "bbox_max": [
+    5.276,
+    32.936,
+    30.835
+   ],
+   "collide": false
+  }
+ ],
+ "colliders": [
+  {
+   "name": "S_wall_W",
+   "kind": "box",
+   "center": [
+    -19.0,
+    7.25,
+    28.7
+   ],
+   "size": [
+    33.4,
+    14.5,
+    2.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "S_wall_E",
+   "kind": "box",
+   "center": [
+    19.0,
+    7.25,
+    28.7
+   ],
+   "size": [
+    33.4,
+    14.5,
+    2.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "floor_sales",
+   "kind": "box",
+   "center": [
+    0,
+    -0.5,
+    8.1
+   ],
+   "size": [
+    71.4,
+    1,
+    43.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "floor_store",
+   "kind": "box",
+   "center": [
+    0,
+    -0.5,
+    -21.6
+   ],
+   "size": [
+    71.4,
+    1,
+    16.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "roof",
+   "kind": "box",
+   "center": [
+    0,
+    13.75,
+    0
+   ],
+   "size": [
+    71.4,
+    1.5,
+    59.4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "W_0",
+   "kind": "box",
+   "center": [
+    -34.8,
+    18.1,
+    -0.0
+   ],
+   "size": [
+    59.40000090422453,
+    36.2,
+    1.8
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "E_0",
+   "kind": "box",
+   "center": [
+    34.8,
+    18.1,
+    -0.0
+   ],
+   "size": [
+    59.40000090422453,
+    36.2,
+    1.8
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "N_0",
+   "kind": "box",
+   "center": [
+    0.0,
+    18.1,
+    -28.8
+   ],
+   "size": [
+    71.4000031457895,
+    36.2,
+    1.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_lo_0",
+   "kind": "box",
+   "center": [
+    -29.325,
+    2.0,
+    -14.0
+   ],
+   "size": [
+    10.649999999999999,
+    4.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_lo_1",
+   "kind": "box",
+   "center": [
+    -3.0,
+    2.0,
+    -14.0
+   ],
+   "size": [
+    30.0,
+    4.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_lo_2",
+   "kind": "box",
+   "center": [
+    28.325,
+    2.0,
+    -14.0
+   ],
+   "size": [
+    12.650001691017302,
+    4.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_up_0",
+   "kind": "box",
+   "center": [
+    -29.325,
+    8.5,
+    -14.0
+   ],
+   "size": [
+    10.649999999999999,
+    9.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_up_1",
+   "kind": "box",
+   "center": [
+    -21.0,
+    10.5,
+    -14.0
+   ],
+   "size": [
+    6.0,
+    5.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_up_2",
+   "kind": "box",
+   "center": [
+    -3.0,
+    8.5,
+    -14.0
+   ],
+   "size": [
+    30.0,
+    9.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_up_3",
+   "kind": "box",
+   "center": [
+    17.0,
+    11.25,
+    -14.0
+   ],
+   "size": [
+    10.0,
+    3.5,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "P_up_4",
+   "kind": "box",
+   "center": [
+    28.325,
+    8.5,
+    -14.0
+   ],
+   "size": [
+    12.650001691017302,
+    9.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_2",
+   "kind": "box",
+   "center": [
+    -12.439,
+    3.568,
+    9.473
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 266.8522795212287,
+   "yaw_deg_about_up": 266.8522795212287
+  },
+  {
+   "name": "steel_frame_shelves_01_13",
+   "kind": "box",
+   "center": [
+    -12.76,
+    3.568,
+    5.039
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 269.34950616029107,
+   "yaw_deg_about_up": 269.34950616029107
+  },
+  {
+   "name": "shelf_fallen_B_-1_3",
+   "kind": "box",
+   "center": [
+    -15.885,
+    1.7,
+    2.368
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_18",
+   "kind": "box",
+   "center": [
+    -12.469,
+    3.568,
+    -1.749
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 266.85359511393506,
+   "yaw_deg_about_up": 266.85359511393506
+  },
+  {
+   "name": "steel_frame_shelves_01_25",
+   "kind": "box",
+   "center": [
+    -11.921,
+    3.568,
+    -4.969
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 270.2242488029819,
+   "yaw_deg_about_up": 270.2242488029819
+  },
+  {
+   "name": "steel_frame_shelves_01_36",
+   "kind": "box",
+   "center": [
+    -10.187,
+    3.568,
+    12.929
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 86.05402035188976,
+   "yaw_deg_about_up": 86.05402035188976
+  },
+  {
+   "name": "shelf_fallen_B_1_1",
+   "kind": "box",
+   "center": [
+    -7.409,
+    1.7,
+    9.685
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_40",
+   "kind": "box",
+   "center": [
+    -10.142,
+    3.568,
+    4.774
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 84.61574341256889,
+   "yaw_deg_about_up": 84.61574341256889
+  },
+  {
+   "name": "shelf_fallen_B_1_5",
+   "kind": "box",
+   "center": [
+    -6.905,
+    1.7,
+    -6.052
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_49",
+   "kind": "box",
+   "center": [
+    9.015,
+    3.568,
+    12.489
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 271.3944720229005,
+   "yaw_deg_about_up": 271.3944720229005
+  },
+  {
+   "name": "steel_frame_shelves_01_56",
+   "kind": "box",
+   "center": [
+    9.372,
+    3.568,
+    5.068
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 276.72121395207034,
+   "yaw_deg_about_up": 276.72121395207034
+  },
+  {
+   "name": "shelf_fallen_C_-1_3",
+   "kind": "box",
+   "center": [
+    5.794,
+    1.7,
+    1.818
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_66",
+   "kind": "box",
+   "center": [
+    9.008,
+    3.568,
+    -1.711
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 271.14445219816844,
+   "yaw_deg_about_up": 271.14445219816844
+  },
+  {
+   "name": "steel_frame_shelves_01_71",
+   "kind": "box",
+   "center": [
+    9.211,
+    3.568,
+    -5.514
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 271.9543042194196,
+   "yaw_deg_about_up": 271.9543042194196
+  },
+  {
+   "name": "shelf_fallen_C_1_0",
+   "kind": "box",
+   "center": [
+    14.635,
+    1.7,
+    12.889
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_80",
+   "kind": "box",
+   "center": [
+    10.51,
+    3.568,
+    9.606
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 94.32856210700116,
+   "yaw_deg_about_up": 94.32856210700116
+  },
+  {
+   "name": "steel_frame_shelves_01_87",
+   "kind": "box",
+   "center": [
+    10.717,
+    3.568,
+    5.13
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 95.6878791722905,
+   "yaw_deg_about_up": 95.6878791722905
+  },
+  {
+   "name": "steel_frame_shelves_01_96",
+   "kind": "box",
+   "center": [
+    10.475,
+    3.568,
+    1.131
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 91.87779223285271,
+   "yaw_deg_about_up": 91.87779223285271
+  },
+  {
+   "name": "steel_frame_shelves_01_103",
+   "kind": "box",
+   "center": [
+    10.558,
+    3.568,
+    -1.796
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 85.86110649593606,
+   "yaw_deg_about_up": 85.86110649593606
+  },
+  {
+   "name": "steel_frame_shelves_01_115",
+   "kind": "box",
+   "center": [
+    21.479,
+    3.568,
+    13.007
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 270.22575451311195,
+   "yaw_deg_about_up": 270.22575451311195
+  },
+  {
+   "name": "shelf_fallen_D_-1_1",
+   "kind": "box",
+   "center": [
+    17.59,
+    1.7,
+    9.574
+   ],
+   "size": [
+    7.1,
+    3.4,
+    3.66
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "steel_frame_shelves_01_119",
+   "kind": "box",
+   "center": [
+    21.399,
+    3.568,
+    -5.355
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 268.8375870041772,
+   "yaw_deg_about_up": 268.8375870041772
+  },
+  {
+   "name": "steel_frame_shelves_01_126",
+   "kind": "box",
+   "center": [
+    23.018,
+    3.568,
+    13.157
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 96.12429472473819,
+   "yaw_deg_about_up": 96.12429472473819
+  },
+  {
+   "name": "steel_frame_shelves_01_129",
+   "kind": "box",
+   "center": [
+    22.492,
+    3.568,
+    9.175
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 91.7040883699175,
+   "yaw_deg_about_up": 91.7040883699175
+  },
+  {
+   "name": "steel_frame_shelves_01_137",
+   "kind": "box",
+   "center": [
+    23.293,
+    3.568,
+    -2.343
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 90.67555213924358,
+   "yaw_deg_about_up": 90.67555213924358
+  },
+  {
+   "name": "steel_frame_shelves_01_143",
+   "kind": "box",
+   "center": [
+    22.536,
+    3.568,
+    -5.399
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 96.07585635442382,
+   "yaw_deg_about_up": 96.07585635442382
+  },
+  {
+   "name": "wooden_display_shelves_01_151",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    9.0
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_156",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    5.3
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_160",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    1.6
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_164",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    -5.8
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_168",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    -9.5
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_171",
+   "kind": "box",
+   "center": [
+    -33.15,
+    2.587,
+    -16.9
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "wooden_display_shelves_01_173",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -1.7
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_display_shelves_01_180",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -5.4
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_display_shelves_01_184",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -9.1
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_display_shelves_01_186",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -12.8
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_display_shelves_01_187",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -16.5
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_display_shelves_01_188",
+   "kind": "box",
+   "center": [
+    33.15,
+    2.587,
+    -20.2
+   ],
+   "size": [
+    1.228227138519287,
+    5.173595428466797,
+    3.585907220840454
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "industrial_storage_cart_193",
+   "kind": "box",
+   "center": [
+    -8,
+    1.96,
+    24
+   ],
+   "size": [
+    4.497373104095459,
+    3.920769453048706,
+    3.0672178268432617
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "cart_fallen",
+   "kind": "box",
+   "center": [
+    4.6,
+    1.8,
+    18
+   ],
+   "size": [
+    4.5,
+    3.6,
+    3.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "collapse_pile",
+   "kind": "box",
+   "center": [
+    16,
+    1.8,
+    2
+   ],
+   "size": [
+    9,
+    3.6,
+    6.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "plastic_crate_01_266",
+   "kind": "box",
+   "center": [
+    -33,
+    0.44,
+    26
+   ],
+   "size": [
+    0.996086061000824,
+    0.8800395727157593,
+    1.7540181875228882
+   ],
+   "yaw": 5,
+   "yaw_deg_about_up": 5
+  },
+  {
+   "name": "plastic_crate_01_267",
+   "kind": "box",
+   "center": [
+    -33,
+    0.44,
+    24.7
+   ],
+   "size": [
+    0.996086061000824,
+    0.8800395727157593,
+    1.7540181875228882
+   ],
+   "yaw": 20,
+   "yaw_deg_about_up": 20
+  },
+  {
+   "name": "plastic_crate_02_269",
+   "kind": "box",
+   "center": [
+    5.5,
+    0.42,
+    14.5
+   ],
+   "size": [
+    1.6833195686340332,
+    0.8391098380088806,
+    1.3484182357788086
+   ],
+   "yaw": 25,
+   "yaw_deg_about_up": 25
+  },
+  {
+   "name": "plastic_crate_02_270",
+   "kind": "box",
+   "center": [
+    7.8,
+    0.42,
+    13
+   ],
+   "size": [
+    1.6833195686340332,
+    0.8391098380088806,
+    1.3484182357788086
+   ],
+   "yaw": -40,
+   "yaw_deg_about_up": -40
+  },
+  {
+   "name": "pal_-30_18",
+   "kind": "box",
+   "center": [
+    -30,
+    0.3,
+    -18
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "stack_-30_18",
+   "kind": "box",
+   "center": [
+    -30,
+    1.4,
+    -18
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "pal_-30_22",
+   "kind": "box",
+   "center": [
+    -30,
+    0.3,
+    -22.5
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": 5,
+   "yaw_deg_about_up": 5
+  },
+  {
+   "name": "stack_-30_22",
+   "kind": "box",
+   "center": [
+    -30,
+    1.4,
+    -22.5
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": 5,
+   "yaw_deg_about_up": 5
+  },
+  {
+   "name": "pal_-24_24",
+   "kind": "box",
+   "center": [
+    -24,
+    0.3,
+    -24
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "stack_-24_24",
+   "kind": "box",
+   "center": [
+    -24,
+    1.4,
+    -24
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "pal_-8_18",
+   "kind": "box",
+   "center": [
+    -8,
+    0.3,
+    -17.5
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "stack_-8_18",
+   "kind": "box",
+   "center": [
+    -8,
+    1.4,
+    -17.5
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "pal_2_24",
+   "kind": "box",
+   "center": [
+    2,
+    0.3,
+    -24
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": 15,
+   "yaw_deg_about_up": 15
+  },
+  {
+   "name": "stack_2_24",
+   "kind": "box",
+   "center": [
+    2,
+    1.4,
+    -24
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": 15,
+   "yaw_deg_about_up": 15
+  },
+  {
+   "name": "pal_10_18",
+   "kind": "box",
+   "center": [
+    10,
+    0.3,
+    -18
+   ],
+   "size": [
+    4.0,
+    0.6,
+    3.3
+   ],
+   "yaw": -8,
+   "yaw_deg_about_up": -8
+  },
+  {
+   "name": "stack_10_18",
+   "kind": "box",
+   "center": [
+    10,
+    1.4,
+    -18
+   ],
+   "size": [
+    4.1,
+    2.6,
+    3.4
+   ],
+   "yaw": -8,
+   "yaw_deg_about_up": -8
+  },
+  {
+   "name": "cardboard_box_01_311",
+   "kind": "box",
+   "center": [
+    -17.5,
+    0.584,
+    -17
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 20,
+   "yaw_deg_about_up": 20
+  },
+  {
+   "name": "cardboard_box_01_312",
+   "kind": "box",
+   "center": [
+    -18.5,
+    0.584,
+    -18.1
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 80,
+   "yaw_deg_about_up": 80
+  },
+  {
+   "name": "cardboard_box_01_313",
+   "kind": "box",
+   "center": [
+    4,
+    0.584,
+    -18.5
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 40,
+   "yaw_deg_about_up": 40
+  },
+  {
+   "name": "cardboard_box_01_314",
+   "kind": "box",
+   "center": [
+    -9.2,
+    0.584,
+    -24.6
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 10,
+   "yaw_deg_about_up": 10
+  },
+  {
+   "name": "cardboard_box_01_315",
+   "kind": "box",
+   "center": [
+    9.5,
+    0.584,
+    -24.5
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 70,
+   "yaw_deg_about_up": 70
+  },
+  {
+   "name": "cardboard_box_01_316",
+   "kind": "box",
+   "center": [
+    -26.5,
+    0.584,
+    -18
+   ],
+   "size": [
+    1.274688959121704,
+    1.1687041521072388,
+    1.713759422302246
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "barrel_03_317",
+   "kind": "box",
+   "center": [
+    -33,
+    1.553,
+    -18
+   ],
+   "size": [
+    2.1246469020843506,
+    3.105193614959717,
+    2.124976634979248
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "barrel_03_318",
+   "kind": "box",
+   "center": [
+    -32.2,
+    1.553,
+    -20.6
+   ],
+   "size": [
+    2.1246469020843506,
+    3.105193614959717,
+    2.124976634979248
+   ],
+   "yaw": 50,
+   "yaw_deg_about_up": 50
+  },
+  {
+   "name": "barrel_03_319",
+   "kind": "box",
+   "center": [
+    20.5,
+    1.553,
+    -26.6
+   ],
+   "size": [
+    2.1246469020843506,
+    3.105193614959717,
+    2.124976634979248
+   ],
+   "yaw": 100,
+   "yaw_deg_about_up": 100
+  },
+  {
+   "name": "wooden_crate_02_320",
+   "kind": "box",
+   "center": [
+    -3.6,
+    0.772,
+    -20.3
+   ],
+   "size": [
+    1.7619061470031738,
+    1.5442315340042114,
+    3.8677315711975098
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "wooden_crate_02_321",
+   "kind": "box",
+   "center": [
+    14.5,
+    0.772,
+    -25.5
+   ],
+   "size": [
+    1.7619061470031738,
+    1.5442315340042114,
+    3.8677315711975098
+   ],
+   "yaw": 10,
+   "yaw_deg_about_up": 10
+  },
+  {
+   "name": "wooden_crate_02_322",
+   "kind": "box",
+   "center": [
+    -23,
+    0.772,
+    -20.5
+   ],
+   "size": [
+    1.7619061470031738,
+    1.5442315340042114,
+    3.8677315711975098
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "steel_frame_shelves_01_323",
+   "kind": "box",
+   "center": [
+    -31.5,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "steel_frame_shelves_01_327",
+   "kind": "box",
+   "center": [
+    -27.84,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "steel_frame_shelves_01_332",
+   "kind": "box",
+   "center": [
+    -24.18,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "steel_frame_shelves_01_337",
+   "kind": "box",
+   "center": [
+    -20.52,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "steel_frame_shelves_01_341",
+   "kind": "box",
+   "center": [
+    7.5,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "steel_frame_shelves_01_344",
+   "kind": "box",
+   "center": [
+    11.16,
+    3.568,
+    -26.95
+   ],
+   "size": [
+    3.653684616088867,
+    7.135860443115234,
+    1.6678626537322998
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "off_S_0",
+   "kind": "box",
+   "center": [
+    23.7,
+    6.5,
+    -17.0
+   ],
+   "size": [
+    3.0,
+    13.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_S_1",
+   "kind": "box",
+   "center": [
+    27.7,
+    10.4,
+    -17.0
+   ],
+   "size": [
+    5,
+    5.2,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_S_2",
+   "kind": "box",
+   "center": [
+    32.35,
+    6.5,
+    -17.0
+   ],
+   "size": [
+    4.299999106802559,
+    13.0,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_W_0",
+   "kind": "box",
+   "center": [
+    22.2,
+    6.5,
+    -22.75
+   ],
+   "size": [
+    10.5,
+    13.0,
+    1.0
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "metal_office_desk_350",
+   "kind": "box",
+   "center": [
+    29.5,
+    1.311,
+    -24.5
+   ],
+   "size": [
+    6.6594133377075195,
+    2.622375011444092,
+    3.1573596000671387
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "wooden_bookshelf_worn_352",
+   "kind": "box",
+   "center": [
+    24.0,
+    3.436,
+    -27.1
+   ],
+   "size": [
+    4.574524879455566,
+    6.871569633483887,
+    1.9357357025146484
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "spine_a0",
+   "kind": "box",
+   "center": [
+    -22,
+    4.5,
+    24.25
+   ],
+   "size": [
+    0.3,
+    9.0,
+    5.5
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "spine_a1",
+   "kind": "box",
+   "center": [
+    -22,
+    4.0,
+    13.4
+   ],
+   "size": [
+    0.3,
+    8.0,
+    5.800000000000001
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "spine_a2",
+   "kind": "box",
+   "center": [
+    -22,
+    4.75,
+    2.4
+   ],
+   "size": [
+    0.3,
+    9.5,
+    5.8
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "spine_a3",
+   "kind": "box",
+   "center": [
+    -22,
+    4.25,
+    -8.85
+   ],
+   "size": [
+    0.3,
+    8.5,
+    6.3
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "div0",
+   "kind": "box",
+   "center": [
+    -30.45,
+    4.0,
+    13.4
+   ],
+   "size": [
+    6.899999999999999,
+    8,
+    0.25
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "div1",
+   "kind": "box",
+   "center": [
+    -30.2,
+    4.25,
+    1.8
+   ],
+   "size": [
+    7.399999999999999,
+    8.5,
+    0.25
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "div2",
+   "kind": "box",
+   "center": [
+    -30.7,
+    3.75,
+    -8
+   ],
+   "size": [
+    6.399999999999999,
+    7.5,
+    0.25
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "ctr0",
+   "kind": "box",
+   "center": [
+    -19.2,
+    1.7,
+    24.2
+   ],
+   "size": [
+    2.4,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ctr1",
+   "kind": "box",
+   "center": [
+    -19.2,
+    1.7,
+    13.4
+   ],
+   "size": [
+    2.4,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ctr2",
+   "kind": "box",
+   "center": [
+    -19.2,
+    1.7,
+    2.4
+   ],
+   "size": [
+    2.4,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ctr3",
+   "kind": "box",
+   "center": [
+    -19.2,
+    1.7,
+    -8.8
+   ],
+   "size": [
+    2.4,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "stallshut0",
+   "kind": "box",
+   "center": [
+    -22,
+    2.2,
+    18.9
+   ],
+   "size": [
+    0.8,
+    4.4,
+    5.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "stallshut1",
+   "kind": "box",
+   "center": [
+    -22,
+    2.2,
+    -3.1
+   ],
+   "size": [
+    0.8,
+    4.4,
+    5.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "barricade",
+   "kind": "box",
+   "center": [
+    17,
+    4.0,
+    -12.2
+   ],
+   "size": [
+    10,
+    8.0,
+    3.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "espine0",
+   "kind": "box",
+   "center": [
+    7.8,
+    4.25,
+    23.0
+   ],
+   "size": [
+    0.3,
+    8.5,
+    7.0
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "ector0",
+   "kind": "box",
+   "center": [
+    5.8,
+    1.7,
+    23.0
+   ],
+   "size": [
+    2.3,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "espine1",
+   "kind": "box",
+   "center": [
+    7.8,
+    4.5,
+    10.25
+   ],
+   "size": [
+    0.3,
+    9.0,
+    7.5
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "ector1",
+   "kind": "box",
+   "center": [
+    5.8,
+    1.7,
+    10.25
+   ],
+   "size": [
+    2.3,
+    3.5,
+    5.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "chic_sheet_w",
+   "kind": "box",
+   "center": [
+    -6.2,
+    3.4,
+    21.5
+   ],
+   "size": [
+    0.3,
+    6.8,
+    5.0
+   ],
+   "yaw": -20,
+   "yaw_deg_about_up": -20
+  },
+  {
+   "name": "chic_sheet_e",
+   "kind": "box",
+   "center": [
+    4.0,
+    3.4,
+    14.8
+   ],
+   "size": [
+    0.3,
+    6.8,
+    4.5
+   ],
+   "yaw": 25,
+   "yaw_deg_about_up": 25
+  },
+  {
+   "name": "chic_barrel",
+   "kind": "box",
+   "center": [
+    3.4,
+    1.5,
+    12.9
+   ],
+   "size": [
+    1.8,
+    3.0,
+    1.8
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "barrel_03_424",
+   "kind": "box",
+   "center": [
+    3.2,
+    1.553,
+    16.7
+   ],
+   "size": [
+    2.1246469020843506,
+    3.105193614959717,
+    2.124976634979248
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "sign_post_a",
+   "kind": "box",
+   "center": [
+    -1.5,
+    4.0,
+    9.1
+   ],
+   "size": [
+    0.3,
+    8.2,
+    0.3
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "G_win_5",
+   "pos": [
+    -15.867,
+    19.89,
+    27.8
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "lamp_hall",
+   "pos": [
+    -12,
+    9.2,
+    8
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 5.78
+  },
+  {
+   "name": "lamp_store",
+   "pos": [
+    -21,
+    10,
+    -20
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 4.67
+  },
+  {
+   "name": "Sign_grocery_lamp",
+   "pos": [
+    4.0,
+    26.5,
+    36.7
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.78
+  },
+  {
+   "name": "Blade_bladeA_lamp",
+   "pos": [
+    -16.8,
+    20.5,
+    32.7
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.28
+  },
+  {
+   "name": "Blade_bladeB_lamp",
+   "pos": [
+    25.2,
+    19.5,
+    32.7
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.28
+  },
+  {
+   "name": "Lantern_lamp_door_a_lamp",
+   "pos": [
+    -4.2,
+    11.0,
+    31.5
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.22
+  }
+ ],
+ "doors": [
+  {
+   "name": "door_front",
+   "center": [
+    0,
+    4.5,
+    28.7
+   ],
+   "width": 4.6,
+   "height": 9,
+   "yaw": 0,
+   "leads_to": "street"
+  },
+  {
+   "name": "door_partition_a",
+   "center": [
+    -21,
+    4,
+    -14.0
+   ],
+   "width": 6,
+   "height": 8,
+   "yaw": 0,
+   "leads_to": "storeroom"
+  },
+  {
+   "name": "door_partition_b",
+   "center": [
+    17,
+    4.5,
+    -14.0
+   ],
+   "width": 10,
+   "height": 9.5,
+   "yaw": 0,
+   "leads_to": "storeroom"
+  },
+  {
+   "name": "door_office",
+   "center": [
+    27.7,
+    3.9,
+    -17
+   ],
+   "width": 5,
+   "height": 7.8,
+   "yaw": 0,
+   "leads_to": "office"
+  }
+ ],
+ "spawn": {
+  "pos": [
+   0,
+   0,
+   24.5
+  ],
+  "yaw": 0
+ },
+ "props": [
+  {
+   "asset": "caged_hanging_light",
+   "pos": [
+    -12,
+    8.6,
+    8
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.8809680938720703,
+    1.050668716430664,
+    2.497753143310547
+   ]
+  },
+  {
+   "asset": "caged_hanging_light",
+   "pos": [
+    -21,
+    9.4,
+    -20
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.8809680938720703,
+    1.050668716430664,
+    2.497753143310547
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -12.439,
+    0,
+    9.473
+   ],
+   "yaw": 266.8522795212287,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.494,
+    0.65,
+    9.121
+   ],
+   "yaw": 257.85957054855396,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.527,
+    0.65,
+    8.124
+   ],
+   "yaw": 298.34184863667844,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.856,
+    0.65,
+    8.429
+   ],
+   "yaw": 205.4095057213105,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -12.525,
+    2.35,
+    10.493
+   ],
+   "yaw": 276.91672994703526,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.777,
+    2.35,
+    10.208
+   ],
+   "yaw": 354.2445417233177,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -12.377,
+    4.05,
+    9.374
+   ],
+   "yaw": 345.04583469084366,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -12.23,
+    4.05,
+    10.319
+   ],
+   "yaw": 64.32699424863046,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -12.746,
+    5.75,
+    8.874
+   ],
+   "yaw": 280.2901885246205,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -12.473,
+    5.75,
+    8.921
+   ],
+   "yaw": 141.6658361669947,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.71,
+    5.95,
+    8.914
+   ],
+   "yaw": 335.7373780112985,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -12.76,
+    0,
+    5.039
+   ],
+   "yaw": 269.34950616029107,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.424,
+    4.05,
+    5.525
+   ],
+   "yaw": 259.8968344317154,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.471,
+    4.05,
+    4.203
+   ],
+   "yaw": 76.78676849026292,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.428,
+    4.05,
+    3.693
+   ],
+   "yaw": 94.27793538269623,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -15.685,
+    0.85,
+    2.368
+   ],
+   "yaw": 263.5198881340967,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -12.469,
+    0,
+    -1.749
+   ],
+   "yaw": 266.85359511393506,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.78,
+    2.35,
+    -2.588
+   ],
+   "yaw": 247.17004212473427,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.119,
+    2.55,
+    -1.666
+   ],
+   "yaw": 340.4690629003789,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.497,
+    4.05,
+    -0.969
+   ],
+   "yaw": 299.2174898265567,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -12.5,
+    4.05,
+    -2.138
+   ],
+   "yaw": 112.21112252524134,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.144,
+    5.75,
+    -2.731
+   ],
+   "yaw": 206.27606883014096,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.827,
+    5.75,
+    -1.5
+   ],
+   "yaw": 217.8819895962691,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -11.921,
+    0,
+    -4.969
+   ],
+   "yaw": 270.2242488029819,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.237,
+    0.85,
+    -3.83
+   ],
+   "yaw": 148.95867147655687,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.155,
+    0.85,
+    -6.154
+   ],
+   "yaw": 177.49316487989074,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -12.217,
+    2.35,
+    -4.457
+   ],
+   "yaw": 333.09744427859926,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -11.589,
+    2.35,
+    -5.535
+   ],
+   "yaw": 69.87837684147402,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -12.143,
+    2.35,
+    -3.602
+   ],
+   "yaw": 88.00799744662551,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -11.689,
+    4.05,
+    -5.199
+   ],
+   "yaw": 258.37064229832873,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -12.021,
+    4.25,
+    -5.054
+   ],
+   "yaw": 227.88237801808657,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -12.243,
+    4.05,
+    -5.051
+   ],
+   "yaw": 310.98206063563674,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -11.936,
+    5.75,
+    -4.174
+   ],
+   "yaw": 83.75702149671659,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -12.093,
+    5.75,
+    -5.327
+   ],
+   "yaw": 113.71456755046471,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -10.187,
+    0,
+    12.929
+   ],
+   "yaw": 86.05402035188976,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -10.33,
+    4.05,
+    12.295
+   ],
+   "yaw": 156.52700408980746,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -9.973,
+    4.05,
+    12.808
+   ],
+   "yaw": 145.00036855099628,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -7.609,
+    0.85,
+    9.685
+   ],
+   "yaw": 92.55336392675508,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -10.142,
+    0,
+    4.774
+   ],
+   "yaw": 84.61574341256889,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -9.825,
+    0.65,
+    3.378
+   ],
+   "yaw": 173.54649274216888,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -10.05,
+    0.85,
+    6.069
+   ],
+   "yaw": 52.75973579470519,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -10.354,
+    0.65,
+    5.852
+   ],
+   "yaw": 356.50849686498935,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -10.122,
+    4.05,
+    3.51
+   ],
+   "yaw": 117.6578165644286,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -10.208,
+    4.05,
+    4.98
+   ],
+   "yaw": 216.3347278113322,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -10.165,
+    5.75,
+    5.613
+   ],
+   "yaw": 266.160324910803,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -10.008,
+    5.75,
+    3.593
+   ],
+   "yaw": 184.52188734148214,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -7.105,
+    0.85,
+    -6.052
+   ],
+   "yaw": 95.05024491788726,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    9.015,
+    0,
+    12.489
+   ],
+   "yaw": 271.3944720229005,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    8.788,
+    0.65,
+    11.754
+   ],
+   "yaw": 267.99656620228154,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.312,
+    0.65,
+    13.441
+   ],
+   "yaw": 322.7562251595248,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    9.178,
+    0.65,
+    11.943
+   ],
+   "yaw": 146.06838281794154,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    8.573,
+    4.05,
+    12.576
+   ],
+   "yaw": 356.60847179544226,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    8.783,
+    4.05,
+    13.75
+   ],
+   "yaw": 121.61362109912343,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    8.71,
+    4.05,
+    12.752
+   ],
+   "yaw": 140.25386680134622,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    9.372,
+    0,
+    5.068
+   ],
+   "yaw": 276.72121395207034,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    9.277,
+    0.65,
+    5.805
+   ],
+   "yaw": 274.06989060610977,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    9.0,
+    0.65,
+    5.416
+   ],
+   "yaw": 99.24901013099829,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    9.718,
+    2.55,
+    4.878
+   ],
+   "yaw": 291.43015974816456,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    9.456,
+    2.35,
+    4.93
+   ],
+   "yaw": 139.11229293685685,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    9.698,
+    2.55,
+    5.388
+   ],
+   "yaw": 195.10333016530998,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    9.343,
+    4.05,
+    5.29
+   ],
+   "yaw": 131.6071196716046,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    9.138,
+    4.05,
+    5.115
+   ],
+   "yaw": 238.89339937252282,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    8.933,
+    4.05,
+    5.639
+   ],
+   "yaw": 210.8908672287959,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    5.994,
+    0.85,
+    1.818
+   ],
+   "yaw": 263.73908034388415,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    9.008,
+    0,
+    -1.711
+   ],
+   "yaw": 271.14445219816844,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    8.759,
+    2.35,
+    -2.325
+   ],
+   "yaw": 16.35622194714394,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    9.136,
+    2.55,
+    -2.936
+   ],
+   "yaw": 51.97123819869371,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    8.922,
+    5.75,
+    -2.059
+   ],
+   "yaw": 310.0064860190455,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    8.657,
+    5.95,
+    -1.79
+   ],
+   "yaw": 50.3201714190904,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    9.211,
+    0,
+    -5.514
+   ],
+   "yaw": 271.9543042194196,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    8.952,
+    2.35,
+    -6.17
+   ],
+   "yaw": 181.06144369670645,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    9.261,
+    2.35,
+    -6.31
+   ],
+   "yaw": 98.91187889683441,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    8.953,
+    4.05,
+    -4.894
+   ],
+   "yaw": 180.77366704269875,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    9.464,
+    4.05,
+    -6.678
+   ],
+   "yaw": 226.22742728802012,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    8.791,
+    5.75,
+    -4.189
+   ],
+   "yaw": 194.99334260958295,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    9.491,
+    5.75,
+    -6.23
+   ],
+   "yaw": 198.22630021357142,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    9.148,
+    5.75,
+    -6.862
+   ],
+   "yaw": 75.82774759659115,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    14.435,
+    0.85,
+    12.889
+   ],
+   "yaw": 94.73975445460168,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    10.51,
+    0,
+    9.606
+   ],
+   "yaw": 94.32856210700116,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    10.808,
+    4.05,
+    10.283
+   ],
+   "yaw": 55.24796065179086,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.42,
+    4.05,
+    8.236
+   ],
+   "yaw": 153.95492073424387,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.529,
+    4.05,
+    9.38
+   ],
+   "yaw": 28.262743619888084,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.399,
+    5.75,
+    9.087
+   ],
+   "yaw": 27.388546702656793,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.643,
+    5.75,
+    8.456
+   ],
+   "yaw": 178.11405227332543,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.386,
+    5.75,
+    9.063
+   ],
+   "yaw": 78.75096923715314,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    10.717,
+    0,
+    5.13
+   ],
+   "yaw": 95.6878791722905,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    11.089,
+    0.65,
+    4.864
+   ],
+   "yaw": 157.67737322208316,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.734,
+    0.65,
+    3.751
+   ],
+   "yaw": 143.85301164088517,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    10.566,
+    0.65,
+    4.025
+   ],
+   "yaw": 298.2685581714147,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    10.523,
+    2.35,
+    5.445
+   ],
+   "yaw": 286.9498159027735,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    10.84,
+    2.35,
+    6.096
+   ],
+   "yaw": 63.573189916508454,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    11.051,
+    2.35,
+    5.258
+   ],
+   "yaw": 79.64645732664215,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    10.385,
+    4.25,
+    5.701
+   ],
+   "yaw": 23.060331117403926,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    10.803,
+    4.05,
+    5.675
+   ],
+   "yaw": 29.40213723862112,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    10.475,
+    0,
+    1.131
+   ],
+   "yaw": 91.87779223285271,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.516,
+    0.65,
+    0.537
+   ],
+   "yaw": 275.29534969676456,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.771,
+    0.65,
+    1.55
+   ],
+   "yaw": 242.05945051623573,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.769,
+    0.65,
+    1.165
+   ],
+   "yaw": 254.9306298981384,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.427,
+    4.05,
+    2.52
+   ],
+   "yaw": 319.9128962105302,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    10.544,
+    4.05,
+    0.739
+   ],
+   "yaw": 288.81123065630885,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.857,
+    4.05,
+    -0.055
+   ],
+   "yaw": 266.8436063707706,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    10.558,
+    0,
+    -1.796
+   ],
+   "yaw": 85.86110649593606,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.255,
+    0.65,
+    -3.111
+   ],
+   "yaw": 263.07724566260407,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.828,
+    0.65,
+    -2.21
+   ],
+   "yaw": 328.3904083255233,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.675,
+    0.65,
+    -1.68
+   ],
+   "yaw": 112.5181963974485,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.688,
+    2.55,
+    -2.043
+   ],
+   "yaw": 214.12297862097338,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.923,
+    2.55,
+    -1.633
+   ],
+   "yaw": 62.10481142881624,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.709,
+    2.55,
+    -3.02
+   ],
+   "yaw": 307.2204868031084,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.825,
+    4.05,
+    -2.244
+   ],
+   "yaw": 173.74085568284875,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.382,
+    4.05,
+    -1.514
+   ],
+   "yaw": 288.51035570636844,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    10.843,
+    4.05,
+    -3.129
+   ],
+   "yaw": 283.564188454214,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    10.932,
+    5.95,
+    -2.843
+   ],
+   "yaw": 286.8382892665204,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    10.908,
+    5.95,
+    -1.576
+   ],
+   "yaw": 56.487653835829676,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    21.479,
+    0,
+    13.007
+   ],
+   "yaw": 270.22575451311195,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    21.172,
+    4.05,
+    12.806
+   ],
+   "yaw": 295.71050472439646,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    21.132,
+    4.05,
+    13.99
+   ],
+   "yaw": 97.17146144323608,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    17.79,
+    0.85,
+    9.574
+   ],
+   "yaw": 269.5612921205165,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    21.399,
+    0,
+    -5.355
+   ],
+   "yaw": 268.8375870041772,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    21.28,
+    2.55,
+    -4.059
+   ],
+   "yaw": 56.718546902939124,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    21.202,
+    2.55,
+    -6.654
+   ],
+   "yaw": 27.36903429255376,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    21.483,
+    2.35,
+    -6.747
+   ],
+   "yaw": 129.49541797313165,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    21.723,
+    5.75,
+    -5.248
+   ],
+   "yaw": 235.4171270155303,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    21.519,
+    5.95,
+    -6.373
+   ],
+   "yaw": 85.49206037557558,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    21.567,
+    5.75,
+    -4.272
+   ],
+   "yaw": 324.5519299938085,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    23.018,
+    0,
+    13.157
+   ],
+   "yaw": 96.12429472473819,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.969,
+    5.75,
+    14.029
+   ],
+   "yaw": 118.58328842742215,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    23.247,
+    5.75,
+    12.981
+   ],
+   "yaw": 160.86834443866167,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    22.492,
+    0,
+    9.175
+   ],
+   "yaw": 91.7040883699175,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.171,
+    0.85,
+    10.034
+   ],
+   "yaw": 213.38623801929646,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    22.168,
+    0.65,
+    10.293
+   ],
+   "yaw": 156.17332418607774,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    22.306,
+    4.05,
+    10.185
+   ],
+   "yaw": 295.59886521753293,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.879,
+    4.05,
+    9.223
+   ],
+   "yaw": 261.69780779074813,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    22.927,
+    4.05,
+    8.615
+   ],
+   "yaw": 237.6825919359684,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.416,
+    5.95,
+    9.648
+   ],
+   "yaw": 38.26002866471653,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.408,
+    5.75,
+    10.001
+   ],
+   "yaw": 297.06790146945974,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    23.293,
+    0,
+    -2.343
+   ],
+   "yaw": 90.67555213924358,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    23.732,
+    0.65,
+    -2.941
+   ],
+   "yaw": 204.25292804956857,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    23.101,
+    0.65,
+    -2.699
+   ],
+   "yaw": 49.059169948516555,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    23.016,
+    2.35,
+    -1.877
+   ],
+   "yaw": 95.82041089752316,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    23.527,
+    2.35,
+    -2.21
+   ],
+   "yaw": 325.4606381427999,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    22.994,
+    2.35,
+    -2.472
+   ],
+   "yaw": 60.672479624741875,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    22.536,
+    0,
+    -5.399
+   ],
+   "yaw": 96.07585635442382,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.476,
+    0.65,
+    -6.122
+   ],
+   "yaw": 66.80663179702678,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    22.549,
+    0.85,
+    -6.27
+   ],
+   "yaw": 64.8244154585712,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    22.791,
+    0.85,
+    -4.386
+   ],
+   "yaw": 221.47926429721187,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.608,
+    5.75,
+    -4.091
+   ],
+   "yaw": 205.02625842440307,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.291,
+    5.75,
+    -4.94
+   ],
+   "yaw": 204.49232589762292,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    22.813,
+    5.75,
+    -4.148
+   ],
+   "yaw": 145.1440205079234,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    10.9,
+    1.2,
+    -12.4
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    9.0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -32.783,
+    1.8,
+    9.371
+   ],
+   "yaw": 270.61768935147023,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -32.948,
+    3.0,
+    8.027
+   ],
+   "yaw": 42.25286963394284,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -33.079,
+    3.0,
+    8.027
+   ],
+   "yaw": 151.32609103278983,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -32.78,
+    4.3,
+    8.459
+   ],
+   "yaw": 215.1077833465311,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    5.3
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -32.824,
+    2.8,
+    5.914
+   ],
+   "yaw": 180.94842340274369,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -33.119,
+    2.8,
+    4.166
+   ],
+   "yaw": 189.43903660461905,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -32.975,
+    2.8,
+    5.192
+   ],
+   "yaw": 316.71093303440716,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    1.6
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -33.369,
+    4.3,
+    1.446
+   ],
+   "yaw": 204.0492040229168,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -32.866,
+    4.1,
+    2.563
+   ],
+   "yaw": 317.5822311157911,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -33.5,
+    4.1,
+    0.518
+   ],
+   "yaw": 262.1448405663393,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    -5.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -33.14,
+    1.8,
+    -5.658
+   ],
+   "yaw": 50.86043989911064,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -33.249,
+    4.1,
+    -5.692
+   ],
+   "yaw": 179.43046280415078,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -33.122,
+    4.1,
+    -6.945
+   ],
+   "yaw": 72.96960969511721,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    -9.5
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -32.781,
+    4.1,
+    -10.362
+   ],
+   "yaw": 61.878783618927926,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -33.338,
+    4.1,
+    -10.689
+   ],
+   "yaw": 68.9428727463311,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    -33.15,
+    0,
+    -16.9
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -33.25,
+    2.8,
+    -17.442
+   ],
+   "yaw": 313.05110805726946,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -1.7
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    32.763,
+    1.6,
+    -1.568
+   ],
+   "yaw": 310.1523505939449,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    32.857,
+    1.6,
+    -2.205
+   ],
+   "yaw": 259.25197604865093,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    33.332,
+    1.6,
+    -2.095
+   ],
+   "yaw": 289.33729110898935,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    33.416,
+    4.1,
+    -2.845
+   ],
+   "yaw": 240.13205290841023,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    33.234,
+    4.3,
+    -0.818
+   ],
+   "yaw": 353.89007290789283,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    32.759,
+    4.1,
+    -2.701
+   ],
+   "yaw": 2.5120190969994516,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -5.4
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    33.491,
+    4.1,
+    -4.595
+   ],
+   "yaw": 88.52348465143538,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    32.723,
+    4.1,
+    -5.962
+   ],
+   "yaw": 355.58527144224485,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    33.433,
+    4.3,
+    -5.693
+   ],
+   "yaw": 0.9571407328169146,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -9.1
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    33.428,
+    2.8,
+    -9.764
+   ],
+   "yaw": 236.97469930393765,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -12.8
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -16.5
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "wooden_display_shelves_01",
+   "pos": [
+    33.15,
+    0,
+    -20.2
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.228227138519287,
+    3.585907220840454,
+    5.173595428466797
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    32.888,
+    1.8,
+    -20.459
+   ],
+   "yaw": 197.2161120048948,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    32.908,
+    2.8,
+    -20.732
+   ],
+   "yaw": 306.9483051362083,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    32.728,
+    2.8,
+    -20.198
+   ],
+   "yaw": 206.15051449400684,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    32.96,
+    2.8,
+    -21.114
+   ],
+   "yaw": 219.0792019560755,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "industrial_storage_cart",
+   "pos": [
+    -8,
+    0,
+    24
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    4.497373104095459,
+    3.0672178268432617,
+    3.920769453048706
+   ]
+  },
+  {
+   "asset": "industrial_storage_cart",
+   "pos": [
+    4.6,
+    1.3,
+    18
+   ],
+   "yaw": 170,
+   "dims_studs": [
+    4.497373104095459,
+    3.0672178268432617,
+    3.920769453048706
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    12.0,
+    0.15,
+    0.5
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    6.545599460601807,
+    5.688535213470459,
+    1.4576826095581055
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    19.5,
+    0.15,
+    0.2
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    14.5,
+    0.15,
+    6.5
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    7.200159549713135,
+    6.257388591766357,
+    1.603450894355774
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    20.2,
+    0.15,
+    -5
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    5.236479759216309,
+    4.550827980041504,
+    1.1661460399627686
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -18.872,
+    0,
+    10.897
+   ],
+   "yaw": 287.46696897697086,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -12.221,
+    0,
+    14.49
+   ],
+   "yaw": 195.5657214568288,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -13.97,
+    0,
+    9.34
+   ],
+   "yaw": 15.234707671648922,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -19.148,
+    0,
+    15.001
+   ],
+   "yaw": 95.3004520796716,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -18.519,
+    0,
+    15.469
+   ],
+   "yaw": 136.39027544662835,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -20.87,
+    0,
+    11.904
+   ],
+   "yaw": 214.5186507941315,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -17.647,
+    0,
+    8.246
+   ],
+   "yaw": 251.51492951724254,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -21.224,
+    0,
+    11.656
+   ],
+   "yaw": 355.0270641478499,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -20.976,
+    0,
+    10.565
+   ],
+   "yaw": 14.120239922436335,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -14.26,
+    0,
+    13.438
+   ],
+   "yaw": 141.45136863136796,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -17.476,
+    0,
+    11.241
+   ],
+   "yaw": 12.33643594941077,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -16.09,
+    0,
+    7.544
+   ],
+   "yaw": 87.00562052877592,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    4.398,
+    0,
+    20.988
+   ],
+   "yaw": 121.33652940920504,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    3.266,
+    0,
+    13.824
+   ],
+   "yaw": 358.1057919641336,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -2.534,
+    0,
+    25.993
+   ],
+   "yaw": 212.63715395784115,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    4.93,
+    0,
+    24.964
+   ],
+   "yaw": 76.79529560511745,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    4.929,
+    0,
+    17.424
+   ],
+   "yaw": 88.73622943534995,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    1.064,
+    0,
+    15.451
+   ],
+   "yaw": 168.37606186759257,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -7.537,
+    0,
+    16.398
+   ],
+   "yaw": 244.5105095608224,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -5.014,
+    0,
+    20.298
+   ],
+   "yaw": 16.978532440124745,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    5.979,
+    0,
+    20.997
+   ],
+   "yaw": 186.8050383443946,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -6.014,
+    0,
+    14.21
+   ],
+   "yaw": 257.4692913764297,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -2.014,
+    0,
+    16.599
+   ],
+   "yaw": 337.1872806524595,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    0.669,
+    0,
+    25.772
+   ],
+   "yaw": 326.54552610909855,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    2.841,
+    0,
+    23.552
+   ],
+   "yaw": 307.6376899902459,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -0.295,
+    0,
+    11.507
+   ],
+   "yaw": 240.91939076607207,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -6.266,
+    0,
+    6.63
+   ],
+   "yaw": 67.58194189006751,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -2.009,
+    0,
+    0.285
+   ],
+   "yaw": 172.30426099773712,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -3.825,
+    0,
+    6.949
+   ],
+   "yaw": 261.1729264453749,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    0.998,
+    0,
+    7.75
+   ],
+   "yaw": 192.590422455938,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -0.182,
+    0,
+    0.734
+   ],
+   "yaw": 128.0213004453173,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -6.221,
+    0,
+    0.589
+   ],
+   "yaw": 50.50946127361486,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -6.082,
+    0,
+    7.298
+   ],
+   "yaw": 291.15636016569385,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -5.756,
+    0,
+    9.049
+   ],
+   "yaw": 77.83395469876659,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    31.168,
+    0,
+    16.945
+   ],
+   "yaw": 134.70880124312743,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    28.53,
+    0,
+    21.648
+   ],
+   "yaw": 177.45006160168552,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    30.418,
+    0,
+    21.126
+   ],
+   "yaw": 253.20110843131616,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    30.005,
+    0,
+    21.014
+   ],
+   "yaw": 276.5858910979219,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    27.153,
+    0,
+    23.506
+   ],
+   "yaw": 267.3992318142986,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    30.228,
+    0,
+    16.901
+   ],
+   "yaw": 252.49448736798894,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    32.081,
+    0,
+    22.43
+   ],
+   "yaw": 43.3225635524519,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    27.577,
+    0,
+    16.959
+   ],
+   "yaw": 304.8464698412848,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    27.094,
+    0,
+    24.619
+   ],
+   "yaw": 26.0177171861339,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    2.366,
+    0,
+    -11.281
+   ],
+   "yaw": 107.03215132864868,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -0.619,
+    0,
+    -8.904
+   ],
+   "yaw": 343.6767435310113,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -1.17,
+    0,
+    -5.318
+   ],
+   "yaw": 277.7302419185049,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -0.528,
+    0,
+    -6.751
+   ],
+   "yaw": 22.906089867818167,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    0.08,
+    0,
+    -8.903
+   ],
+   "yaw": 347.8792125542505,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    5.645,
+    0,
+    -3.321
+   ],
+   "yaw": 98.22902076764899,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    3.141,
+    0,
+    -8.147
+   ],
+   "yaw": 217.94908455970446,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    25.88,
+    0,
+    -10.342
+   ],
+   "yaw": 187.41383761416807,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    26.235,
+    0,
+    -11.505
+   ],
+   "yaw": 234.06049069392026,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    28.093,
+    0,
+    -3.79
+   ],
+   "yaw": 248.79832050783074,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    23.314,
+    0,
+    -11.865
+   ],
+   "yaw": 112.80866540981678,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    24.428,
+    0,
+    -9.2
+   ],
+   "yaw": 69.19115108832801,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    23.931,
+    0,
+    -11.599
+   ],
+   "yaw": 289.7968337161361,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -30.084,
+    0,
+    -5.236
+   ],
+   "yaw": 240.4887017029147,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -29.461,
+    0,
+    -2.086
+   ],
+   "yaw": 254.22397392990277,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -24.391,
+    0,
+    -3.753
+   ],
+   "yaw": 318.82127265423406,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -26.333,
+    0,
+    -1.672
+   ],
+   "yaw": 244.5318205136916,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -29.856,
+    0,
+    -2.223
+   ],
+   "yaw": 173.5096551421208,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -30,
+    0,
+    26.7
+   ],
+   "yaw": 91.40247183336925,
+   "dims_studs": [
+    1.6502488851547241,
+    1.475896954536438,
+    1.8311429023742676
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    24,
+    0,
+    26
+   ],
+   "yaw": 286.7234141362744,
+   "dims_studs": [
+    1.5903687477111816,
+    1.4223432540893555,
+    1.7646989822387695
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    6,
+    0,
+    -11
+   ],
+   "yaw": 257.7417861559979,
+   "dims_studs": [
+    1.5173428058624268,
+    1.3570326566696167,
+    1.6836682558059692
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    31,
+    0,
+    4
+   ],
+   "yaw": 257.66133342550717,
+   "dims_studs": [
+    1.5563597679138184,
+    1.3919273614883423,
+    1.7269619703292847
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -4,
+    0,
+    -12
+   ],
+   "yaw": 120.18224856384411,
+   "dims_studs": [
+    1.7811670303344727,
+    1.5929832458496094,
+    1.9764118194580078
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -17,
+    0,
+    -8
+   ],
+   "yaw": 303.37611498641166,
+   "dims_studs": [
+    1.8171863555908203,
+    1.625197172164917,
+    2.0163793563842773
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -33,
+    0,
+    26
+   ],
+   "yaw": 5,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -33,
+    0,
+    24.7
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -32.7,
+    0.85,
+    25.4
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    5.5,
+    0,
+    14.5
+   ],
+   "yaw": 25,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    7.8,
+    0,
+    13
+   ],
+   "yaw": -40,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -33,
+    0,
+    20
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -31,
+    0,
+    -11
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    31,
+    0,
+    26
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    33,
+    0,
+    0
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -9,
+    0,
+    -12.8
+   ],
+   "yaw": 280,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.9,
+    0.6,
+    -17.3
+   ],
+   "yaw": 3.389975435780002,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.9,
+    0.6,
+    -18.7
+   ],
+   "yaw": 7.229723124649809,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.9,
+    1.65,
+    -17.3
+   ],
+   "yaw": -6.455015721559464,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -29.1,
+    1.65,
+    -17.3
+   ],
+   "yaw": -0.6759637739312723,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.9,
+    1.65,
+    -18.7
+   ],
+   "yaw": -5.567474897935159,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -29.1,
+    1.65,
+    -18.7
+   ],
+   "yaw": 3.155140876610421,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.836,
+    0.6,
+    -21.724
+   ],
+   "yaw": -5.8311741070798035,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -29.042,
+    0.6,
+    -21.881
+   ],
+   "yaw": 13.899562008808907,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.958,
+    0.6,
+    -23.119
+   ],
+   "yaw": 10.549698329890923,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -29.164,
+    0.6,
+    -23.276
+   ],
+   "yaw": 2.7098062628611004,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -23.3,
+    0.6,
+    -23.1
+   ],
+   "yaw": 82.10950995208577,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.7,
+    0.6,
+    -23.1
+   ],
+   "yaw": 83.36812455505438,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.7,
+    0.6,
+    -24.9
+   ],
+   "yaw": 96.36894967710961,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -23.3,
+    1.65,
+    -23.1
+   ],
+   "yaw": 94.19898474706073,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -23.3,
+    1.65,
+    -24.9
+   ],
+   "yaw": 97.20402750968859,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.7,
+    1.65,
+    -24.9
+   ],
+   "yaw": 91.34839831594452,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -8.9,
+    0.6,
+    -16.8
+   ],
+   "yaw": -1.6170564078623535,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -7.1,
+    0.6,
+    -16.8
+   ],
+   "yaw": -5.515325087442378,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -8.9,
+    0.6,
+    -18.2
+   ],
+   "yaw": 3.0070122599866203,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -7.1,
+    0.6,
+    -18.2
+   ],
+   "yaw": -10.055918011272396,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -8.9,
+    1.65,
+    -16.8
+   ],
+   "yaw": 1.4143524261529183,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -7.1,
+    1.65,
+    -16.8
+   ],
+   "yaw": 9.423514859784621,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -8.9,
+    1.65,
+    -18.2
+   ],
+   "yaw": -11.903551843912005,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -7.1,
+    1.65,
+    -18.2
+   ],
+   "yaw": 11.931791744660512,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    1.312,
+    0.6,
+    -23.091
+   ],
+   "yaw": 14.622107690355257,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    3.051,
+    0.6,
+    -23.557
+   ],
+   "yaw": 16.376852999504365,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    0.949,
+    0.6,
+    -24.443
+   ],
+   "yaw": 9.650569830291467,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    2.688,
+    0.6,
+    -24.909
+   ],
+   "yaw": 26.86303600165016,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.011,
+    0.6,
+    -17.432
+   ],
+   "yaw": -15.77964016367082,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.206,
+    0.6,
+    -18.818
+   ],
+   "yaw": -3.80395631647281,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.989,
+    0.6,
+    -18.568
+   ],
+   "yaw": -1.9144685466799132,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.011,
+    1.65,
+    -17.432
+   ],
+   "yaw": -19.748659690654716,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.794,
+    1.65,
+    -17.182
+   ],
+   "yaw": -19.735316795076223,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.206,
+    1.65,
+    -18.818
+   ],
+   "yaw": -0.9850558773532683,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    10.989,
+    1.65,
+    -18.568
+   ],
+   "yaw": -12.609240865156746,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -17.5,
+    0,
+    -17
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -18.5,
+    0,
+    -18.1
+   ],
+   "yaw": 80,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    4,
+    0,
+    -18.5
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -9.2,
+    0,
+    -24.6
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    9.5,
+    0,
+    -24.5
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -26.5,
+    0,
+    -18
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -33,
+    0,
+    -18
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    2.1246469020843506,
+    2.124976634979248,
+    3.105193614959717
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -32.2,
+    0,
+    -20.6
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    2.1246469020843506,
+    2.124976634979248,
+    3.105193614959717
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    20.5,
+    0,
+    -26.6
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    2.1246469020843506,
+    2.124976634979248,
+    3.105193614959717
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -3.6,
+    0,
+    -20.3
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    14.5,
+    0,
+    -25.5
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -23,
+    0,
+    -20.5
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -31.5,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -31.201,
+    0.65,
+    -26.95
+   ],
+   "yaw": 6.051381526282622,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -30.888,
+    4.05,
+    -26.95
+   ],
+   "yaw": -1.829258762226793,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -32.147,
+    5.75,
+    -26.95
+   ],
+   "yaw": 86.47239705747367,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -27.84,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -28.242,
+    0.65,
+    -26.95
+   ],
+   "yaw": 99.84592830608511,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -28.237,
+    2.35,
+    -26.95
+   ],
+   "yaw": 98.10294250448365,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -28.264,
+    4.05,
+    -26.95
+   ],
+   "yaw": -5.727763512487261,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -27.402,
+    5.75,
+    -26.95
+   ],
+   "yaw": 0.9247692383057675,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -24.18,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.89,
+    0.65,
+    -26.95
+   ],
+   "yaw": 82.85881584477413,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -25.04,
+    2.35,
+    -26.95
+   ],
+   "yaw": -2.0054788138610675,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.501,
+    4.05,
+    -26.95
+   ],
+   "yaw": 0.7427941024096629,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -24.766,
+    5.75,
+    -26.95
+   ],
+   "yaw": -8.669905997196805,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    -20.52,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -20.841,
+    0.65,
+    -26.95
+   ],
+   "yaw": -0.5330878551802485,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -20.015,
+    2.35,
+    -26.95
+   ],
+   "yaw": 97.75543990400615,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -20.718,
+    4.05,
+    -26.95
+   ],
+   "yaw": 8.417858082387674,
+   "dims_studs": [
+    1.274688959121704,
+    1.713759422302246,
+    1.1687041521072388
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    7.5,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    6.716,
+    0.65,
+    -26.95
+   ],
+   "yaw": 4.604055529046997,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    7.686,
+    5.75,
+    -26.95
+   ],
+   "yaw": -3.108228759820591,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    11.16,
+    0,
+    -26.95
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    11.503,
+    0.65,
+    -26.95
+   ],
+   "yaw": -1.5201463543102367,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    11.542,
+    5.75,
+    -26.95
+   ],
+   "yaw": 4.88284728724002,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -7,
+    0.15,
+    -19
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -3,
+    0.15,
+    -23
+   ],
+   "yaw": 60,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -2.5,
+    0.15,
+    -20.5
+   ],
+   "yaw": 120,
+   "dims_studs": [
+    5.8910393714904785,
+    5.1196818351745605,
+    1.311914324760437
+   ]
+  },
+  {
+   "asset": "metal_office_desk",
+   "pos": [
+    29.5,
+    0,
+    -24.5
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    6.6594133377075195,
+    3.1573596000671387,
+    2.622375011444092
+   ]
+  },
+  {
+   "asset": "painted_wooden_chair_01",
+   "pos": [
+    29.3,
+    0,
+    -22.6
+   ],
+   "yaw": -70,
+   "dims_studs": [
+    1.437732219696045,
+    1.797614574432373,
+    3.1850852966308594
+   ]
+  },
+  {
+   "asset": "wooden_bookshelf_worn",
+   "pos": [
+    24.0,
+    0,
+    -27.1
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    4.574524879455566,
+    1.9357357025146484,
+    6.871569633483887
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    26.1
+   ],
+   "yaw": 76.48704647522185,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    22.3
+   ],
+   "yaw": 100.06950427541625,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -19.361,
+    3.65,
+    24.01
+   ],
+   "yaw": 143.90652131076047,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -19.961,
+    3.65,
+    24.712
+   ],
+   "yaw": 113.18913288008969,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -19.372,
+    3.65,
+    24.093
+   ],
+   "yaw": 263.92873140592354,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    15.3
+   ],
+   "yaw": 92.80085348126744,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    11.5
+   ],
+   "yaw": 103.8239973588951,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -19.129,
+    3.65,
+    12.04
+   ],
+   "yaw": 75.52606954656936,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -19.659,
+    3.65,
+    13.409
+   ],
+   "yaw": 185.82869435135663,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -18.902,
+    3.65,
+    14.547
+   ],
+   "yaw": 212.20728529425946,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -18.896,
+    3.65,
+    13.791
+   ],
+   "yaw": 102.87766788895573,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -19.98,
+    3.65,
+    11.464
+   ],
+   "yaw": 299.3533504762788,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    4.3
+   ],
+   "yaw": 83.56450721076213,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    0.5
+   ],
+   "yaw": 83.47144761459688,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -19.547,
+    3.65,
+    4.065
+   ],
+   "yaw": 49.861728950097195,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -19.095,
+    3.65,
+    1.932
+   ],
+   "yaw": 245.82848154741455,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -19.334,
+    3.65,
+    1.105
+   ],
+   "yaw": 172.5003757372811,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -19.224,
+    3.65,
+    0.746
+   ],
+   "yaw": 295.6463735325939,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -19.983,
+    3.65,
+    1.659
+   ],
+   "yaw": 50.40778768078549,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -19.488,
+    3.65,
+    3.928
+   ],
+   "yaw": 115.17082276211167,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    -6.9
+   ],
+   "yaw": 85.67773565640593,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -19.4,
+    0,
+    -10.7
+   ],
+   "yaw": 99.94938624235643,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -19.934,
+    3.65,
+    -8.04
+   ],
+   "yaw": 343.39064504949397,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -18.809,
+    3.65,
+    -7.645
+   ],
+   "yaw": 149.3351232759037,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -18.925,
+    3.65,
+    -7.293
+   ],
+   "yaw": 314.5352007348149,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "rollershutter_door",
+   "pos": [
+    -22,
+    4.4,
+    18.9
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.596400022506714,
+    0.9992853999137878,
+    7.9919114112854
+   ]
+  },
+  {
+   "asset": "rollershutter_door",
+   "pos": [
+    -22,
+    4.4,
+    -3.1
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.596400022506714,
+    0.9992853999137878,
+    7.9919114112854
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -30.839,
+    0,
+    23.432
+   ],
+   "yaw": 177.99483282643763,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -29.469,
+    0,
+    24.314
+   ],
+   "yaw": 280.2913824723569,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -29.861,
+    0,
+    23.006
+   ],
+   "yaw": 278.2660735465299,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -30.834,
+    0,
+    24.43
+   ],
+   "yaw": 58.98793633656655,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -28.8,
+    0,
+    25.2
+   ],
+   "yaw": 125.9097103455794,
+   "dims_studs": [
+    1.7330269813537598,
+    1.5499293804168701,
+    1.92299485206604
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -26.652,
+    0,
+    8.486
+   ],
+   "yaw": 163.00501023782536,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -26.542,
+    0,
+    9.397
+   ],
+   "yaw": 210.17624656275103,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -26.929,
+    0,
+    9.29
+   ],
+   "yaw": 32.54701235199626,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -28.246,
+    0,
+    9.668
+   ],
+   "yaw": 262.947371213844,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -26.3,
+    0,
+    10.2
+   ],
+   "yaw": 206.99228447857507,
+   "dims_studs": [
+    1.7330269813537598,
+    1.5499293804168701,
+    1.92299485206604
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -27.319,
+    0,
+    4.152
+   ],
+   "yaw": 91.72961544935258,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -27.894,
+    0,
+    5.188
+   ],
+   "yaw": 222.34810280417975,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -29.397,
+    0,
+    5.241
+   ],
+   "yaw": 191.16527292193342,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -28.537,
+    0,
+    5.752
+   ],
+   "yaw": 271.12519907339737,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -27.3,
+    0,
+    6.2
+   ],
+   "yaw": 36.829271648799605,
+   "dims_studs": [
+    1.7330269813537598,
+    1.5499293804168701,
+    1.92299485206604
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -30.998,
+    0,
+    -8.021
+   ],
+   "yaw": 357.63032117076494,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -30.809,
+    0,
+    -9.144
+   ],
+   "yaw": 119.89283991043935,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -31.149,
+    0,
+    -10.318
+   ],
+   "yaw": 128.44581253879105,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -32.126,
+    0,
+    -9.795
+   ],
+   "yaw": 78.65595903232649,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -29.8,
+    0,
+    -7.8
+   ],
+   "yaw": 71.73477314424898,
+   "dims_studs": [
+    1.7330269813537598,
+    1.5499293804168701,
+    1.92299485206604
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -28.335,
+    0,
+    -12.064
+   ],
+   "yaw": 58.717162276499614,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -28.769,
+    0,
+    -13.618
+   ],
+   "yaw": 332.61686781593454,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -29.492,
+    0,
+    -11.405
+   ],
+   "yaw": 283.52742000433307,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -29.586,
+    0,
+    -13.501
+   ],
+   "yaw": 261.67615587646526,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -27.8,
+    0,
+    -11.3
+   ],
+   "yaw": 95.29937207515334,
+   "dims_studs": [
+    1.7330269813537598,
+    1.5499293804168701,
+    1.92299485206604
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    17,
+    1.0,
+    -11.6
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    13,
+    0,
+    -10.8
+   ],
+   "yaw": 75.26222892481644,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    15.5,
+    1.5,
+    -10.8
+   ],
+   "yaw": 89.39476790301649,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    18,
+    0,
+    -10.8
+   ],
+   "yaw": 80.90468675762443,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    20.5,
+    1.5,
+    -10.8
+   ],
+   "yaw": 81.40193694639835,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    6.0,
+    0,
+    25.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    6.0,
+    0,
+    21.0
+   ],
+   "yaw": 80,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    5.32,
+    3.65,
+    21.348
+   ],
+   "yaw": 39.29583758283732,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    5.521,
+    3.65,
+    21.051
+   ],
+   "yaw": 149.11329844226083,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    5.361,
+    3.65,
+    22.581
+   ],
+   "yaw": 304.777644342387,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    5.62,
+    3.65,
+    21.167
+   ],
+   "yaw": 77.82538347798587,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    6.0,
+    0,
+    12.25
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    6.0,
+    0,
+    8.25
+   ],
+   "yaw": 80,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    5.591,
+    3.65,
+    11.373
+   ],
+   "yaw": 141.10962692933023,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    5.167,
+    3.65,
+    10.771
+   ],
+   "yaw": 260.23476452184514,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    6.012,
+    3.65,
+    8.526
+   ],
+   "yaw": 149.1110618654838,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    5.396,
+    3.65,
+    10.445
+   ],
+   "yaw": 79.53948618558884,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "wooden_crate_02",
+   "pos": [
+    -6.0,
+    0,
+    19.2
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    1.7619061470031738,
+    3.8677315711975098,
+    1.5442315340042114
+   ]
+  },
+  {
+   "asset": "plastic_crate_02",
+   "pos": [
+    -6.4,
+    0,
+    18.4
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.6833195686340332,
+    1.3484182357788086,
+    0.8391098380088806
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    3.2,
+    0,
+    16.7
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    2.1246469020843506,
+    2.124976634979248,
+    3.105193614959717
+   ]
+  },
+  {
+   "asset": "steel_frame_shelves_01",
+   "pos": [
+    3.6,
+    0.85,
+    12.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.653684616088867,
+    1.6678626537322998,
+    7.135860443115234
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -2.141,
+    0,
+    19.709
+   ],
+   "yaw": 343.51826029597464,
+   "dims_studs": [
+    0.40169399976730347,
+    0.41840213537216187,
+    0.4978092312812805
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -1.593,
+    0,
+    18.222
+   ],
+   "yaw": 316.12797750097616,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -5.633,
+    0,
+    15.958
+   ],
+   "yaw": 51.03271670108762,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -0.932,
+    0,
+    20.736
+   ],
+   "yaw": 48.85140189968622,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    0.152,
+    0,
+    22.868
+   ],
+   "yaw": 341.73448563059407,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -4.205,
+    0,
+    18.754
+   ],
+   "yaw": 98.28147361218305,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -3.632,
+    0,
+    24.063
+   ],
+   "yaw": 44.32710968334639,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -5.273,
+    0,
+    21.296
+   ],
+   "yaw": 187.9107611962751,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -2.721,
+    0,
+    23.618
+   ],
+   "yaw": 340.9656074134187,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -2.766,
+    0,
+    18.635
+   ],
+   "yaw": 111.38676517598435,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -1.076,
+    0,
+    15.48
+   ],
+   "yaw": 229.75268009779737,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -7.7,
+    0,
+    19.515
+   ],
+   "yaw": 215.16099874310711,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    0.494,
+    0,
+    20.059
+   ],
+   "yaw": 14.043384408093669,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -2.226,
+    0,
+    20.108
+   ],
+   "yaw": 274.5727602421487,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    3.294,
+    0,
+    11.225
+   ],
+   "yaw": 62.292116764405435,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    1.201,
+    0,
+    11.184
+   ],
+   "yaw": 79.10534018773983,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -1.347,
+    0,
+    15.352
+   ],
+   "yaw": 65.72301866953438,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    0.591,
+    0,
+    10.848
+   ],
+   "yaw": 93.80835820179108,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -1.813,
+    0,
+    8.981
+   ],
+   "yaw": 224.6073078172861,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -2.501,
+    0,
+    7.577
+   ],
+   "yaw": 209.14979860523638,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -2.942,
+    0,
+    13.015
+   ],
+   "yaw": 119.6761964394418,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -1.078,
+    0,
+    16.251
+   ],
+   "yaw": 320.7954004221752,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -3.407,
+    0,
+    11.112
+   ],
+   "yaw": 330.9870098822957,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -0.737,
+    0,
+    7.881
+   ],
+   "yaw": 145.3201107437953,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    0.604,
+    0,
+    10.174
+   ],
+   "yaw": 247.42969126368496,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -2.94,
+    0,
+    13.541
+   ],
+   "yaw": 332.1231037988621,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    0.824,
+    0,
+    11.832
+   ],
+   "yaw": 178.73994219545926,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -3.261,
+    0,
+    14.144
+   ],
+   "yaw": 166.41210630752153,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -9.47,
+    0,
+    5.945
+   ],
+   "yaw": 230.86697050549378,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -7.089,
+    0,
+    6.268
+   ],
+   "yaw": 100.88669157011323,
+   "dims_studs": [
+    0.4080080986022949,
+    0.42193034291267395,
+    0.3949376046657562
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -8.735,
+    0,
+    7.576
+   ],
+   "yaw": 15.017267850586089,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -9.263,
+    0,
+    6.081
+   ],
+   "yaw": 199.86241773474467,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -4.766,
+    0,
+    7.505
+   ],
+   "yaw": 113.76554088899792,
+   "dims_studs": [
+    0.33541566133499146,
+    0.24048662185668945,
+    0.7911233901977539
+   ]
+  },
+  {
+   "asset": "russian_food_cans_01",
+   "pos": [
+    -10.811,
+    0,
+    6.089
+   ],
+   "yaw": 232.7796083499936,
+   "dims_studs": [
+    0.33376336097717285,
+    0.3340890407562256,
+    0.3213701546192169
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -8.578,
+    0,
+    5.092
+   ],
+   "yaw": 240.4597456020021,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "plastic_bottle_gallon",
+   "pos": [
+    -5.915,
+    0,
+    1.731
+   ],
+   "yaw": 98.44717421727839,
+   "dims_studs": [
+    0.5631535649299622,
+    0.42571723461151123,
+    0.9397262930870056
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -4.743,
+    0,
+    7.166
+   ],
+   "yaw": 171.2475611954001,
+   "dims_studs": [
+    0.637344479560852,
+    0.856879711151123,
+    0.5843520760536194
+   ]
+  },
+  {
+   "asset": "long_life_food",
+   "pos": [
+    -1.676,
+    0,
+    4.767
+   ],
+   "yaw": 344.21905565450146,
+   "dims_studs": [
+    0.31433048844337463,
+    0.33712732791900635,
+    0.4889547824859619
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -35.7,
+    18.89,
+    30.2
+   ],
+   "yaw": -3.420509706659658,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -35.7,
+    29.89,
+    30.2
+   ],
+   "yaw": -3.3124221304866266,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -23.8,
+    28.41,
+    29.5
+   ],
+   "yaw": 3.5795976056598997,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -11.9,
+    29.89,
+    30.2
+   ],
+   "yaw": 0.5673095171738751,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    3.967,
+    29.89,
+    30.2
+   ],
+   "yaw": 0.5149463450670932,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  }
+ ],
+ "notes": [
+  "Hall + back storeroom + NE office on one walkable floor; facade-kit shopfront (door x[-2.2,2.2]); upper two storeys are a hollow decorative shell (no interior). No back door/loading door.",
+  "Roof collapse over the aisle between rows C and D: pile collider at (16,-2); hall slab collider z 13-14.5 (holes visual only).",
+  "Canyon neighbours, street, fog are render_only (stripped at export); the city generator supplies real context.",
+  "Visual MeshParts: CanCollide=false; build collision from 'colliders' as invisible anchored Parts.",
+  "Shell parts use world-space tiling UVs (uv_tiles): textures must repeat (default MeshPart wrap).",
+  "Recreate lights as PointLight (pale yellow) at 'lights'; glow_a parts are tiny bulbs only."
+ ]
+}

@@ -1,0 +1,726 @@
+{
+  "id": "transit_hub",
+  "name": "Transit hub",
+  "bounds": [
+    72,
+    13.0,
+    48
+  ],
+  "roofHeight": 13.0,
+  "spawn": [
+    0,
+    1.7,
+    27.0
+  ],
+  "floors": 2,
+  "basements": 0,
+  "floorHeight": 6.4,
+  "gridSpan": [
+    3,
+    2
+  ],
+  "gridMeters": 24,
+  "colliders": [
+    {
+      "x": 0,
+      "z": 0,
+      "w": 72.5,
+      "d": 48.5,
+      "yMin": 13.0,
+      "yMax": 13.239999999999998
+    },
+    {
+      "x": -21.0,
+      "z": 24.0,
+      "w": 30.0,
+      "d": 0.25,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 21.0,
+      "z": 24.0,
+      "w": 30.0,
+      "d": 0.25,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 0,
+      "z": 24.0,
+      "w": 12,
+      "d": 0.25,
+      "yMin": 6.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -18.599999999999998,
+      "z": -24.0,
+      "w": 34.8,
+      "d": 0.25,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 18.599999999999998,
+      "z": -24.0,
+      "w": 34.8,
+      "d": 0.25,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 0,
+      "z": -24.0,
+      "w": 2.4,
+      "d": 0.25,
+      "yMin": 4.800000000000001,
+      "yMax": 13.0
+    },
+    {
+      "x": -36.0,
+      "z": 0,
+      "w": 0.25,
+      "d": 48,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 36.0,
+      "z": 0,
+      "w": 0.25,
+      "d": 48,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -14.4,
+      "z": 0,
+      "w": 0.12,
+      "d": 21.12,
+      "yMin": 6.4,
+      "yMax": 7.5
+    },
+    {
+      "x": 0,
+      "z": 10.56,
+      "w": 28.8,
+      "d": 0.12,
+      "yMin": 6.4,
+      "yMax": 7.5
+    },
+    {
+      "x": 14.4,
+      "z": 0,
+      "w": 0.12,
+      "d": 21.12,
+      "yMin": 6.4,
+      "yMax": 7.5
+    },
+    {
+      "x": 0,
+      "z": -10.56,
+      "w": 28.8,
+      "d": 0.12,
+      "yMin": 6.4,
+      "yMax": 7.5
+    },
+    {
+      "x": -14.4,
+      "z": 10.56,
+      "w": 0.6,
+      "d": 0.6,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -14.4,
+      "z": -10.56,
+      "w": 0.6,
+      "d": 0.6,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 14.4,
+      "z": 10.56,
+      "w": 0.6,
+      "d": 0.6,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 14.4,
+      "z": -10.56,
+      "w": 0.6,
+      "d": 0.6,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -24,
+      "z": 23.5,
+      "w": 0.8,
+      "d": 1,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -24,
+      "z": -23.5,
+      "w": 0.8,
+      "d": 1,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 24,
+      "z": 23.5,
+      "w": 0.8,
+      "d": 1,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": 24,
+      "z": -23.5,
+      "w": 0.8,
+      "d": 1,
+      "yMin": 0.0,
+      "yMax": 13.0
+    },
+    {
+      "x": -22,
+      "z": 0,
+      "w": 4,
+      "d": 24,
+      "yMin": 0.10000000000000009,
+      "yMax": 2.9
+    },
+    {
+      "x": -22,
+      "z": 0,
+      "w": 7,
+      "d": 30,
+      "yMin": 5.35,
+      "yMax": 5.65
+    },
+    {
+      "x": -19,
+      "z": 13,
+      "w": 0.4,
+      "d": 0.4,
+      "yMin": 0.0,
+      "yMax": 5.4
+    },
+    {
+      "x": -19,
+      "z": -13,
+      "w": 0.4,
+      "d": 0.4,
+      "yMin": 0.0,
+      "yMax": 5.4
+    },
+    {
+      "x": 20,
+      "z": 0,
+      "w": 4,
+      "d": 24,
+      "yMin": 0.10000000000000009,
+      "yMax": 2.9
+    },
+    {
+      "x": 20,
+      "z": 0,
+      "w": 7,
+      "d": 30,
+      "yMin": 5.35,
+      "yMax": 5.65
+    },
+    {
+      "x": 23,
+      "z": 13,
+      "w": 0.4,
+      "d": 0.4,
+      "yMin": 0.0,
+      "yMax": 5.4
+    },
+    {
+      "x": 23,
+      "z": -13,
+      "w": 0.4,
+      "d": 0.4,
+      "yMin": 0.0,
+      "yMax": 5.4
+    },
+    {
+      "x": -9,
+      "z": 12,
+      "w": 4,
+      "d": 1.1,
+      "yMin": 0.0,
+      "yMax": 0.9
+    },
+    {
+      "x": -9,
+      "z": -12,
+      "w": 4,
+      "d": 1.1,
+      "yMin": 0.0,
+      "yMax": 0.9
+    },
+    {
+      "x": -20,
+      "z": 14.0,
+      "w": 2,
+      "d": 1.2,
+      "yMin": 6.4,
+      "yMax": 8.8
+    },
+    {
+      "x": -12,
+      "z": 14.0,
+      "w": 2,
+      "d": 1.2,
+      "yMin": 6.4,
+      "yMax": 8.8
+    },
+    {
+      "x": 10,
+      "z": 14.0,
+      "w": 2,
+      "d": 1.2,
+      "yMin": 6.4,
+      "yMax": 8.8
+    },
+    {
+      "x": -9,
+      "z": 12,
+      "w": 4,
+      "d": 1.1,
+      "yMin": 6.4,
+      "yMax": 7.300000000000001
+    },
+    {
+      "x": -9,
+      "z": -12,
+      "w": 4,
+      "d": 1.1,
+      "yMin": 6.4,
+      "yMax": 7.300000000000001
+    }
+  ],
+  "platforms": [
+    {
+      "x": -25.125,
+      "z": 0.0,
+      "w": 21.450000000000003,
+      "d": 47.7,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 21.45,
+      "z": 0.0,
+      "w": 14.1,
+      "d": 47.7,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 0.0,
+      "z": -17.205000000000002,
+      "w": 28.8,
+      "d": 13.290000000000001,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 0.0,
+      "z": 17.205000000000002,
+      "w": 28.8,
+      "d": 13.290000000000001,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 34.675,
+      "z": 0.0,
+      "w": 2.3500000000000014,
+      "d": 47.7,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 31.0,
+      "z": -20.925,
+      "w": 5.0,
+      "d": 5.850000000000001,
+      "y": 6.4,
+      "thickness": 0.24
+    },
+    {
+      "x": 31.0,
+      "z": 20.925,
+      "w": 5.0,
+      "d": 5.850000000000001,
+      "y": 6.4,
+      "thickness": 0.24
+    }
+  ],
+  "ramps": [
+    {
+      "x": 31.0,
+      "width": 4,
+      "z0": 18.0,
+      "z1": -18.0,
+      "y0": 0.0,
+      "y1": 6.4
+    }
+  ],
+  "slots": [
+    {
+      "id": "transit_hub-front-west",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        -29.0,
+        0,
+        17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -29.0,
+        0,
+        18.5
+      ]
+    },
+    {
+      "id": "transit_hub-front-east",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        24.0,
+        0,
+        17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        24.0,
+        0,
+        18.5
+      ]
+    },
+    {
+      "id": "transit_hub-rear-stores",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        -29.0,
+        0,
+        -17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -29.0,
+        0,
+        -15.5
+      ]
+    },
+    {
+      "id": "transit_hub-upper-west",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        -29.0,
+        6.4,
+        17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -29.0,
+        6.4,
+        18.5
+      ]
+    },
+    {
+      "id": "transit_hub-upper-east",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        24.0,
+        6.4,
+        17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "technical",
+      "approach": [
+        24.0,
+        6.4,
+        18.5
+      ]
+    },
+    {
+      "id": "transit_hub-top-records",
+      "buildingId": "transit_hub",
+      "kind": "loot",
+      "position": [
+        -29.0,
+        6.4,
+        -17.0
+      ],
+      "reservedSize": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "spawnChance": 1,
+      "lootTable": "technical",
+      "approach": [
+        -29.0,
+        6.4,
+        -15.5
+      ]
+    },
+    {
+      "id": "transit_hub-control",
+      "buildingId": "transit_hub",
+      "kind": "special",
+      "position": [
+        -6,
+        0,
+        -17.0
+      ],
+      "reservedSize": [
+        1.6,
+        2.2,
+        1.6
+      ],
+      "spawnChance": 0.5,
+      "lootTable": "supplies",
+      "approach": [
+        -6,
+        0,
+        -15.5
+      ]
+    },
+    {
+      "id": "transit_hub-recovery",
+      "buildingId": "transit_hub",
+      "kind": "respawn",
+      "position": [
+        -29.0,
+        0,
+        0
+      ],
+      "reservedSize": [
+        2.2,
+        2.7,
+        2.2
+      ],
+      "spawnChance": 0.5,
+      "lootTable": "supplies",
+      "approach": [
+        -29.0,
+        0,
+        1.5
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "interior",
+      "position": [
+        -26.0,
+        5.75,
+        14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        -26.0,
+        5.75,
+        -14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        5.75,
+        14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        5.75,
+        -14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        26.0,
+        5.75,
+        14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        26.0,
+        5.75,
+        -14.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 150,
+      "distance": 22
+    },
+    {
+      "kind": "interior",
+      "position": [
+        -24,
+        12.5,
+        12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        -24,
+        12.5,
+        -12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        12.5,
+        12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        12.5,
+        -12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        24,
+        12.5,
+        12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        24,
+        12.5,
+        -12
+      ],
+      "color": "#c8e9f1",
+      "intensity": 240,
+      "distance": 30
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        12.15,
+        2
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0,
+        12.15,
+        -2
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "street",
+      "position": [
+        35.8,
+        4.5,
+        26.0
+      ],
+      "color": "#ffda96",
+      "intensity": 90,
+      "distance": 15
+    }
+  ]
+}

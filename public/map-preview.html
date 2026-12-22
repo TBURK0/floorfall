@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OUTSIDE THE WALL — WORLD GENERATOR</title><link rel="stylesheet" href="map-preview.css"></head>
+<body>
+<header class="topbar">
+ <a class="back" href="/">← BACK TO MOVEMENT LAB</a>
+ <div class="wordmark"><span class="kicker">OUTSIDE THE WALL / WORLD DESIGN</span><h1>THE CITY GENERATOR <span>02</span></h1><p>Reserve multi-block hospitals, compounds, and housing clusters. Then grow connected streets, bridges, waterways and open parkland from a repeatable seed.</p></div>
+ <a class="schema-link" href="map-schema.json" target="_blank" rel="noopener">VIEW RAW SCHEMA ↗</a>
+</header>
+<div class="toolbar">
+ <label for="seed">WORLD SEED</label><input id="seed" value="outside-the-wall-001" spellcheck="false" aria-label="World seed">
+ <button id="generate">GENERATE MAP ↻</button><button id="shuffle" class="secondary">NEW SEED</button>
+ <button id="download" class="secondary">EXPORT MAP JSON ↓</button>
+ <button id="explore-3d">PLAY THIS SEED IN 3D ↗</button>
+ <label class="toggle"><input type="checkbox" id="show-grid"> Grid lines</label>
+ <label class="toggle"><input type="checkbox" id="show-labels" checked> POI labels</label>
+</div>
+<main class="layout">
+ <section class="canvas-panel">
+  <div class="panel-title"><strong>GRID / DISTRICT PLAN</strong><span>HOVER OR CLICK ANY CELL TO INSPECT</span></div>
+  <div class="map-stage"><canvas id="map" width="900" height="900" aria-label="Generated radial-grid map"></canvas></div>
+  <div class="legend">
+   <span><i style="background:#85aa88"></i>Outer Neighborhoods</span>
+   <span><i style="background:#80b9b0"></i>Industrial</span>
+   <span><i style="background:#9d91d5"></i>Vertical City</span>
+   <span><i style="background:#edbe85"></i>Capitol</span>
+   <span><i style="background:#263b46"></i>Arterial roads</span>
+   <span><i style="background:#344751"></i>Local streets</span>
+   <span><i style="background:#276a78"></i>River / canal</span>
+   <span><i style="background:#a1a48e"></i>Bridges</span>
+   <span><i style="background:#4e7959"></i>Parks / green space</span>
+   <span><i style="background:#aebfc6"></i>Multi-block sites</span>
+   <span><i style="background:#ffcd7b"></i>Essential</span>
+   <span><i style="background:#74e0f1"></i>Signal Core</span>
+   <span><i style="background:#ee8fff"></i>Haunt</span>
+   <span><i style="background:#dfe8b5"></i>Spawn</span>
+  </div>
+ </section>
+ <aside class="sidebar">
+  <section class="stats-box"><div class="panel-title"><strong>MAP CONTRACT</strong><span>VERIFIED PER SEED</span></div>
+   <div class="metric-grid">
+    <div><small>SPECIAL LOCATIONS</small><strong id="stat-pois">—</strong></div>
+    <div><small>SIGNAL CORES</small><strong id="stat-cores">—</strong></div>
+    <div><small>BUILDING MODELS</small><strong id="stat-buildings">—</strong></div>
+    <div><small>ROAD CONNECTIVITY</small><strong id="stat-roads">—</strong></div>
+   </div>
+   <div id="contract-status" class="contract-status">Loading schema...</div>
+  </section>
+  <section class="detail-box">
+   <div class="panel-title"><strong>CELL INSPECTOR</strong><span id="hover-coordinates">—</span></div>
+   <div id="cell-detail"><h2>Select a cell</h2><p>Click a building, road, or special location to see its district and metadata.</p></div>
+  </section>
+  <section class="objectives-box">
+   <div class="panel-title"><strong>GUARANTEED LOCATIONS</strong><span id="poi-total">18 REQUIRED</span></div>
+   <div id="poi-list"></div>
+  </section>
+ </aside>
+</main>
+<section class="districts">
+ <div class="section-heading"><div><span class="kicker">PROCEDURAL COMPOSITION</span><h2>REGION GENERATION RULES</h2></div><p>Weights are editable draft targets. Actual filler frequencies vary with each seed; required POIs never do.</p></div>
+ <div id="ring-cards" class="ring-cards"></div>
+</section>
+<footer><strong>WORLD SCHEMA v0.1</strong><span>51 × 51 underlying cells · 24 m parcels · 4–6 cell compounds · housing clusters · parks · river bridges · 18 mandatory locations</span><span>3D INTERIORS + BASEMENTS IN PLAYTEST 18</span></footer>
+<p id="error" role="alert" hidden></p>
+<script type="module" src="map-preview.js"></script>
+</body>
+</html>

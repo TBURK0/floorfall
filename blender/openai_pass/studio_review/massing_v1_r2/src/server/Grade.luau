@@ -1,0 +1,58 @@
+-- Low grounded terraces outside the active city. Two stepped, hooked landforms; not a backdrop wall.
+local Grade={}
+function Grade.build(root,C,st)
+ local f=Instance.new("Folder")
+ f.Name="Nonplayable edge grade"; f.Parent=root
+ local V=Vector3.new
+ local asphalt=require(game:GetService("ReplicatedStorage").Shared.LookConfig).palette.ground
+ local function part(name,s,c,col,form,material)
+  local p=Instance.new(form or "Part"); p.Name=name; p.Anchored=true
+  p.CanCollide=false; p.CanTouch=false; p.CanQuery=false
+  p.Size=s; p.CFrame=c; p.Color=col; p.Material=material or Enum.Material.Concrete
+  p.TopSurface=Enum.SurfaceType.Smooth; p.BottomSurface=Enum.SurfaceType.Smooth; p.Parent=f
+ end
+ local half,step=360,C.tile
+ local target=half+step*3
+ local function flat(x1,x2,z1,z2)
+  part("Continuous neutral approach grade",V(x2-x1,3.9,z2-z1),CFrame.new((x1+x2)/2,-1.977,(z1+z2)/2),asphalt,"Part",Enum.Material.Asphalt)
+ end
+ flat(-target,target,half,target); flat(-target,target,-target,-half)
+ flat(-target,-half,-half,half); flat(half,target,-half,half)
+ local function cf(x,y,z) return st.side=="x" and CFrame.new(x,y,z) or CFrame.new(z,y,-x)*CFrame.Angles(0,math.pi/2,0) end
+ local function slope(x,z,width,depth,crest,yaw,name,col)
+  local c=cf(x,crest*.5-.03,z)*CFrame.Angles(0,yaw,0)
+  part(name,V(width,crest,depth),c,col,"WedgePart")
+ end
+ -- At cross-axis ends the next overlapping step comes toward camera, folding
+ -- each contour into the adjoining corner. No new road, collision or active plot.
+ for _,side in ipairs({-1,1}) do
+  local yaw=side<0 and math.pi or 0
+  local bands=20
+  local span=(target*2)/bands
+  for i=1,bands do
+   local x=-target+(i-.5)*span
+   local corner=math.clamp((math.abs(x)-step*3.2)/(step*7),0,1)
+   local fold=step*.32*math.noise(i*.21,side*1.7)
+   local attach=half+step*(1.85-.55*corner)+fold
+   local depth=step*1.4
+   local rise=7.6+corner*6.5+math.noise(i*.28,side*2.6)*3.3
+   local tint=math.floor(math.noise(i*.25,side)*5)
+   local col=Color3.fromRGB(69+tint,72+tint,65+tint)
+   local width=math.min(span*1.12,2*(target-math.abs(x)))
+   slope(x,attach*side,width,depth,rise,yaw,"Long broken rise on continuous grade",col)
+   local heel=math.min(target-step*.28,attach+step*.56)
+   slope(x,heel*side,width,step*.55,rise*.87,yaw+math.pi,"Grounded back of terrace",col)
+  end
+  for _,endSide in ipairs({-1,1}) do
+   -- Short perpendicular return has separate low shoulder, not a barrier across
+   -- the canal sightline. Everything lies on existing new 120-stud margin.
+   for j=1,3 do
+    local z=side*(half+step*(.3+j*.44))
+    local x=endSide*(target-step*(.40+.10*j))
+    slope(x,z,step*.51,step*.67,7+j*1.65,endSide*math.pi/2,"Folded corner shoulder",Color3.fromRGB(70-j*2,73-j*2,66-j*2))
+   end
+  end
+ end
+ return f
+end
+return Grade

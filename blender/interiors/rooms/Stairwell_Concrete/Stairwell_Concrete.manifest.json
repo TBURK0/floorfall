@@ -1,0 +1,1427 @@
+{
+ "room": "Stairwell_Concrete",
+ "units": "studs",
+ "studs_per_metre_for_props": 3.33,
+ "frame": "Roblox: +Y up; Blender (x,y,z) -> Roblox (x, z, -y); origin = room floor centre at (0,0,0)",
+ "fbx": "Stairwell_Concrete.fbx",
+ "total_tris": 62444,
+ "parts": [
+  {
+   "name": "Stairwell_Concrete_stw_floor",
+   "material": "stw_floor",
+   "tris": 12,
+   "maps": {
+    "color": "textures/stw_floor_albedo.png",
+    "roughness": "textures/stw_floor_roughness.png",
+    "normal": "textures/stw_floor_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.4,
+    -1.0,
+    -9.4
+   ],
+   "bbox_max": [
+    12.4,
+    0.0,
+    9.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_ceiling",
+   "material": "stw_ceiling",
+   "tris": 12,
+   "maps": {
+    "color": "textures/stw_ceiling_albedo.png",
+    "roughness": "textures/stw_ceiling_roughness.png",
+    "normal": "textures/stw_ceiling_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.4,
+    26.0,
+    -9.4
+   ],
+   "bbox_max": [
+    12.4,
+    27.0,
+    9.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_wall",
+   "material": "stw_wall",
+   "tris": 2804,
+   "maps": {
+    "color": "textures/stw_wall_albedo.png",
+    "roughness": "textures/stw_wall_roughness.png",
+    "normal": "textures/stw_wall_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.4,
+    0.0,
+    -9.4
+   ],
+   "bbox_max": [
+    12.4,
+    26.0,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_rust",
+   "material": "stw_rust",
+   "tris": 2144,
+   "maps": {
+    "color": "textures/stw_rust_albedo.png",
+    "roughness": "textures/stw_rust_roughness.png",
+    "normal": "textures/stw_rust_normal.png",
+    "metalness": "textures/stw_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.55,
+    -0.225,
+    -7.7
+   ],
+   "bbox_max": [
+    6.543,
+    20.95,
+    7.83
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_wall2",
+   "material": "stw_wall2",
+   "tris": 2910,
+   "maps": {
+    "color": "textures/stw_wall2_albedo.png",
+    "roughness": "textures/stw_wall2_roughness.png",
+    "normal": "textures/stw_wall2_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.4,
+    0.0,
+    -8.0
+   ],
+   "bbox_max": [
+    12.4,
+    26.0,
+    9.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_step",
+   "material": "stw_step",
+   "tris": 1512,
+   "maps": {
+    "color": "textures/stw_step_albedo.png",
+    "roughness": "textures/stw_step_roughness.png",
+    "normal": "textures/stw_step_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -5.2,
+    0.0,
+    -8.0
+   ],
+   "bbox_max": [
+    6.7,
+    12.188,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_slab",
+   "material": "stw_slab",
+   "tris": 2418,
+   "maps": {
+    "color": "textures/stw_slab_albedo.png",
+    "roughness": "textures/stw_slab_roughness.png",
+    "normal": "textures/stw_slab_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -11.0,
+    -0.043,
+    -8.0
+   ],
+   "bbox_max": [
+    11.0,
+    13.0,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_rebar",
+   "material": "stw_rebar",
+   "tris": 60,
+   "maps": {
+    "color": "textures/stw_rebar_albedo.png",
+    "roughness": "textures/stw_rebar_roughness.png",
+    "normal": "textures/stw_rebar_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -5.798,
+    11.079,
+    1.601
+   ],
+   "bbox_max": [
+    -4.577,
+    15.516,
+    4.792
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_debris",
+   "material": "stw_debris",
+   "tris": 1700,
+   "maps": {
+    "color": "textures/stw_debris_albedo.png",
+    "roughness": "textures/stw_debris_roughness.png",
+    "normal": "textures/stw_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -10.764,
+    -0.411,
+    -6.147
+   ],
+   "bbox_max": [
+    11.142,
+    13.298,
+    7.461
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_moss_strip",
+   "material": "stw_moss_strip",
+   "tris": 30,
+   "maps": {
+    "color": "textures/stw_moss_strip_albedo.png",
+    "roughness": "textures/stw_moss_strip_roughness.png",
+    "normal": "textures/stw_moss_strip_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.0,
+    0.0,
+    -8.0
+   ],
+   "bbox_max": [
+    11.0,
+    16.0,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_stain_b",
+   "material": "stw_stain_b",
+   "tris": 6,
+   "maps": {
+    "color": "textures/stw_stain_b_albedo.png",
+    "roughness": "textures/stw_stain_b_roughness.png",
+    "normal": "textures/stw_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.0,
+    8.0,
+    -8.0
+   ],
+   "bbox_max": [
+    11.0,
+    26.0,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_stain_a",
+   "material": "stw_stain_a",
+   "tris": 8,
+   "maps": {
+    "color": "textures/stw_stain_a_albedo.png",
+    "roughness": "textures/stw_stain_a_roughness.png",
+    "normal": "textures/stw_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.0,
+    3.0,
+    -8.0
+   ],
+   "bbox_max": [
+    11.0,
+    26.0,
+    8.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_moss_blob",
+   "material": "stw_moss_blob",
+   "tris": 8,
+   "maps": {
+    "color": "textures/stw_moss_blob_albedo.png",
+    "roughness": "textures/stw_moss_blob_roughness.png",
+    "normal": "textures/stw_moss_blob_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.102,
+    0.035,
+    -8.733
+   ],
+   "bbox_max": [
+    12.175,
+    13.03,
+    3.824
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_stw_leaves",
+   "material": "stw_leaves",
+   "tris": 12,
+   "maps": {
+    "color": "textures/stw_leaves_albedo.png",
+    "roughness": "textures/stw_leaves_roughness.png",
+    "normal": "textures/stw_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.833,
+    0.03,
+    -6.344
+   ],
+   "bbox_max": [
+    12.794,
+    13.035,
+    4.223
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_puddle",
+   "material": "puddle",
+   "tris": 8,
+   "maps": {
+    "color": "textures/puddle_albedo.png",
+    "roughness": "textures/puddle_roughness.png",
+    "normal": "textures/puddle_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.722,
+    0.04,
+    -5.512
+   ],
+   "bbox_max": [
+    10.964,
+    13.04,
+    6.95
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_weed_plant_02__weed_plant_02",
+   "material": "weed_plant_02__weed_plant_02",
+   "tris": 8040,
+   "maps": {
+    "color": "textures/weed_plant_02__weed_plant_02_albedo.png",
+    "roughness": "textures/weed_plant_02__weed_plant_02_roughness.png",
+    "normal": "textures/weed_plant_02__weed_plant_02_normal.png",
+    "metalness": "textures/weed_plant_02__weed_plant_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.539,
+    0.0,
+    -8.308
+   ],
+   "bbox_max": [
+    10.331,
+    21.206,
+    7.485
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_ivy_leaves",
+   "material": "ivy_leaves",
+   "tris": 450,
+   "maps": {
+    "color": "textures/ivy_leaves_albedo.png",
+    "roughness": "textures/ivy_leaves_roughness.png",
+    "normal": "textures/ivy_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    0.921,
+    9.847,
+    -8.88
+   ],
+   "bbox_max": [
+    5.955,
+    20.613,
+    -6.416
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_industrial_caged_sconce__industrial_caged_sconce",
+   "material": "industrial_caged_sconce__industrial_caged_sconce",
+   "tris": 4936,
+   "maps": {
+    "color": "textures/industrial_caged_sconce__industrial_caged_sconce_albedo.png",
+    "roughness": "textures/industrial_caged_sconce__industrial_caged_sconce_roughness.png",
+    "normal": "textures/industrial_caged_sconce__industrial_caged_sconce_normal.png",
+    "metalness": "textures/industrial_caged_sconce__industrial_caged_sconce_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.165,
+    20.0,
+    7.329
+   ],
+   "bbox_max": [
+    -7.835,
+    22.417,
+    8.631
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_mounted_fluorescent_lights__mounted_fluorescent_lights_glass",
+   "material": "mounted_fluorescent_lights__mounted_fluorescent_lights_glass",
+   "tris": 271,
+   "maps": {
+    "color": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_albedo.png",
+    "roughness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_roughness.png",
+    "normal": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_normal.png",
+    "metalness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    8.273,
+    14.499,
+    -3.607
+   ],
+   "bbox_max": [
+    12.827,
+    14.629,
+    -0.394
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_fire_alarm__fire_alarm",
+   "material": "fire_alarm__fire_alarm",
+   "tris": 800,
+   "maps": {
+    "color": "textures/fire_alarm__fire_alarm_albedo.png",
+    "roughness": "textures/fire_alarm__fire_alarm_roughness.png",
+    "normal": "textures/fire_alarm__fire_alarm_normal.png",
+    "metalness": "textures/fire_alarm__fire_alarm_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.394,
+    6.202,
+    0.19
+   ],
+   "bbox_max": [
+    -10.566,
+    7.392,
+    0.41
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_metal_trash_can__metal_trash_can_rust",
+   "material": "metal_trash_can__metal_trash_can_rust",
+   "tris": 5824,
+   "maps": {
+    "color": "textures/metal_trash_can__metal_trash_can_rust_albedo.png",
+    "roughness": "textures/metal_trash_can__metal_trash_can_rust_roughness.png",
+    "normal": "textures/metal_trash_can__metal_trash_can_rust_normal.png",
+    "metalness": "textures/metal_trash_can__metal_trash_can_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.475,
+    0.0,
+    -7.313
+   ],
+   "bbox_max": [
+    -8.325,
+    3.018,
+    -5.487
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_trashbag__trashbag",
+   "material": "trashbag__trashbag",
+   "tris": 4998,
+   "maps": {
+    "color": "textures/trashbag__trashbag_albedo.png",
+    "roughness": "textures/trashbag__trashbag_roughness.png",
+    "normal": "textures/trashbag__trashbag_normal.png",
+    "metalness": "textures/trashbag__trashbag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.679,
+    0.0,
+    -3.017
+   ],
+   "bbox_max": [
+    -7.697,
+    1.914,
+    -0.828
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_cardboard_box_01__cardboard_box_01",
+   "material": "cardboard_box_01__cardboard_box_01",
+   "tris": 3998,
+   "maps": {
+    "color": "textures/cardboard_box_01__cardboard_box_01_albedo.png",
+    "roughness": "textures/cardboard_box_01__cardboard_box_01_roughness.png",
+    "normal": "textures/cardboard_box_01__cardboard_box_01_normal.png",
+    "metalness": "textures/cardboard_box_01__cardboard_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.103,
+    0.001,
+    -4.745
+   ],
+   "bbox_max": [
+    -5.991,
+    1.593,
+    1.801
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_can_rusted__can_rusted",
+   "material": "can_rusted__can_rusted",
+   "tris": 1598,
+   "maps": {
+    "color": "textures/can_rusted__can_rusted_albedo.png",
+    "roughness": "textures/can_rusted__can_rusted_roughness.png",
+    "normal": "textures/can_rusted__can_rusted_normal.png",
+    "metalness": "textures/can_rusted__can_rusted_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -7.415,
+    -0.0,
+    -4.615
+   ],
+   "bbox_max": [
+    10.315,
+    7.508,
+    3.611
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_WetFloorSign_01__WetFloorSign_01",
+   "material": "WetFloorSign_01__WetFloorSign_01",
+   "tris": 228,
+   "maps": {
+    "color": "textures/WetFloorSign_01__WetFloorSign_01_albedo.png",
+    "roughness": "textures/WetFloorSign_01__WetFloorSign_01_roughness.png",
+    "normal": "textures/WetFloorSign_01__WetFloorSign_01_normal.png",
+    "metalness": "textures/WetFloorSign_01__WetFloorSign_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    8.4,
+    6.5,
+    2.803
+   ],
+   "bbox_max": [
+    9.4,
+    8.596,
+    3.997
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_fern_02__fern_02",
+   "material": "fern_02__fern_02",
+   "tris": 15000,
+   "maps": {
+    "color": "textures/fern_02__fern_02_albedo.png",
+    "roughness": "textures/fern_02__fern_02_roughness.png",
+    "normal": "textures/fern_02__fern_02_normal.png",
+    "metalness": "textures/fern_02__fern_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.084,
+    -0.004,
+    -10.072
+   ],
+   "bbox_max": [
+    13.287,
+    14.414,
+    9.87
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_moss_01__moss_01",
+   "material": "moss_01__moss_01",
+   "tris": 1428,
+   "maps": {
+    "color": "textures/moss_01__moss_01_albedo.png",
+    "roughness": "textures/moss_01__moss_01_roughness.png",
+    "normal": "textures/moss_01__moss_01_normal.png",
+    "metalness": "textures/moss_01__moss_01_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.575,
+    0.0,
+    -7.547
+   ],
+   "bbox_max": [
+    11.675,
+    13.403,
+    7.547
+   ],
+   "collide": false
+  },
+  {
+   "name": "Stairwell_Concrete_mounted_fluorescent_lights__mounted_fluorescent_lights",
+   "material": "mounted_fluorescent_lights__mounted_fluorescent_lights",
+   "tris": 1229,
+   "maps": {
+    "color": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_albedo.png",
+    "roughness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_roughness.png",
+    "normal": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_normal.png",
+    "metalness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    8.272,
+    14.494,
+    -3.612
+   ],
+   "bbox_max": [
+    12.828,
+    14.677,
+    -0.388
+   ],
+   "collide": false
+  }
+ ],
+ "colliders": [
+  {
+   "name": "floor",
+   "kind": "box",
+   "center": [
+    0,
+    -0.5,
+    0
+   ],
+   "size": [
+    24.8,
+    1,
+    18.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling",
+   "kind": "box",
+   "center": [
+    0,
+    26.5,
+    0
+   ],
+   "size": [
+    24.8,
+    1,
+    18.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_W0_0",
+   "kind": "box",
+   "center": [
+    -11.7,
+    6.5,
+    7.625
+   ],
+   "size": [
+    0.75,
+    13.0,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W0_1",
+   "kind": "box",
+   "center": [
+    -11.7,
+    10.25,
+    4.5
+   ],
+   "size": [
+    5.5,
+    5.5,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W0_2",
+   "kind": "box",
+   "center": [
+    -11.7,
+    6.5,
+    -3.125
+   ],
+   "size": [
+    9.75,
+    13.0,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W1_0",
+   "kind": "box",
+   "center": [
+    -11.7,
+    19.5,
+    3.125
+   ],
+   "size": [
+    9.75,
+    13.0,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W1_1",
+   "kind": "box",
+   "center": [
+    -11.7,
+    23.25,
+    -4.5
+   ],
+   "size": [
+    5.5,
+    5.5,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W1_2",
+   "kind": "box",
+   "center": [
+    -11.7,
+    19.5,
+    -7.625
+   ],
+   "size": [
+    0.75,
+    13.0,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_N_0",
+   "kind": "box",
+   "center": [
+    0.0,
+    13.0,
+    -8.7
+   ],
+   "size": [
+    24.799999557002895,
+    26.0,
+    1.4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_0",
+   "kind": "box",
+   "center": [
+    0.0,
+    13.0,
+    8.7
+   ],
+   "size": [
+    24.799999557002895,
+    26.0,
+    1.4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_E_0",
+   "kind": "box",
+   "center": [
+    11.7,
+    13.0,
+    -0.0
+   ],
+   "size": [
+    16.0,
+    26.0,
+    1.4
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "landing_mid",
+   "kind": "box",
+   "center": [
+    8.85,
+    3.25,
+    0
+   ],
+   "size": [
+    4.3,
+    6.5,
+    16
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "landing_upper",
+   "kind": "box",
+   "center": [
+    -8.1,
+    12.4,
+    0
+   ],
+   "size": [
+    5.8,
+    1.2,
+    16
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "column",
+   "kind": "box",
+   "center": [
+    -6.3,
+    5.9,
+    0
+   ],
+   "size": [
+    1.7,
+    11.8,
+    1.7
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ramp_flight1",
+   "kind": "ramp",
+   "center": [
+    0.75,
+    3.406,
+    5
+   ],
+   "size": [
+    13.189300824911077,
+    0.5,
+    6
+   ],
+   "yaw": 0,
+   "pitch_deg": 25.54505604400182,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "ramp_flight2",
+   "kind": "ramp",
+   "center": [
+    0.75,
+    9.906,
+    -5
+   ],
+   "size": [
+    13.189300824911077,
+    0.5,
+    6
+   ],
+   "yaw": 180,
+   "pitch_deg": 25.54505604400182,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "trashcan_rust_3",
+   "kind": "box",
+   "center": [
+    -9.4,
+    1.509,
+    -6.4
+   ],
+   "size": [
+    2.1490397453308105,
+    3.0175042152404785,
+    1.8268587589263916
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "cardboard_box_01_6",
+   "kind": "box",
+   "center": [
+    -9.2,
+    0.796,
+    0.6
+   ],
+   "size": [
+    1.8049994707107544,
+    1.5915247201919556,
+    2.403137445449829
+   ],
+   "yaw": 12,
+   "yaw_deg_about_up": 12
+  }
+ ],
+ "lights": [
+  {
+   "name": "lamp_upper",
+   "pos": [
+    -8.5,
+    20.9,
+    6.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 2.89
+  }
+ ],
+ "doors": [
+  {
+   "name": "door_ground",
+   "center": [
+    -11.7,
+    3.75,
+    4.5
+   ],
+   "width": 5.5,
+   "height": 7.5,
+   "yaw": 90,
+   "leads_to": "corridor"
+  },
+  {
+   "name": "door_upper",
+   "center": [
+    -11.7,
+    16.75,
+    -4.5
+   ],
+   "width": 5.5,
+   "height": 7.5,
+   "yaw": 90,
+   "leads_to": "upper_corridor"
+  }
+ ],
+ "spawn": {
+  "pos": [
+   -8.5,
+   0,
+   4.5
+  ],
+  "yaw": 270
+ },
+ "props": [
+  {
+   "asset": "sconce_a",
+   "pos": [
+    -8.5,
+    20.0,
+    7.98
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.3298163414001465,
+    1.3028260469436646,
+    2.416543960571289
+   ]
+  },
+  {
+   "asset": "mounted_fluorescent_lights",
+   "pos": [
+    10.55,
+    14.5,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    4.5563435554504395,
+    3.223609685897827,
+    0.18232634663581848
+   ]
+  },
+  {
+   "asset": "fire_alarm",
+   "pos": [
+    -10.98,
+    6.2,
+    0.3
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    0.8279106616973877,
+    0.21994468569755554,
+    1.189366102218628
+   ]
+  },
+  {
+   "asset": "trashcan_rust",
+   "pos": [
+    -9.4,
+    0,
+    -6.4
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    2.1490397453308105,
+    1.8268587589263916,
+    3.0175042152404785
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -9.8,
+    0,
+    -1.6
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    1.75847327709198,
+    1.5431597232818604,
+    1.913662314414978
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -8.4,
+    0,
+    -2.4
+   ],
+   "yaw": -20,
+   "dims_studs": [
+    1.4067785739898682,
+    1.234527826309204,
+    1.5309298038482666
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -9.2,
+    0,
+    0.6
+   ],
+   "yaw": 12,
+   "dims_studs": [
+    1.8049994707107544,
+    2.403137445449829,
+    1.5915247201919556
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -6.7,
+    0,
+    -3.8
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    1.4182138442993164,
+    1.8881794214248657,
+    1.250483751296997
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    -7.0,
+    0,
+    3.2
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    0.829741358757019,
+    0.8260900974273682,
+    1.0083467960357666
+   ]
+  },
+  {
+   "asset": "can_rusted",
+   "pos": [
+    9.9,
+    6.5,
+    -4.2
+   ],
+   "yaw": -30,
+   "dims_studs": [
+    0.829741358757019,
+    0.8260900974273682,
+    1.0083467960357666
+   ]
+  },
+  {
+   "asset": "WetFloorSign_01",
+   "pos": [
+    8.9,
+    6.5,
+    3.4
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    0.9991825819015503,
+    1.193835973739624,
+    2.096381425857544
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    10.0,
+    6.5,
+    7.0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    6.571378707885742,
+    5.741981029510498,
+    1.4188913106918335
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    9.8,
+    6.5,
+    -7.0
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    5.914240837097168,
+    5.167782783508301,
+    1.277002215385437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -9.8,
+    13.0,
+    -7.2
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    6.571378707885742,
+    5.741981029510498,
+    1.4188913106918335
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -6.0,
+    13.0,
+    7.3
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    5.257102966308594,
+    4.593585014343262,
+    1.135113000869751
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -9.8,
+    0,
+    -6.8
+   ],
+   "yaw": 280,
+   "dims_studs": [
+    5.914240837097168,
+    5.167782783508301,
+    1.277002215385437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    6.5,
+    0,
+    -0.8
+   ],
+   "yaw": 350,
+   "dims_studs": [
+    5.257102966308594,
+    4.593585014343262,
+    1.135113000869751
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -10.0,
+    13.0,
+    7.0
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    7.077545166015625,
+    0.9689264297485352,
+    0.24974660575389862
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    7.5,
+    6.5,
+    -1.0
+   ],
+   "yaw": -40,
+   "dims_studs": [
+    5.662035942077637,
+    0.7751411199569702,
+    0.19979728758335114
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -4.2,
+    0,
+    1.7
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    6.369790554046631,
+    0.8720337748527527,
+    0.22477194666862488
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -4.8,
+    0.812,
+    7.4
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -2.1,
+    1.675,
+    2.6
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    4.5,
+    8.125,
+    -7.4
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -10.4,
+    13.0,
+    -3.0
+   ],
+   "yaw": 270,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    10.6,
+    6.5,
+    3.5
+   ],
+   "yaw": 360,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -4.0,
+    12.188,
+    -7.3
+   ],
+   "yaw": 450,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -10.5,
+    0,
+    3
+   ],
+   "yaw": 540,
+   "dims_studs": [
+    2.150447368621826,
+    0.29391440749168396,
+    0.40327611565589905
+   ]
+  }
+ ],
+ "notes": [
+  "Stairs: 16 risers of 0.8125 studs, treads 1.7, width 6. Flight 1 y -8..-2 climbs +x from x=-5.2 (z .8125) to the mid-landing x=6.7 (z 6.5); flight 2 y 2..8 climbs -x from x=6.7 (z 7.3125) to the upper landing x=-5.2 (z 13.0).",
+  "ramp colliders: size=[slope length, width, thickness]; surface tilts 25.5 deg about the width axis and rises toward the collider's local +x (flight 1 yaw 0 = rises +x; flight 2 yaw 180 = rises -x). Collider centre is 0.25 below the nose line. 'pitch_deg' key holds the angle.",
+  "Ceiling at z=26 (13 studs above the upper landing): the shaft continues up. Breach in north wall at Roblox (3.2, 18.2, -9.4) is visual only; wall collider stays solid.",
+  "Render-only smog daylight (desaturated area light outside the breach) is not in the manifest; the only manifest light is the sconce.",
+  "Visual MeshParts: CanCollide=false; build collision from 'colliders' as invisible anchored Parts.",
+  "Shell parts use world-space tiling UVs (uv_tiles): textures must repeat (default MeshPart wrap).",
+  "Recreate lights as PointLight (pale yellow) at 'lights'; glow_a parts are tiny bulbs only."
+ ]
+}

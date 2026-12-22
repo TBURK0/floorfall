@@ -1,0 +1,83 @@
+{
+  "status": "staged_unreviewed",
+  "unit": "meter",
+  "axis": "Z up, X travel",
+  "modules": [
+    {
+      "file": "flyover_straight.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        8
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "flyover_straight_bearing_alt.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        8
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "flyover_ramp.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        10.4
+      ],
+      "entry_normal": [
+        -1,
+        0,
+        0
+      ],
+      "exit_normal": [
+        1,
+        0,
+        0
+      ],
+      "grade_at_portals": 0.0,
+      "max_grade": 0.10909090909090909,
+      "rise_m": 2.4,
+      "transition_m_each": 2.0
+    }
+  ],
+  "width_m": 10,
+  "runtime_lights": [],
+  "preview_lighting": "Blender only"
+}

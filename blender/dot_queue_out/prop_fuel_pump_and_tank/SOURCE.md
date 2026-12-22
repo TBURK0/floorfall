@@ -1,0 +1,8 @@
+# Abandoned fuel-yard set (#51)
+
+Inert environmental art only. A is a disconnected fuel/utility dispenser, with original invented dead glyph marks, no power, a recessed face and an unattached lower panel. B is a retired tank on visually seated cracked concrete/metal supports, with loose disconnected clutter. These are not functional fuel, plumbing, or pressure equipment, and there are no signs of live service, flames or emitters.
+
+- [Propane Tank](https://polyhaven.com/a/propane_tank) (Poly Haven original, [CC0](https://polyhaven.com/license)): geometry donor for B only. The real source is a small portable cylinder; the scene art deliberately reinterprets it as a larger retired, sideways fictional yard vessel and is not a product replica. Original branded/readable scan was inspected in R1 and excluded from final finishes. Exact FBX source URL and verified hashes recorded in `official_inputs/verified_sources.json`.
+- [Rusty Metal Sheet](https://polyhaven.com/a/rusty_metal_sheet), [Concrete Moss](https://polyhaven.com/a/concrete_moss) (Poly Haven, [CC0](https://polyhaven.com/license)): exact previously vetted local 2K material donors for corrosion, aged steel and curbs. Original shell variation created from the approved rusty-steel scan; supports, recess, hoses, stranded harness and simple glyphs authored for this project. No close-up suitable allowlisted pump mesh was verified; exact free models on other providers were intentionally excluded, not sourced. Powered by Poly Haven.
+
+Keep FBXs and sidecar maps together. All preview lighting is staging only. Offline mesh reimport QA, not Roblox Studio or equipment validation.

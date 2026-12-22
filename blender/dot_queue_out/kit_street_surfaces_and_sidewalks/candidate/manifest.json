@@ -1,0 +1,44 @@
+{
+  "units": "meters",
+  "axis_up": "Z",
+  "assembly": "Preview atlas coordinates, use listed snap origin offsets for individual assets",
+  "road_module": [
+    6,
+    8
+  ],
+  "gauge_m": 1.52,
+  "origins": {
+    "Road_A": [
+      0,
+      0,
+      0
+    ],
+    "Road_B_Maintenance": [
+      8,
+      0,
+      0
+    ],
+    "Tram_Road": [
+      16,
+      0,
+      0
+    ]
+  },
+  "curbRise": 0.148,
+  "ramp_slope": 0.0715,
+  "non_collision": [
+    "Puddle_Overlay",
+    "Markings_Worn"
+  ],
+  "objects": {
+    "Road_A": 12,
+    "Road_B_Maintenance": 1408,
+    "Tram_Road": 236,
+    "Sidewalk": 352,
+    "Curb_Straight": 220,
+    "Curb_Drain": 528,
+    "Curb_Ramp": 12,
+    "Markings_Worn": 1144,
+    "Puddle_Overlay": 93
+  }
+}

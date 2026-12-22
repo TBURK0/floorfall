@@ -1,0 +1,59 @@
+name: House visual QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/**'
+      - 'tests/house-visual-browser.test.cjs'
+      - 'tests/house-showroom-browser.test.cjs'
+      - 'tests/house-materials.test.cjs'
+      - 'tests/house-decor.test.cjs'
+      - 'tests/modular-house.test.cjs'
+      - 'tests/world-quality.test.cjs'
+      - '.github/workflows/house-visual-qa.yml'
+  workflow_dispatch:
+concurrency:
+  group: house-visual-main
+  cancel-in-progress: true
+jobs:
+  screenshot-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install headless Chromium test dependencies
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Start the local Playtest server
+        run: |
+          node server.js > /tmp/otw-server.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -fsS http://127.0.0.1:3100/index.html >/dev/null && exit 0
+            sleep 1
+          done
+          cat /tmp/otw-server.log
+          exit 1
+      - name: Validate residential geometry and PBR contracts
+        run: |
+          node tests/residential-reference.test.cjs
+          node tests/house-materials.test.cjs
+          node tests/house-decor.test.cjs
+          node tests/modular-house.test.cjs
+          node tests/world-quality.test.cjs
+      - name: Capture and validate seven reference-house PBR showroom views
+        run: node tests/house-showroom-browser.test.cjs
+      - name: Upload rendered house screenshots and metrics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: house-visual-qa
+          path: visual-qa/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Show server console if a browser test fails
+        if: failure()
+        run: cat /tmp/otw-server.log

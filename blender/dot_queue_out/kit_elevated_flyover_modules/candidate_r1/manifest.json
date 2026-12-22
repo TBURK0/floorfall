@@ -1,0 +1,36 @@
+{
+  "status": "staged_unreviewed",
+  "unit": "meter",
+  "axis": "Z up, X travel",
+  "modules": [
+    {
+      "file": "flyover_straight.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        8
+      ]
+    },
+    {
+      "file": "flyover_ramp.fbx",
+      "entry": [
+        0,
+        0,
+        8
+      ],
+      "exit": [
+        24,
+        0,
+        10.4
+      ]
+    }
+  ],
+  "width_m": 10,
+  "runtime_lights": [],
+  "preview_lighting": "Blender only"
+}

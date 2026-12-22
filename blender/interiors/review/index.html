@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Interior render review</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101412;color:#d8ddd6;font:14px/1.4 system-ui,sans-serif;display:flex;flex-direction:column;height:100vh}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#18201c;border-bottom:1px solid #2a3530}
+header h1{font-size:15px;margin:0;font-weight:600}
+header .count{margin-left:auto;opacity:.7}
+button.nav{background:#26332d;color:#d8ddd6;border:1px solid #3a4a42;border-radius:4px;padding:6px 14px;cursor:pointer}
+button.nav:hover{background:#324238}
+main{flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:0;padding:12px}
+.slide{display:none;margin:0;max-width:100%;max-height:100%;text-align:center}
+.slide.on{display:block}
+.slide img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;border:1px solid #2a3530}
+figcaption{margin-top:8px;font-size:15px}
+figcaption .grp{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:3px;background:#2d4a3a;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+figcaption .n{margin-left:12px;opacity:.6;font-size:12px}
+.side{position:absolute;top:50%;transform:translateY(-50%)}
+.prev{left:10px} .next{right:10px}
+footer{border-top:1px solid #2a3530;background:#18201c;display:flex;gap:6px;overflow-x:auto;padding:6px}
+footer button{flex:0 0 auto;width:150px;background:none;border:2px solid transparent;padding:2px;color:#b9c2bb;cursor:pointer;text-align:left}
+footer button img{width:100%;height:84px;object-fit:cover;display:block}
+footer button span{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+footer button.on{border-color:#7fb89a}
+</style></head>
+<body>
+<header><h1>Interior renders: rooms and v1 buildings</h1><span class="count" id="ct"></span>
+<button class="nav" id="pv">&larr; Prev</button><button class="nav" id="nx">Next &rarr;</button></header>
+<main>
+<figure class="slide" data-i="0"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_alcove.png" alt="Corridor Service : eye alcove"><figcaption><span class="grp">Room</span> Corridor Service : eye alcove<span class="n">1 / 87</span></figcaption></figure>
+<figure class="slide" data-i="1"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_arm.png" alt="Corridor Service : eye arm"><figcaption><span class="grp">Room</span> Corridor Service : eye arm<span class="n">2 / 87</span></figcaption></figure>
+<figure class="slide" data-i="2"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_blast.png" alt="Corridor Service : eye blast"><figcaption><span class="grp">Room</span> Corridor Service : eye blast<span class="n">3 / 87</span></figcaption></figure>
+<figure class="slide" data-i="3"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_collapse.png" alt="Corridor Service : eye collapse"><figcaption><span class="grp">Room</span> Corridor Service : eye collapse<span class="n">4 / 87</span></figcaption></figure>
+<figure class="slide" data-i="4"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_east.png" alt="Corridor Service : eye east"><figcaption><span class="grp">Room</span> Corridor Service : eye east<span class="n">5 / 87</span></figcaption></figure>
+<figure class="slide" data-i="5"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_lampA.png" alt="Corridor Service : eye lampA"><figcaption><span class="grp">Room</span> Corridor Service : eye lampA<span class="n">6 / 87</span></figcaption></figure>
+<figure class="slide" data-i="6"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_shutter.png" alt="Corridor Service : eye shutter"><figcaption><span class="grp">Room</span> Corridor Service : eye shutter<span class="n">7 / 87</span></figcaption></figure>
+<figure class="slide" data-i="7"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_west.png" alt="Corridor Service : eye west"><figcaption><span class="grp">Room</span> Corridor Service : eye west<span class="n">8 / 87</span></figcaption></figure>
+<figure class="slide" data-i="8"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_top.png" alt="Corridor Service : top"><figcaption><span class="grp">Room</span> Corridor Service : top<span class="n">9 / 87</span></figcaption></figure>
+<figure class="slide" data-i="9"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_bed.png" alt="Apartment Ruined : eye bed"><figcaption><span class="grp">Room</span> Apartment Ruined : eye bed<span class="n">10 / 87</span></figcaption></figure>
+<figure class="slide" data-i="10"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_door.png" alt="Apartment Ruined : eye door"><figcaption><span class="grp">Room</span> Apartment Ruined : eye door<span class="n">11 / 87</span></figcaption></figure>
+<figure class="slide" data-i="11"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_hole.png" alt="Apartment Ruined : eye hole"><figcaption><span class="grp">Room</span> Apartment Ruined : eye hole<span class="n">12 / 87</span></figcaption></figure>
+<figure class="slide" data-i="12"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_top.png" alt="Apartment Ruined : top"><figcaption><span class="grp">Room</span> Apartment Ruined : top<span class="n">13 / 87</span></figcaption></figure>
+<figure class="slide" data-i="13"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_breach.png" alt="Stairwell Concrete : eye breach"><figcaption><span class="grp">Room</span> Stairwell Concrete : eye breach<span class="n">14 / 87</span></figcaption></figure>
+<figure class="slide" data-i="14"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_ground.png" alt="Stairwell Concrete : eye ground"><figcaption><span class="grp">Room</span> Stairwell Concrete : eye ground<span class="n">15 / 87</span></figcaption></figure>
+<figure class="slide" data-i="15"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_mid.png" alt="Stairwell Concrete : eye mid"><figcaption><span class="grp">Room</span> Stairwell Concrete : eye mid<span class="n">16 / 87</span></figcaption></figure>
+<figure class="slide" data-i="16"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_upper.png" alt="Stairwell Concrete : eye upper"><figcaption><span class="grp">Room</span> Stairwell Concrete : eye upper<span class="n">17 / 87</span></figcaption></figure>
+<figure class="slide" data-i="17"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_top.png" alt="Stairwell Concrete : top"><figcaption><span class="grp">Room</span> Stairwell Concrete : top<span class="n">18 / 87</span></figcaption></figure>
+<figure class="slide" data-i="18"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_door.png" alt="FabHall Ruin : eye door"><figcaption><span class="grp">Room</span> FabHall Ruin : eye door<span class="n">19 / 87</span></figcaption></figure>
+<figure class="slide" data-i="19"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_hole.png" alt="FabHall Ruin : eye hole"><figcaption><span class="grp">Room</span> FabHall Ruin : eye hole<span class="n">20 / 87</span></figcaption></figure>
+<figure class="slide" data-i="20"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_mezz.png" alt="FabHall Ruin : eye mezz"><figcaption><span class="grp">Room</span> FabHall Ruin : eye mezz<span class="n">21 / 87</span></figcaption></figure>
+<figure class="slide" data-i="21"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_shutter.png" alt="FabHall Ruin : eye shutter"><figcaption><span class="grp">Room</span> FabHall Ruin : eye shutter<span class="n">22 / 87</span></figcaption></figure>
+<figure class="slide" data-i="22"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_top.png" alt="FabHall Ruin : top"><figcaption><span class="grp">Room</span> FabHall Ruin : top<span class="n">23 / 87</span></figcaption></figure>
+<figure class="slide" data-i="23"><img loading="lazy" src="../clinic/clinic_ext_corner.png" alt="clinic : ext corner"><figcaption><span class="grp">Building v1</span> clinic : ext corner<span class="n">24 / 87</span></figcaption></figure>
+<figure class="slide" data-i="24"><img loading="lazy" src="../clinic/clinic_ext_entrance.png" alt="clinic : ext entrance"><figcaption><span class="grp">Building v1</span> clinic : ext entrance<span class="n">25 / 87</span></figcaption></figure>
+<figure class="slide" data-i="25"><img loading="lazy" src="../clinic/clinic_ext_street.png" alt="clinic : ext street"><figcaption><span class="grp">Building v1</span> clinic : ext street<span class="n">26 / 87</span></figcaption></figure>
+<figure class="slide" data-i="26"><img loading="lazy" src="../clinic/clinic_eye_admin.png" alt="clinic : eye admin"><figcaption><span class="grp">Building v1</span> clinic : eye admin<span class="n">27 / 87</span></figcaption></figure>
+<figure class="slide" data-i="27"><img loading="lazy" src="../clinic/clinic_eye_collapse.png" alt="clinic : eye collapse"><figcaption><span class="grp">Building v1</span> clinic : eye collapse<span class="n">28 / 87</span></figcaption></figure>
+<figure class="slide" data-i="28"><img loading="lazy" src="../clinic/clinic_eye_corr.png" alt="clinic : eye corr"><figcaption><span class="grp">Building v1</span> clinic : eye corr<span class="n">29 / 87</span></figcaption></figure>
+<figure class="slide" data-i="29"><img loading="lazy" src="../clinic/clinic_eye_entry.png" alt="clinic : eye entry"><figcaption><span class="grp">Building v1</span> clinic : eye entry<span class="n">30 / 87</span></figcaption></figure>
+<figure class="slide" data-i="30"><img loading="lazy" src="../clinic/clinic_eye_er1.png" alt="clinic : eye er1"><figcaption><span class="grp">Building v1</span> clinic : eye er1<span class="n">31 / 87</span></figcaption></figure>
+<figure class="slide" data-i="31"><img loading="lazy" src="../clinic/clinic_eye_landing.png" alt="clinic : eye landing"><figcaption><span class="grp">Building v1</span> clinic : eye landing<span class="n">32 / 87</span></figcaption></figure>
+<figure class="slide" data-i="32"><img loading="lazy" src="../clinic/clinic_eye_stair_up.png" alt="clinic : eye stair up"><figcaption><span class="grp">Building v1</span> clinic : eye stair up<span class="n">33 / 87</span></figcaption></figure>
+<figure class="slide" data-i="33"><img loading="lazy" src="../clinic/clinic_eye_ucorr.png" alt="clinic : eye ucorr"><figcaption><span class="grp">Building v1</span> clinic : eye ucorr<span class="n">34 / 87</span></figcaption></figure>
+<figure class="slide" data-i="34"><img loading="lazy" src="../clinic/clinic_eye_uoffice.png" alt="clinic : eye uoffice"><figcaption><span class="grp">Building v1</span> clinic : eye uoffice<span class="n">35 / 87</span></figcaption></figure>
+<figure class="slide" data-i="35"><img loading="lazy" src="../clinic/clinic_eye_waiting.png" alt="clinic : eye waiting"><figcaption><span class="grp">Building v1</span> clinic : eye waiting<span class="n">36 / 87</span></figcaption></figure>
+<figure class="slide" data-i="36"><img loading="lazy" src="../clinic/clinic_eye_ward.png" alt="clinic : eye ward"><figcaption><span class="grp">Building v1</span> clinic : eye ward<span class="n">37 / 87</span></figcaption></figure>
+<figure class="slide" data-i="37"><img loading="lazy" src="../clinic/clinic_top_ground.png" alt="clinic : top ground"><figcaption><span class="grp">Building v1</span> clinic : top ground<span class="n">38 / 87</span></figcaption></figure>
+<figure class="slide" data-i="38"><img loading="lazy" src="../clinic/clinic_top_upper.png" alt="clinic : top upper"><figcaption><span class="grp">Building v1</span> clinic : top upper<span class="n">39 / 87</span></figcaption></figure>
+<figure class="slide" data-i="39"><img loading="lazy" src="../grocery/grocery_ext.png" alt="grocery : ext"><figcaption><span class="grp">Building v1</span> grocery : ext<span class="n">40 / 87</span></figcaption></figure>
+<figure class="slide" data-i="40"><img loading="lazy" src="../grocery/grocery_eye_aisle.png" alt="grocery : eye aisle"><figcaption><span class="grp">Building v1</span> grocery : eye aisle<span class="n">41 / 87</span></figcaption></figure>
+<figure class="slide" data-i="41"><img loading="lazy" src="../grocery/grocery_eye_checkout.png" alt="grocery : eye checkout"><figcaption><span class="grp">Building v1</span> grocery : eye checkout<span class="n">42 / 87</span></figcaption></figure>
+<figure class="slide" data-i="42"><img loading="lazy" src="../grocery/grocery_eye_collapse.png" alt="grocery : eye collapse"><figcaption><span class="grp">Building v1</span> grocery : eye collapse<span class="n">43 / 87</span></figcaption></figure>
+<figure class="slide" data-i="43"><img loading="lazy" src="../grocery/grocery_eye_entrance.png" alt="grocery : eye entrance"><figcaption><span class="grp">Building v1</span> grocery : eye entrance<span class="n">44 / 87</span></figcaption></figure>
+<figure class="slide" data-i="44"><img loading="lazy" src="../grocery/grocery_eye_office.png" alt="grocery : eye office"><figcaption><span class="grp">Building v1</span> grocery : eye office<span class="n">45 / 87</span></figcaption></figure>
+<figure class="slide" data-i="45"><img loading="lazy" src="../grocery/grocery_eye_shopfront_in.png" alt="grocery : eye shopfront in"><figcaption><span class="grp">Building v1</span> grocery : eye shopfront in<span class="n">46 / 87</span></figcaption></figure>
+<figure class="slide" data-i="46"><img loading="lazy" src="../grocery/grocery_eye_store.png" alt="grocery : eye store"><figcaption><span class="grp">Building v1</span> grocery : eye store<span class="n">47 / 87</span></figcaption></figure>
+<figure class="slide" data-i="47"><img loading="lazy" src="../grocery/grocery_top.png" alt="grocery : top"><figcaption><span class="grp">Building v1</span> grocery : top<span class="n">48 / 87</span></figcaption></figure>
+<figure class="slide" data-i="48"><img loading="lazy" src="../safehouse/safehouse_b_main.png" alt="safehouse : b main"><figcaption><span class="grp">Building v1</span> safehouse : b main<span class="n">49 / 87</span></figcaption></figure>
+<figure class="slide" data-i="49"><img loading="lazy" src="../safehouse/safehouse_b_shelves.png" alt="safehouse : b shelves"><figcaption><span class="grp">Building v1</span> safehouse : b shelves<span class="n">50 / 87</span></figcaption></figure>
+<figure class="slide" data-i="50"><img loading="lazy" src="../safehouse/safehouse_b_stairs.png" alt="safehouse : b stairs"><figcaption><span class="grp">Building v1</span> safehouse : b stairs<span class="n">51 / 87</span></figcaption></figure>
+<figure class="slide" data-i="51"><img loading="lazy" src="../safehouse/safehouse_ext_door.png" alt="safehouse : ext door"><figcaption><span class="grp">Building v1</span> safehouse : ext door<span class="n">52 / 87</span></figcaption></figure>
+<figure class="slide" data-i="52"><img loading="lazy" src="../safehouse/safehouse_ext_street.png" alt="safehouse : ext street"><figcaption><span class="grp">Building v1</span> safehouse : ext street<span class="n">53 / 87</span></figcaption></figure>
+<figure class="slide" data-i="53"><img loading="lazy" src="../safehouse/safehouse_g_entry.png" alt="safehouse : g entry"><figcaption><span class="grp">Building v1</span> safehouse : g entry<span class="n">54 / 87</span></figcaption></figure>
+<figure class="slide" data-i="54"><img loading="lazy" src="../safehouse/safehouse_g_living.png" alt="safehouse : g living"><figcaption><span class="grp">Building v1</span> safehouse : g living<span class="n">55 / 87</span></figcaption></figure>
+<figure class="slide" data-i="55"><img loading="lazy" src="../safehouse/safehouse_g_stairs.png" alt="safehouse : g stairs"><figcaption><span class="grp">Building v1</span> safehouse : g stairs<span class="n">56 / 87</span></figcaption></figure>
+<figure class="slide" data-i="56"><img loading="lazy" src="../safehouse/safehouse_g_workshop.png" alt="safehouse : g workshop"><figcaption><span class="grp">Building v1</span> safehouse : g workshop<span class="n">57 / 87</span></figcaption></figure>
+<figure class="slide" data-i="57"><img loading="lazy" src="../safehouse/safehouse_u_bed.png" alt="safehouse : u bed"><figcaption><span class="grp">Building v1</span> safehouse : u bed<span class="n">58 / 87</span></figcaption></figure>
+<figure class="slide" data-i="58"><img loading="lazy" src="../safehouse/safehouse_u_hole.png" alt="safehouse : u hole"><figcaption><span class="grp">Building v1</span> safehouse : u hole<span class="n">59 / 87</span></figcaption></figure>
+<figure class="slide" data-i="59"><img loading="lazy" src="../safehouse/safehouse_u_stairs.png" alt="safehouse : u stairs"><figcaption><span class="grp">Building v1</span> safehouse : u stairs<span class="n">60 / 87</span></figcaption></figure>
+<figure class="slide" data-i="60"><img loading="lazy" src="../safehouse/safehouse_top_basement.png" alt="safehouse : top basement"><figcaption><span class="grp">Building v1</span> safehouse : top basement<span class="n">61 / 87</span></figcaption></figure>
+<figure class="slide" data-i="61"><img loading="lazy" src="../safehouse/safehouse_top_ground.png" alt="safehouse : top ground"><figcaption><span class="grp">Building v1</span> safehouse : top ground<span class="n">62 / 87</span></figcaption></figure>
+<figure class="slide" data-i="62"><img loading="lazy" src="../safehouse/safehouse_top_upper.png" alt="safehouse : top upper"><figcaption><span class="grp">Building v1</span> safehouse : top upper<span class="n">63 / 87</span></figcaption></figure>
+<figure class="slide" data-i="63"><img loading="lazy" src="../garage/garage_ext_bays.png" alt="garage : ext bays"><figcaption><span class="grp">Building v1</span> garage : ext bays<span class="n">64 / 87</span></figcaption></figure>
+<figure class="slide" data-i="64"><img loading="lazy" src="../garage/garage_ext_street.png" alt="garage : ext street"><figcaption><span class="grp">Building v1</span> garage : ext street<span class="n">65 / 87</span></figcaption></figure>
+<figure class="slide" data-i="65"><img loading="lazy" src="../garage/garage_eye_bays_in.png" alt="garage : eye bays in"><figcaption><span class="grp">Building v1</span> garage : eye bays in<span class="n">66 / 87</span></figcaption></figure>
+<figure class="slide" data-i="66"><img loading="lazy" src="../garage/garage_eye_bench.png" alt="garage : eye bench"><figcaption><span class="grp">Building v1</span> garage : eye bench<span class="n">67 / 87</span></figcaption></figure>
+<figure class="slide" data-i="67"><img loading="lazy" src="../garage/garage_eye_car.png" alt="garage : eye car"><figcaption><span class="grp">Building v1</span> garage : eye car<span class="n">68 / 87</span></figcaption></figure>
+<figure class="slide" data-i="68"><img loading="lazy" src="../garage/garage_eye_hole.png" alt="garage : eye hole"><figcaption><span class="grp">Building v1</span> garage : eye hole<span class="n">69 / 87</span></figcaption></figure>
+<figure class="slide" data-i="69"><img loading="lazy" src="../garage/garage_eye_office.png" alt="garage : eye office"><figcaption><span class="grp">Building v1</span> garage : eye office<span class="n">70 / 87</span></figcaption></figure>
+<figure class="slide" data-i="70"><img loading="lazy" src="../garage/garage_eye_pit.png" alt="garage : eye pit"><figcaption><span class="grp">Building v1</span> garage : eye pit<span class="n">71 / 87</span></figcaption></figure>
+<figure class="slide" data-i="71"><img loading="lazy" src="../garage/garage_eye_pit_down.png" alt="garage : eye pit down"><figcaption><span class="grp">Building v1</span> garage : eye pit down<span class="n">72 / 87</span></figcaption></figure>
+<figure class="slide" data-i="72"><img loading="lazy" src="../garage/garage_eye_tyres.png" alt="garage : eye tyres"><figcaption><span class="grp">Building v1</span> garage : eye tyres<span class="n">73 / 87</span></figcaption></figure>
+<figure class="slide" data-i="73"><img loading="lazy" src="../garage/garage_top.png" alt="garage : top"><figcaption><span class="grp">Building v1</span> garage : top<span class="n">74 / 87</span></figcaption></figure>
+<figure class="slide" data-i="74"><img loading="lazy" src="../detached_house/detached_house_ext_back.png" alt="detached house : ext back"><figcaption><span class="grp">Building v1</span> detached house : ext back<span class="n">75 / 87</span></figcaption></figure>
+<figure class="slide" data-i="75"><img loading="lazy" src="../detached_house/detached_house_ext_front.png" alt="detached house : ext front"><figcaption><span class="grp">Building v1</span> detached house : ext front<span class="n">76 / 87</span></figcaption></figure>
+<figure class="slide" data-i="76"><img loading="lazy" src="../detached_house/detached_house_ext_porch.png" alt="detached house : ext porch"><figcaption><span class="grp">Building v1</span> detached house : ext porch<span class="n">77 / 87</span></figcaption></figure>
+<figure class="slide" data-i="77"><img loading="lazy" src="../detached_house/detached_house_ext_roof.png" alt="detached house : ext roof"><figcaption><span class="grp">Building v1</span> detached house : ext roof<span class="n">78 / 87</span></figcaption></figure>
+<figure class="slide" data-i="78"><img loading="lazy" src="../detached_house/detached_house_eye_bed1.png" alt="detached house : eye bed1"><figcaption><span class="grp">Building v1</span> detached house : eye bed1<span class="n">79 / 87</span></figcaption></figure>
+<figure class="slide" data-i="79"><img loading="lazy" src="../detached_house/detached_house_eye_dining.png" alt="detached house : eye dining"><figcaption><span class="grp">Building v1</span> detached house : eye dining<span class="n">80 / 87</span></figcaption></figure>
+<figure class="slide" data-i="80"><img loading="lazy" src="../detached_house/detached_house_eye_hall.png" alt="detached house : eye hall"><figcaption><span class="grp">Building v1</span> detached house : eye hall<span class="n">81 / 87</span></figcaption></figure>
+<figure class="slide" data-i="81"><img loading="lazy" src="../detached_house/detached_house_eye_hole.png" alt="detached house : eye hole"><figcaption><span class="grp">Building v1</span> detached house : eye hole<span class="n">82 / 87</span></figcaption></figure>
+<figure class="slide" data-i="82"><img loading="lazy" src="../detached_house/detached_house_eye_kitchen.png" alt="detached house : eye kitchen"><figcaption><span class="grp">Building v1</span> detached house : eye kitchen<span class="n">83 / 87</span></figcaption></figure>
+<figure class="slide" data-i="83"><img loading="lazy" src="../detached_house/detached_house_eye_living.png" alt="detached house : eye living"><figcaption><span class="grp">Building v1</span> detached house : eye living<span class="n">84 / 87</span></figcaption></figure>
+<figure class="slide" data-i="84"><img loading="lazy" src="../detached_house/detached_house_eye_stairtop.png" alt="detached house : eye stairtop"><figcaption><span class="grp">Building v1</span> detached house : eye stairtop<span class="n">85 / 87</span></figcaption></figure>
+<figure class="slide" data-i="85"><img loading="lazy" src="../detached_house/detached_house_top_F1.png" alt="detached house : top F1"><figcaption><span class="grp">Building v1</span> detached house : top F1<span class="n">86 / 87</span></figcaption></figure>
+<figure class="slide" data-i="86"><img loading="lazy" src="../detached_house/detached_house_top_F2.png" alt="detached house : top F2"><figcaption><span class="grp">Building v1</span> detached house : top F2<span class="n">87 / 87</span></figcaption></figure>
+<button class="nav side prev" id="pv2">&larr;</button><button class="nav side next" id="nx2">&rarr;</button>
+</main>
+<footer>
+<button data-go="0" title="Corridor Service : eye alcove"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_alcove.png" alt=""><span>Corridor Service : eye alcove</span></button>
+<button data-go="1" title="Corridor Service : eye arm"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_arm.png" alt=""><span>Corridor Service : eye arm</span></button>
+<button data-go="2" title="Corridor Service : eye blast"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_blast.png" alt=""><span>Corridor Service : eye blast</span></button>
+<button data-go="3" title="Corridor Service : eye collapse"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_collapse.png" alt=""><span>Corridor Service : eye collapse</span></button>
+<button data-go="4" title="Corridor Service : eye east"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_east.png" alt=""><span>Corridor Service : eye east</span></button>
+<button data-go="5" title="Corridor Service : eye lampA"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_lampA.png" alt=""><span>Corridor Service : eye lampA</span></button>
+<button data-go="6" title="Corridor Service : eye shutter"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_shutter.png" alt=""><span>Corridor Service : eye shutter</span></button>
+<button data-go="7" title="Corridor Service : eye west"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_eye_west.png" alt=""><span>Corridor Service : eye west</span></button>
+<button data-go="8" title="Corridor Service : top"><img loading="lazy" src="../rooms/Corridor_Service/Corridor_Service_top.png" alt=""><span>Corridor Service : top</span></button>
+<button data-go="9" title="Apartment Ruined : eye bed"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_bed.png" alt=""><span>Apartment Ruined : eye bed</span></button>
+<button data-go="10" title="Apartment Ruined : eye door"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_door.png" alt=""><span>Apartment Ruined : eye door</span></button>
+<button data-go="11" title="Apartment Ruined : eye hole"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_eye_hole.png" alt=""><span>Apartment Ruined : eye hole</span></button>
+<button data-go="12" title="Apartment Ruined : top"><img loading="lazy" src="../rooms/Apartment_Ruined/Apartment_Ruined_top.png" alt=""><span>Apartment Ruined : top</span></button>
+<button data-go="13" title="Stairwell Concrete : eye breach"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_breach.png" alt=""><span>Stairwell Concrete : eye breach</span></button>
+<button data-go="14" title="Stairwell Concrete : eye ground"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_ground.png" alt=""><span>Stairwell Concrete : eye ground</span></button>
+<button data-go="15" title="Stairwell Concrete : eye mid"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_mid.png" alt=""><span>Stairwell Concrete : eye mid</span></button>
+<button data-go="16" title="Stairwell Concrete : eye upper"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_eye_upper.png" alt=""><span>Stairwell Concrete : eye upper</span></button>
+<button data-go="17" title="Stairwell Concrete : top"><img loading="lazy" src="../rooms/Stairwell_Concrete/Stairwell_Concrete_top.png" alt=""><span>Stairwell Concrete : top</span></button>
+<button data-go="18" title="FabHall Ruin : eye door"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_door.png" alt=""><span>FabHall Ruin : eye door</span></button>
+<button data-go="19" title="FabHall Ruin : eye hole"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_hole.png" alt=""><span>FabHall Ruin : eye hole</span></button>
+<button data-go="20" title="FabHall Ruin : eye mezz"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_mezz.png" alt=""><span>FabHall Ruin : eye mezz</span></button>
+<button data-go="21" title="FabHall Ruin : eye shutter"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_eye_shutter.png" alt=""><span>FabHall Ruin : eye shutter</span></button>
+<button data-go="22" title="FabHall Ruin : top"><img loading="lazy" src="../rooms/FabHall_Ruin/FabHall_Ruin_top.png" alt=""><span>FabHall Ruin : top</span></button>
+<button data-go="23" title="clinic : ext corner"><img loading="lazy" src="../clinic/clinic_ext_corner.png" alt=""><span>clinic : ext corner</span></button>
+<button data-go="24" title="clinic : ext entrance"><img loading="lazy" src="../clinic/clinic_ext_entrance.png" alt=""><span>clinic : ext entrance</span></button>
+<button data-go="25" title="clinic : ext street"><img loading="lazy" src="../clinic/clinic_ext_street.png" alt=""><span>clinic : ext street</span></button>
+<button data-go="26" title="clinic : eye admin"><img loading="lazy" src="../clinic/clinic_eye_admin.png" alt=""><span>clinic : eye admin</span></button>
+<button data-go="27" title="clinic : eye collapse"><img loading="lazy" src="../clinic/clinic_eye_collapse.png" alt=""><span>clinic : eye collapse</span></button>
+<button data-go="28" title="clinic : eye corr"><img loading="lazy" src="../clinic/clinic_eye_corr.png" alt=""><span>clinic : eye corr</span></button>
+<button data-go="29" title="clinic : eye entry"><img loading="lazy" src="../clinic/clinic_eye_entry.png" alt=""><span>clinic : eye entry</span></button>
+<button data-go="30" title="clinic : eye er1"><img loading="lazy" src="../clinic/clinic_eye_er1.png" alt=""><span>clinic : eye er1</span></button>
+<button data-go="31" title="clinic : eye landing"><img loading="lazy" src="../clinic/clinic_eye_landing.png" alt=""><span>clinic : eye landing</span></button>
+<button data-go="32" title="clinic : eye stair up"><img loading="lazy" src="../clinic/clinic_eye_stair_up.png" alt=""><span>clinic : eye stair up</span></button>
+<button data-go="33" title="clinic : eye ucorr"><img loading="lazy" src="../clinic/clinic_eye_ucorr.png" alt=""><span>clinic : eye ucorr</span></button>
+<button data-go="34" title="clinic : eye uoffice"><img loading="lazy" src="../clinic/clinic_eye_uoffice.png" alt=""><span>clinic : eye uoffice</span></button>
+<button data-go="35" title="clinic : eye waiting"><img loading="lazy" src="../clinic/clinic_eye_waiting.png" alt=""><span>clinic : eye waiting</span></button>
+<button data-go="36" title="clinic : eye ward"><img loading="lazy" src="../clinic/clinic_eye_ward.png" alt=""><span>clinic : eye ward</span></button>
+<button data-go="37" title="clinic : top ground"><img loading="lazy" src="../clinic/clinic_top_ground.png" alt=""><span>clinic : top ground</span></button>
+<button data-go="38" title="clinic : top upper"><img loading="lazy" src="../clinic/clinic_top_upper.png" alt=""><span>clinic : top upper</span></button>
+<button data-go="39" title="grocery : ext"><img loading="lazy" src="../grocery/grocery_ext.png" alt=""><span>grocery : ext</span></button>
+<button data-go="40" title="grocery : eye aisle"><img loading="lazy" src="../grocery/grocery_eye_aisle.png" alt=""><span>grocery : eye aisle</span></button>
+<button data-go="41" title="grocery : eye checkout"><img loading="lazy" src="../grocery/grocery_eye_checkout.png" alt=""><span>grocery : eye checkout</span></button>
+<button data-go="42" title="grocery : eye collapse"><img loading="lazy" src="../grocery/grocery_eye_collapse.png" alt=""><span>grocery : eye collapse</span></button>
+<button data-go="43" title="grocery : eye entrance"><img loading="lazy" src="../grocery/grocery_eye_entrance.png" alt=""><span>grocery : eye entrance</span></button>
+<button data-go="44" title="grocery : eye office"><img loading="lazy" src="../grocery/grocery_eye_office.png" alt=""><span>grocery : eye office</span></button>
+<button data-go="45" title="grocery : eye shopfront in"><img loading="lazy" src="../grocery/grocery_eye_shopfront_in.png" alt=""><span>grocery : eye shopfront in</span></button>
+<button data-go="46" title="grocery : eye store"><img loading="lazy" src="../grocery/grocery_eye_store.png" alt=""><span>grocery : eye store</span></button>
+<button data-go="47" title="grocery : top"><img loading="lazy" src="../grocery/grocery_top.png" alt=""><span>grocery : top</span></button>
+<button data-go="48" title="safehouse : b main"><img loading="lazy" src="../safehouse/safehouse_b_main.png" alt=""><span>safehouse : b main</span></button>
+<button data-go="49" title="safehouse : b shelves"><img loading="lazy" src="../safehouse/safehouse_b_shelves.png" alt=""><span>safehouse : b shelves</span></button>
+<button data-go="50" title="safehouse : b stairs"><img loading="lazy" src="../safehouse/safehouse_b_stairs.png" alt=""><span>safehouse : b stairs</span></button>
+<button data-go="51" title="safehouse : ext door"><img loading="lazy" src="../safehouse/safehouse_ext_door.png" alt=""><span>safehouse : ext door</span></button>
+<button data-go="52" title="safehouse : ext street"><img loading="lazy" src="../safehouse/safehouse_ext_street.png" alt=""><span>safehouse : ext street</span></button>
+<button data-go="53" title="safehouse : g entry"><img loading="lazy" src="../safehouse/safehouse_g_entry.png" alt=""><span>safehouse : g entry</span></button>
+<button data-go="54" title="safehouse : g living"><img loading="lazy" src="../safehouse/safehouse_g_living.png" alt=""><span>safehouse : g living</span></button>
+<button data-go="55" title="safehouse : g stairs"><img loading="lazy" src="../safehouse/safehouse_g_stairs.png" alt=""><span>safehouse : g stairs</span></button>
+<button data-go="56" title="safehouse : g workshop"><img loading="lazy" src="../safehouse/safehouse_g_workshop.png" alt=""><span>safehouse : g workshop</span></button>
+<button data-go="57" title="safehouse : u bed"><img loading="lazy" src="../safehouse/safehouse_u_bed.png" alt=""><span>safehouse : u bed</span></button>
+<button data-go="58" title="safehouse : u hole"><img loading="lazy" src="../safehouse/safehouse_u_hole.png" alt=""><span>safehouse : u hole</span></button>
+<button data-go="59" title="safehouse : u stairs"><img loading="lazy" src="../safehouse/safehouse_u_stairs.png" alt=""><span>safehouse : u stairs</span></button>
+<button data-go="60" title="safehouse : top basement"><img loading="lazy" src="../safehouse/safehouse_top_basement.png" alt=""><span>safehouse : top basement</span></button>
+<button data-go="61" title="safehouse : top ground"><img loading="lazy" src="../safehouse/safehouse_top_ground.png" alt=""><span>safehouse : top ground</span></button>
+<button data-go="62" title="safehouse : top upper"><img loading="lazy" src="../safehouse/safehouse_top_upper.png" alt=""><span>safehouse : top upper</span></button>
+<button data-go="63" title="garage : ext bays"><img loading="lazy" src="../garage/garage_ext_bays.png" alt=""><span>garage : ext bays</span></button>
+<button data-go="64" title="garage : ext street"><img loading="lazy" src="../garage/garage_ext_street.png" alt=""><span>garage : ext street</span></button>
+<button data-go="65" title="garage : eye bays in"><img loading="lazy" src="../garage/garage_eye_bays_in.png" alt=""><span>garage : eye bays in</span></button>
+<button data-go="66" title="garage : eye bench"><img loading="lazy" src="../garage/garage_eye_bench.png" alt=""><span>garage : eye bench</span></button>
+<button data-go="67" title="garage : eye car"><img loading="lazy" src="../garage/garage_eye_car.png" alt=""><span>garage : eye car</span></button>
+<button data-go="68" title="garage : eye hole"><img loading="lazy" src="../garage/garage_eye_hole.png" alt=""><span>garage : eye hole</span></button>
+<button data-go="69" title="garage : eye office"><img loading="lazy" src="../garage/garage_eye_office.png" alt=""><span>garage : eye office</span></button>
+<button data-go="70" title="garage : eye pit"><img loading="lazy" src="../garage/garage_eye_pit.png" alt=""><span>garage : eye pit</span></button>
+<button data-go="71" title="garage : eye pit down"><img loading="lazy" src="../garage/garage_eye_pit_down.png" alt=""><span>garage : eye pit down</span></button>
+<button data-go="72" title="garage : eye tyres"><img loading="lazy" src="../garage/garage_eye_tyres.png" alt=""><span>garage : eye tyres</span></button>
+<button data-go="73" title="garage : top"><img loading="lazy" src="../garage/garage_top.png" alt=""><span>garage : top</span></button>
+<button data-go="74" title="detached house : ext back"><img loading="lazy" src="../detached_house/detached_house_ext_back.png" alt=""><span>detached house : ext back</span></button>
+<button data-go="75" title="detached house : ext front"><img loading="lazy" src="../detached_house/detached_house_ext_front.png" alt=""><span>detached house : ext front</span></button>
+<button data-go="76" title="detached house : ext porch"><img loading="lazy" src="../detached_house/detached_house_ext_porch.png" alt=""><span>detached house : ext porch</span></button>
+<button data-go="77" title="detached house : ext roof"><img loading="lazy" src="../detached_house/detached_house_ext_roof.png" alt=""><span>detached house : ext roof</span></button>
+<button data-go="78" title="detached house : eye bed1"><img loading="lazy" src="../detached_house/detached_house_eye_bed1.png" alt=""><span>detached house : eye bed1</span></button>
+<button data-go="79" title="detached house : eye dining"><img loading="lazy" src="../detached_house/detached_house_eye_dining.png" alt=""><span>detached house : eye dining</span></button>
+<button data-go="80" title="detached house : eye hall"><img loading="lazy" src="../detached_house/detached_house_eye_hall.png" alt=""><span>detached house : eye hall</span></button>
+<button data-go="81" title="detached house : eye hole"><img loading="lazy" src="../detached_house/detached_house_eye_hole.png" alt=""><span>detached house : eye hole</span></button>
+<button data-go="82" title="detached house : eye kitchen"><img loading="lazy" src="../detached_house/detached_house_eye_kitchen.png" alt=""><span>detached house : eye kitchen</span></button>
+<button data-go="83" title="detached house : eye living"><img loading="lazy" src="../detached_house/detached_house_eye_living.png" alt=""><span>detached house : eye living</span></button>
+<button data-go="84" title="detached house : eye stairtop"><img loading="lazy" src="../detached_house/detached_house_eye_stairtop.png" alt=""><span>detached house : eye stairtop</span></button>
+<button data-go="85" title="detached house : top F1"><img loading="lazy" src="../detached_house/detached_house_top_F1.png" alt=""><span>detached house : top F1</span></button>
+<button data-go="86" title="detached house : top F2"><img loading="lazy" src="../detached_house/detached_house_top_F2.png" alt=""><span>detached house : top F2</span></button>
+</footer>
+<script>
+const slides=[...document.querySelectorAll('.slide')], thumbs=[...document.querySelectorAll('footer button')];
+let cur=0;
+function show(i){cur=(i+slides.length)%slides.length;
+ slides.forEach((s,k)=>s.classList.toggle('on',k===cur));
+ thumbs.forEach((t,k)=>t.classList.toggle('on',k===cur));
+ thumbs[cur].scrollIntoView({block:'nearest',inline:'nearest'});
+ document.getElementById('ct').textContent=(cur+1)+' / '+slides.length;}
+thumbs.forEach((t,k)=>t.onclick=()=>show(k));
+['pv','pv2'].forEach(id=>document.getElementById(id).onclick=()=>show(cur-1));
+['nx','nx2'].forEach(id=>document.getElementById(id).onclick=()=>show(cur+1));
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+show(0);
+</script>
+</body></html>

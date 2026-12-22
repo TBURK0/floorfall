@@ -1,0 +1,32 @@
+from pathlib import Path
+import xml.etree.ElementTree as E
+import hashlib
+here=Path(__file__).resolve().parent
+source=here.parents[1]/'photo_corner'/'studio'/'Photo_Corner_Local_Play.rbxlx'
+out=here/'Floorfall_Photo_Corner_R3.rbxlx'
+d=E.parse(source)
+q=d.getroot()
+n={it.findtext("Properties/string[@name='Name']"):it for it in q.iter('Item') if it.get('class') in ('Script','LocalScript')}
+def tag(it,x):
+ return it.find(f"Properties/*[@name='{x}']")
+route=tag(n['Route'],'Source')
+review=tag(n['Review'],'Source')
+assert route is not None and review is not None
+route.text=(here/'RouteR3.server.luau').read_text(encoding='utf-8-sig')
+old=review.text
+assert '      ' not in ('test',)
+p='local pins='
+assert old.count(p)==1
+review.text=old.replace(p,"axes[Enum.KeyCode.O]={V(28,44,-27),V(4,16,12),44}\naxes[Enum.KeyCode.E]={V(18.35,4.85,-10.1),V(13.93,4.8,1.4),49}\n"+p)
+review.text=review.text.replace('local tests={}','''local tests={}
+ local render=game:GetService("RunService").RenderStepped
+ local times={}
+ local connection=render:Connect(function(dt) times[#times+1]=dt*1000 end)''').replace('print("[PHOTO CORNER AVATAR] "','''connection:Disconnect()
+ table.sort(times)
+ if #times>0 then print(("[PHOTO R3 PERF] viewport=%dx%d samples=%d median=%.2fms p95=%.2fms"):format(W.CurrentCamera.ViewportSize.X,W.CurrentCamera.ViewportSize.Y,#times,times[math.ceil(#times*.50)],times[math.ceil(#times*.95)])) end
+ print("[PHOTO CORNER AVATAR] "''')
+assert '[PHOTO R3 PERF]' in review.text
+assert len([x for x in q.iter('Item') if x.get('class')=='MeshPart'])==14
+with out.open('xb') as f: d.write(f,encoding='utf-8')
+print(out,len(out.read_bytes()),'sha256',hashlib.sha256(out.read_bytes()).hexdigest())
+

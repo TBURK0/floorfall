@@ -1,0 +1,8112 @@
+{
+ "room": "garage",
+ "units": "studs",
+ "studs_per_metre_for_props": 3.33,
+ "frame": "Roblox: +Y up; Blender (x,y,z) -> Roblox (x, z, -y); origin = room floor centre at (0,0,0)",
+ "fbx": "garage.fbx",
+ "total_tris": 269460,
+ "parts": [
+  {
+   "name": "garage_g_apron",
+   "material": "g_apron",
+   "tris": 48,
+   "maps": {
+    "color": "textures/g_apron_albedo.png",
+    "roughness": "textures/g_apron_roughness.png",
+    "normal": "textures/g_apron_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -20.0,
+    -8.05,
+    -20.0
+   ],
+   "bbox_max": [
+    20.0,
+    -0.05,
+    20.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_floor",
+   "material": "g_floor",
+   "tris": 48,
+   "maps": {
+    "color": "textures/g_floor_albedo.png",
+    "roughness": "textures/g_floor_roughness.png",
+    "normal": "textures/g_floor_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -16.0,
+    -8.0,
+    -16.0
+   ],
+   "bbox_max": [
+    16.0,
+    0.0,
+    16.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_pit",
+   "material": "g_pit",
+   "tris": 588,
+   "maps": {
+    "color": "textures/g_pit_albedo.png",
+    "roughness": "textures/g_pit_roughness.png",
+    "normal": "textures/g_pit_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -9.5,
+    -8.0,
+    -12.0
+   ],
+   "bbox_max": [
+    -3.5,
+    0.0,
+    6.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_beam",
+   "material": "g_beam",
+   "tris": 5520,
+   "maps": {
+    "color": "textures/g_beam_albedo.png",
+    "roughness": "textures/g_beam_roughness.png",
+    "normal": "textures/g_beam_normal.png",
+    "metalness": "textures/g_beam_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -16.5,
+    -0.2,
+    -16.2
+   ],
+   "bbox_max": [
+    16.5,
+    15.2,
+    16.2
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_grate",
+   "material": "g_grate",
+   "tris": 108,
+   "maps": {
+    "color": "textures/g_grate_albedo.png",
+    "roughness": "textures/g_grate_roughness.png",
+    "normal": "textures/g_grate_normal.png",
+    "metalness": "textures/g_grate_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -9.1,
+    -6.0,
+    -9.6
+   ],
+   "bbox_max": [
+    -5.9,
+    -5.86,
+    -7.4
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_puddle",
+   "material": "puddle",
+   "tris": 60,
+   "maps": {
+    "color": "textures/puddle_albedo.png",
+    "roughness": "textures/puddle_roughness.png",
+    "normal": "textures/puddle_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.14,
+    -5.96,
+    -15.903
+   ],
+   "bbox_max": [
+    55.809,
+    0.82,
+    44.87
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_leaves",
+   "material": "g_leaves",
+   "tris": 6,
+   "maps": {
+    "color": "textures/g_leaves_albedo.png",
+    "roughness": "textures/g_leaves_roughness.png",
+    "normal": "textures/g_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.011,
+    -5.97,
+    -12.386
+   ],
+   "bbox_max": [
+    7.146,
+    0.035,
+    27.285
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_ladder_sectioned_01__ladder_sectioned_01",
+   "material": "ladder_sectioned_01__ladder_sectioned_01",
+   "tris": 2000,
+   "maps": {
+    "color": "textures/ladder_sectioned_01__ladder_sectioned_01_albedo.png",
+    "roughness": "textures/ladder_sectioned_01__ladder_sectioned_01_roughness.png",
+    "normal": "textures/ladder_sectioned_01__ladder_sectioned_01_normal.png",
+    "metalness": "textures/ladder_sectioned_01__ladder_sectioned_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -7.601,
+    -5.999,
+    -11.613
+   ],
+   "bbox_max": [
+    -5.399,
+    1.107,
+    -11.288
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_rust",
+   "material": "g_rust",
+   "tris": 2976,
+   "maps": {
+    "color": "textures/g_rust_albedo.png",
+    "roughness": "textures/g_rust_roughness.png",
+    "normal": "textures/g_rust_normal.png",
+    "metalness": "textures/g_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.78,
+    -0.004,
+    -15.6
+   ],
+   "bbox_max": [
+    16.52,
+    23.6,
+    20.063
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_block",
+   "material": "g_block",
+   "tris": 1080,
+   "maps": {
+    "color": "textures/g_block_albedo.png",
+    "roughness": "textures/g_block_roughness.png",
+    "normal": "textures/g_block_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -16.0,
+    0.0,
+    -16.0
+   ],
+   "bbox_max": [
+    16.0,
+    7.0,
+    16.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_tin",
+   "material": "g_tin",
+   "tris": 2388,
+   "maps": {
+    "color": "textures/g_tin_albedo.png",
+    "roughness": "textures/g_tin_roughness.png",
+    "normal": "textures/g_tin_normal.png",
+    "metalness": "textures/g_tin_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -20.213,
+    7.0,
+    -16.0
+   ],
+   "bbox_max": [
+    16.0,
+    14.0,
+    16.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_rollershutter_door__rollershutter_door",
+   "material": "rollershutter_door__rollershutter_door",
+   "tris": 1104,
+   "maps": {
+    "color": "textures/rollershutter_door__rollershutter_door_albedo.png",
+    "roughness": "textures/rollershutter_door__rollershutter_door_roughness.png",
+    "normal": "textures/rollershutter_door__rollershutter_door_normal.png",
+    "metalness": "textures/rollershutter_door__rollershutter_door_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.1,
+    0.0,
+    15.0
+   ],
+   "bbox_max": [
+    12.1,
+    11.7,
+    16.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_roof",
+   "material": "g_roof",
+   "tris": 1128,
+   "maps": {
+    "color": "textures/g_roof_albedo.png",
+    "roughness": "textures/g_roof_roughness.png",
+    "normal": "textures/g_roof_normal.png",
+    "metalness": "textures/g_roof_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -20.106,
+    -0.281,
+    -16.5
+   ],
+   "bbox_max": [
+    16.5,
+    14.6,
+    16.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_debris",
+   "material": "g_debris",
+   "tris": 3160,
+   "maps": {
+    "color": "textures/g_debris_albedo.png",
+    "roughness": "textures/g_debris_roughness.png",
+    "normal": "textures/g_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.665,
+    -0.483,
+    -10.441
+   ],
+   "bbox_max": [
+    11.296,
+    1.753,
+    14.913
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_mossblob",
+   "material": "g_mossblob",
+   "tris": 4,
+   "maps": {
+    "color": "textures/g_mossblob_albedo.png",
+    "roughness": "textures/g_mossblob_roughness.png",
+    "normal": "textures/g_mossblob_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -5.905,
+    0.034,
+    -13.343
+   ],
+   "bbox_max": [
+    16.373,
+    0.034,
+    22.157
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_weed_plant_02__weed_plant_02",
+   "material": "weed_plant_02__weed_plant_02",
+   "tris": 5044,
+   "maps": {
+    "color": "textures/weed_plant_02__weed_plant_02_albedo.png",
+    "roughness": "textures/weed_plant_02__weed_plant_02_roughness.png",
+    "normal": "textures/weed_plant_02__weed_plant_02_normal.png",
+    "metalness": "textures/weed_plant_02__weed_plant_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.142,
+    -0.0,
+    -14.486
+   ],
+   "bbox_max": [
+    20.135,
+    14.807,
+    17.201
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_ivy_leaves",
+   "material": "ivy_leaves",
+   "tris": 1360,
+   "maps": {
+    "color": "textures/ivy_leaves_albedo.png",
+    "roughness": "textures/ivy_leaves_roughness.png",
+    "normal": "textures/ivy_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -16.621,
+    4.264,
+    -10.541
+   ],
+   "bbox_max": [
+    16.212,
+    14.443,
+    17.414
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_wood",
+   "material": "g_wood",
+   "tris": 456,
+   "maps": {
+    "color": "textures/g_wood_albedo.png",
+    "roughness": "textures/g_wood_roughness.png",
+    "normal": "textures/g_wood_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -14.43,
+    0.0,
+    -14.5
+   ],
+   "bbox_max": [
+    14.5,
+    5.7,
+    11.2
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_glass",
+   "material": "g_glass",
+   "tris": 768,
+   "maps": {},
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    4.48,
+    -0.087,
+    -14.8
+   ],
+   "bbox_max": [
+    11.3,
+    9.4,
+    -2.226
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_ceil",
+   "material": "g_ceil",
+   "tris": 564,
+   "maps": {
+    "color": "textures/g_ceil_albedo.png",
+    "roughness": "textures/g_ceil_roughness.png",
+    "normal": "textures/g_ceil_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    5.0,
+    9.5,
+    -15.0
+   ],
+   "bbox_max": [
+    15.0,
+    9.9,
+    -5.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_metal_office_desk__metal_office_desk",
+   "material": "metal_office_desk__metal_office_desk",
+   "tris": 3499,
+   "maps": {
+    "color": "textures/metal_office_desk__metal_office_desk_albedo.png",
+    "roughness": "textures/metal_office_desk__metal_office_desk_roughness.png",
+    "normal": "textures/metal_office_desk__metal_office_desk_normal.png",
+    "metalness": "textures/metal_office_desk__metal_office_desk_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    6.67,
+    0.0,
+    -14.677
+   ],
+   "bbox_max": [
+    13.33,
+    2.622,
+    -11.523
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_painted_wooden_chair_01__painted_wooden_chair_01",
+   "material": "painted_wooden_chair_01__painted_wooden_chair_01",
+   "tris": 724,
+   "maps": {
+    "color": "textures/painted_wooden_chair_01__painted_wooden_chair_01_albedo.png",
+    "roughness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_roughness.png",
+    "normal": "textures/painted_wooden_chair_01__painted_wooden_chair_01_normal.png",
+    "metalness": "textures/painted_wooden_chair_01__painted_wooden_chair_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    9.681,
+    0.0,
+    -11.599
+   ],
+   "bbox_max": [
+    11.119,
+    3.185,
+    -9.801
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_worn_metal_rack__worn_metal_rack",
+   "material": "worn_metal_rack__worn_metal_rack",
+   "tris": 5000,
+   "maps": {
+    "color": "textures/worn_metal_rack__worn_metal_rack_albedo.png",
+    "roughness": "textures/worn_metal_rack__worn_metal_rack_roughness.png",
+    "normal": "textures/worn_metal_rack__worn_metal_rack_normal.png",
+    "metalness": "textures/worn_metal_rack__worn_metal_rack_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -2.524,
+    0.0,
+    -14.899
+   ],
+   "bbox_max": [
+    15.524,
+    6.327,
+    -7.501
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cardboard_box_01__cardboard_box_01",
+   "material": "cardboard_box_01__cardboard_box_01",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/cardboard_box_01__cardboard_box_01_albedo.png",
+    "roughness": "textures/cardboard_box_01__cardboard_box_01_roughness.png",
+    "normal": "textures/cardboard_box_01__cardboard_box_01_normal.png",
+    "metalness": "textures/cardboard_box_01__cardboard_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -2.045,
+    0.004,
+    -14.457
+   ],
+   "bbox_max": [
+    14.444,
+    5.336,
+    -5.14
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_painted_wooden_cabinet__painted_wooden_cabinet",
+   "material": "painted_wooden_cabinet__painted_wooden_cabinet",
+   "tris": 2227,
+   "maps": {
+    "color": "textures/painted_wooden_cabinet__painted_wooden_cabinet_albedo.png",
+    "roughness": "textures/painted_wooden_cabinet__painted_wooden_cabinet_roughness.png",
+    "normal": "textures/painted_wooden_cabinet__painted_wooden_cabinet_normal.png",
+    "metalness": "textures/painted_wooden_cabinet__painted_wooden_cabinet_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    4.511,
+    0.0,
+    -14.327
+   ],
+   "bbox_max": [
+    8.489,
+    3.936,
+    -12.273
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_bench_vice_01__bench_vice_01",
+   "material": "bench_vice_01__bench_vice_01",
+   "tris": 1500,
+   "maps": {
+    "color": "textures/bench_vice_01__bench_vice_01_albedo.png",
+    "roughness": "textures/bench_vice_01__bench_vice_01_roughness.png",
+    "normal": "textures/bench_vice_01__bench_vice_01_normal.png",
+    "metalness": "textures/bench_vice_01__bench_vice_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.934,
+    3.5,
+    -0.559
+   ],
+   "bbox_max": [
+    -13.266,
+    4.449,
+    0.759
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_drill_press_01__drill_press_01",
+   "material": "drill_press_01__drill_press_01",
+   "tris": 3000,
+   "maps": {
+    "color": "textures/drill_press_01__drill_press_01_albedo.png",
+    "roughness": "textures/drill_press_01__drill_press_01_roughness.png",
+    "normal": "textures/drill_press_01__drill_press_01_normal.png",
+    "metalness": "textures/drill_press_01__drill_press_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.991,
+    3.498,
+    -3.295
+   ],
+   "bbox_max": [
+    -12.807,
+    6.502,
+    -1.291
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_metal_toolbox__metal_toolbox",
+   "material": "metal_toolbox__metal_toolbox",
+   "tris": 2400,
+   "maps": {
+    "color": "textures/metal_toolbox__metal_toolbox_albedo.png",
+    "roughness": "textures/metal_toolbox__metal_toolbox_roughness.png",
+    "normal": "textures/metal_toolbox__metal_toolbox_normal.png",
+    "metalness": "textures/metal_toolbox__metal_toolbox_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.966,
+    3.5,
+    -14.052
+   ],
+   "bbox_max": [
+    -0.534,
+    5.217,
+    -4.148
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_small_oil_can_01__small_oil_can_01",
+   "material": "small_oil_can_01__small_oil_can_01",
+   "tris": 3200,
+   "maps": {
+    "color": "textures/small_oil_can_01__small_oil_can_01_albedo.png",
+    "roughness": "textures/small_oil_can_01__small_oil_can_01_roughness.png",
+    "normal": "textures/small_oil_can_01__small_oil_can_01_normal.png",
+    "metalness": "textures/small_oil_can_01__small_oil_can_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.442,
+    -0.007,
+    -11.174
+   ],
+   "bbox_max": [
+    12.043,
+    4.289,
+    -3.028
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_oil_tin__oil_tin",
+   "material": "oil_tin__oil_tin",
+   "tris": 3196,
+   "maps": {
+    "color": "textures/oil_tin__oil_tin_albedo.png",
+    "roughness": "textures/oil_tin__oil_tin_roughness.png",
+    "normal": "textures/oil_tin__oil_tin_normal.png",
+    "metalness": "textures/oil_tin__oil_tin_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.99,
+    0.001,
+    -13.056
+   ],
+   "bbox_max": [
+    -0.009,
+    4.184,
+    14.156
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_metal_tool_chest__metal_tool_chest",
+   "material": "metal_tool_chest__metal_tool_chest",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/metal_tool_chest__metal_tool_chest_albedo.png",
+    "roughness": "textures/metal_tool_chest__metal_tool_chest_roughness.png",
+    "normal": "textures/metal_tool_chest__metal_tool_chest_normal.png",
+    "metalness": "textures/metal_tool_chest__metal_tool_chest_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.641,
+    3.5,
+    -10.878
+   ],
+   "bbox_max": [
+    -12.359,
+    5.671,
+    -9.519
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_tire_pump__tire_pump",
+   "material": "tire_pump__tire_pump",
+   "tris": 3600,
+   "maps": {
+    "color": "textures/tire_pump__tire_pump_albedo.png",
+    "roughness": "textures/tire_pump__tire_pump_roughness.png",
+    "normal": "textures/tire_pump__tire_pump_normal.png",
+    "metalness": "textures/tire_pump__tire_pump_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.126,
+    -0.0,
+    -13.569
+   ],
+   "bbox_max": [
+    13.222,
+    5.431,
+    13.669
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_tool_cart__tool_cart",
+   "material": "tool_cart__tool_cart",
+   "tris": 3000,
+   "maps": {
+    "color": "textures/tool_cart__tool_cart_albedo.png",
+    "roughness": "textures/tool_cart__tool_cart_roughness.png",
+    "normal": "textures/tool_cart__tool_cart_normal.png",
+    "metalness": "textures/tool_cart__tool_cart_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.93,
+    -0.009,
+    -7.559
+   ],
+   "bbox_max": [
+    -8.673,
+    3.219,
+    -5.042
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_hand_truck__hand_truck",
+   "material": "hand_truck__hand_truck",
+   "tris": 2999,
+   "maps": {
+    "color": "textures/hand_truck__hand_truck_albedo.png",
+    "roughness": "textures/hand_truck__hand_truck_roughness.png",
+    "normal": "textures/hand_truck__hand_truck_normal.png",
+    "metalness": "textures/hand_truck__hand_truck_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.188,
+    -0.003,
+    4.842
+   ],
+   "bbox_max": [
+    -12.212,
+    4.67,
+    7.153
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_portable_welding_cart__portable_welding_cart_glass",
+   "material": "portable_welding_cart__portable_welding_cart_glass",
+   "tris": 64,
+   "maps": {
+    "color": "textures/portable_welding_cart__portable_welding_cart_glass_albedo.png",
+    "roughness": "textures/portable_welding_cart__portable_welding_cart_glass_roughness.png",
+    "normal": "textures/portable_welding_cart__portable_welding_cart_glass_normal.png",
+    "metalness": "textures/portable_welding_cart__portable_welding_cart_glass_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.402,
+    0.111,
+    3.052
+   ],
+   "bbox_max": [
+    -12.445,
+    5.097,
+    4.454
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_tyre__old_tyre",
+   "material": "old_tyre__old_tyre",
+   "tris": 6750,
+   "maps": {
+    "color": "textures/old_tyre__old_tyre_albedo.png",
+    "roughness": "textures/old_tyre__old_tyre_roughness.png",
+    "normal": "textures/old_tyre__old_tyre_normal.png",
+    "metalness": "textures/old_tyre__old_tyre_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -1.994,
+    -0.016,
+    -12.482
+   ],
+   "bbox_max": [
+    14.917,
+    3.763,
+    14.106
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_rusted_wheel_rim_01__rusted_wheel_rim_01",
+   "material": "rusted_wheel_rim_01__rusted_wheel_rim_01",
+   "tris": 2398,
+   "maps": {
+    "color": "textures/rusted_wheel_rim_01__rusted_wheel_rim_01_albedo.png",
+    "roughness": "textures/rusted_wheel_rim_01__rusted_wheel_rim_01_roughness.png",
+    "normal": "textures/rusted_wheel_rim_01__rusted_wheel_rim_01_normal.png",
+    "metalness": "textures/rusted_wheel_rim_01__rusted_wheel_rim_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    3.329,
+    0.003,
+    5.091
+   ],
+   "bbox_max": [
+    13.872,
+    1.596,
+    11.059
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_rusted_wheel_rim_02__rusted_wheel_rim_02",
+   "material": "rusted_wheel_rim_02__rusted_wheel_rim_02",
+   "tris": 3597,
+   "maps": {
+    "color": "textures/rusted_wheel_rim_02__rusted_wheel_rim_02_albedo.png",
+    "roughness": "textures/rusted_wheel_rim_02__rusted_wheel_rim_02_roughness.png",
+    "normal": "textures/rusted_wheel_rim_02__rusted_wheel_rim_02_normal.png",
+    "metalness": "textures/rusted_wheel_rim_02__rusted_wheel_rim_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.961,
+    0.005,
+    -13.805
+   ],
+   "bbox_max": [
+    13.172,
+    3.224,
+    8.205
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_metal_jerrycan__metal_jerrycan",
+   "material": "metal_jerrycan__metal_jerrycan",
+   "tris": 2700,
+   "maps": {
+    "color": "textures/metal_jerrycan__metal_jerrycan_albedo.png",
+    "roughness": "textures/metal_jerrycan__metal_jerrycan_roughness.png",
+    "normal": "textures/metal_jerrycan__metal_jerrycan_normal.png",
+    "metalness": "textures/metal_jerrycan__metal_jerrycan_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -2.178,
+    0.003,
+    -14.082
+   ],
+   "bbox_max": [
+    2.782,
+    1.513,
+    13.982
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Barrel_01__Barrel_01",
+   "material": "Barrel_01__Barrel_01",
+   "tris": 3500,
+   "maps": {
+    "color": "textures/Barrel_01__Barrel_01_albedo.png",
+    "roughness": "textures/Barrel_01__Barrel_01_roughness.png",
+    "normal": "textures/Barrel_01__Barrel_01_normal.png",
+    "metalness": "textures/Barrel_01__Barrel_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -7.545,
+    -0.008,
+    -14.345
+   ],
+   "bbox_max": [
+    -1.266,
+    2.929,
+    -10.855
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_covered_car__covered_car",
+   "material": "covered_car__covered_car",
+   "tris": 13000,
+   "maps": {
+    "color": "textures/covered_car__covered_car_albedo.png",
+    "roughness": "textures/covered_car__covered_car_roughness.png",
+    "normal": "textures/covered_car__covered_car_normal.png",
+    "metalness": "textures/covered_car__covered_car_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -36.981,
+    -0.008,
+    -2.285
+   ],
+   "bbox_max": [
+    10.691,
+    4.699,
+    35.274
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_caged_hanging_light__caged_hanging_light",
+   "material": "caged_hanging_light__caged_hanging_light",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/caged_hanging_light__caged_hanging_light_albedo.png",
+    "roughness": "textures/caged_hanging_light__caged_hanging_light_roughness.png",
+    "normal": "textures/caged_hanging_light__caged_hanging_light_normal.png",
+    "metalness": "textures/caged_hanging_light__caged_hanging_light_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -8.444,
+    11.5,
+    -4.524
+   ],
+   "bbox_max": [
+    -4.556,
+    13.998,
+    -3.476
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_glow_a",
+   "material": "glow_a",
+   "tris": 336,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.38,
+    1.52,
+    -4.18
+   ],
+   "bbox_max": [
+    -6.32,
+    12.18,
+    11.68
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_hanging_industrial_lamp__hanging_industrial_lamp_glass",
+   "material": "hanging_industrial_lamp__hanging_industrial_lamp_glass",
+   "tris": 500,
+   "maps": {
+    "color": "textures/hanging_industrial_lamp__hanging_industrial_lamp_glass_albedo.png",
+    "roughness": "textures/hanging_industrial_lamp__hanging_industrial_lamp_glass_roughness.png",
+    "normal": "textures/hanging_industrial_lamp__hanging_industrial_lamp_glass_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    9.096,
+    5.237,
+    -10.697
+   ],
+   "bbox_max": [
+    10.904,
+    9.71,
+    -8.903
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_mounted_fluorescent_lights__mounted_fluorescent_lights_glass",
+   "material": "mounted_fluorescent_lights__mounted_fluorescent_lights_glass",
+   "tris": 512,
+   "maps": {
+    "color": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_albedo.png",
+    "roughness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_roughness.png",
+    "normal": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_normal.png",
+    "metalness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_glass_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.473,
+    13.704,
+    -4.024
+   ],
+   "bbox_max": [
+    -0.027,
+    13.752,
+    8.523
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_cable",
+   "material": "g_cable",
+   "tris": 1404,
+   "maps": {
+    "color": "textures/g_cable_albedo.png",
+    "roughness": "textures/g_cable_roughness.png",
+    "normal": "textures/g_cable_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -19.7,
+    0.0,
+    -14.23
+   ],
+   "bbox_max": [
+    17.878,
+    14.554,
+    17.517
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_moss_a",
+   "material": "g_moss_a",
+   "tris": 18,
+   "maps": {
+    "color": "textures/g_moss_a_albedo.png",
+    "roughness": "textures/g_moss_a_roughness.png",
+    "normal": "textures/g_moss_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.8,
+    0.0,
+    -14.5
+   ],
+   "bbox_max": [
+    15.8,
+    3.459,
+    16.02
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_stain_a",
+   "material": "g_stain_a",
+   "tris": 26,
+   "maps": {
+    "color": "textures/g_stain_a_albedo.png",
+    "roughness": "textures/g_stain_a_roughness.png",
+    "normal": "textures/g_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.9,
+    2.5,
+    -14.5
+   ],
+   "bbox_max": [
+    15.8,
+    15.712,
+    16.04
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_moss_b",
+   "material": "g_moss_b",
+   "tris": 14,
+   "maps": {
+    "color": "textures/g_moss_b_albedo.png",
+    "roughness": "textures/g_moss_b_roughness.png",
+    "normal": "textures/g_moss_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.36,
+    0.0,
+    -14.36
+   ],
+   "bbox_max": [
+    14.5,
+    3.124,
+    16.02
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_stain_b",
+   "material": "g_stain_b",
+   "tris": 16,
+   "maps": {
+    "color": "textures/g_stain_b_albedo.png",
+    "roughness": "textures/g_stain_b_roughness.png",
+    "normal": "textures/g_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.44,
+    -0.1,
+    -14.44
+   ],
+   "bbox_max": [
+    15.2,
+    16.462,
+    16.04
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_rust_strip",
+   "material": "g_rust_strip",
+   "tris": 12,
+   "maps": {
+    "color": "textures/g_rust_strip_albedo.png",
+    "roughness": "textures/g_rust_strip_roughness.png",
+    "normal": "textures/g_rust_strip_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.5,
+    1.4,
+    -6.0
+   ],
+   "bbox_max": [
+    9.6,
+    12.0,
+    16.05
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_oil0",
+   "material": "g_oil0",
+   "tris": 8,
+   "maps": {
+    "color": "textures/g_oil0_albedo.png",
+    "roughness": "textures/g_oil0_roughness.png",
+    "normal": "textures/g_oil0_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.5,
+    0.02,
+    -7.5
+   ],
+   "bbox_max": [
+    13.545,
+    0.028,
+    26.981
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_oil1",
+   "material": "g_oil1",
+   "tris": 10,
+   "maps": {
+    "color": "textures/g_oil1_albedo.png",
+    "roughness": "textures/g_oil1_roughness.png",
+    "normal": "textures/g_oil1_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -16.166,
+    0.02,
+    -13.0
+   ],
+   "bbox_max": [
+    13.396,
+    0.03,
+    25.999
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_oil2",
+   "material": "g_oil2",
+   "tris": 6,
+   "maps": {
+    "color": "textures/g_oil2_albedo.png",
+    "roughness": "textures/g_oil2_roughness.png",
+    "normal": "textures/g_oil2_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -9.704,
+    0.021,
+    -5.975
+   ],
+   "bbox_max": [
+    7.0,
+    0.027,
+    21.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fern_02__fern_02",
+   "material": "fern_02__fern_02",
+   "tris": 2400,
+   "maps": {
+    "color": "textures/fern_02__fern_02_albedo.png",
+    "roughness": "textures/fern_02__fern_02_roughness.png",
+    "normal": "textures/fern_02__fern_02_normal.png",
+    "metalness": "textures/fern_02__fern_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -19.762,
+    -0.016,
+    -10.255
+   ],
+   "bbox_max": [
+    19.447,
+    1.445,
+    23.344
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_moss_01__moss_01",
+   "material": "moss_01__moss_01",
+   "tris": 1632,
+   "maps": {
+    "color": "textures/moss_01__moss_01_albedo.png",
+    "roughness": "textures/moss_01__moss_01_roughness.png",
+    "normal": "textures/moss_01__moss_01_normal.png",
+    "metalness": "textures/moss_01__moss_01_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -17.273,
+    0.0,
+    -8.578
+   ],
+   "bbox_max": [
+    17.273,
+    0.215,
+    16.978
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_sign2",
+   "material": "g_sign2",
+   "tris": 2,
+   "maps": {
+    "color": "textures/g_sign2_albedo.png",
+    "roughness": "textures/g_sign2_roughness.png",
+    "normal": "textures/g_sign2_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    13.2,
+    2.2,
+    16.1
+   ],
+   "bbox_max": [
+    15.2,
+    11.5,
+    16.1
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_barrel_stove__barrel_stove",
+   "material": "barrel_stove__barrel_stove",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/barrel_stove__barrel_stove_albedo.png",
+    "roughness": "textures/barrel_stove__barrel_stove_roughness.png",
+    "normal": "textures/barrel_stove__barrel_stove_normal.png",
+    "metalness": "textures/barrel_stove__barrel_stove_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.486,
+    -0.003,
+    9.518
+   ],
+   "bbox_max": [
+    -11.514,
+    2.852,
+    11.483
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_g_scrap",
+   "material": "g_scrap",
+   "tris": 200,
+   "maps": {
+    "color": "textures/g_scrap_albedo.png",
+    "roughness": "textures/g_scrap_roughness.png",
+    "normal": "textures/g_scrap_normal.png",
+    "metalness": "textures/g_scrap_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -12.223,
+    -0.317,
+    7.524
+   ],
+   "bbox_max": [
+    -8.739,
+    1.857,
+    10.774
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_bed_frame__old_bed_frame",
+   "material": "old_bed_frame__old_bed_frame",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/old_bed_frame__old_bed_frame_albedo.png",
+    "roughness": "textures/old_bed_frame__old_bed_frame_roughness.png",
+    "normal": "textures/old_bed_frame__old_bed_frame_normal.png",
+    "metalness": "textures/old_bed_frame__old_bed_frame_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -19.118,
+    -0.011,
+    -0.333
+   ],
+   "bbox_max": [
+    -16.082,
+    3.997,
+    6.333
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_wooden_crate_01__wooden_crate_01",
+   "material": "wooden_crate_01__wooden_crate_01",
+   "tris": 3000,
+   "maps": {
+    "color": "textures/wooden_crate_01__wooden_crate_01_albedo.png",
+    "roughness": "textures/wooden_crate_01__wooden_crate_01_roughness.png",
+    "normal": "textures/wooden_crate_01__wooden_crate_01_normal.png",
+    "metalness": "textures/wooden_crate_01__wooden_crate_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -19.669,
+    0.002,
+    -3.075
+   ],
+   "bbox_max": [
+    14.869,
+    2.368,
+    13.782
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_military_crate__military_crate_m_01",
+   "material": "old_military_crate__military_crate_m_01",
+   "tris": 3000,
+   "maps": {
+    "color": "textures/old_military_crate__military_crate_m_01_albedo.png",
+    "roughness": "textures/old_military_crate__military_crate_m_01_roughness.png",
+    "normal": "textures/old_military_crate__military_crate_m_01_normal.png",
+    "metalness": "textures/old_military_crate__military_crate_m_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.411,
+    -0.001,
+    -6.807
+   ],
+   "bbox_max": [
+    16.326,
+    1.003,
+    14.628
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_barrel_03__barrel_03",
+   "material": "barrel_03__barrel_03",
+   "tris": 4419,
+   "maps": {
+    "color": "textures/barrel_03__barrel_03_albedo.png",
+    "roughness": "textures/barrel_03__barrel_03_roughness.png",
+    "normal": "textures/barrel_03__barrel_03_normal.png",
+    "metalness": "textures/barrel_03__barrel_03_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.056,
+    -0.0,
+    5.837
+   ],
+   "bbox_max": [
+    45.227,
+    3.898,
+    42.799
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_exterior_aircon_unit__exterior_aircon_unit_rusted_02",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_rusted_02",
+   "tris": 639,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.125,
+    7.616,
+    -23.081
+   ],
+   "bbox_max": [
+    63.32,
+    86.48,
+    44.775
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_electric_cables__modular_electric_cables_boxes",
+   "material": "modular_electric_cables__modular_electric_cables_boxes",
+   "tris": 2685,
+   "maps": {
+    "color": "textures/modular_electric_cables__modular_electric_cables_boxes_albedo.png",
+    "roughness": "textures/modular_electric_cables__modular_electric_cables_boxes_roughness.png",
+    "normal": "textures/modular_electric_cables__modular_electric_cables_boxes_normal.png",
+    "metalness": "textures/modular_electric_cables__modular_electric_cables_boxes_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -29.699,
+    6.6,
+    15.986
+   ],
+   "bbox_max": [
+    35.499,
+    14.881,
+    22.51
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_industrial_pipes_01__modular_industrial_pipes_01_group02",
+   "material": "modular_industrial_pipes_01__modular_industrial_pipes_01_group02",
+   "tris": 1952,
+   "maps": {
+    "color": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_albedo.png",
+    "roughness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_roughness.png",
+    "normal": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_normal.png",
+    "metalness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.26,
+    0.081,
+    -14.819
+   ],
+   "bbox_max": [
+    0.314,
+    9.032,
+    -13.384
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_utility_box_01__utility_box_01",
+   "material": "utility_box_01__utility_box_01",
+   "tris": 1500,
+   "maps": {
+    "color": "textures/utility_box_01__utility_box_01_albedo.png",
+    "roughness": "textures/utility_box_01__utility_box_01_roughness.png",
+    "normal": "textures/utility_box_01__utility_box_01_normal.png",
+    "metalness": "textures/utility_box_01__utility_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    13.337,
+    3.001,
+    13.081
+   ],
+   "bbox_max": [
+    15.063,
+    6.728,
+    14.519
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_power_box_01__power_box_01",
+   "material": "power_box_01__power_box_01",
+   "tris": 1200,
+   "maps": {
+    "color": "textures/power_box_01__power_box_01_albedo.png",
+    "roughness": "textures/power_box_01__power_box_01_roughness.png",
+    "normal": "textures/power_box_01__power_box_01_normal.png",
+    "metalness": "textures/power_box_01__power_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.868,
+    3.999,
+    12.335
+   ],
+   "bbox_max": [
+    -13.334,
+    5.676,
+    13.665
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_television_02__television_02",
+   "material": "television_02__television_02",
+   "tris": 5400,
+   "maps": {
+    "color": "textures/television_02__television_02_albedo.png",
+    "roughness": "textures/television_02__television_02_roughness.png",
+    "normal": "textures/television_02__television_02_normal.png",
+    "metalness": "textures/television_02__television_02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.666,
+    0.0,
+    -14.283
+   ],
+   "bbox_max": [
+    -10.434,
+    2.77,
+    -11.617
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_military_compressor__old_military_compressor_glass",
+   "material": "old_military_compressor__old_military_compressor_glass",
+   "tris": 5,
+   "maps": {
+    "color": "textures/old_military_compressor__old_military_compressor_glass_albedo.png",
+    "roughness": "textures/old_military_compressor__old_military_compressor_glass_roughness.png",
+    "normal": "textures/old_military_compressor__old_military_compressor_glass_normal.png",
+    "metalness": "textures/old_military_compressor__old_military_compressor_glass_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    2.447,
+    -0.001,
+    -13.987
+   ],
+   "bbox_max": [
+    4.034,
+    3.908,
+    -10.948
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_portable_generator__portable_generator_glass",
+   "material": "portable_generator__portable_generator_glass",
+   "tris": 6,
+   "maps": {
+    "color": "textures/portable_generator__portable_generator_glass_albedo.png",
+    "roughness": "textures/portable_generator__portable_generator_glass_roughness.png",
+    "normal": "textures/portable_generator__portable_generator_glass_normal.png",
+    "metalness": "textures/portable_generator__portable_generator_glass_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -2.36,
+    0.097,
+    7.124
+   ],
+   "bbox_max": [
+    0.323,
+    1.918,
+    8.848
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_drill_press__old_drill_press",
+   "material": "old_drill_press__old_drill_press",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/old_drill_press__old_drill_press_albedo.png",
+    "roughness": "textures/old_drill_press__old_drill_press_roughness.png",
+    "normal": "textures/old_drill_press__old_drill_press_normal.png",
+    "metalness": "textures/old_drill_press__old_drill_press_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -10.672,
+    -0.001,
+    12.184
+   ],
+   "bbox_max": [
+    -8.913,
+    3.497,
+    14.217
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_concrete_road_barrier__concrete_road_barrier",
+   "material": "concrete_road_barrier__concrete_road_barrier",
+   "tris": 2500,
+   "maps": {
+    "color": "textures/concrete_road_barrier__concrete_road_barrier_albedo.png",
+    "roughness": "textures/concrete_road_barrier__concrete_road_barrier_roughness.png",
+    "normal": "textures/concrete_road_barrier__concrete_road_barrier_normal.png",
+    "metalness": "textures/concrete_road_barrier__concrete_road_barrier_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    10.429,
+    -0.002,
+    5.74
+   ],
+   "bbox_max": [
+    15.572,
+    2.774,
+    7.858
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cn_panels",
+   "material": "cn_panels",
+   "tris": 2340,
+   "maps": {
+    "color": "textures/cn_panels_albedo.png",
+    "roughness": "textures/cn_panels_roughness.png",
+    "normal": "textures/cn_panels_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -62.0,
+    0.0,
+    -22.0
+   ],
+   "bbox_max": [
+    -20.0,
+    83.863,
+    20.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_roof",
+   "material": "fk_roof",
+   "tris": 72,
+   "maps": {
+    "color": "textures/fk_roof_albedo.png",
+    "roughness": "textures/fk_roof_roughness.png",
+    "normal": "textures/fk_roof_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -62.0,
+    50.8,
+    -22.0
+   ],
+   "bbox_max": [
+    62.0,
+    91.5,
+    90.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dark",
+   "material": "fk_dark",
+   "tris": 3300,
+   "maps": {
+    "color": "textures/fk_dark_albedo.png",
+    "roughness": "textures/fk_dark_roughness.png",
+    "normal": "textures/fk_dark_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -61.095,
+    0.0,
+    -20.25
+   ],
+   "bbox_max": [
+    61.0,
+    99.8,
+    84.228
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_rust",
+   "material": "fk_rust",
+   "tris": 14766,
+   "maps": {
+    "color": "textures/fk_rust_albedo.png",
+    "roughness": "textures/fk_rust_roughness.png",
+    "normal": "textures/fk_rust_normal.png",
+    "metalness": "textures/fk_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -61.3,
+    0.0,
+    -25.69
+   ],
+   "bbox_max": [
+    62.9,
+    109.906,
+    86.46
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_trim",
+   "material": "fk_trim",
+   "tris": 15276,
+   "maps": {
+    "color": "textures/fk_trim_albedo.png",
+    "roughness": "textures/fk_trim_roughness.png",
+    "normal": "textures/fk_trim_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -62.8,
+    0.0,
+    -25.1
+   ],
+   "bbox_max": [
+    62.8,
+    98.161,
+    85.53
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_wood",
+   "material": "fk_wood",
+   "tris": 13728,
+   "maps": {
+    "color": "textures/fk_wood_albedo.png",
+    "roughness": "textures/fk_wood_roughness.png",
+    "normal": "textures/fk_wood_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -61.8,
+    0.8,
+    -21.1
+   ],
+   "bbox_max": [
+    61.8,
+    88.97,
+    45.6
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_glass",
+   "material": "fk_glass",
+   "tris": 5336,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -60.08,
+    3.1,
+    -20.8
+   ],
+   "bbox_max": [
+    60.08,
+    88.55,
+    45.25
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_curtain",
+   "material": "fk_curtain",
+   "tris": 696,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -60.08,
+    17.23,
+    -20.8
+   ],
+   "bbox_max": [
+    60.08,
+    88.55,
+    45.35
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_shutter",
+   "material": "fk_shutter",
+   "tris": 432,
+   "maps": {
+    "color": "textures/fk_shutter_albedo.png",
+    "roughness": "textures/fk_shutter_roughness.png",
+    "normal": "textures/fk_shutter_normal.png",
+    "metalness": "textures/fk_shutter_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -60.9,
+    0.8,
+    -22.1
+   ],
+   "bbox_max": [
+    60.9,
+    88.97,
+    44.55
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_awn_c",
+   "material": "fk_awn_c",
+   "tris": 72,
+   "maps": {
+    "color": "textures/fk_awn_c_albedo.png",
+    "roughness": "textures/fk_awn_c_roughness.png",
+    "normal": "textures/fk_awn_c_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -53.3,
+    9.2,
+    20.252
+   ],
+   "bbox_max": [
+    44.9,
+    12.199,
+    43.748
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_-49_0_704",
+   "material": "fk_fascia_S_-49_0_704",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_-49_0_704_albedo.png",
+    "roughness": "textures/fk_fascia_S_-49_0_704_roughness.png",
+    "normal": "textures/fk_fascia_S_-49_0_704_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -53.3,
+    13.3,
+    20.72
+   ],
+   "bbox_max": [
+    -45.5,
+    15.6,
+    20.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_plank",
+   "material": "fk_plank",
+   "tris": 1380,
+   "maps": {
+    "color": "textures/fk_plank_albedo.png",
+    "roughness": "textures/fk_plank_roughness.png",
+    "normal": "textures/fk_plank_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -51.857,
+    16.501,
+    -22.75
+   ],
+   "bbox_max": [
+    61.154,
+    89.656,
+    44.054
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_conc",
+   "material": "fk_conc",
+   "tris": 564,
+   "maps": {
+    "color": "textures/fk_conc_albedo.png",
+    "roughness": "textures/fk_conc_roughness.png",
+    "normal": "textures/fk_conc_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -60.851,
+    0.0,
+    -25.6
+   ],
+   "bbox_max": [
+    61.8,
+    102.096,
+    68.269
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_rubber",
+   "material": "fk_rubber",
+   "tris": 3704,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -60.851,
+    0.049,
+    -25.24
+   ],
+   "bbox_max": [
+    63.36,
+    106.653,
+    82.054
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_emit_1.00_0.84_0.52_3",
+   "material": "fk_emit_1.00_0.84_0.52_3",
+   "tris": 168,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.131,
+    17.23,
+    -20.2
+   ],
+   "bbox_max": [
+    50.907,
+    88.55,
+    45.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_stain_a",
+   "material": "fk_dec_stain_a",
+   "tris": 472,
+   "maps": {
+    "color": "textures/fk_dec_stain_a_albedo.png",
+    "roughness": "textures/fk_dec_stain_a_roughness.png",
+    "normal": "textures/fk_dec_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -62.05,
+    8.037,
+    -23.2
+   ],
+   "bbox_max": [
+    62.8,
+    90.5,
+    90.05
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_stain_b",
+   "material": "fk_dec_stain_b",
+   "tris": 424,
+   "maps": {
+    "color": "textures/fk_dec_stain_b_albedo.png",
+    "roughness": "textures/fk_dec_stain_b_roughness.png",
+    "normal": "textures/fk_dec_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -62.05,
+    8.005,
+    -22.1
+   ],
+   "bbox_max": [
+    62.05,
+    90.5,
+    90.05
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_patch_b",
+   "material": "fk_dec_patch_b",
+   "tris": 60,
+   "maps": {
+    "color": "textures/fk_dec_patch_b_albedo.png",
+    "roughness": "textures/fk_dec_patch_b_roughness.png",
+    "normal": "textures/fk_dec_patch_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.517,
+    5.154,
+    -22.07
+   ],
+   "bbox_max": [
+    43.798,
+    58.128,
+    43.93
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_patch_a",
+   "material": "fk_dec_patch_a",
+   "tris": 76,
+   "maps": {
+    "color": "textures/fk_dec_patch_a_albedo.png",
+    "roughness": "textures/fk_dec_patch_a_roughness.png",
+    "normal": "textures/fk_dec_patch_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.042,
+    3.578,
+    -22.07
+   ],
+   "bbox_max": [
+    60.57,
+    65.518,
+    43.93
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_grime",
+   "material": "fk_dec_grime",
+   "tris": 84,
+   "maps": {
+    "color": "textures/fk_dec_grime_albedo.png",
+    "roughness": "textures/fk_dec_grime_roughness.png",
+    "normal": "textures/fk_dec_grime_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -60.112,
+    2.065,
+    -22.07
+   ],
+   "bbox_max": [
+    57.662,
+    62.838,
+    43.93
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_dec_moss",
+   "material": "fk_dec_moss",
+   "tris": 26,
+   "maps": {
+    "color": "textures/fk_dec_moss_albedo.png",
+    "roughness": "textures/fk_dec_moss_roughness.png",
+    "normal": "textures/fk_dec_moss_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -62.0,
+    0.8,
+    -22.08
+   ],
+   "bbox_max": [
+    62.0,
+    22.6,
+    43.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cn_precast",
+   "material": "cn_precast",
+   "tris": 2148,
+   "maps": {
+    "color": "textures/cn_precast_albedo.png",
+    "roughness": "textures/cn_precast_roughness.png",
+    "normal": "textures/cn_precast_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    20.0,
+    0.0,
+    -22.0
+   ],
+   "bbox_max": [
+    62.0,
+    72.809,
+    20.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_awn_b",
+   "material": "fk_awn_b",
+   "tris": 144,
+   "maps": {
+    "color": "textures/fk_awn_b_albedo.png",
+    "roughness": "textures/fk_awn_b_roughness.png",
+    "normal": "textures/fk_awn_b_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -61.7,
+    9.2,
+    20.252
+   ],
+   "bbox_max": [
+    53.3,
+    12.199,
+    43.748
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_24_0_695",
+   "material": "fk_fascia_S_24_0_695",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_24_0_695_albedo.png",
+    "roughness": "textures/fk_fascia_S_24_0_695_roughness.png",
+    "normal": "textures/fk_fascia_S_24_0_695_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    20.3,
+    13.3,
+    20.72
+   ],
+   "bbox_max": [
+    28.1,
+    15.6,
+    20.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_awn_a",
+   "material": "fk_awn_a",
+   "tris": 216,
+   "maps": {
+    "color": "textures/fk_awn_a_albedo.png",
+    "roughness": "textures/fk_awn_a_roughness.png",
+    "normal": "textures/fk_awn_a_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -11.8,
+    9.2,
+    11.252
+   ],
+   "bbox_max": [
+    61.7,
+    26.799,
+    43.748
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_32_0_695",
+   "material": "fk_fascia_S_32_0_695",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_32_0_695_albedo.png",
+    "roughness": "textures/fk_fascia_S_32_0_695_roughness.png",
+    "normal": "textures/fk_fascia_S_32_0_695_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    28.7,
+    13.3,
+    20.72
+   ],
+   "bbox_max": [
+    36.5,
+    15.6,
+    20.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_41_0_695",
+   "material": "fk_fascia_S_41_0_695",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_41_0_695_albedo.png",
+    "roughness": "textures/fk_fascia_S_41_0_695_roughness.png",
+    "normal": "textures/fk_fascia_S_41_0_695_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    37.1,
+    13.3,
+    20.72
+   ],
+   "bbox_max": [
+    44.9,
+    15.6,
+    20.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_49_0_695",
+   "material": "fk_fascia_S_49_0_695",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_49_0_695_albedo.png",
+    "roughness": "textures/fk_fascia_S_49_0_695_roughness.png",
+    "normal": "textures/fk_fascia_S_49_0_695_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    45.5,
+    13.3,
+    20.72
+   ],
+   "bbox_max": [
+    53.3,
+    15.6,
+    20.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cn_clad",
+   "material": "cn_clad",
+   "tris": 2100,
+   "maps": {
+    "color": "textures/cn_clad_albedo.png",
+    "roughness": "textures/cn_clad_roughness.png",
+    "normal": "textures/cn_clad_normal.png",
+    "metalness": "textures/cn_clad_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -62.0,
+    0.0,
+    -9.0
+   ],
+   "bbox_max": [
+    12.0,
+    83.872,
+    90.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_-57_0_658",
+   "material": "fk_fascia_N_-57_0_658",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_-57_0_658_albedo.png",
+    "roughness": "textures/fk_fascia_N_-57_0_658_roughness.png",
+    "normal": "textures/fk_fascia_N_-57_0_658_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -61.7,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    -53.9,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_-49_0_658",
+   "material": "fk_fascia_N_-49_0_658",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_-49_0_658_albedo.png",
+    "roughness": "textures/fk_fascia_N_-49_0_658_roughness.png",
+    "normal": "textures/fk_fascia_N_-49_0_658_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -53.3,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    -45.5,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_-41_0_658",
+   "material": "fk_fascia_N_-41_0_658",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_-41_0_658_albedo.png",
+    "roughness": "textures/fk_fascia_N_-41_0_658_roughness.png",
+    "normal": "textures/fk_fascia_N_-41_0_658_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -44.9,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    -37.1,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_-32_0_658",
+   "material": "fk_fascia_N_-32_0_658",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_-32_0_658_albedo.png",
+    "roughness": "textures/fk_fascia_N_-32_0_658_roughness.png",
+    "normal": "textures/fk_fascia_N_-32_0_658_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -36.5,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    -28.7,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cn_plate",
+   "material": "cn_plate",
+   "tris": 1368,
+   "maps": {
+    "color": "textures/cn_plate_albedo.png",
+    "roughness": "textures/cn_plate_roughness.png",
+    "normal": "textures/cn_plate_normal.png",
+    "metalness": "textures/cn_plate_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -20.0,
+    0.0,
+    44.0
+   ],
+   "bbox_max": [
+    20.0,
+    72.844,
+    90.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_-8_0_105",
+   "material": "fk_fascia_N_-8_0_105",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_-8_0_105_albedo.png",
+    "roughness": "textures/fk_fascia_N_-8_0_105_roughness.png",
+    "normal": "textures/fk_fascia_N_-8_0_105_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.8,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    -4.2,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_0_0_105",
+   "material": "fk_fascia_N_0_0_105",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_0_0_105_albedo.png",
+    "roughness": "textures/fk_fascia_N_0_0_105_roughness.png",
+    "normal": "textures/fk_fascia_N_0_0_105_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -3.8,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    3.8,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_8_0_105",
+   "material": "fk_fascia_N_8_0_105",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_8_0_105_albedo.png",
+    "roughness": "textures/fk_fascia_N_8_0_105_roughness.png",
+    "normal": "textures/fk_fascia_N_8_0_105_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    4.2,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    11.8,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_16_0_105",
+   "material": "fk_fascia_N_16_0_105",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_16_0_105_albedo.png",
+    "roughness": "textures/fk_fascia_N_16_0_105_roughness.png",
+    "normal": "textures/fk_fascia_N_16_0_105_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    12.2,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    19.8,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_cn_box",
+   "material": "cn_box",
+   "tris": 1716,
+   "maps": {
+    "color": "textures/cn_box_albedo.png",
+    "roughness": "textures/cn_box_roughness.png",
+    "normal": "textures/cn_box_normal.png",
+    "metalness": "textures/cn_box_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    20.0,
+    0.0,
+    44.0
+   ],
+   "bbox_max": [
+    62.0,
+    94.833,
+    90.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_24_0_791",
+   "material": "fk_fascia_N_24_0_791",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_24_0_791_albedo.png",
+    "roughness": "textures/fk_fascia_N_24_0_791_roughness.png",
+    "normal": "textures/fk_fascia_N_24_0_791_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    20.3,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    28.1,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_41_0_791",
+   "material": "fk_fascia_N_41_0_791",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_41_0_791_albedo.png",
+    "roughness": "textures/fk_fascia_N_41_0_791_roughness.png",
+    "normal": "textures/fk_fascia_N_41_0_791_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    37.1,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    44.9,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_49_0_791",
+   "material": "fk_fascia_N_49_0_791",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_49_0_791_albedo.png",
+    "roughness": "textures/fk_fascia_N_49_0_791_roughness.png",
+    "normal": "textures/fk_fascia_N_49_0_791_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    45.5,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    53.3,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_N_57_0_791",
+   "material": "fk_fascia_N_57_0_791",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_N_57_0_791_albedo.png",
+    "roughness": "textures/fk_fascia_N_57_0_791_roughness.png",
+    "normal": "textures/fk_fascia_N_57_0_791_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    53.9,
+    13.3,
+    43.28
+   ],
+   "bbox_max": [
+    61.7,
+    15.6,
+    43.28
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_fascia_S_6_0_107",
+   "material": "fk_fascia_S_6_0_107",
+   "tris": 2,
+   "maps": {
+    "color": "textures/fk_fascia_S_6_0_107_albedo.png",
+    "roughness": "textures/fk_fascia_S_6_0_107_roughness.png",
+    "normal": "textures/fk_fascia_S_6_0_107_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    2.85,
+    27.9,
+    11.72
+   ],
+   "bbox_max": [
+    10.65,
+    30.2,
+    11.72
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_tin",
+   "material": "fk_tin",
+   "tris": 628,
+   "maps": {
+    "color": "textures/fk_tin_albedo.png",
+    "roughness": "textures/fk_tin_roughness.png",
+    "normal": "textures/fk_tin_normal.png",
+    "metalness": "textures/fk_tin_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -61.351,
+    49.51,
+    -26.84
+   ],
+   "bbox_max": [
+    53.9,
+    108.839,
+    70.076
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_cloth_d",
+   "material": "fk_cloth_d",
+   "tris": 132,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -56.755,
+    41.776,
+    -2.359
+   ],
+   "bbox_max": [
+    52.816,
+    99.11,
+    40.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_cloth_a",
+   "material": "fk_cloth_a",
+   "tris": 156,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -58.753,
+    52.777,
+    -25.22
+   ],
+   "bbox_max": [
+    51.064,
+    99.11,
+    40.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_cloth_b",
+   "material": "fk_cloth_b",
+   "tris": 108,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.119,
+    41.831,
+    -25.22
+   ],
+   "bbox_max": [
+    47.971,
+    88.11,
+    40.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_cloth_c",
+   "material": "fk_cloth_c",
+   "tris": 168,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -58.973,
+    42.041,
+    -3.319
+   ],
+   "bbox_max": [
+    49.681,
+    99.11,
+    40.9
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_grate",
+   "material": "fk_grate",
+   "tris": 648,
+   "maps": {
+    "color": "textures/fk_grate_albedo.png",
+    "roughness": "textures/fk_grate_roughness.png",
+    "normal": "textures/fk_grate_normal.png",
+    "metalness": "textures/fk_grate_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -47.0,
+    26.35,
+    20.15
+   ],
+   "bbox_max": [
+    47.0,
+    48.65,
+    43.85
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_debris",
+   "material": "fk_debris",
+   "tris": 1180,
+   "maps": {
+    "color": "textures/fk_debris_albedo.png",
+    "roughness": "textures/fk_debris_roughness.png",
+    "normal": "textures/fk_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -52.457,
+    0.298,
+    17.294
+   ],
+   "bbox_max": [
+    19.255,
+    2.425,
+    44.735
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_oil",
+   "material": "fk_oil",
+   "tris": 20,
+   "maps": {
+    "color": "textures/fk_oil_albedo.png",
+    "roughness": "textures/fk_oil_roughness.png",
+    "normal": "textures/fk_oil_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -54.51,
+    0.042,
+    21.321
+   ],
+   "bbox_max": [
+    44.3,
+    0.042,
+    41.008
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_leaves",
+   "material": "fk_leaves",
+   "tris": 16,
+   "maps": {
+    "color": "textures/fk_leaves_albedo.png",
+    "roughness": "textures/fk_leaves_roughness.png",
+    "normal": "textures/fk_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -60.677,
+    0.045,
+    23.877
+   ],
+   "bbox_max": [
+    32.83,
+    0.045,
+    40.153
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_trashbag__trashbag",
+   "material": "trashbag__trashbag",
+   "tris": 1495,
+   "maps": {
+    "color": "textures/trashbag__trashbag_albedo.png",
+    "roughness": "textures/trashbag__trashbag_roughness.png",
+    "normal": "textures/trashbag__trashbag_normal.png",
+    "metalness": "textures/trashbag__trashbag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -21.388,
+    0.76,
+    19.285
+   ],
+   "bbox_max": [
+    52.999,
+    3.836,
+    22.337
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_plastic_crate_01__plastic_crate_01",
+   "material": "plastic_crate_01__plastic_crate_01",
+   "tris": 2610,
+   "maps": {
+    "color": "textures/plastic_crate_01__plastic_crate_01_albedo.png",
+    "roughness": "textures/plastic_crate_01__plastic_crate_01_roughness.png",
+    "normal": "textures/plastic_crate_01__plastic_crate_01_normal.png",
+    "metalness": "textures/plastic_crate_01__plastic_crate_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -23.378,
+    0.8,
+    19.662
+   ],
+   "bbox_max": [
+    27.382,
+    1.68,
+    43.488
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_carbody",
+   "material": "fk_carbody",
+   "tris": 68,
+   "maps": {
+    "color": "textures/fk_carbody_albedo.png",
+    "roughness": "textures/fk_carbody_roughness.png",
+    "normal": "textures/fk_carbody_normal.png",
+    "metalness": "textures/fk_carbody_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    11.713,
+    1.0,
+    27.743
+   ],
+   "bbox_max": [
+    27.809,
+    8.151,
+    36.239
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_asphalt",
+   "material": "fk_asphalt",
+   "tris": 12,
+   "maps": {
+    "color": "textures/fk_asphalt_albedo.png",
+    "roughness": "textures/fk_asphalt_roughness.png",
+    "normal": "textures/fk_asphalt_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -60.0,
+    -1.0,
+    25.0
+   ],
+   "bbox_max": [
+    60.0,
+    0.0,
+    39.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_walk",
+   "material": "fk_walk",
+   "tris": 420,
+   "maps": {
+    "color": "textures/fk_walk_albedo.png",
+    "roughness": "textures/fk_walk_roughness.png",
+    "normal": "textures/fk_walk_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -59.9,
+    0.5,
+    20.0
+   ],
+   "bbox_max": [
+    59.9,
+    0.879,
+    43.92
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_kerb",
+   "material": "fk_kerb",
+   "tris": 24,
+   "maps": {
+    "color": "textures/fk_kerb_albedo.png",
+    "roughness": "textures/fk_kerb_roughness.png",
+    "normal": "textures/fk_kerb_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -60.0,
+    0.0,
+    24.5
+   ],
+   "bbox_max": [
+    60.0,
+    0.82,
+    39.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_paint_y",
+   "material": "fk_paint_y",
+   "tris": 132,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -50.0,
+    0.03,
+    31.8
+   ],
+   "bbox_max": [
+    58.0,
+    0.06,
+    32.2
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_paint_w",
+   "material": "fk_paint_w",
+   "tris": 168,
+   "maps": {},
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.545,
+    0.03,
+    26.545
+   ],
+   "bbox_max": [
+    29.953,
+    0.06,
+    38.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_asphalt_patch",
+   "material": "fk_asphalt_patch",
+   "tris": 48,
+   "maps": {
+    "color": "textures/fk_asphalt_patch_albedo.png",
+    "roughness": "textures/fk_asphalt_patch_roughness.png",
+    "normal": "textures/fk_asphalt_patch_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -20.132,
+    0.0,
+    27.244
+   ],
+   "bbox_max": [
+    44.51,
+    0.07,
+    35.653
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_electricity_poles__modular_electricity_poles",
+   "material": "modular_electricity_poles__modular_electricity_poles",
+   "tris": 237,
+   "maps": {
+    "color": "textures/modular_electricity_poles__modular_electricity_poles_albedo.png",
+    "roughness": "textures/modular_electricity_poles__modular_electricity_poles_roughness.png",
+    "normal": "textures/modular_electricity_poles__modular_electricity_poles_normal.png",
+    "metalness": "textures/modular_electricity_poles__modular_electricity_poles_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.596,
+    0.8,
+    16.578
+   ],
+   "bbox_max": [
+    37.596,
+    37.543,
+    28.266
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_electric_cables__modular_electric_cables",
+   "material": "modular_electric_cables__modular_electric_cables",
+   "tris": 3915,
+   "maps": {
+    "color": "textures/modular_electric_cables__modular_electric_cables_albedo.png",
+    "roughness": "textures/modular_electric_cables__modular_electric_cables_roughness.png",
+    "normal": "textures/modular_electric_cables__modular_electric_cables_normal.png",
+    "metalness": "textures/modular_electric_cables__modular_electric_cables_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -29.213,
+    2.8,
+    15.986
+   ],
+   "bbox_max": [
+    35.013,
+    14.878,
+    22.465
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_Garage",
+   "material": "Blade_Garage",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_Garage_albedo.png",
+    "roughness": "textures/Blade_Garage_roughness.png",
+    "normal": "textures/Blade_Garage_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.88,
+    5.0,
+    17.3
+   ],
+   "bbox_max": [
+    -13.32,
+    13.0,
+    20.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_Garage_glow",
+   "material": "Blade_Garage_glow",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_Garage_glow_albedo.png",
+    "roughness": "textures/Blade_Garage_glow_roughness.png",
+    "normal": "textures/Blade_Garage_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -13.94,
+    5.0,
+    17.3
+   ],
+   "bbox_max": [
+    -13.26,
+    13.0,
+    20.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_TL1",
+   "material": "Blade_TL1",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_TL1_albedo.png",
+    "roughness": "textures/Blade_TL1_roughness.png",
+    "normal": "textures/Blade_TL1_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.28,
+    14.5,
+    21.3
+   ],
+   "bbox_max": [
+    -29.72,
+    23.5,
+    24.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_TL1_glow",
+   "material": "Blade_TL1_glow",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_TL1_glow_albedo.png",
+    "roughness": "textures/Blade_TL1_glow_roughness.png",
+    "normal": "textures/Blade_TL1_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.34,
+    14.5,
+    21.3
+   ],
+   "bbox_max": [
+    -29.66,
+    23.5,
+    24.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_O2b",
+   "material": "Blade_O2b",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_O2b_albedo.png",
+    "roughness": "textures/Blade_O2b_roughness.png",
+    "normal": "textures/Blade_O2b_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    5.72,
+    17.5,
+    39.3
+   ],
+   "bbox_max": [
+    6.28,
+    26.5,
+    42.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_Blade_O2b_glow",
+   "material": "Blade_O2b_glow",
+   "tris": 4,
+   "maps": {
+    "color": "textures/Blade_O2b_glow_albedo.png",
+    "roughness": "textures/Blade_O2b_glow_roughness.png",
+    "normal": "textures/Blade_O2b_glow_normal.png"
+   },
+   "alpha": true,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    5.66,
+    17.5,
+    39.3
+   ],
+   "bbox_max": [
+    6.34,
+    26.5,
+    42.7
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_fk_emit_1.00_0.84_0.52_0.9",
+   "material": "fk_emit_1.00_0.84_0.52_0.9",
+   "tris": 160,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -22.9,
+    10.83,
+    18.4
+   ],
+   "bbox_max": [
+    24.9,
+    13.67,
+    20.2
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_portable_welding_cart__portable_welding_cart",
+   "material": "portable_welding_cart__portable_welding_cart",
+   "tris": 2936,
+   "maps": {
+    "color": "textures/portable_welding_cart__portable_welding_cart_albedo.png",
+    "roughness": "textures/portable_welding_cart__portable_welding_cart_roughness.png",
+    "normal": "textures/portable_welding_cart__portable_welding_cart_normal.png",
+    "metalness": "textures/portable_welding_cart__portable_welding_cart_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.793,
+    -0.004,
+    2.314
+   ],
+   "bbox_max": [
+    -12.006,
+    5.2,
+    4.49
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_hanging_industrial_lamp__hanging_industrial_lamp",
+   "material": "hanging_industrial_lamp__hanging_industrial_lamp",
+   "tris": 1500,
+   "maps": {
+    "color": "textures/hanging_industrial_lamp__hanging_industrial_lamp_albedo.png",
+    "roughness": "textures/hanging_industrial_lamp__hanging_industrial_lamp_roughness.png",
+    "normal": "textures/hanging_industrial_lamp__hanging_industrial_lamp_normal.png",
+    "metalness": "textures/hanging_industrial_lamp__hanging_industrial_lamp_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    9.062,
+    5.184,
+    -10.722
+   ],
+   "bbox_max": [
+    10.938,
+    9.662,
+    -8.862
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_mounted_fluorescent_lights__mounted_fluorescent_lights",
+   "material": "mounted_fluorescent_lights__mounted_fluorescent_lights",
+   "tris": 2480,
+   "maps": {
+    "color": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_albedo.png",
+    "roughness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_roughness.png",
+    "normal": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_normal.png",
+    "metalness": "textures/mounted_fluorescent_lights__mounted_fluorescent_lights_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.519,
+    13.7,
+    -4.067
+   ],
+   "bbox_max": [
+    0.019,
+    13.818,
+    8.567
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_exterior_aircon_unit__exterior_aircon_unit_01",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_01",
+   "tris": 2922,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_01_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_01_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_01_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.845,
+    7.603,
+    -3.343
+   ],
+   "bbox_max": [
+    16.704,
+    12.675,
+    17.149
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_exterior_aircon_unit__exterior_aircon_unit_02",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_02",
+   "tris": 90,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_02_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_02_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_02_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -14.815,
+    8.418,
+    -3.12
+   ],
+   "bbox_max": [
+    16.434,
+    12.663,
+    16.978
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_exterior_aircon_unit__exterior_aircon_unit_rusted_01",
+   "material": "exterior_aircon_unit__exterior_aircon_unit_rusted_01",
+   "tris": 18993,
+   "maps": {
+    "color": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_albedo.png",
+    "roughness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_roughness.png",
+    "normal": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_normal.png",
+    "metalness": "textures/exterior_aircon_unit__exterior_aircon_unit_rusted_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -59.125,
+    7.603,
+    -23.125
+   ],
+   "bbox_max": [
+    63.31,
+    86.456,
+    44.835
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_industrial_pipes_01__modular_industrial_pipes_01_group01",
+   "material": "modular_industrial_pipes_01__modular_industrial_pipes_01_group01",
+   "tris": 1048,
+   "maps": {
+    "color": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_albedo.png",
+    "roughness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_roughness.png",
+    "normal": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_normal.png",
+    "metalness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.304,
+    0.0,
+    -14.819
+   ],
+   "bbox_max": [
+    -0.642,
+    9.113,
+    -13.851
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_old_military_compressor__old_military_compressor",
+   "material": "old_military_compressor__old_military_compressor",
+   "tris": 2995,
+   "maps": {
+    "color": "textures/old_military_compressor__old_military_compressor_albedo.png",
+    "roughness": "textures/old_military_compressor__old_military_compressor_roughness.png",
+    "normal": "textures/old_military_compressor__old_military_compressor_normal.png",
+    "metalness": "textures/old_military_compressor__old_military_compressor_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    2.208,
+    -0.013,
+    -15.987
+   ],
+   "bbox_max": [
+    4.194,
+    3.93,
+    -10.419
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_portable_generator__portable_generator",
+   "material": "portable_generator__portable_generator",
+   "tris": 2994,
+   "maps": {
+    "color": "textures/portable_generator__portable_generator_albedo.png",
+    "roughness": "textures/portable_generator__portable_generator_roughness.png",
+    "normal": "textures/portable_generator__portable_generator_normal.png",
+    "metalness": "textures/portable_generator__portable_generator_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -2.364,
+    0.0,
+    7.058
+   ],
+   "bbox_max": [
+    0.372,
+    1.921,
+    8.945
+   ],
+   "collide": false
+  },
+  {
+   "name": "garage_modular_electricity_poles__modular_electricity_poles_pieces",
+   "material": "modular_electricity_poles__modular_electricity_poles_pieces",
+   "tris": 7263,
+   "maps": {
+    "color": "textures/modular_electricity_poles__modular_electricity_poles_pieces_albedo.png",
+    "roughness": "textures/modular_electricity_poles__modular_electricity_poles_pieces_roughness.png",
+    "normal": "textures/modular_electricity_poles__modular_electricity_poles_pieces_normal.png",
+    "metalness": "textures/modular_electricity_poles__modular_electricity_poles_pieces_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -33.596,
+    0.8,
+    16.572
+   ],
+   "bbox_max": [
+    37.596,
+    37.543,
+    28.266
+   ],
+   "collide": false
+  }
+ ],
+ "colliders": [
+  {
+   "name": "apron",
+   "kind": "box",
+   "center": [
+    0,
+    -4.05,
+    8.0
+   ],
+   "size": [
+    40,
+    8.0,
+    24
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "yard_N",
+   "kind": "box",
+   "center": [
+    0,
+    -4.05,
+    -18.0
+   ],
+   "size": [
+    40,
+    8.0,
+    4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "yard_W",
+   "kind": "box",
+   "center": [
+    -18.0,
+    -4.05,
+    -8.0
+   ],
+   "size": [
+    4,
+    8.0,
+    16
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "yard_E",
+   "kind": "box",
+   "center": [
+    18.0,
+    -4.05,
+    -8.0
+   ],
+   "size": [
+    4,
+    8.0,
+    16
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ground_0",
+   "kind": "box",
+   "center": [
+    0.0,
+    -4.0,
+    11.0
+   ],
+   "size": [
+    32,
+    8.0,
+    10.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ground_1",
+   "kind": "box",
+   "center": [
+    -12.75,
+    -4.0,
+    -3.0
+   ],
+   "size": [
+    6.5,
+    8.0,
+    18.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ground_2",
+   "kind": "box",
+   "center": [
+    6.25,
+    -4.0,
+    -3.0
+   ],
+   "size": [
+    19.5,
+    8.0,
+    18.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ground_3",
+   "kind": "box",
+   "center": [
+    0.0,
+    -4.0,
+    -14.0
+   ],
+   "size": [
+    32,
+    8.0,
+    4.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "pit_floor",
+   "kind": "box",
+   "center": [
+    -6.5,
+    -7.0,
+    -3.0
+   ],
+   "size": [
+    6.0,
+    2.0,
+    18.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "pit_stair_ramp",
+   "kind": "ramp",
+   "center": [
+    -6.5,
+    -2.75,
+    1.75
+   ],
+   "size": [
+    9.86154146165801,
+    0.5,
+    5.65
+   ],
+   "yaw": 270,
+   "pitch_deg": 30.46554491945988,
+   "yaw_deg_about_up": 270
+  },
+  {
+   "name": "pit_ladder",
+   "kind": "ladder",
+   "center": [
+    -6.5,
+    -2.45,
+    -11.3
+   ],
+   "size": [
+    2.2,
+    7.1,
+    0.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "railW",
+   "kind": "box",
+   "center": [
+    -9.6,
+    1.75,
+    -7.55
+   ],
+   "size": [
+    0.4,
+    3.5,
+    9.100000285054296
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "railE",
+   "kind": "box",
+   "center": [
+    -3.4,
+    1.75,
+    -7.55
+   ],
+   "size": [
+    0.4,
+    3.5,
+    9.100000285054296
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "railN_a",
+   "kind": "box",
+   "center": [
+    -8.8,
+    1.75,
+    -12.1
+   ],
+   "size": [
+    1.6000003546475972,
+    3.5,
+    0.4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "railN_b",
+   "kind": "box",
+   "center": [
+    -4.2,
+    1.75,
+    -12.1
+   ],
+   "size": [
+    1.599999907612798,
+    3.5,
+    0.4
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_0",
+   "kind": "box",
+   "center": [
+    -13.5,
+    3.5,
+    15.25
+   ],
+   "size": [
+    5.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_1",
+   "kind": "box",
+   "center": [
+    0.5,
+    3.5,
+    15.25
+   ],
+   "size": [
+    5.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_2",
+   "kind": "box",
+   "center": [
+    14.0,
+    3.5,
+    15.25
+   ],
+   "size": [
+    4.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_0",
+   "kind": "box",
+   "center": [
+    -13.5,
+    10.5,
+    15.25
+   ],
+   "size": [
+    5.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_1",
+   "kind": "box",
+   "center": [
+    -6.5,
+    12.75,
+    15.25
+   ],
+   "size": [
+    9.0,
+    2.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_2",
+   "kind": "box",
+   "center": [
+    0.5,
+    10.5,
+    15.25
+   ],
+   "size": [
+    5.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_3",
+   "kind": "box",
+   "center": [
+    7.5,
+    12.75,
+    15.25
+   ],
+   "size": [
+    9.0,
+    2.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_4",
+   "kind": "box",
+   "center": [
+    14.0,
+    10.5,
+    15.25
+   ],
+   "size": [
+    4.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_lo_0",
+   "kind": "box",
+   "center": [
+    0.0,
+    3.5,
+    -15.25
+   ],
+   "size": [
+    32.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_0",
+   "kind": "box",
+   "center": [
+    -14.0,
+    10.5,
+    -15.25
+   ],
+   "size": [
+    4.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_1",
+   "kind": "box",
+   "center": [
+    -9.0,
+    7.6,
+    -15.25
+   ],
+   "size": [
+    6.0,
+    1.1999999999999993,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_2",
+   "kind": "box",
+   "center": [
+    -9.0,
+    12.7,
+    -15.25
+   ],
+   "size": [
+    6.0,
+    2.5999999999999996,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_3",
+   "kind": "box",
+   "center": [
+    -4.5,
+    10.5,
+    -15.25
+   ],
+   "size": [
+    3.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_4",
+   "kind": "box",
+   "center": [
+    0.0,
+    7.6,
+    -15.25
+   ],
+   "size": [
+    6.0,
+    1.1999999999999993,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_5",
+   "kind": "box",
+   "center": [
+    0.0,
+    12.7,
+    -15.25
+   ],
+   "size": [
+    6.0,
+    2.5999999999999996,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_6",
+   "kind": "box",
+   "center": [
+    9.5,
+    10.5,
+    -15.25
+   ],
+   "size": [
+    13.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_W_lo_0",
+   "kind": "box",
+   "center": [
+    -15.25,
+    3.5,
+    -0.0
+   ],
+   "size": [
+    29.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_0",
+   "kind": "box",
+   "center": [
+    -15.25,
+    10.5,
+    14.0
+   ],
+   "size": [
+    1.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_1",
+   "kind": "box",
+   "center": [
+    -15.25,
+    7.6,
+    11.0
+   ],
+   "size": [
+    5.0,
+    1.1999999999999993,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_2",
+   "kind": "box",
+   "center": [
+    -15.25,
+    12.7,
+    11.0
+   ],
+   "size": [
+    5.0,
+    2.5999999999999996,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_3",
+   "kind": "box",
+   "center": [
+    -15.25,
+    10.5,
+    6.0
+   ],
+   "size": [
+    5.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_4",
+   "kind": "box",
+   "center": [
+    -15.25,
+    7.6,
+    1.0
+   ],
+   "size": [
+    5.0,
+    1.1999999999999993,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_5",
+   "kind": "box",
+   "center": [
+    -15.25,
+    12.7,
+    1.0
+   ],
+   "size": [
+    5.0,
+    2.5999999999999996,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_W_up_6",
+   "kind": "box",
+   "center": [
+    -15.25,
+    10.5,
+    -8.0
+   ],
+   "size": [
+    13.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_lo_0",
+   "kind": "box",
+   "center": [
+    15.25,
+    3.5,
+    13.5
+   ],
+   "size": [
+    2.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_lo_1",
+   "kind": "box",
+   "center": [
+    15.25,
+    3.5,
+    -3.5
+   ],
+   "size": [
+    22.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_up_0",
+   "kind": "box",
+   "center": [
+    15.25,
+    10.5,
+    13.5
+   ],
+   "size": [
+    2.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_up_1",
+   "kind": "box",
+   "center": [
+    15.25,
+    10.75,
+    10.0
+   ],
+   "size": [
+    5.0,
+    6.5,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_up_2",
+   "kind": "box",
+   "center": [
+    15.25,
+    10.5,
+    -3.5
+   ],
+   "size": [
+    22.0,
+    7.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "shutter_B",
+   "kind": "box",
+   "center": [
+    7.5,
+    5.75,
+    15.5
+   ],
+   "size": [
+    9,
+    11.5,
+    0.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "shutter_A_top",
+   "kind": "box",
+   "center": [
+    -6.5,
+    9.85,
+    15.5
+   ],
+   "size": [
+    9,
+    3.5,
+    0.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "roof",
+   "kind": "box",
+   "center": [
+    0,
+    14.3,
+    0
+   ],
+   "size": [
+    33,
+    0.6,
+    33
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "hole_rubble",
+   "kind": "box",
+   "center": [
+    1.0,
+    1.0,
+    -6.5
+   ],
+   "size": [
+    4.6,
+    2.0,
+    4.6
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_S_pane0_0",
+   "kind": "box",
+   "center": [
+    6.25,
+    5.2,
+    -5.0
+   ],
+   "size": [
+    2.1,
+    7.4,
+    0.12
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_S_sill0",
+   "kind": "box",
+   "center": [
+    6.25,
+    1.0,
+    -5.0
+   ],
+   "size": [
+    2.5,
+    2.0,
+    0.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_S_sill1",
+   "kind": "box",
+   "center": [
+    13.25,
+    1.0,
+    -5.0
+   ],
+   "size": [
+    3.5,
+    2.0,
+    0.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "off_W_pane0_0",
+   "kind": "box",
+   "center": [
+    5.0,
+    5.2,
+    -6.667
+   ],
+   "size": [
+    2.9333333333333336,
+    7.4,
+    0.12
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "off_W_pane0_2",
+   "kind": "box",
+   "center": [
+    5.0,
+    5.2,
+    -13.333
+   ],
+   "size": [
+    2.9333333333333336,
+    7.4,
+    0.12
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "off_W_sill0",
+   "kind": "box",
+   "center": [
+    5.0,
+    1.0,
+    -10.0
+   ],
+   "size": [
+    10.0,
+    2.0,
+    0.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "office_ceil",
+   "kind": "box",
+   "center": [
+    10.0,
+    9.7,
+    -10.0
+   ],
+   "size": [
+    10.0,
+    0.4,
+    10.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "metal_office_desk_3",
+   "kind": "box",
+   "center": [
+    10.0,
+    1.311,
+    -13.1
+   ],
+   "size": [
+    6.660000801086426,
+    2.622375011444092,
+    3.154222249984741
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "worn_metal_rack_5",
+   "kind": "box",
+   "center": [
+    14.0,
+    3.163,
+    -8.5
+   ],
+   "size": [
+    3.048337459564209,
+    6.326999664306641,
+    1.9980000257492065
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "painted_wooden_cabinet_8",
+   "kind": "box",
+   "center": [
+    6.5,
+    1.968,
+    -13.3
+   ],
+   "size": [
+    3.9782662391662598,
+    3.935626268386841,
+    2.053396701812744
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "bench1",
+   "kind": "box",
+   "center": [
+    -13.3,
+    1.675,
+    -2.75
+   ],
+   "size": [
+    2.200000000000001,
+    3.35,
+    7.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "bench2",
+   "kind": "box",
+   "center": [
+    -13.3,
+    1.675,
+    -11.4
+   ],
+   "size": [
+    2.200000000000001,
+    3.35,
+    5.800000000000001
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "tool_cart_19",
+   "kind": "box",
+   "center": [
+    -10.8,
+    1.614,
+    -6.3
+   ],
+   "size": [
+    4.256101131439209,
+    3.227522134780884,
+    2.516327381134033
+   ],
+   "yaw": 270,
+   "yaw_deg_about_up": 270
+  },
+  {
+   "name": "hand_truck_20",
+   "kind": "box",
+   "center": [
+    -13.2,
+    2.337,
+    6.0
+   ],
+   "size": [
+    1.975532054901123,
+    4.673673629760742,
+    2.3101837635040283
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "portable_welding_cart_21",
+   "kind": "box",
+   "center": [
+    -13.4,
+    2.602,
+    3.4
+   ],
+   "size": [
+    2.7873082160949707,
+    5.203547477722168,
+    2.1754050254821777
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "tyres0",
+   "kind": "box",
+   "center": [
+    13.0,
+    1.0,
+    3.0
+   ],
+   "size": [
+    2.2,
+    2.0,
+    2.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "tyres1",
+   "kind": "box",
+   "center": [
+    13.1,
+    1.0,
+    0.2
+   ],
+   "size": [
+    2.2,
+    1.5,
+    2.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "tyres2",
+   "kind": "box",
+   "center": [
+    12.7,
+    1.0,
+    -2.6
+   ],
+   "size": [
+    2.2,
+    2.0,
+    2.2
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "metal_jerrycan_43",
+   "kind": "box",
+   "center": [
+    1.8,
+    0.755,
+    13.7
+   ],
+   "size": [
+    1.1596782207489014,
+    1.5098799467086792,
+    0.5641357898712158
+   ],
+   "yaw": 15,
+   "yaw_deg_about_up": 15
+  },
+  {
+   "name": "metal_jerrycan_45",
+   "kind": "box",
+   "center": [
+    -1.6,
+    0.755,
+    -13.8
+   ],
+   "size": [
+    1.1596782207489014,
+    1.5098799467086792,
+    0.5641357898712158
+   ],
+   "yaw": 200,
+   "yaw_deg_about_up": 200
+  },
+  {
+   "name": "Barrel_01_50",
+   "kind": "box",
+   "center": [
+    -6.6,
+    1.469,
+    -13.2
+   ],
+   "size": [
+    1.8799011707305908,
+    2.9370291233062744,
+    1.8908027410507202
+   ],
+   "yaw": 0,
+   "yaw_deg_about_up": 0
+  },
+  {
+   "name": "Barrel_01_51",
+   "kind": "box",
+   "center": [
+    -5.0,
+    1.469,
+    -13.4
+   ],
+   "size": [
+    1.8799011707305908,
+    2.9370291233062744,
+    1.8908027410507202
+   ],
+   "yaw": 55,
+   "yaw_deg_about_up": 55
+  },
+  {
+   "name": "Barrel_01_52",
+   "kind": "box",
+   "center": [
+    -5.8,
+    1.469,
+    -11.8
+   ],
+   "size": [
+    1.8799011707305908,
+    2.9370291233062744,
+    1.8908027410507202
+   ],
+   "yaw": 110,
+   "yaw_deg_about_up": 110
+  },
+  {
+   "name": "Barrel_01_54",
+   "kind": "box",
+   "center": [
+    -2.2,
+    1.469,
+    -13.0
+   ],
+   "size": [
+    1.8799011707305908,
+    2.9370291233062744,
+    1.8908027410507202
+   ],
+   "yaw": 10,
+   "yaw_deg_about_up": 10
+  },
+  {
+   "name": "worn_metal_rack_55",
+   "kind": "box",
+   "center": [
+    -1.0,
+    3.163,
+    -13.9
+   ],
+   "size": [
+    3.048337459564209,
+    6.326999664306641,
+    1.9980000257492065
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "covered_car_60",
+   "kind": "box",
+   "center": [
+    7.7,
+    2.353,
+    5.0
+   ],
+   "size": [
+    5.972145080566406,
+    4.706770420074463,
+    14.559646606445312
+   ],
+   "yaw": -3,
+   "yaw_deg_about_up": -3
+  },
+  {
+   "name": "barrel_stove_89",
+   "kind": "box",
+   "center": [
+    -12.5,
+    1.427,
+    10.5
+   ],
+   "size": [
+    1.9715921878814697,
+    2.8549318313598633,
+    1.964782953262329
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "anvil_base",
+   "kind": "box",
+   "center": [
+    -9.5,
+    0.7,
+    10.7
+   ],
+   "size": [
+    1.0,
+    1.4,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "old_bed_frame_90",
+   "kind": "box",
+   "center": [
+    -17.6,
+    2.004,
+    3.0
+   ],
+   "size": [
+    3.035562515258789,
+    4.00821590423584,
+    6.66574764251709
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "wooden_crate_01_91",
+   "kind": "box",
+   "center": [
+    -18.3,
+    0.583,
+    -2.3
+   ],
+   "size": [
+    2.7378861904144287,
+    1.1655806303024292,
+    1.3570232391357422
+   ],
+   "yaw": 15,
+   "yaw_deg_about_up": 15
+  },
+  {
+   "name": "old_military_crate_93",
+   "kind": "box",
+   "center": [
+    -17.4,
+    0.502,
+    -5.2
+   ],
+   "size": [
+    6.036065101623535,
+    1.003900170326233,
+    3.2346696853637695
+   ],
+   "yaw": 95,
+   "yaw_deg_about_up": 95
+  },
+  {
+   "name": "barrel_03_94",
+   "kind": "box",
+   "center": [
+    -17.0,
+    1.549,
+    6.9
+   ],
+   "size": [
+    2.1110317707061768,
+    3.0984771251678467,
+    2.1265363693237305
+   ],
+   "yaw": 40,
+   "yaw_deg_about_up": 40
+  },
+  {
+   "name": "modular_industrial_pipes_01_104",
+   "kind": "box",
+   "center": [
+    -3.0,
+    4.556,
+    -14.1
+   ],
+   "size": [
+    6.618422508239746,
+    9.112529754638672,
+    1.4350578784942627
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "television_02_107",
+   "kind": "box",
+   "center": [
+    -11.2,
+    0.685,
+    -13.6
+   ],
+   "size": [
+    1.3311625719070435,
+    1.3700112104415894,
+    1.1662166118621826
+   ],
+   "yaw": 20,
+   "yaw_deg_about_up": 20
+  },
+  {
+   "name": "television_02_109",
+   "kind": "box",
+   "center": [
+    -12.0,
+    0.685,
+    -12.2
+   ],
+   "size": [
+    1.3311625719070435,
+    1.3700112104415894,
+    1.1662166118621826
+   ],
+   "yaw": 70,
+   "yaw_deg_about_up": 70
+  },
+  {
+   "name": "old_military_compressor_110",
+   "kind": "box",
+   "center": [
+    3.2,
+    1.972,
+    -13.2
+   ],
+   "size": [
+    1.9853891134262085,
+    3.9433670043945312,
+    5.567914962768555
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "portable_generator_111",
+   "kind": "box",
+   "center": [
+    -1.0,
+    0.96,
+    8.0
+   ],
+   "size": [
+    2.7362446784973145,
+    1.9207109212875366,
+    1.8866183757781982
+   ],
+   "yaw": 100,
+   "yaw_deg_about_up": 100
+  },
+  {
+   "name": "old_drill_press_112",
+   "kind": "box",
+   "center": [
+    -9.8,
+    1.749,
+    13.2
+   ],
+   "size": [
+    1.7594325542449951,
+    3.4973466396331787,
+    2.0323119163513184
+   ],
+   "yaw": 10,
+   "yaw_deg_about_up": 10
+  },
+  {
+   "name": "concrete_road_barrier_113",
+   "kind": "box",
+   "center": [
+    13.0,
+    1.388,
+    6.8
+   ],
+   "size": [
+    5.1431732177734375,
+    2.7758772373199463,
+    2.1173739433288574
+   ],
+   "yaw": 90,
+   "yaw_deg_about_up": 90
+  },
+  {
+   "name": "old_military_crate_114",
+   "kind": "box",
+   "center": [
+    13.3,
+    0.502,
+    13.0
+   ],
+   "size": [
+    6.036065101623535,
+    1.003900170326233,
+    3.2346696853637695
+   ],
+   "yaw": 70,
+   "yaw_deg_about_up": 70
+  }
+ ],
+ "lights": [
+  {
+   "name": "lamp_pit",
+   "pos": [
+    -6.5,
+    12.0,
+    -4.0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 5.78
+  },
+  {
+   "name": "forge_glow",
+   "pos": [
+    -12.2,
+    1.7,
+    11.5
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 1.67
+  },
+  {
+   "name": "TL_win_9",
+   "pos": [
+    -49.4,
+    41.89,
+    18.1
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "TL_win_16",
+   "pos": [
+    -41.0,
+    52.89,
+    18.1
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "TL_win_21",
+   "pos": [
+    -24.2,
+    19.89,
+    18.1
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "TL_win_29",
+   "pos": [
+    -49.4,
+    52.89,
+    -20.1
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "TR_win_4",
+   "pos": [
+    24.2,
+    52.89,
+    18.1
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "TR_win_37",
+   "pos": [
+    21.9,
+    41.89,
+    15.8
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O1_win_1",
+   "pos": [
+    -57.8,
+    19.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O1_win_8",
+   "pos": [
+    -49.4,
+    30.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O1_win_10",
+   "pos": [
+    -49.4,
+    52.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O2_win_5",
+   "pos": [
+    -16.0,
+    63.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O2_win_6",
+   "pos": [
+    -8.0,
+    19.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O3_win_2",
+   "pos": [
+    24.2,
+    30.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O3_win_3",
+   "pos": [
+    24.2,
+    41.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "O3_win_26",
+   "pos": [
+    49.4,
+    85.89,
+    45.9
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 14,
+   "brightness_hint": 0.3
+  },
+  {
+   "name": "Blade_Garage_lamp",
+   "pos": [
+    -12.4,
+    9.0,
+    19.0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.14
+  },
+  {
+   "name": "Blade_TL1_lamp",
+   "pos": [
+    -28.8,
+    19.0,
+    23.0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.11
+  },
+  {
+   "name": "Blade_O2b_lamp",
+   "pos": [
+    7.2,
+    22.0,
+    41.0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.11
+  },
+  {
+   "name": "Lantern_l0_lamp",
+   "pos": [
+    -22.0,
+    12.0,
+    19.3
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.1
+  },
+  {
+   "name": "Lantern_l1_lamp",
+   "pos": [
+    24.0,
+    12.5,
+    19.3
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 0.1
+  }
+ ],
+ "doors": [
+  {
+   "name": "door_side",
+   "center": [
+    15.25,
+    3.75,
+    10.0
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 90,
+   "leads_to": "street"
+  },
+  {
+   "name": "bay_A",
+   "center": [
+    -6.5,
+    4.0,
+    15.25
+   ],
+   "width": 9,
+   "height": 8.0,
+   "yaw": 0,
+   "leads_to": "street"
+  },
+  {
+   "name": "bay_B",
+   "center": [
+    7.5,
+    4.0,
+    15.25
+   ],
+   "width": 9,
+   "height": 11.5,
+   "yaw": 0,
+   "leads_to": "street_blocked"
+  },
+  {
+   "name": "office_door",
+   "center": [
+    9.5,
+    3.75,
+    -5.0
+   ],
+   "width": 4,
+   "height": 7.5,
+   "yaw": 0,
+   "leads_to": ""
+  }
+ ],
+ "spawn": {
+  "pos": [
+   -6.5,
+   0,
+   18.0
+  ],
+  "yaw": 0
+ },
+ "props": [
+  {
+   "asset": "ladder_sectioned_01",
+   "pos": [
+    -6.5,
+    -6.0,
+    -11.45
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    2.2028067111968994,
+    0.32518452405929565,
+    7.106732368469238
+   ]
+  },
+  {
+   "asset": "rollershutter_door",
+   "pos": [
+    7.5,
+    0,
+    15.5
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.596400022506714,
+    0.9992853999137878,
+    7.9919114112854
+   ]
+  },
+  {
+   "asset": "rollershutter_door",
+   "pos": [
+    -6.5,
+    8.3,
+    15.5
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.596400022506714,
+    0.9992853999137878,
+    7.9919114112854
+   ]
+  },
+  {
+   "asset": "metal_office_desk",
+   "pos": [
+    10.0,
+    0,
+    -13.1
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    6.660000801086426,
+    3.154222249984741,
+    2.622375011444092
+   ]
+  },
+  {
+   "asset": "painted_wooden_chair_01",
+   "pos": [
+    10.4,
+    0,
+    -10.7
+   ],
+   "yaw": -150,
+   "dims_studs": [
+    1.437732219696045,
+    1.797614574432373,
+    3.1850852966308594
+   ]
+  },
+  {
+   "asset": "worn_metal_rack",
+   "pos": [
+    14.0,
+    0,
+    -8.5
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.048337459564209,
+    1.9980000257492065,
+    6.326999664306641
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    13.6,
+    0,
+    -7.2
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.289548397064209,
+    1.716545581817627,
+    1.1323034763336182
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    13.8,
+    1.1,
+    -7.3
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    1.289548397064209,
+    1.716545581817627,
+    1.1323034763336182
+   ]
+  },
+  {
+   "asset": "painted_wooden_cabinet",
+   "pos": [
+    6.5,
+    0,
+    -13.3
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.9782662391662598,
+    2.053396701812744,
+    3.935626268386841
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    8.0,
+    0,
+    -6.0
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    1.289548397064209,
+    1.716545581817627,
+    1.1323034763336182
+   ]
+  },
+  {
+   "asset": "bench_vice_01",
+   "pos": [
+    -13.6,
+    3.5,
+    0.1
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    0.6676062345504761,
+    1.3177714347839355,
+    0.9490362405776978
+   ]
+  },
+  {
+   "asset": "drill_press_01",
+   "pos": [
+    -13.4,
+    3.5,
+    -2.3
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.184206247329712,
+    2.00423526763916,
+    3.0040230751037598
+   ]
+  },
+  {
+   "asset": "metal_toolbox",
+   "pos": [
+    -13.3,
+    3.5,
+    -4.6
+   ],
+   "yaw": 80,
+   "dims_studs": [
+    1.3320329189300537,
+    0.9044910669326782,
+    1.017197847366333
+   ]
+  },
+  {
+   "asset": "small_oil_can_01",
+   "pos": [
+    -12.9,
+    3.5,
+    -5.8
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    0.8852181434631348,
+    0.34649068117141724,
+    0.795395016670227
+   ]
+  },
+  {
+   "asset": "oil_tin",
+   "pos": [
+    -12.8,
+    3.5,
+    -1.0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    0.3811875581741333,
+    0.5122377276420593,
+    0.6837872266769409
+   ]
+  },
+  {
+   "asset": "metal_tool_chest",
+   "pos": [
+    -13.5,
+    3.5,
+    -10.2
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    2.282282590866089,
+    1.3585273027420044,
+    2.1706128120422363
+   ]
+  },
+  {
+   "asset": "oil_tin",
+   "pos": [
+    -12.8,
+    3.5,
+    -12.8
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    0.3811875581741333,
+    0.5122377276420593,
+    0.6837872266769409
+   ]
+  },
+  {
+   "asset": "small_oil_can_01",
+   "pos": [
+    -13.0,
+    3.5,
+    -8.9
+   ],
+   "yaw": -30,
+   "dims_studs": [
+    0.8852181434631348,
+    0.34649068117141724,
+    0.795395016670227
+   ]
+  },
+  {
+   "asset": "tire_pump",
+   "pos": [
+    -12.7,
+    3.5,
+    -13.4
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    0.8476988077163696,
+    0.3387666940689087,
+    1.9310851097106934
+   ]
+  },
+  {
+   "asset": "tool_cart",
+   "pos": [
+    -10.8,
+    0,
+    -6.3
+   ],
+   "yaw": 270,
+   "dims_studs": [
+    4.256101131439209,
+    2.516327381134033,
+    3.227522134780884
+   ]
+  },
+  {
+   "asset": "hand_truck",
+   "pos": [
+    -13.2,
+    0,
+    6.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.975532054901123,
+    2.3101837635040283,
+    4.673673629760742
+   ]
+  },
+  {
+   "asset": "portable_welding_cart",
+   "pos": [
+    -13.4,
+    0,
+    3.4
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    2.7873082160949707,
+    2.1754050254821777,
+    5.203547477722168
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.444,
+    0.25,
+    2.093
+   ],
+   "yaw": 332.71581024854254,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.512,
+    0.75,
+    3.851
+   ],
+   "yaw": 211.4585383859629,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.634,
+    1.25,
+    3.682
+   ],
+   "yaw": 226.7577792780487,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    12.144,
+    1.75,
+    3.451
+   ],
+   "yaw": 109.22445454482917,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.915,
+    0.25,
+    0.455
+   ],
+   "yaw": 249.63785371484607,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.182,
+    0.75,
+    -0.92
+   ],
+   "yaw": 347.31280120520404,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    12.31,
+    1.25,
+    -0.384
+   ],
+   "yaw": 56.697874250458476,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    12.189,
+    0.25,
+    -3.539
+   ],
+   "yaw": 21.43839786078779,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    12.419,
+    0.75,
+    -3.505
+   ],
+   "yaw": 10.829732120923886,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    13.525,
+    1.25,
+    -3.131
+   ],
+   "yaw": 303.2737662666715,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    12.704,
+    1.75,
+    -1.642
+   ],
+   "yaw": 179.918334794445,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    10.3,
+    0.25,
+    13.134
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    9.915,
+    0.75,
+    13.826
+   ],
+   "yaw": 80,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    -1.0,
+    0,
+    12.5
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    -0.5,
+    0,
+    -12.2
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    1.9963750839233398,
+    0.5608876943588257,
+    2.0286471843719482
+   ]
+  },
+  {
+   "asset": "rusted_wheel_rim_01",
+   "pos": [
+    4.0,
+    0,
+    10.8
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    1.3428016901016235,
+    0.5178913474082947,
+    1.3435542583465576
+   ]
+  },
+  {
+   "asset": "rusted_wheel_rim_02",
+   "pos": [
+    -13.4,
+    0.0,
+    8.0
+   ],
+   "yaw": -30,
+   "dims_studs": [
+    1.1220412254333496,
+    0.41096216440200806,
+    1.119383692741394
+   ]
+  },
+  {
+   "asset": "rusted_wheel_rim_01",
+   "pos": [
+    13.2,
+    0.25,
+    5.35
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.3428016901016235,
+    0.5178913474082947,
+    1.3435542583465576
+   ]
+  },
+  {
+   "asset": "rusted_wheel_rim_02",
+   "pos": [
+    12.611,
+    0.7,
+    6.211
+   ],
+   "yaw": 45,
+   "dims_studs": [
+    1.1220412254333496,
+    0.41096216440200806,
+    1.119383692741394
+   ]
+  },
+  {
+   "asset": "tire_pump",
+   "pos": [
+    -2.8,
+    0,
+    13.5
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    0.8476988077163696,
+    0.3387666940689087,
+    1.9310851097106934
+   ]
+  },
+  {
+   "asset": "tire_pump",
+   "pos": [
+    12.8,
+    0,
+    12.5
+   ],
+   "yaw": -40,
+   "dims_studs": [
+    0.8476988077163696,
+    0.3387666940689087,
+    1.9310851097106934
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    1.8,
+    0,
+    13.7
+   ],
+   "yaw": 15,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    2.2,
+    0,
+    13.0
+   ],
+   "yaw": -40,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    -1.6,
+    0,
+    -13.8
+   ],
+   "yaw": 200,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "oil_tin",
+   "pos": [
+    -0.6,
+    0,
+    13.9
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    0.3811875581741333,
+    0.5122377276420593,
+    0.6837872266769409
+   ]
+  },
+  {
+   "asset": "oil_tin",
+   "pos": [
+    -0.2,
+    0,
+    13.5
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    0.3811875581741333,
+    0.5122377276420593,
+    0.6837872266769409
+   ]
+  },
+  {
+   "asset": "small_oil_can_01",
+   "pos": [
+    11.6,
+    0,
+    -3.2
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    0.8852181434631348,
+    0.34649068117141724,
+    0.795395016670227
+   ]
+  },
+  {
+   "asset": "small_oil_can_01",
+   "pos": [
+    -3.1,
+    0,
+    -11.0
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    0.8852181434631348,
+    0.34649068117141724,
+    0.795395016670227
+   ]
+  },
+  {
+   "asset": "Barrel_01",
+   "pos": [
+    -6.6,
+    0,
+    -13.2
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.8799011707305908,
+    1.8908027410507202,
+    2.9370291233062744
+   ]
+  },
+  {
+   "asset": "Barrel_01",
+   "pos": [
+    -5.0,
+    0,
+    -13.4
+   ],
+   "yaw": 55,
+   "dims_studs": [
+    1.8799011707305908,
+    1.8908027410507202,
+    2.9370291233062744
+   ]
+  },
+  {
+   "asset": "Barrel_01",
+   "pos": [
+    -5.8,
+    0,
+    -11.8
+   ],
+   "yaw": 110,
+   "dims_studs": [
+    1.8799011707305908,
+    1.8908027410507202,
+    2.9370291233062744
+   ]
+  },
+  {
+   "asset": "Barrel_01",
+   "pos": [
+    -3.6,
+    0,
+    -13.2
+   ],
+   "yaw": 165,
+   "dims_studs": [
+    1.8799011707305908,
+    1.8908027410507202,
+    2.9370291233062744
+   ]
+  },
+  {
+   "asset": "Barrel_01",
+   "pos": [
+    -2.2,
+    0,
+    -13.0
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.8799011707305908,
+    1.8908027410507202,
+    2.9370291233062744
+   ]
+  },
+  {
+   "asset": "worn_metal_rack",
+   "pos": [
+    -1.0,
+    0,
+    -13.9
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    3.048337459564209,
+    1.9980000257492065,
+    6.326999664306641
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -1.4,
+    2.1,
+    -13.5
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.289548397064209,
+    1.716545581817627,
+    1.1323034763336182
+   ]
+  },
+  {
+   "asset": "cardboard_box_01",
+   "pos": [
+    -0.2,
+    4.2,
+    -13.6
+   ],
+   "yaw": -20,
+   "dims_studs": [
+    1.289548397064209,
+    1.716545581817627,
+    1.1323034763336182
+   ]
+  },
+  {
+   "asset": "metal_toolbox",
+   "pos": [
+    -1.2,
+    4.2,
+    -13.6
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.3320329189300537,
+    0.9044910669326782,
+    1.017197847366333
+   ]
+  },
+  {
+   "asset": "rusted_wheel_rim_02",
+   "pos": [
+    -0.4,
+    2.1,
+    -13.6
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.1220412254333496,
+    0.41096216440200806,
+    1.119383692741394
+   ]
+  },
+  {
+   "asset": "covered_car",
+   "pos": [
+    7.7,
+    0,
+    5.0
+   ],
+   "yaw": -3,
+   "dims_studs": [
+    5.972145080566406,
+    14.559646606445312,
+    4.706770420074463
+   ]
+  },
+  {
+   "asset": "caged_hanging_light",
+   "pos": [
+    -6.5,
+    11.5,
+    -4.0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.8873322010040283,
+    1.0478013753890991,
+    2.497753143310547
+   ]
+  },
+  {
+   "asset": "hanging_industrial_lamp",
+   "pos": [
+    10.0,
+    5.2,
+    -9.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.875515341758728,
+    1.860316276550293,
+    4.52604866027832
+   ]
+  },
+  {
+   "asset": "mounted_fluorescent_lights",
+   "pos": [
+    -13.0,
+    13.7,
+    -4.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.0375614166259766,
+    0.1337648183107376,
+    0.11772602796554565
+   ]
+  },
+  {
+   "asset": "mounted_fluorescent_lights",
+   "pos": [
+    -1.5,
+    13.7,
+    8.5
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.0375614166259766,
+    0.1337648183107376,
+    0.11772602796554565
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -14.0,
+    0,
+    20.5
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    6.536947727203369,
+    5.682428359985352,
+    1.328149676322937
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    14.5,
+    0,
+    19.5
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    7.190642356872559,
+    6.25067138671875,
+    1.4609646797180176
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -1.2,
+    0,
+    19.0
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    5.88325309753418,
+    5.114185333251953,
+    1.1953346729278564
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    3.5,
+    0,
+    17.5
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    5.229557991027832,
+    4.545942783355713,
+    1.0625197887420654
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -16.5,
+    0,
+    12.5
+   ],
+   "yaw": 280,
+   "dims_studs": [
+    6.536947727203369,
+    5.682428359985352,
+    1.328149676322937
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    16.5,
+    0,
+    16.5
+   ],
+   "yaw": 350,
+   "dims_studs": [
+    5.88325309753418,
+    5.114185333251953,
+    1.1953346729278564
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    2.0,
+    0,
+    -5.5
+   ],
+   "yaw": 420,
+   "dims_studs": [
+    7.190642356872559,
+    6.25067138671875,
+    1.4609646797180176
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -0.8,
+    0,
+    -7.7
+   ],
+   "yaw": 490,
+   "dims_studs": [
+    5.88325309753418,
+    5.114185333251953,
+    1.1953346729278564
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -11.7,
+    0,
+    16.6
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -2.6,
+    0,
+    16.7
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    3.4,
+    0,
+    16.7
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    12.4,
+    0,
+    16.6
+   ],
+   "yaw": 150,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -16.6,
+    0,
+    3
+   ],
+   "yaw": 200,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    3.8,
+    0,
+    -7.1
+   ],
+   "yaw": 250,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -12.0,
+    0,
+    -14.0
+   ],
+   "yaw": 300,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    16.6,
+    0,
+    4
+   ],
+   "yaw": 350,
+   "dims_studs": [
+    7.077233791351318,
+    0.9864112138748169,
+    0.24627934396266937
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -14.2,
+    0,
+    14.1
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    13.6,
+    0,
+    14.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -0.3,
+    0,
+    14.2
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    0.0,
+    0,
+    -3.5
+   ],
+   "yaw": 270,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    4.0,
+    0,
+    -8.5
+   ],
+   "yaw": 360,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -16.7,
+    0,
+    -6
+   ],
+   "yaw": 450,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    16.7,
+    0,
+    -6
+   ],
+   "yaw": 540,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -8.0,
+    0,
+    16.9
+   ],
+   "yaw": 630,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "barrel_stove",
+   "pos": [
+    -12.5,
+    0,
+    10.5
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    1.9715921878814697,
+    1.964782953262329,
+    2.8549318313598633
+   ]
+  },
+  {
+   "asset": "old_bed_frame",
+   "pos": [
+    -17.6,
+    0,
+    3.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.035562515258789,
+    6.66574764251709,
+    4.00821590423584
+   ]
+  },
+  {
+   "asset": "wooden_crate_01",
+   "pos": [
+    -18.3,
+    0,
+    -2.3
+   ],
+   "yaw": 15,
+   "dims_studs": [
+    2.7378861904144287,
+    1.3570232391357422,
+    1.1655806303024292
+   ]
+  },
+  {
+   "asset": "wooden_crate_01",
+   "pos": [
+    -18.1,
+    1.2,
+    -2.4
+   ],
+   "yaw": -25,
+   "dims_studs": [
+    2.7378861904144287,
+    1.3570232391357422,
+    1.1655806303024292
+   ]
+  },
+  {
+   "asset": "old_military_crate",
+   "pos": [
+    -17.4,
+    0,
+    -5.2
+   ],
+   "yaw": 95,
+   "dims_studs": [
+    6.036065101623535,
+    3.2346696853637695,
+    1.003900170326233
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -17.0,
+    0,
+    6.9
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    2.1110317707061768,
+    2.1265363693237305,
+    3.0984771251678467
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -13.2,
+    10.2,
+    16.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -9.6,
+    8.6,
+    16.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    6.0,
+    11.0,
+    16.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    8.8,
+    7.6,
+    16.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    16.9,
+    9.2,
+    12.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    16.9,
+    10.4,
+    -3.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    3.2865848541259766,
+    0.6921417117118835,
+    1.6857541799545288
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -9.0,
+    9.2,
+    16.45
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    9.018338203430176,
+    0.9318064451217651,
+    3.281362533569336
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -8.0,
+    11.6,
+    16.45
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    9.018338203430176,
+    0.9318064451217651,
+    3.281362533569336
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    7.5,
+    6.6,
+    16.45
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    9.018338203430176,
+    0.9318064451217651,
+    3.281362533569336
+   ]
+  },
+  {
+   "asset": "modular_industrial_pipes_01",
+   "pos": [
+    -3.0,
+    0,
+    -14.1
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    6.618422508239746,
+    1.4350578784942627,
+    9.112529754638672
+   ]
+  },
+  {
+   "asset": "utility_box_01",
+   "pos": [
+    14.2,
+    3.0,
+    13.8
+   ],
+   "yaw": 270,
+   "dims_studs": [
+    1.7265067100524902,
+    1.4385595321655273,
+    3.727677822113037
+   ]
+  },
+  {
+   "asset": "power_box_01",
+   "pos": [
+    -14.1,
+    4.0,
+    13.0
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.5346461534500122,
+    1.3300690650939941,
+    1.6772370338439941
+   ]
+  },
+  {
+   "asset": "television_02",
+   "pos": [
+    -11.2,
+    0,
+    -13.6
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    1.3311625719070435,
+    1.1662166118621826,
+    1.3700112104415894
+   ]
+  },
+  {
+   "asset": "television_02",
+   "pos": [
+    -11.1,
+    1.4,
+    -13.7
+   ],
+   "yaw": -35,
+   "dims_studs": [
+    1.3311625719070435,
+    1.1662166118621826,
+    1.3700112104415894
+   ]
+  },
+  {
+   "asset": "television_02",
+   "pos": [
+    -12.0,
+    0,
+    -12.2
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.3311625719070435,
+    1.1662166118621826,
+    1.3700112104415894
+   ]
+  },
+  {
+   "asset": "old_military_compressor",
+   "pos": [
+    3.2,
+    0,
+    -13.2
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.9853891134262085,
+    5.567914962768555,
+    3.9433670043945312
+   ]
+  },
+  {
+   "asset": "portable_generator",
+   "pos": [
+    -1.0,
+    0,
+    8.0
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    2.7362446784973145,
+    1.8866183757781982,
+    1.9207109212875366
+   ]
+  },
+  {
+   "asset": "old_drill_press",
+   "pos": [
+    -9.8,
+    0,
+    13.2
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    1.7594325542449951,
+    2.0323119163513184,
+    3.4973466396331787
+   ]
+  },
+  {
+   "asset": "concrete_road_barrier",
+   "pos": [
+    13.0,
+    0,
+    6.8
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    5.1431732177734375,
+    2.1173739433288574,
+    2.7758772373199463
+   ]
+  },
+  {
+   "asset": "old_military_crate",
+   "pos": [
+    13.3,
+    0,
+    13.0
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    6.036065101623535,
+    3.2346696853637695,
+    1.003900170326233
+   ]
+  },
+  {
+   "asset": "wooden_crate_01",
+   "pos": [
+    13.5,
+    1.1,
+    13.1
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    2.7378861904144287,
+    1.3570232391357422,
+    1.1655806303024292
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -57.8,
+    50.41,
+    19.8
+   ],
+   "yaw": -2.7628480303396215,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -45.2,
+    29.89,
+    20.5
+   ],
+   "yaw": -0.9891330730424821,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -53.6,
+    73.89,
+    20.5
+   ],
+   "yaw": -0.00900084951908564,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -41.0,
+    39.41,
+    19.8
+   ],
+   "yaw": 2.375430408729928,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -24.2,
+    28.41,
+    19.8
+   ],
+   "yaw": 3.8801151265350997,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -24.2,
+    61.41,
+    19.8
+   ],
+   "yaw": 2.1839410825149583,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -45.2,
+    62.89,
+    -22.5
+   ],
+   "yaw": 176.49087701243786,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -32.6,
+    50.41,
+    -21.8
+   ],
+   "yaw": 179.40767357971885,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -28.4,
+    40.89,
+    -22.5
+   ],
+   "yaw": 180.1570623910126,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -19.5,
+    40.89,
+    3.2
+   ],
+   "yaw": 87.89965828193252,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    28.4,
+    40.89,
+    20.5
+   ],
+   "yaw": 2.7366652630153414,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    28.4,
+    62.89,
+    20.5
+   ],
+   "yaw": -2.180611769392412,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    36.8,
+    18.89,
+    20.5
+   ],
+   "yaw": -3.4900180301936787,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    41.0,
+    50.41,
+    19.8
+   ],
+   "yaw": 1.1786182575043762,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    49.4,
+    17.41,
+    19.8
+   ],
+   "yaw": -3.163908599955862,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    49.4,
+    39.41,
+    -21.8
+   ],
+   "yaw": 180.56326687469726,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    62.0,
+    18.89,
+    -22.5
+   ],
+   "yaw": 179.01221408707278,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    20.2,
+    39.41,
+    15.8
+   ],
+   "yaw": -93.56352207114392,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -57.8,
+    50.41,
+    44.2
+   ],
+   "yaw": 178.99945390484814,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -36.8,
+    18.89,
+    43.5
+   ],
+   "yaw": 180.21476997413913,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -28.4,
+    18.89,
+    43.5
+   ],
+   "yaw": 176.9159778205923,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -28.4,
+    73.89,
+    43.5
+   ],
+   "yaw": 179.90698446557087,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -20.0,
+    18.89,
+    43.5
+   ],
+   "yaw": 177.7643265363932,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -16.0,
+    50.41,
+    44.2
+   ],
+   "yaw": 178.35203747003047,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    8.0,
+    50.41,
+    44.2
+   ],
+   "yaw": 176.3639246613825,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    20.0,
+    40.89,
+    43.5
+   ],
+   "yaw": 177.0269789553886,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    24.2,
+    61.41,
+    44.2
+   ],
+   "yaw": 177.03899258728677,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    32.6,
+    17.41,
+    44.2
+   ],
+   "yaw": 176.90883018079177,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    41.0,
+    39.41,
+    44.2
+   ],
+   "yaw": 181.84752808549868,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    49.4,
+    39.41,
+    44.2
+   ],
+   "yaw": 179.93592270811902,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    49.4,
+    50.41,
+    44.2
+   ],
+   "yaw": 176.0715983562829,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    49.4,
+    83.41,
+    44.2
+   ],
+   "yaw": 183.55221145589337,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    53.6,
+    51.89,
+    43.5
+   ],
+   "yaw": 180.85776361136882,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    62.0,
+    73.89,
+    43.5
+   ],
+   "yaw": 180.15535097776922,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    6.75,
+    28.41,
+    10.8
+   ],
+   "yaw": -0.12910605340446057,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    -8.8,
+    17.41,
+    6.0
+   ],
+   "yaw": -87.61016282957914,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "exterior_aircon_unit",
+   "pos": [
+    12.5,
+    18.89,
+    -9.0
+   ],
+   "yaw": 86.0888251207617,
+   "dims_studs": [
+    2.645608901977539,
+    1.2593718767166138,
+    3.0650076866149902
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -21.328,
+    0.8,
+    51.867
+   ],
+   "yaw": 152.38630438405954,
+   "dims_studs": [
+    2.2529351711273193,
+    2.0149083137512207,
+    2.4998931884765625
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -42.611,
+    0.8,
+    26.884
+   ],
+   "yaw": 13.005190256223003,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -20.672,
+    0.8,
+    -20.008
+   ],
+   "yaw": 10.578300658827228,
+   "dims_studs": [
+    2.7728431224823,
+    2.479887008666992,
+    3.076791763305664
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -20.902,
+    0.8,
+    1.607
+   ],
+   "yaw": 231.9492591219987,
+   "dims_studs": [
+    2.2529351711273193,
+    2.0149083137512207,
+    2.4998931884765625
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -20.975,
+    0.8,
+    -5.057
+   ],
+   "yaw": 318.00628497387504,
+   "dims_studs": [
+    2.7728431224823,
+    2.479887008666992,
+    3.076791763305664
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -41.735,
+    0.8,
+    44.172
+   ],
+   "yaw": 327.1543208534584,
+   "dims_studs": [
+    2.1110317707061768,
+    2.1265363693237305,
+    3.0984771251678467
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -41.956,
+    0.8,
+    -22.88
+   ],
+   "yaw": 272.6363980930166,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -20.539,
+    0.8,
+    -19.376
+   ],
+   "yaw": 38.57971632114266,
+   "dims_studs": [
+    0.996086061000824,
+    1.7540181875228882,
+    0.8800395727157593
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -20.523,
+    0.8,
+    -4.123
+   ],
+   "yaw": 240.07764501718475,
+   "dims_studs": [
+    2.7728431224823,
+    2.479887008666992,
+    3.076791763305664
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -21.505,
+    0.8,
+    23.436
+   ],
+   "yaw": 267.2148053758794,
+   "dims_studs": [
+    2.1110317707061768,
+    2.1265363693237305,
+    3.0984771251678467
+   ]
+  },
+  {
+   "asset": "covered_car",
+   "pos": [
+    -28,
+    0,
+    -34
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    5.972145080566406,
+    14.559646606445312,
+    4.706770420074463
+   ]
+  },
+  {
+   "asset": "modular_electricity_poles",
+   "pos": [
+    -30,
+    0.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    7.192803859710693,
+    11.693513870239258,
+    36.74323654174805
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    2.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    4.9,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    7.0,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    9.1,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    11.2,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    -29.1,
+    13.3,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    1.1981480121612549,
+    0.22067177295684814,
+    1.1981478929519653
+   ]
+  },
+  {
+   "asset": "modular_electricity_poles",
+   "pos": [
+    8,
+    0.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    7.192803859710693,
+    11.693513870239258,
+    36.74323654174805
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    2.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    4.9,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    7.0,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    9.1,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    11.2,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    8.9,
+    13.3,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    1.1981480121612549,
+    0.22067177295684814,
+    1.1981478929519653
+   ]
+  },
+  {
+   "asset": "modular_electricity_poles",
+   "pos": [
+    34,
+    0.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    7.192803859710693,
+    11.693513870239258,
+    36.74323654174805
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    2.8,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    4.9,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    7.0,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    9.1,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    11.2,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    0.22561612725257874,
+    0.12955451011657715,
+    3.03322434425354
+   ]
+  },
+  {
+   "asset": "modular_electric_cables",
+   "pos": [
+    34.9,
+    13.3,
+    22.4
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    1.1981480121612549,
+    0.22067177295684814,
+    1.1981478929519653
+   ]
+  }
+ ],
+ "notes": [
+  "Bay A (x -11..-2): shutter jammed open, bottom edge >= 8.0 studs: clear walk-in. Bay B (x 3..12): full shutter + collider, car (covered_car) inside is blocked in.",
+  "Side man-door on east wall at y -10. Pit x[-9.5,-3.5] y[-6,12] floor z=-6: stairs at south end (ramp collider) + ladder at north (collider kind 'ladder' = TrussPart). Pit railing has colliders.",
+  "Office glass panes have colliders (Roblox: use Transparency .8 Glass parts); two panes are broken (gaps, no collider).",
+  "covered_car is a tarped car: no CC0 uncovered vehicle on Poly Haven -> hero brief candidate.",
+  "Visual MeshParts: CanCollide=false; build collision from 'colliders' as invisible anchored Parts.",
+  "Shell parts use world-space tiling UVs (uv_tiles): textures must repeat (default MeshPart wrap).",
+  "Recreate lights as PointLight (pale yellow) at 'lights'; glow_a parts are tiny bulbs only."
+ ]
+}

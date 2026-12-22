@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OUTSIDE THE WALL — PLAYTEST 05 — FIXED CHASE CAMERA</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="menu"><div class="eyebrow">CAPITOL CONTAINMENT // PLAYTEST 05 / FIXED CHASE CAMERA</div><h1>OUTSIDE<br><span>THE WALL</span></h1><p>Escape the closing ring. Recover three signal cores. Reach the beacon. Watch out for the quarantine warehouse.</p><label>CALLSIGN <input id="name" maxlength="16" value="REFUGEE" /></label><div class="join"><button id="create">CREATE ROOM</button><input id="roomInput" maxlength="6" placeholder="ROOM CODE"/><button id="join">JOIN</button></div><p class="muted">Desktop browser recommended · Share the same server URL and room code with friends.</p><p id="menuError"></p></div>
+<canvas id="game"></canvas><div id="hud" hidden><div id="top"><div><strong>OUTSIDE THE WALL</strong><small>PLAYTEST 05 — FIXED CHASE CAMERA / <span id="code"></span></small></div><div class="counter">CORES <b id="cores">0 / 3</b></div><div class="counter">RING <b id="ring">01</b></div><div class="counter">PLAYERS <b id="players">1 / 8</b></div></div><div id="bottom"><div>HEALTH <b id="health">100</b><div class="meter"><div id="healthBar"></div></div></div><div id="hint">Find the glowing signal cores. Red warehouse marker triggers an outbreak.</div><div id="status">C camera settings · WASD move · Mouse look / ← → turn · SHIFT sprint · CTRL slide · SPACE jump · E interact · F heal · R restart</div></div><div id="toast"></div><div id="crosshair">+</div><div id="map"></div><button id="camera-toggle" type="button">CAMERA SETTINGS [C]</button><button id="leave">EXIT</button>
+<section id="camera-panel" hidden aria-label="Camera settings">
+<div class="camera-heading"><strong>CAMERA LAB / PLAYTEST 05</strong><button id="camera-close" type="button">×</button></div>
+<p>Adjust settings live. Click the game to resume mouse look; press C to reopen.</p>
+<label>FOLLOW DISTANCE <output id="cam-value-distance"></output><input id="cam-distance" type="range" min="3" max="18" step=".5"></label>
+<label>PIVOT HEIGHT <output id="cam-value-pivotHeight"></output><input id="cam-pivotHeight" type="range" min=".5" max="4.5" step=".05"></label>
+<label>FIXED CAMERA ANGLE <output id="cam-value-startPitch"></output><input id="cam-startPitch" type="range" min="-35" max="55" step="1"></label>
+<label>FIELD OF VIEW <output id="cam-value-fov"></output><input id="cam-fov" type="range" min="35" max="95" step="1"></label>
+<label>MOUSE SENSITIVITY <output id="cam-value-mouseSensitivity"></output><input id="cam-mouseSensitivity" type="range" min=".2" max="3" step=".05"></label>
+<label>SHOULDER OFFSET <output id="cam-value-shoulder"></output><input id="cam-shoulder" type="range" min="-3" max="3" step=".1"></label>
+<textarea id="camera-report" readonly rows="9" aria-label="Camera settings report"></textarea>
+<div class="camera-actions"><button id="camera-copy" type="button">COPY SETTINGS</button><button id="camera-reset" type="button">RESET</button></div>
+</section></div>
+<script src="game.js"></script></body></html>

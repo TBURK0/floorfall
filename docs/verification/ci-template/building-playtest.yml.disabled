@@ -1,0 +1,33 @@
+name: Blender building playtest
+on:
+  push:
+    branches: [main]
+  pull_request:
+concurrency:
+  group: building-playtest-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/building-playtest.test.cjs && node tests/template-routes.test.cjs && node tests/template-loot.test.cjs && node tests/retro-render.test.cjs
+      - run: node --test tests/floorfall-match.test.cjs tests/floorfall-api.test.cjs tests/floorfall-transactions.test.cjs tests/crafting.test.cjs tests/crystal.test.cjs tests/movement-modifiers.test.cjs tests/combat-effects.test.cjs tests/npc-combat.test.cjs tests/team-recovery.test.cjs tests/team-ui.test.cjs tests/objective-ui.test.cjs tests/combat-receipts.test.cjs tests/objective-rules.test.cjs tests/objective-win-paths.test.cjs tests/loot-drops.test.cjs tests/service-entries.test.cjs tests/center-ui.test.cjs tests/district-manifest.test.cjs tests/district-api.test.cjs tests/center-status.test.cjs tests/district-persistence.test.cjs tests/match-persistence.test.cjs tests/join-idempotency.test.cjs tests/ip-limits.test.cjs tests/checkpoint-shutdown.test.cjs tests/hold-heartbeat.test.cjs tests/heal-items.test.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/building-playtest-browser.test.cjs
+      - run: node tests/building-playtest-browser.test.cjs --district
+      - run: node tests/floorfall-match-browser.test.cjs
+      - run: node tests/merged-controller-browser.test.cjs
+      - run: node tests/combat-browser.test.cjs
+      - run: node tests/team-browser.test.cjs
+      - run: node tests/objective-browser.test.cjs
+      - run: node tests/loot-drops-browser.test.cjs
+      - run: node tests/service-entries-browser.test.cjs
+      - run: node tests/service-entries-browser.test.cjs --district
+      - run: node tests/district-browser.test.cjs
+      - run: node tests/session-browser.test.cjs
+      - run: node tests/heal-items-browser.test.cjs

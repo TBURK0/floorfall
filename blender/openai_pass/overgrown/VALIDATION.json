@@ -1,0 +1,4751 @@
+{
+  "blender": "5.2.2 LTS",
+  "models": [
+    {
+      "file": "Tenement_SiltCourt.fbx",
+      "bytes": 417996,
+      "sha256": "2136760abdcc189fa96bf5372c366e22d681731992cbb83c6ed6ea893b2636d1",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        25.78097152709961
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        25.781
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 6300,
+      "triangles": 14834,
+      "mesh_chunks": 39,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "Tenement_SiltCourt_overview.png",
+          "sha256": "f109c2c9c5da41e6dd967cd5ec4b79a82c60b747627b6134d3ecf2ed5ea835f5"
+        },
+        {
+          "file": "Tenement_SiltCourt_street.png",
+          "sha256": "b53b4598a46baa9bbee2036f483f6940bf41cb475dfcf4a011d9b31188b6fa96"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "Tenement_SiltCourt_BoardedWindows_board_1",
+          "triangles": 228,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_BrokenBalcony_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_BrokenCoping_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_ExposedRebar_rust_1",
+          "triangles": 732,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 48,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 58,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 48,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_Leaves_leaf_a_1",
+          "triangles": 98,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_Leaves_leaf_b_1",
+          "triangles": 100,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_Leaves_leaf_c_1",
+          "triangles": 86,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foliage_VineStem_stem_1",
+          "triangles": 1136,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_FracturedMasonry_brick_1",
+          "triangles": 252,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_FragmentedAwning_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Glass_board_1",
+          "triangles": 240,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Glass_darkglass_1",
+          "triangles": 792,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Glass_soot_1",
+          "triangles": 228,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Glyph_00",
+          "triangles": 1020,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_OldShopShutter_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Rubble_brick_1",
+          "triangles": 156,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Rubble_concrete_1",
+          "triangles": 228,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Rubble_soot_1",
+          "triangles": 108,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_Sills_fence_1",
+          "triangles": 1260,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_StreetDebris_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_StreetDebris_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_WindowFrames_fence_1",
+          "triangles": 6300,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_SiltCourt_WindowPockets_dark_1",
+          "triangles": 1260,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "Tenement_ShearedWing.fbx",
+      "bytes": 383724,
+      "sha256": "ede6d78ac613f00f670e1343519f9ce0b384cfd677027b2bdfdab0cb647a2330",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        25.1200008392334
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        25.12
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 4380,
+      "triangles": 11862,
+      "mesh_chunks": 38,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "Tenement_ShearedWing_overview.png",
+          "sha256": "f1cc8c247589360d21d9f8b62b4ac0e099caf6bdb1538356f480e6e88a7aa317"
+        },
+        {
+          "file": "Tenement_ShearedWing_street.png",
+          "sha256": "aae3ac94fd02d07058e345f9c35154da7498d980c70a6bc06937025435edb78b"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "Tenement_ShearedWing_BoardedWindows_board_1",
+          "triangles": 108,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_BrokenBalcony_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_BrokenCoping_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_ExposedRebar_rust_1",
+          "triangles": 996,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 54,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 66,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 62,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_Leaves_leaf_a_1",
+          "triangles": 94,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_Leaves_leaf_b_1",
+          "triangles": 90,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_Leaves_leaf_c_1",
+          "triangles": 100,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foliage_VineStem_stem_1",
+          "triangles": 1136,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_FracturedMasonry_brick_1",
+          "triangles": 252,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_FragmentedAwning_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Glass_board_1",
+          "triangles": 180,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Glass_darkglass_1",
+          "triangles": 588,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Glass_soot_1",
+          "triangles": 108,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Glyph_00",
+          "triangles": 852,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_OldShopShutter_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_PartialFrame_concrete_1",
+          "triangles": 72,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Rubble_brick_1",
+          "triangles": 216,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Rubble_concrete_1",
+          "triangles": 72,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Rubble_soot_1",
+          "triangles": 204,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_Sills_fence_1",
+          "triangles": 876,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_SlabRemnant_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_StreetDebris_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_StreetDebris_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_WindowFrames_fence_1",
+          "triangles": 4380,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_ShearedWing_WindowPockets_dark_1",
+          "triangles": 876,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "Tenement_HollowCourt.fbx",
+      "bytes": 417468,
+      "sha256": "4b4e0534b9dbdd5d769e5e2d58f126c064a637c4d18d1c7160559119cc5d49bc",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        22.719999313354492
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        22.72
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 6120,
+      "triangles": 14514,
+      "mesh_chunks": 39,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "Tenement_HollowCourt_overview.png",
+          "sha256": "53c86eb307ac416052d4c7aacf0172b14d4132a6e5d996672d6bc4b2aa72cae8"
+        },
+        {
+          "file": "Tenement_HollowCourt_street.png",
+          "sha256": "c731d62ec94dc3363933a173abd99b026482ec81475ba63a0a3076dfd3a6d733"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "Tenement_HollowCourt_BoardedWindows_board_1",
+          "triangles": 264,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_BrokenBalcony_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_BrokenCoping_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_ExposedRebar_rust_1",
+          "triangles": 772,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 60,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 67,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 55,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_Leaves_leaf_a_1",
+          "triangles": 94,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_Leaves_leaf_b_1",
+          "triangles": 72,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_Leaves_leaf_c_1",
+          "triangles": 118,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foliage_VineStem_stem_1",
+          "triangles": 1136,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_FracturedMasonry_brick_1",
+          "triangles": 252,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_FragmentedAwning_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Glass_board_1",
+          "triangles": 252,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Glass_darkglass_1",
+          "triangles": 708,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Glass_soot_1",
+          "triangles": 264,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Glyph_00",
+          "triangles": 848,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_OldShopShutter_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_PartialFrame_concrete_1",
+          "triangles": 72,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Rubble_brick_1",
+          "triangles": 96,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Rubble_concrete_1",
+          "triangles": 204,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Rubble_soot_1",
+          "triangles": 192,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_Sills_fence_1",
+          "triangles": 1224,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_StreetDebris_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_StreetDebris_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_WindowFrames_fence_1",
+          "triangles": 6120,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "Tenement_HollowCourt_WindowPockets_dark_1",
+          "triangles": 1224,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "CorpTower_GreyLedger.fbx",
+      "bytes": 356140,
+      "sha256": "a2fece639f31123e3998c6ea6257250255fe744b878f53bdb074fcf284a0cf0d",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        46.97468566894531
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        46.9747
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 3564,
+      "triangles": 11236,
+      "mesh_chunks": 35,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "CorpTower_GreyLedger_overview.png",
+          "sha256": "9f6473261ed18b2de1f4adbaf7d8a0de7fdaaa7db92077bf2c8306e97ebbe482"
+        },
+        {
+          "file": "CorpTower_GreyLedger_street.png",
+          "sha256": "eab19ea6b3093669da32fb385c94be13e6bf1aa73f28bf6674f34494e06be670"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "CorpTower_GreyLedger_Barricade_board_1",
+          "triangles": 12,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_BoardedWindows_board_1",
+          "triangles": 204,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_CanopyRemnant_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_ExposedRebar_rust_1",
+          "triangles": 372,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 40,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 35,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 37,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_Leaves_leaf_a_1",
+          "triangles": 122,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_Leaves_leaf_b_1",
+          "triangles": 120,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_Leaves_leaf_c_1",
+          "triangles": 126,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foliage_VineStem_stem_1",
+          "triangles": 1472,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_FracturedMasonry_zinc_1",
+          "triangles": 84,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Glass_board_1",
+          "triangles": 264,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Glass_darkglass_1",
+          "triangles": 720,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Glass_soot_1",
+          "triangles": 204,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Glyph_00",
+          "triangles": 836,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_LeaningSlab_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_PrimaryMassing_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Rubble_brick_1",
+          "triangles": 156,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Rubble_concrete_1",
+          "triangles": 120,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Rubble_soot_1",
+          "triangles": 72,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_Sills_fence_1",
+          "triangles": 1188,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_WindowFrames_fence_1",
+          "triangles": 3564,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_GreyLedger_WindowPockets_dark_1",
+          "triangles": 1188,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "CorpTower_RivenCrown.fbx",
+      "bytes": 375340,
+      "sha256": "c9db2785c14bab485a4950aed5d0bf099a339c561844ddebfb76d252c0b6800b",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        44.3889274597168
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        44.3889
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 3888,
+      "triangles": 12248,
+      "mesh_chunks": 35,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "CorpTower_RivenCrown_overview.png",
+          "sha256": "c2367e3a8f95ddf73735fc99c9a26488a66bd492a6ea7fa5dc86522800853f3a"
+        },
+        {
+          "file": "CorpTower_RivenCrown_street.png",
+          "sha256": "731549b354f936ccf1b063b4bed67c1d28df6d6b7676a0cc45816f8eb0c50e2c"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "CorpTower_RivenCrown_Barricade_board_1",
+          "triangles": 12,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_BoardedWindows_board_1",
+          "triangles": 276,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_CanopyRemnant_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_ExposedRebar_rust_1",
+          "triangles": 636,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 48,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 54,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 38,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_Leaves_leaf_a_1",
+          "triangles": 114,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_Leaves_leaf_b_1",
+          "triangles": 148,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_Leaves_leaf_c_1",
+          "triangles": 106,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foliage_VineStem_stem_1",
+          "triangles": 1472,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_FracturedMasonry_zinc_1",
+          "triangles": 84,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Glass_board_1",
+          "triangles": 216,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Glass_darkglass_1",
+          "triangles": 804,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Glass_soot_1",
+          "triangles": 276,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Glyph_00",
+          "triangles": 740,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_PrimaryMassing_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Rubble_brick_1",
+          "triangles": 132,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Rubble_concrete_1",
+          "triangles": 96,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Rubble_soot_1",
+          "triangles": 120,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_Sills_fence_1",
+          "triangles": 1296,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_SlabRemnant_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_WindowFrames_fence_1",
+          "triangles": 3888,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_RivenCrown_WindowPockets_dark_1",
+          "triangles": 1296,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "CorpTower_FallenConcourse.fbx",
+      "bytes": 324124,
+      "sha256": "efe6f0f51d23009db780c23c24d96559988f6a9ffffbcde43874decd6a42318c",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        39.02000045776367
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        39.02
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 2484,
+      "triangles": 8652,
+      "mesh_chunks": 35,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "CorpTower_FallenConcourse_overview.png",
+          "sha256": "126686b2f63deecd77c3669145265294377c20a9d2e104d2d804c3a3a61937af"
+        },
+        {
+          "file": "CorpTower_FallenConcourse_street.png",
+          "sha256": "fb506ef25d44d8d01374ce85cfa7384e65be272d24ca0b91a5250ce5cce502a8"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "CorpTower_FallenConcourse_Barricade_board_1",
+          "triangles": 12,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_BoardedWindows_board_1",
+          "triangles": 72,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_CanopyRemnant_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_ExposedRebar_rust_1",
+          "triangles": 412,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 41,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 55,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 44,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_Leaves_leaf_a_1",
+          "triangles": 118,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_Leaves_leaf_b_1",
+          "triangles": 130,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_Leaves_leaf_c_1",
+          "triangles": 120,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foliage_VineStem_stem_1",
+          "triangles": 1472,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_FracturedMasonry_concrete_1",
+          "triangles": 84,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Glass_board_1",
+          "triangles": 204,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Glass_darkglass_1",
+          "triangles": 552,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Glass_soot_1",
+          "triangles": 72,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Glyph_00",
+          "triangles": 440,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_LeaningSlab_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_PrimaryMassing_concrete_1",
+          "triangles": 24,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Rubble_brick_1",
+          "triangles": 144,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Rubble_concrete_1",
+          "triangles": 96,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Rubble_soot_1",
+          "triangles": 108,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_Sills_fence_1",
+          "triangles": 828,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_WindowFrames_fence_1",
+          "triangles": 2484,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "CorpTower_FallenConcourse_WindowPockets_dark_1",
+          "triangles": 828,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "FabPlant_SiltWorks.fbx",
+      "bytes": 313708,
+      "sha256": "67f2858042da648d18ae15e751cfa6a2b61349f3d893866c7b22d9fbc0bb4b70",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        26.819997787475586
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        26.82
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 2760,
+      "triangles": 8600,
+      "mesh_chunks": 38,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 7,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "FabPlant_SiltWorks_overview.png",
+          "sha256": "627555425f39e0092b0df38b132a36d3530c7956a0e794fb8be51f246c17d8f1"
+        },
+        {
+          "file": "FabPlant_SiltWorks_street.png",
+          "sha256": "1cc8c634a7b29c0670e0396499bfa271246a7231c5487c8e52d0eb1f5153807a"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "FabPlant_SiltWorks_BoardedWindows_board_1",
+          "triangles": 120,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_ExposedRebar_rust_1",
+          "triangles": 372,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_FallenPipework_rust_1",
+          "triangles": 96,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 35,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 40,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 37,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_Leaves_leaf_a_1",
+          "triangles": 76,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_Leaves_leaf_b_1",
+          "triangles": 90,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_Leaves_leaf_c_1",
+          "triangles": 54,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foliage_VineStem_stem_1",
+          "triangles": 880,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_FracturedMasonry_zinc_1",
+          "triangles": 84,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Glass_board_1",
+          "triangles": 120,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Glass_darkglass_1",
+          "triangles": 312,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Glass_soot_1",
+          "triangles": 120,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Glyph_00",
+          "triangles": 800,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_LoadingBays_iron_1",
+          "triangles": 36,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_RolledShutters_zinc_1",
+          "triangles": 288,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Rubble_brick_1",
+          "triangles": 72,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Rubble_concrete_1",
+          "triangles": 120,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Rubble_soot_1",
+          "triangles": 192,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_RustUtilities_rust_1",
+          "triangles": 132,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_Sills_fence_1",
+          "triangles": 552,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_TankBand_fence_1",
+          "triangles": 264,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_TankCap_iron_1",
+          "triangles": 132,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_WindowFrames_fence_1",
+          "triangles": 2760,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_SiltWorks_WindowPockets_dark_1",
+          "triangles": 552,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "FabPlant_RailWreck.fbx",
+      "bytes": 342156,
+      "sha256": "86fc1ee6648c87e0ec8e3d5ca9464a042e77486873d9127b883ae5a6e6da998e",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        26.71999740600586
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        26.72
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 3240,
+      "triangles": 9216,
+      "mesh_chunks": 46,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 7,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "FabPlant_RailWreck_overview.png",
+          "sha256": "5b3f06c85f7322520055dd4b46b50bf911a7ac871e71b722a170ad5d1167974f"
+        },
+        {
+          "file": "FabPlant_RailWreck_street.png",
+          "sha256": "3a7eca2b925b124cd10da7f2c385722db08691927f44f0496710b7474f477d33"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "FabPlant_RailWreck_BoardedWindows_board_1",
+          "triangles": 84,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_BuriedRails_rust_1",
+          "triangles": 24,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_ExposedRebar_rust_1",
+          "triangles": 312,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_FallenPipework_rust_1",
+          "triangles": 96,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 35,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 54,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 51,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_Leaves_leaf_a_1",
+          "triangles": 62,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_Leaves_leaf_b_1",
+          "triangles": 86,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_Leaves_leaf_c_1",
+          "triangles": 72,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foliage_VineStem_stem_1",
+          "triangles": 880,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_FracturedMasonry_zinc_1",
+          "triangles": 84,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Glass_board_1",
+          "triangles": 156,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Glass_darkglass_1",
+          "triangles": 408,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Glass_soot_1",
+          "triangles": 84,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Glyph_00",
+          "triangles": 796,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_LoadingBays_iron_1",
+          "triangles": 36,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailTies_board_1",
+          "triangles": 84,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailWheel_rust_1",
+          "triangles": 176,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailcarBlankWindows_darkglass_1",
+          "triangles": 48,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailcarBlankWindows_soot_1",
+          "triangles": 48,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailcarChassis_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailcarRoof_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RailcarShell_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RolledShutters_zinc_1",
+          "triangles": 288,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Rubble_brick_1",
+          "triangles": 108,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Rubble_concrete_1",
+          "triangles": 60,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Rubble_soot_1",
+          "triangles": 48,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_RustUtilities_rust_1",
+          "triangles": 44,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_Sills_fence_1",
+          "triangles": 648,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_TankBand_fence_1",
+          "triangles": 88,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_TankCap_iron_1",
+          "triangles": 44,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_WindowFrames_fence_1",
+          "triangles": 3240,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_RailWreck_WindowPockets_dark_1",
+          "triangles": 648,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "FabPlant_FurnaceRuin.fbx",
+      "bytes": 315548,
+      "sha256": "57443a1aa222d46dafec43923cf186f80bc0eb63099e868b30f65939eb2f7566",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        26.319997787475586
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        26.32
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 3120,
+      "triangles": 8616,
+      "mesh_chunks": 39,
+      "glow_a_connected_components": 1,
+      "glow_dimensions": [
+        [
+          0.84,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "FabPlant_FurnaceRuin_overview.png",
+          "sha256": "cde37d64a35d5bae7446bdc13fb54e72e578bca2230a9cffffc1278cf5fa328c"
+        },
+        {
+          "file": "FabPlant_FurnaceRuin_street.png",
+          "sha256": "feb80fdad47062699497115e01b9e99acd979173c2e4cf72519c644d51bdddc1"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "FabPlant_FurnaceRuin_BoardedWindows_board_1",
+          "triangles": 144,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_ExposedRebar_rust_1",
+          "triangles": 312,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_FallenPipework_rust_1",
+          "triangles": 96,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_FallenStack_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 35,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 55,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 50,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_Leaves_leaf_a_1",
+          "triangles": 74,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_Leaves_leaf_b_1",
+          "triangles": 68,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_Leaves_leaf_c_1",
+          "triangles": 78,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foliage_VineStem_stem_1",
+          "triangles": 880,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_FracturedMasonry_brick_1",
+          "triangles": 84,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Glass_board_1",
+          "triangles": 96,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Glass_darkglass_1",
+          "triangles": 384,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Glass_soot_1",
+          "triangles": 144,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Glyph_00",
+          "triangles": 732,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_LoadingBays_iron_1",
+          "triangles": 36,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_PeeledSignRim_rust_1",
+          "triangles": 12,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_RolledShutters_zinc_1",
+          "triangles": 288,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Rubble_brick_1",
+          "triangles": 84,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Rubble_concrete_1",
+          "triangles": 96,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Rubble_soot_1",
+          "triangles": 36,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_RustUtilities_rust_1",
+          "triangles": 44,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_SignEdge_oldpaint_1",
+          "triangles": 12,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Signs_dark_1",
+          "triangles": 12,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_Sills_fence_1",
+          "triangles": 624,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_SurvivingLamp_glow_a_1",
+          "triangles": 12,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_TankBand_fence_1",
+          "triangles": 88,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_TankCap_iron_1",
+          "triangles": 44,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_UnpoweredFixture_iron_1",
+          "triangles": 12,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_WindowFrames_fence_1",
+          "triangles": 3120,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "FabPlant_FurnaceRuin_WindowPockets_dark_1",
+          "triangles": 624,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "MarketArcade_RootArcade.fbx",
+      "bytes": 334108,
+      "sha256": "2ea4d174ec8b20ae6561520579ad95b2354d5dd49050ef639ad3ef876865a5bb",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        12.920000076293945
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        12.92
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 2520,
+      "triangles": 8754,
+      "mesh_chunks": 41,
+      "glow_a_connected_components": 2,
+      "glow_dimensions": [
+        [
+          0.66,
+          0.09,
+          0.115
+        ],
+        [
+          0.52,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 6,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "ivory_albedo.png",
+        "ivory_normal.png",
+        "ivory_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/ivory_albedo.png",
+        "textures/ivory_normal.png",
+        "textures/ivory_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "MarketArcade_RootArcade_overview.png",
+          "sha256": "b1b651686c19f815dd04515156cd206a0cdcbfaaa70d956428c9935295fdf701"
+        },
+        {
+          "file": "MarketArcade_RootArcade_street.png",
+          "sha256": "0de4e43156cea5556d27ec9e382d9f6c13319e8d2ac28d3d18db15332f7bb363"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "MarketArcade_RootArcade_BoardedWindows_board_1",
+          "triangles": 72,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_BridgeDeck_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_ExposedRebar_rust_1",
+          "triangles": 272,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 41,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 41,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 32,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_Leaves_leaf_a_1",
+          "triangles": 52,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_Leaves_leaf_b_1",
+          "triangles": 70,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_Leaves_leaf_c_1",
+          "triangles": 54,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foliage_VineStem_stem_1",
+          "triangles": 704,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_FracturedMasonry_brick_1",
+          "triangles": 84,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glass_board_1",
+          "triangles": 168,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glass_darkglass_1",
+          "triangles": 264,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glass_soot_1",
+          "triangles": 72,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glyph_00",
+          "triangles": 484,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glyph_01",
+          "triangles": 732,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Glyph_02",
+          "triangles": 940,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_MarketPortal_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_PeeledSignRim_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_PrimaryMassing_ivory_1",
+          "triangles": 12,
+          "materials": [
+            "ivory"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Rubble_brick_1",
+          "triangles": 84,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Rubble_concrete_1",
+          "triangles": 96,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Rubble_soot_1",
+          "triangles": 84,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_SealedVendorShutter_zinc_1",
+          "triangles": 24,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_ServiceCables_iron_1",
+          "triangles": 160,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_SignEdge_oldpaint_1",
+          "triangles": 36,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Signs_dark_1",
+          "triangles": 36,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_Sills_fence_1",
+          "triangles": 504,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_SurvivingLamp_glow_a_1",
+          "triangles": 24,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_TerraceRail_fence_1",
+          "triangles": 144,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_UnpoweredFixture_iron_1",
+          "triangles": 24,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_VendorCanopies_zinc_1",
+          "triangles": 48,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_VendorCounters_brick_1",
+          "triangles": 96,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_WindowFrames_fence_1",
+          "triangles": 2520,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_RootArcade_WindowPockets_dark_1",
+          "triangles": 504,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "MarketArcade_BrokenWalk.fbx",
+      "bytes": 334364,
+      "sha256": "9f30674eea1103584619c505d460dbec6d620431e86ce426e2730ea8bf8c1deb",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        14.020000457763672
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        14.02
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 2640,
+      "triangles": 8730,
+      "mesh_chunks": 40,
+      "glow_a_connected_components": 2,
+      "glow_dimensions": [
+        [
+          0.66,
+          0.09,
+          0.115
+        ],
+        [
+          0.52,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "ivory_albedo.png",
+        "ivory_normal.png",
+        "ivory_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/ivory_albedo.png",
+        "textures/ivory_normal.png",
+        "textures/ivory_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "MarketArcade_BrokenWalk_overview.png",
+          "sha256": "915a4f1d7cf9ad5c42caaed6d0dbbb1352d027877640057970aeb8584b0c408d"
+        },
+        {
+          "file": "MarketArcade_BrokenWalk_street.png",
+          "sha256": "29f142d4544cf68c87c170c130a96e1171849510720f820e59ec6ca4389c8146"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "MarketArcade_BrokenWalk_BoardedWindows_board_1",
+          "triangles": 156,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_ExposedRebar_rust_1",
+          "triangles": 412,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 53,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 44,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 45,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_Leaves_leaf_a_1",
+          "triangles": 56,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_Leaves_leaf_b_1",
+          "triangles": 70,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_Leaves_leaf_c_1",
+          "triangles": 50,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foliage_VineStem_stem_1",
+          "triangles": 704,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_FracturedMasonry_ivory_1",
+          "triangles": 84,
+          "materials": [
+            "ivory"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Glass_darkglass_1",
+          "triangles": 372,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Glass_soot_1",
+          "triangles": 156,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Glyph_00",
+          "triangles": 484,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Glyph_01",
+          "triangles": 732,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Glyph_02",
+          "triangles": 388,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_LeaningSlab_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_MarketPortal_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_PeeledSignRim_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_PrimaryMassing_ivory_1",
+          "triangles": 12,
+          "materials": [
+            "ivory"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Rubble_brick_1",
+          "triangles": 156,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Rubble_concrete_1",
+          "triangles": 108,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Rubble_soot_1",
+          "triangles": 168,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_SealedVendorShutter_zinc_1",
+          "triangles": 24,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_ServiceCables_iron_1",
+          "triangles": 160,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_SignEdge_oldpaint_1",
+          "triangles": 36,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Signs_dark_1",
+          "triangles": 36,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_Sills_fence_1",
+          "triangles": 528,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_SurvivingLamp_glow_a_1",
+          "triangles": 24,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_UnpoweredFixture_iron_1",
+          "triangles": 24,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_VendorCanopies_zinc_1",
+          "triangles": 72,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_VendorCounters_brick_1",
+          "triangles": 96,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_WindowFrames_fence_1",
+          "triangles": 2640,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_BrokenWalk_WindowPockets_dark_1",
+          "triangles": 528,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    },
+    {
+      "file": "MarketArcade_CanopyYard.fbx",
+      "bytes": 335292,
+      "sha256": "8174172383905bc42dd46c463e401bcdf3837c4175fa5eb3bfb0bd2914023721",
+      "bounds_min": [
+        -14.725000381469727,
+        -14.725000381469727,
+        -2.399007144049392e-06
+      ],
+      "bounds_max": [
+        14.725000381469727,
+        14.725000381469727,
+        12.670000076293945
+      ],
+      "dimensions": [
+        29.45,
+        29.45,
+        12.67
+      ],
+      "anchor_at_ground_plot_center": true,
+      "max_chunk_tris": 2700,
+      "triangles": 8746,
+      "mesh_chunks": 41,
+      "glow_a_connected_components": 2,
+      "glow_dimensions": [
+        [
+          0.66,
+          0.09,
+          0.115
+        ],
+        [
+          0.52,
+          0.09,
+          0.115
+        ]
+      ],
+      "separate_foliage_chunks": 7,
+      "ruin_geometry_chunks": 8,
+      "fbx_image_names": [
+        "board_albedo.png",
+        "board_normal.png",
+        "board_roughness.png",
+        "brick_albedo.png",
+        "brick_normal.png",
+        "brick_roughness.png",
+        "concrete_albedo.png",
+        "concrete_normal.png",
+        "concrete_roughness.png",
+        "ivory_albedo.png",
+        "ivory_normal.png",
+        "ivory_roughness.png",
+        "rust_albedo.png",
+        "rust_normal.png",
+        "rust_roughness.png",
+        "zinc_albedo.png",
+        "zinc_normal.png",
+        "zinc_roughness.png"
+      ],
+      "intended_maps": [
+        "textures/concrete_albedo.png",
+        "textures/concrete_normal.png",
+        "textures/concrete_roughness.png",
+        "textures/brick_albedo.png",
+        "textures/brick_normal.png",
+        "textures/brick_roughness.png",
+        "textures/zinc_albedo.png",
+        "textures/zinc_normal.png",
+        "textures/zinc_roughness.png",
+        "textures/ivory_albedo.png",
+        "textures/ivory_normal.png",
+        "textures/ivory_roughness.png",
+        "textures/rust_albedo.png",
+        "textures/rust_normal.png",
+        "textures/rust_roughness.png",
+        "textures/board_albedo.png",
+        "textures/board_normal.png",
+        "textures/board_roughness.png"
+      ],
+      "previews": [
+        {
+          "file": "MarketArcade_CanopyYard_overview.png",
+          "sha256": "1712af9fc09c88ec87d73c3cb2860f706a6f2c2e42e3d96d2243279e7366e4be"
+        },
+        {
+          "file": "MarketArcade_CanopyYard_street.png",
+          "sha256": "f1372087fb887cb2130bd198c0ab8c3ca6edc336a5a4a4fdee6c86e48c2e2cfb"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "MarketArcade_CanopyYard_BoardedWindows_board_1",
+          "triangles": 132,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_BrokenCoping_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_ExposedRebar_rust_1",
+          "triangles": 312,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_FallenCanopy_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_GroundMoss_leaf_a_1",
+          "triangles": 43,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_GroundMoss_leaf_b_1",
+          "triangles": 51,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_GroundMoss_leaf_c_1",
+          "triangles": 48,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_Leaves_leaf_a_1",
+          "triangles": 56,
+          "materials": [
+            "leaf_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_Leaves_leaf_b_1",
+          "triangles": 48,
+          "materials": [
+            "leaf_b"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_Leaves_leaf_c_1",
+          "triangles": 72,
+          "materials": [
+            "leaf_c"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foliage_VineStem_stem_1",
+          "triangles": 704,
+          "materials": [
+            "stem"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Foundation_concrete_1",
+          "triangles": 12,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_FracturedMasonry_brick_1",
+          "triangles": 84,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glass_board_1",
+          "triangles": 84,
+          "materials": [
+            "board"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glass_darkglass_1",
+          "triangles": 324,
+          "materials": [
+            "darkglass"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glass_soot_1",
+          "triangles": 132,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glyph_00",
+          "triangles": 484,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glyph_01",
+          "triangles": 732,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Glyph_02",
+          "triangles": 600,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_MarketPortal_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_PartialFrame_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_PeeledSignRim_rust_1",
+          "triangles": 36,
+          "materials": [
+            "rust"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_PrimaryMassing_ivory_1",
+          "triangles": 12,
+          "materials": [
+            "ivory"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Rubble_brick_1",
+          "triangles": 60,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Rubble_concrete_1",
+          "triangles": 96,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Rubble_soot_1",
+          "triangles": 108,
+          "materials": [
+            "soot"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_SealedVendorShutter_zinc_1",
+          "triangles": 24,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_ServiceCables_iron_1",
+          "triangles": 160,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_SignEdge_oldpaint_1",
+          "triangles": 36,
+          "materials": [
+            "oldpaint"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Signs_dark_1",
+          "triangles": 36,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_Sills_fence_1",
+          "triangles": 540,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_SlabRemnant_concrete_1",
+          "triangles": 36,
+          "materials": [
+            "concrete"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_StandingWater_water_1",
+          "triangles": 84,
+          "materials": [
+            "water"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_SurvivingLamp_glow_a_1",
+          "triangles": 24,
+          "materials": [
+            "glow_a"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_UnpoweredFixture_iron_1",
+          "triangles": 24,
+          "materials": [
+            "iron"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_VendorCanopies_zinc_1",
+          "triangles": 72,
+          "materials": [
+            "zinc"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_VendorCounters_brick_1",
+          "triangles": 96,
+          "materials": [
+            "brick"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_WindowFrames_fence_1",
+          "triangles": 2700,
+          "materials": [
+            "fence"
+          ],
+          "uv_layers": 1
+        },
+        {
+          "name": "MarketArcade_CanopyYard_WindowPockets_dark_1",
+          "triangles": 540,
+          "materials": [
+            "dark"
+          ],
+          "uv_layers": 1
+        }
+      ],
+      "physics": "Not tested; import anchored and use simple proxy collision."
+    }
+  ],
+  "emission_source": {
+    "name": "glow_a",
+    "linear_rgb": [
+      0.94,
+      0.84,
+      0.59
+    ],
+    "strength": 0.44,
+    "max_physical_pieces": 3,
+    "warning": "FBX may not retain configured emission/roughness; source intent and physical mesh count checked."
+  },
+  "studio_tested": false,
+  "coordinates": "One modeling unit per intended stud. Exact Studio scale must be calibrated using 30-stud reference."
+}

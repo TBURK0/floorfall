@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outside the Wall — Residential House Visual Showroom</title>
+<link rel="stylesheet" href="house-showroom.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<canvas id="showroom"></canvas>
+<div class="topbar"><div class="brand">◈ OUTSIDE THE WALL <small>PLAYTEST 24 / RETRO HORROR RENDERER</small></div><a href="index.html?world=1&house=1&visual=1&seed=modular-house-23&kit=1">ENTER PLAYABLE HOUSE ↗</a></div>
+<aside class="controls">
+<div class="eyebrow">REFERENCE ARCHETYPE / 01</div><h1>THE MODULAR RESIDENTIAL HOUSE</h1>
+<p>Six spacious house zones, wall-side furniture, CC0 Kenney modular structural meshes and original physically accurate collision. Switch the kit on/off below to compare.</p>
+<div class="label">CAMERA STUDIES</div><div id="views" class="btn-grid">
+<button data-view="street" class="selected">01 · Exterior</button>
+<button data-view="front">02 · Entry</button>
+<button data-view="living">03 · Living</button>
+<button data-view="kitchen">04 · Kitchen</button>
+<button data-view="upstairs">05 · Upstairs</button>
+<button data-view="cellar">06 · Basement</button>
+<button data-view="roof">07 · Rooftop</button></div>
+<div class="label">TIME OF DAY</div><div class="btn-grid times">
+<button data-time="day" class="selected">Overcast</button><button data-time="dusk">Dusk</button><button data-time="night">Night</button></div>
+<div class="label">INSPECTION</div>
+<label class="toggle"><input id="cutaway" type="checkbox"> Cutaway walls / roof</label>
+<label class="toggle"><input id="wireframe" type="checkbox"> Geometry wireframe</label>
+<label class="toggle"><input id="textures" type="checkbox" checked> Detailed PBR surfaces</label>
+<label class="toggle"><input id="modular-kit" type="checkbox" checked> CC0 Modular Building Kit (A/B)</label>
+<label class="toggle"><input id="retro-render" type="checkbox" checked> RETRO 288P / PS1-STYLE GRAPHICS</label>
+<div id="render-status" aria-live="polite">PREPARING HOUSE…</div>
+<button id="screenshot" class="capture">SAVE ACTUAL 3D RENDER AS PNG ↓</button>
+<div class="note">Drag to orbit · wheel to zoom · Shift+drag to pan. Lighting is adjustable; the geometry comes from the same residential-reference.js used by the playable world.</div>
+<a class="backlink" href="index.html">← Back to game</a>
+</aside>
+<div class="bottomline"><span>01 HOUSE · 2 FLOORS + CELLAR</span><span id="stats">LOADING TEXTURES AND GEOMETRY</span></div>
+<div id="error" hidden role="alert"></div>
+<script type="module" src="house-showroom.js"></script>
+</body></html>

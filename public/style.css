@@ -1,0 +1,236 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080d12;color:#e6e4d8;font-family:Consolas,'Courier New',monospace}#game{display:block;width:100%;height:100%;image-rendering:pixelated}#menu{position:absolute;z-index:10;inset:0;background:radial-gradient(circle at 70% 20%,#23343c,#090e14 65%);padding:clamp(22px,8vw,100px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}h1{font-size:clamp(55px,8vw,116px);letter-spacing:-.09em;line-height:.82;margin:24px 0 28px;text-shadow:4px 5px #354147}h1 span{color:#e8a66c}.eyebrow{color:#c18c70;font-size:12px;letter-spacing:3px}p{max-width:510px;line-height:1.7;color:#b1b9b6}label{font-size:12px;color:#b5c7be;margin:20px 0 8px}input{background:#121d23;border:1px solid #526067;padding:12px;color:#e6e4d8;font:inherit;outline:none;max-width:160px}label input{display:block;margin-top:8px}.join{display:flex;gap:8px;flex-wrap:wrap}button{font:inherit;background:#bc805d;color:#10181b;border:0;padding:13px 18px;cursor:pointer;font-weight:bold}button:hover{background:#e0a57e}.muted{font-size:12px;color:#73878c}#menuError{color:#e27c73}#hud{position:absolute;inset:0;pointer-events:none}#hud[hidden]{display:none}#top{position:absolute;top:0;left:0;right:0;padding:20px;display:flex;gap:16px;align-items:flex-start;background:linear-gradient(#091016dd,transparent)}#top strong{font-size:16px;letter-spacing:2px}#top small{display:block;color:#a6ada9;margin-top:4px}.counter{padding:8px 12px;border:1px solid #64737b88;background:#101920aa;font-size:12px}.counter b{color:#e9ba84}#bottom{position:absolute;bottom:16px;left:20px;right:20px;display:flex;flex-direction:column;gap:9px;text-shadow:1px 2px #000;font-size:13px}#healthBar{height:8px;background:#d67b69;width:100%}.meter{width:220px;background:#39444a;border:1px solid #819196;height:10px}#hint{font-size:15px;color:#e5c5a1}#status{font-size:11px;color:#b4b9b6}#toast{position:absolute;left:50%;top:19%;transform:translateX(-50%);background:#121a22de;border:1px solid #d8a27d;padding:12px 20px;color:#f1d2ae;opacity:0;transition:opacity .3s;pointer-events:none;text-align:center;min-width:260px}#crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#c9d4d080;pointer-events:none}#map{position:absolute;right:20px;bottom:65px;width:150px;height:150px;border:1px solid #89948b;background:#111c20bb;pointer-events:none}#leave{position:absolute;right:20px;top:20px;font-size:10px;padding:8px 10px;background:#6e3e39;pointer-events:auto}@media(max-width:700px){#top{padding:10px;gap:5px;flex-wrap:wrap}.counter{font-size:10px;padding:5px}#map{width:100px;height:100px;bottom:80px}#status{max-width:75%}}
+
+#camera-toggle{position:absolute;top:20px;right:90px;padding:8px 12px;font-size:11px;pointer-events:auto;background:#42625e}
+#camera-panel{position:absolute;z-index:12;right:20px;top:62px;width:min(355px,calc(100vw - 40px));max-height:calc(100vh - 85px);overflow:auto;padding:16px;background:#0c171ef5;border:1px solid #7caaa3;box-shadow:0 12px 35px #0009;pointer-events:auto}
+#camera-panel[hidden]{display:none}
+.camera-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#f0c499;font-size:14px}
+.camera-heading button{padding:2px 9px;font-size:20px}
+#camera-panel p{font-size:11px;margin:8px 0;color:#a7c4c1}
+#camera-panel label{display:block;margin:11px 0;font-size:11px;color:#d0ddd7}
+#camera-panel output{float:right;color:#f0c499}
+#camera-panel input[type=range]{display:block;width:100%;max-width:none;margin:7px 0 0;accent-color:#e8a66c;padding:0;cursor:pointer}
+#camera-report{width:100%;background:#111f27;border:1px solid #516b6a;color:#c6e5dc;padding:9px;font:11px/1.4 Consolas,monospace;resize:vertical}
+.camera-actions{display:flex;gap:8px;margin-top:10px}
+.camera-actions button{flex:1;font-size:11px;padding:10px}
+
+/* Playtest 06 — Three.js movement lab */
+[hidden],#menu[hidden],#hud[hidden],#settings[hidden]{display:none!important}
+#menu{z-index:20}
+#game{position:fixed;inset:0;width:100%;height:100%;image-rendering:auto}
+#hud{position:absolute;inset:0;pointer-events:none}
+#toggle{position:absolute;right:20px;top:20px;pointer-events:auto;font-size:11px;background:#42625e;padding:9px 12px}
+#settings{position:absolute;z-index:30;right:20px;top:65px;width:min(380px,calc(100vw - 40px));max-height:calc(100vh - 85px);overflow-y:auto;background:#101c25f5;border:1px solid #8ca9a7;padding:18px;box-shadow:0 15px 50px #0009}
+#settings label{display:block;margin:12px 0 6px;color:#d7e4df;font-size:12px}
+#settings output{float:right;color:#eab887}
+#settings input[type=range]{display:block;width:100%;max-width:none;margin-top:8px;padding:0;accent-color:#e8a66c}
+#settings textarea{width:100%;margin-top:10px;background:#0b151b;color:#b8d4cd;border:1px solid #5b7877;padding:10px;font:11px/1.5 monospace}
+#lockhint{position:absolute;left:50%;top:35%;transform:translateX(-50%);padding:12px 18px;background:#111c25dd;color:#f2c8a0}
+#crosshair{z-index:2;font-size:21px;text-shadow:0 1px 5px #000}
+#top{padding-right:160px}
+
+/* Playtest 14: motion feedback is deliberately restrained and edge-weighted. */
+#motion-vignette,#motion-flash{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;will-change:opacity}
+#motion-vignette{background:radial-gradient(ellipse 72% 71% at 50% 48%,transparent 38%,rgba(5,15,20,.22) 72%,rgba(5,15,20,.78) 100%);}
+#motion-flash{background:radial-gradient(ellipse 85% 85% at 50% 50%,transparent 44%,rgba(246,194,126,.24) 100%);mix-blend-mode:screen}
+#top,#bottom,#crosshair,#toggle{z-index:2}
+#speed-track{height:3px;width:76px;background:#64747c45;margin-top:6px;border-radius:2px;overflow:hidden}
+#speed-fill{height:100%;width:0;background:linear-gradient(90deg,#80a5a7,#e8ae7e);border-radius:2px}
+#camera-debug{position:absolute;z-index:9;bottom:100px;right:20px;padding:12px 14px;background:#071116e8;border:1px solid #689194b0;color:#b5ddd6;font:11px/1.6 Consolas,monospace;white-space:pre-line;max-width:min(360px,90vw);box-shadow:0 8px 28px #0008}
+#camera-debug[hidden]{display:none!important}
+.settings-subheading{margin:20px 0 7px;padding:9px 0 5px;color:#e8b486;letter-spacing:2px;font-size:11px;font-weight:700;border-bottom:1px solid #6f817b65}
+@media(prefers-reduced-motion:reduce){#motion-vignette,#motion-flash{opacity:0!important}}
+
+/* Playtest 15 — class selection and active ability HUD. Camera stylesheet left unchanged. */
+:root{--class-accent:#d1c4ac}
+#menu{overflow-y:auto;justify-content:flex-start;padding:clamp(24px,4.2vw,64px);scrollbar-color:#567077 #09141b}
+#menu h1{font-size:clamp(54px,6.2vw,94px);margin:18px 0 20px}
+#menu>p{margin:2px 0 18px;max-width:970px}
+#menu>#start{margin:14px 0 10px;padding:16px 27px;background:#e4a46d;box-shadow:0 5px 0 #875b42;letter-spacing:1.2px}
+#menu>#start:hover{background:#f2be91}
+#menu>.muted{font-size:11px;line-height:1.65;max-width:950px}
+#class-select{width:min(1030px,100%);margin:6px 0 0}
+.class-section-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:9px;margin-bottom:11px}
+.class-section-heading strong{font-size:14px;letter-spacing:2px;color:#e9be91}
+.class-section-heading span{font-size:11px;color:#92abae}
+.class-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.class-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:164px;padding:15px 13px 13px;background:#15232b;border:1px solid #53696d;color:#d6e5df;text-align:left;transition:background .12s,border-color .12s,transform .12s}
+.class-card:hover{background:#243540;transform:translateY(-1px)}
+.class-card:focus-visible{outline:2px solid #e7b17c;outline-offset:3px}
+.class-card.selected{border-color:var(--class-accent);background:#293640;box-shadow:inset 0 3px var(--class-accent),0 4px 17px #0004}
+.class-card strong{font-size:16px;letter-spacing:1.4px}
+.class-card .class-icon{font-size:25px;line-height:1;color:#dfb18a}
+.class-card .class-role{font-size:10px;letter-spacing:1px;color:#8da9b1}
+.class-card .class-card-desc{margin-top:5px;font-size:11px;line-height:1.4;color:#b5c5c4;flex:1}
+.class-card .class-ability-tag{font-size:10px;letter-spacing:.25px;color:#ecc193}
+#class-detail{display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:14px;margin-top:10px;padding:14px 16px;background:#0e1c25;border:1px solid #3f585f;border-left:3px solid var(--class-accent)}
+#class-detail>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+#selected-class-name{font-size:21px;letter-spacing:2px;color:var(--class-accent)}
+#selected-class-role{color:#b8cdd0;font-size:11px}
+.class-detail-label{color:#c79d80;font-size:9px;letter-spacing:1.5px;font-weight:bold}
+.class-detail-copy span:not(.class-detail-label){color:#aebdc0;font-size:11px;line-height:1.4}
+.class-detail-copy strong{font-size:12px;color:#e3cbaa}
+.class-counter b{color:var(--class-accent)}
+#ability-panel{position:absolute;z-index:3;right:20px;bottom:112px;display:flex;gap:10px;align-items:center;border:1px solid #63818a99;background:#07151ccc;padding:11px 14px;min-width:215px;box-shadow:0 4px 18px #0008}
+#ability-key{display:grid;place-items:center;width:33px;height:33px;border:1px solid var(--class-accent);color:var(--class-accent);font-weight:bold;font-size:15px}
+#ability-panel>div{display:flex;flex-direction:column;gap:3px}
+#ability-name{font-size:11px;letter-spacing:.65px;color:#e2e8e4}
+#ability-status{font-size:10px;color:#a3cbb8;letter-spacing:.5px}
+#ability-note{position:absolute;z-index:3;top:22%;left:50%;transform:translateX(-50%);padding:9px 15px;border:1px solid var(--class-accent);background:#101d24eb;color:#edddbd;font-weight:bold;letter-spacing:1.3px;font-size:12px;text-align:center;pointer-events:none}
+#ability-note[hidden]{display:none!important}
+#change-class{position:absolute;right:20px;top:60px;pointer-events:auto;font-size:11px;background:#333f48;padding:9px 12px}
+#change-class:hover{background:#536773}
+@media(max-width:900px){
+ .class-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #class-detail{grid-template-columns:1fr 1fr}
+ #class-detail>div:first-child{grid-column:span 2}
+ #menu h1{font-size:clamp(53px,8vw,83px)}
+ #ability-panel{bottom:120px}
+}
+@media(max-width:540px){
+ .class-card{min-height:150px;padding:12px 10px}
+ .class-card strong{font-size:14px}
+ .class-grid{gap:7px}
+ #class-detail{display:flex;flex-direction:column}
+ #class-detail>div:first-child{display:flex;flex-direction:row;align-items:baseline;gap:9px}
+ #top{padding-right:10px}
+ #ability-panel{right:10px;bottom:150px;min-width:160px;padding:8px 10px}
+ #change-class{top:auto;bottom:75px;right:10px}
+}
+@media(prefers-reduced-motion:reduce){.class-card{transition:none}}
+
+/* Map schema preview link; does not change game layout or movement. */
+#menu .map-preview-link{display:inline-flex;align-items:center;width:max-content;padding:9px 2px;margin:4px 0 10px;color:#98d9d0;border-bottom:1px solid #5b9b97;font-weight:bold;letter-spacing:1px;font-size:11px}
+#menu .map-preview-link:hover{color:#e2f5e5;border-bottom-color:#e2f5e5}
+
+/* Playtest 16: Recon scanner and tactical map; no changes to camera or movement CSS */
+#recon-tool,#recon-open{position:absolute;right:20px;top:100px;pointer-events:auto;background:#203b44;border:1px solid #57828b;color:#d1e5dc;font-size:11px;padding:9px 12px;min-width:126px;text-align:center}
+#recon-open{top:139px}
+#recon-tool.active{background:#38615e;border-color:#a6f2db;color:#f2fff2}
+#recon-state{position:absolute;right:20px;top:183px;color:#b1d4ca;font-size:10px;letter-spacing:.6px;text-align:right}
+#recon-feed{position:absolute;left:20px;top:100px;max-width:360px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.recon-feed-entry{font-size:11px;letter-spacing:.4px;background:#0c2028df;border-left:2px solid #8ce5d4;padding:8px 11px;color:#c8e8d8}
+#recon-crosshair{position:absolute;z-index:5;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:15px;pointer-events:none}
+#recon-crosshair[hidden]{display:none}
+.recon-reticle{font-size:44px;color:#8de7d5;line-height:1;text-shadow:0 0 13px #42e6c4}
+#recon-target{min-width:230px;text-align:center;font-size:11px;letter-spacing:1px;background:#102b33e8;border:1px solid #588a88;color:#b9f4e5;padding:8px 13px}
+#recon-map{position:fixed;inset:5% 8%;z-index:80;overflow:auto;padding:23px;background:#0b1b24f5;border:1px solid #6b9899;box-shadow:0 20px 80px #000c;color:#e2eee5;font-family:Consolas,'Courier New',monospace;pointer-events:auto}
+#recon-map[hidden]{display:none}
+.recon-header{display:flex;align-items:start;justify-content:space-between;gap:20px;margin-bottom:18px}
+.recon-header small{color:#91e0d3;letter-spacing:1.3px;font-size:10px}
+.recon-header h2{font-size:27px;margin:6px 0 8px;letter-spacing:1px}
+.recon-header p{font-size:12px;color:#a8bfc1;max-width:650px}
+.recon-header button,#recon-clear{background:#263f4b;border:1px solid #72999d;color:#dceee9;padding:10px 14px;cursor:pointer}
+.recon-layout{display:grid;grid-template-columns:minmax(0,720px) minmax(190px,1fr);gap:20px;align-items:start}
+#recon-canvas{width:100%;height:auto;aspect-ratio:1;border:1px solid #4c7a80;background:#0d2029;cursor:crosshair}
+.recon-layout aside{display:flex;flex-direction:column;gap:17px;font-size:12px;line-height:1.8;color:#c5d8d7}
+.recon-layout aside strong{color:#e7c598;letter-spacing:1px}
+.recon-layout aside p{font-size:12px;line-height:1.8;color:#b6d0cd}
+.recon-notice{border-left:2px solid #bd9b6c;padding:12px;background:#26323b;color:#e0c9a4;font-size:11px;line-height:1.7}
+@media(max-width:800px){#recon-map{inset:2%;padding:14px}.recon-layout{grid-template-columns:1fr}#recon-tool,#recon-open{right:10px}#recon-state{right:10px;top:184px}#recon-feed{top:200px;max-width:200px}}
+
+/* Playtest 17 — optional procedural world, isolated from approved movement settings. */
+#world-portal{width:min(1030px,100%);margin:12px 0 4px;padding:14px 16px 16px;border:1px solid #5a8583;border-left:3px solid #91d9cb;background:linear-gradient(100deg,#1b3540,#0d2028)}
+.world-portal-info{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
+.world-portal-info strong{font-size:13px;letter-spacing:1.4px;color:#a9efdd}
+.world-portal-info span{font-size:11px;line-height:1.5;color:#a9bac0}
+.world-portal-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.world-portal-controls label{margin:0;font-size:10px;letter-spacing:1px}
+.world-portal-controls input{max-width:none;width:min(260px,100%);height:41px;padding:10px}
+#world-launch{padding:13px 16px;background:#89d0bf;color:#11272d;font-size:11px;letter-spacing:.6px}
+#world-random{padding:13px 12px;background:#263f48;color:#b9e9dc;font-size:11px;border:1px solid #4b7e7a}
+#world-load-status{padding:9px 0 0;margin:4px 0 0;color:#badaca;font-size:11px;letter-spacing:.3px;max-width:none}
+#world-load-status[hidden]{display:none}
+#menu>#start[disabled]{opacity:.55;cursor:wait;background:#65777a;color:#d6e1e0;box-shadow:none}
+#world-panel{position:absolute;z-index:4;bottom:145px;left:20px;width:min(340px,calc(100vw - 40px));padding:13px 15px;background:#0b1e27df;border:1px solid #4a797d;box-shadow:0 6px 30px #0007;display:flex;flex-direction:column;gap:7px;pointer-events:auto}
+#world-panel[hidden]{display:none!important}
+.world-panel-tag{color:#8edacb;font-size:9px;letter-spacing:1.2px}
+#world-district{color:#f5d0a1;font-size:15px;letter-spacing:.8px}
+#world-chunks,#world-total,.world-seed-row{color:#b6cfcf;font-size:10px;line-height:1.4;letter-spacing:.2px}
+.world-seed-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#83aaa8}
+.world-seed-row span{color:#d1e7d9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:240px}
+#world-reroll{margin-top:4px;background:#365b59;color:#def9eb;border:1px solid #598b85;font-size:11px;letter-spacing:1px;padding:9px 11px;text-align:left}
+#world-panel>a{color:#90bcb6;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:780px){#world-portal{padding:11px}.world-portal-controls{gap:7px}#world-panel{bottom:145px;max-width:255px}#world-district{font-size:12px}}
+
+/* Playtest 18 · Optional generator/building inspector controls. */
+#world-interior{color:#e5c99a;font-size:10px;letter-spacing:.5px;line-height:1.45;max-width:260px}
+.world-dev-heading{margin-top:5px;color:#c9ae87;font-size:9px;font-weight:bold;letter-spacing:1.1px}
+.world-dev-controls{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+#world-jump-target{flex:1;min-width:125px;max-width:none;padding:8px 6px;background:#183039;border:1px solid #6a8386;color:#d4e4da;font-size:10px}
+#world-jump{background:#668b83;color:#11242c;font-size:10px;letter-spacing:.4px;padding:8px}
+#world-panel{max-height:min(52vh,420px);overflow:auto}
+#world-panel>*{flex-shrink:0}
+
+/* Playtest 19: physics QA controls. */
+#world-colliders{width:100%;font-size:10px;letter-spacing:.7px;padding:9px;background:#37565a;color:#d0eee2;border:1px solid #67938c}
+#world-colliders:hover{background:#46686d}
+#world-collider-status{font-size:9px;color:#98c7b9;letter-spacing:.35px;line-height:1.4}
+
+/* Playtest 20: reference residential QA. */
+#world-house-launch{
+ padding:13px 15px;background:#3d6d66;color:#e4ffea;
+ border:1px solid #93c2a9;font-size:11px;font-weight:700;letter-spacing:.5px;
+}
+#world-house-launch:hover,#world-house:hover{background:#53877d}
+.world-home-note{display:flex;flex-direction:column;gap:4px;padding:8px 10px;
+ border-left:3px solid #caaa7b;background:rgba(134,119,91,.20)}
+.world-home-note strong{font-size:10px;letter-spacing:.7px;color:#f0d2a3}
+.world-home-note span{font-size:9px;color:#b6c6bf;line-height:1.5}
+#world-house{padding:10px 12px;background:#466b61;border:1px solid #94b6a0;
+ color:#f5efd8;font-size:11px;font-weight:700;text-align:left;letter-spacing:.55px}
+
+/* Playtest 21 — residential photographic QA studio. The screenshot exporter
+   captures the underlying Three.js canvas only, never these controls. */
+#house-qa-open{width:100%;background:#2a4c4d;color:#b8e5d8;border:1px solid #5e8b85;font-size:10px;letter-spacing:1px;padding:10px;text-align:left;cursor:pointer}
+#house-qa-open:hover{background:#3f6663}
+#house-qa-panel{
+ position:fixed;z-index:100;right:clamp(10px,2vw,34px);top:clamp(70px,10vh,112px);
+ width:min(360px,calc(100vw - 26px));max-height:calc(100vh - 90px);overflow:auto;
+ padding:21px 21px 18px;background:rgba(12,23,27,.93);
+ color:#e6e2d8;border:1px solid rgba(169,188,179,.42);
+ box-shadow:0 18px 60px rgba(0,0,0,.55);backdrop-filter:blur(12px);
+ font-family:Consolas,'Courier New',monospace;pointer-events:auto
+}
+#house-qa-panel[hidden]{display:none!important}
+.house-qa-header{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-bottom:22px}
+.house-qa-header>div{display:flex;flex-direction:column;gap:5px}
+.house-qa-eyebrow{font-size:9px;letter-spacing:1.55px;color:#9eafa6}
+.house-qa-header strong{font-size:18px;letter-spacing:1px;color:#f0e3c6}
+.house-qa-header small{font-size:10px;line-height:1.55;color:#adbeb8}
+#house-qa-exit{width:32px;height:32px;border:1px solid #526c67;background:#192c2d;color:#d8d2c5;font-size:24px}
+.house-qa-section-title{font-size:10px;color:#bcaf93;letter-spacing:1.4px;margin:15px 0 8px}
+.house-qa-view-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.house-qa-light-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.house-shot,.house-light{cursor:pointer;background:#223435;border:1px solid #49615d;color:#a9bab4;font-size:10px;text-align:left;padding:11px 9px;white-space:normal;min-height:38px;letter-spacing:.2px}
+.house-light{text-align:center;font-size:9px;padding:10px 5px}
+.house-shot:hover,.house-light:hover{background:#38514e;color:#e2eadd}
+.house-shot.selected,.house-light.selected{background:#697c70;color:#141e1d;border-color:#b4c5af;font-weight:700}
+#house-qa-readout{font-size:10px;margin-top:18px;line-height:1.6;color:#d4d2bc}
+#house-qa-capture{width:100%;padding:13px 8px;margin-top:8px;background:#d4c09c;border:1px solid #ecdbb6;color:#1b2523;text-align:center;font-size:11px;font-weight:800;letter-spacing:.6px;cursor:pointer}
+#house-qa-capture:hover{background:#ead4aa}
+.house-qa-helper{margin-top:11px;font-size:9px;color:#899b93;line-height:1.6}
+body.house-quality-active #world-panel{display:none!important}
+body.house-quality-active #recon-feed,body.house-quality-active #recon-crosshair{display:none!important}
+body.house-quality-active #lockhint{display:none!important}
+@media(max-width:700px){#house-qa-panel{top:10px;max-height:calc(100vh - 20px);padding:13px}.house-qa-header strong{font-size:14px}}
+
+/* Playtest 22: real (uncapped) frame-time diagnostics while surveying a district */
+#world-perf{font-size:10px;line-height:1.6;color:#c3d7c8;letter-spacing:.3px;
+ padding:4px 0 5px;border-bottom:1px solid rgba(126,152,144,.27)}
+
+/* Playtest 24: deliberately period-inspired low-resolution survival-horror UI */
+#retro-status{font:10px/1.5 Consolas,monospace;color:#d9c49a;letter-spacing:1.0px;padding:4px 0 5px;text-shadow:1px 1px #130d0d}
+body:has(#hud:not([hidden])) #game{image-rendering:pixelated;image-rendering:crisp-edges}
+#world-panel{border-color:rgba(178,156,128,.53)!important}
+#house-showroom-link{border-color:#8b775c!important;color:#e3cba2!important}
+#bench-panel,#forge-panel{position:absolute;z-index:3;right:18px;top:30%;width:300px;padding:10px 14px;border:1px solid var(--class-accent);background:#101d24eb;color:#9aa;font-size:12px;letter-spacing:1px}
+#bench-panel[hidden],#forge-panel[hidden]{display:none!important}
+#bench-panel strong,#forge-panel strong{color:#edddbd}#bench-list div,#forge-list div{margin:6px 0}#bench-list .ok,#forge-list .ok{color:#edddbd}#bench-list small,#forge-list small{display:block;opacity:.8}
+#satchel-detail{display:block;font-size:10px;opacity:.75}
+body.template-yard #game{image-rendering:auto!important}
+body.template-yard #yard-buildings{display:flex;flex-wrap:wrap;gap:5px}
+body.template-yard #yard-buildings button{font-size:10px;padding:7px}
+body.template-yard #yard-loot{background:#24312e;color:#eef2d9;border:2px solid #98b6a3;max-width:480px}
+body.template-yard #yard-loot::backdrop{background:#0008}
+
+#sandbox-crafting{display:none}body.movement-sandbox #sandbox-crafting{display:block;position:absolute;left:18px;bottom:85px;max-width:350px;padding:10px 14px;background:#10232dbb;border:1px solid #688a9666;font:11px/1.5 system-ui;color:#cedfe1}body:not(.movement-sandbox) #bench-panel,body:not(.movement-sandbox) #forge-panel{display:none!important}

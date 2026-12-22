@@ -1,0 +1,308 @@
+{
+  "job_id": "kit_blade_signs_billboards_glyphs",
+  "unit": "meter",
+  "z_up": true,
+  "evaluated_triangles": 16384,
+  "pbr_file_hashes": {
+    "corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "futuristic_composite_albedo.png": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+    "futuristic_composite_normal_gl.png": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+    "futuristic_composite_roughness.png": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+    "unmarked_painted_albedo.png": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da",
+    "worn_painted_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+  },
+  "physical_emitter_markers": [
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.001",
+      "xyz_m": [
+        -1.0954999923706055,
+        -0.10400000214576721,
+        1.247499942779541
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.001",
+      "xyz_m": [
+        -0.9529999494552612,
+        -0.10400000214576721,
+        1.2949999570846558
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.001",
+      "xyz_m": [
+        -0.8579999804496765,
+        -0.10400000214576721,
+        1.2000000476837158
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.001",
+      "xyz_m": [
+        -1.0954999923706055,
+        -0.10400000214576721,
+        1.1050000190734863
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.001",
+      "xyz_m": [
+        -1.000499963760376,
+        -0.10400000214576721,
+        1.152500033378601
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.002",
+      "xyz_m": [
+        -1.1430000066757202,
+        -0.10400000214576721,
+        1.6449999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.002",
+      "xyz_m": [
+        -1.0479999780654907,
+        -0.10400000214576721,
+        1.7400000095367432
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.002",
+      "xyz_m": [
+        -0.9054999947547913,
+        -0.10400000214576721,
+        1.787500023841858
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.002",
+      "xyz_m": [
+        -1.0954999923706055,
+        -0.10400000214576721,
+        1.6924999952316284
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.002",
+      "xyz_m": [
+        -1.0479999780654907,
+        -0.10400000214576721,
+        1.597499966621399
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.004",
+      "xyz_m": [
+        -1.000499963760376,
+        -0.10400000214576721,
+        2.5350000858306885
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.004",
+      "xyz_m": [
+        -0.9054999947547913,
+        -0.10400000214576721,
+        2.5824999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.004",
+      "xyz_m": [
+        -1.0479999780654907,
+        -0.10400000214576721,
+        2.677500009536743
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.004",
+      "xyz_m": [
+        -1.0954999923706055,
+        -0.10400000214576721,
+        2.5824999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.004",
+      "xyz_m": [
+        -1.0479999780654907,
+        -0.10400000214576721,
+        2.4875001907348633
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.006",
+      "xyz_m": [
+        -1.0954999923706055,
+        0.10400000214576721,
+        1.247499942779541
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.006",
+      "xyz_m": [
+        -0.9529999494552612,
+        0.10400000214576721,
+        1.2949999570846558
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.006",
+      "xyz_m": [
+        -0.8579999804496765,
+        0.10400000214576721,
+        1.2000000476837158
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.006",
+      "xyz_m": [
+        -1.0954999923706055,
+        0.10400000214576721,
+        1.1050000190734863
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.006",
+      "xyz_m": [
+        -1.000499963760376,
+        0.10400000214576721,
+        1.152500033378601
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.007",
+      "xyz_m": [
+        -1.1430000066757202,
+        0.10400000214576721,
+        1.6449999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.007",
+      "xyz_m": [
+        -1.0479999780654907,
+        0.10400000214576721,
+        1.7400000095367432
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.007",
+      "xyz_m": [
+        -0.9054999947547913,
+        0.10400000214576721,
+        1.787500023841858
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.007",
+      "xyz_m": [
+        -1.0954999923706055,
+        0.10400000214576721,
+        1.6924999952316284
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.007",
+      "xyz_m": [
+        -1.0479999780654907,
+        0.10400000214576721,
+        1.597499966621399
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_0.009",
+      "xyz_m": [
+        -1.000499963760376,
+        0.10400000214576721,
+        2.5350000858306885
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_1.009",
+      "xyz_m": [
+        -0.9054999947547913,
+        0.10400000214576721,
+        2.5824999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_0_2.009",
+      "xyz_m": [
+        -1.0479999780654907,
+        0.10400000214576721,
+        2.677500009536743
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_0.009",
+      "xyz_m": [
+        -1.0954999923706055,
+        0.10400000214576721,
+        2.5824999809265137
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Blade_PaleYellow_Glyph_1_1.009",
+      "xyz_m": [
+        -1.0479999780654907,
+        0.10400000214576721,
+        2.4875001907348633
+      ],
+      "color": "pale yellow"
+    },
+    {
+      "mesh": "Lantern_PaleYellow_FrostedSleeve",
+      "xyz_m": [
+        3.299999952316284,
+        0.0,
+        2.250999927520752
+      ],
+      "color": "pale yellow"
+    }
+  ],
+  "inventory": [
+    "Blade_FullyDark",
+    "Blade_PaleYellow",
+    "Sign_Billboard_Dead",
+    "Lantern_FullyDark",
+    "Lantern_PaleYellow",
+    "Lantern_FullyDarkDamaged",
+    "Glyph_AtlasSampler"
+  ],
+  "preview_rig_not_exported": true
+}

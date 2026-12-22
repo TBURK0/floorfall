@@ -1,0 +1,144 @@
+{
+  "ref": "city-03.jpg",
+  "scope": "foreground-left brick corner and curb only",
+  "width": 2560,
+  "height": 1440,
+  "units": "1 Blender unit=1 stud; represented scale inferred, not surveyed",
+  "camera": {
+    "eye": [
+      37,
+      -77,
+      13.5
+    ],
+    "target": [
+      37,
+      100,
+      13.5
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "cx": 1340,
+    "cy": 700,
+    "fx": 2200,
+    "fy": 2200
+  },
+  "camera_note": "Provisional common level approximation fitted to the long-front edge/cornice only; no pixel-perfect or matched orthogonal lens claim. Use held-out geometry cues; manually refine coordinates against full-size image before scored comparison.",
+  "player_eye": {
+    "eye": [
+      25,
+      -21,
+      5.3
+    ],
+    "target": [
+      11,
+      0,
+      8
+    ],
+    "hfov_deg": 68
+  },
+  "reverse": {
+    "eye": [
+      26,
+      22,
+      5.3
+    ],
+    "target": [
+      12,
+      1,
+      7.5
+    ],
+    "hfov_deg": 68
+  },
+  "hero": {
+    "near_y": -14,
+    "far_y": 14,
+    "street_x": 14,
+    "cornice_z": 33.5,
+    "grade_z": 0
+  },
+  "observed_landmarks": [
+    {
+      "id": "far_eave_break",
+      "pixel": [
+        784,
+        195
+      ],
+      "purpose": "fitted shell cue; exclude from held-out"
+    },
+    {
+      "id": "near_roof_arrival",
+      "pixel": [
+        533,
+        3
+      ],
+      "purpose": "top crop; fitted shell cue; exclude from held-out"
+    },
+    {
+      "id": "first_big_arch_crown",
+      "pixel": [
+        590,
+        86
+      ],
+      "purpose": "held-out primary opening"
+    },
+    {
+      "id": "second_big_arch_crown",
+      "pixel": [
+        707,
+        207
+      ],
+      "purpose": "held-out primary opening"
+    },
+    {
+      "id": "fire_escape_lower_landing_left",
+      "pixel": [
+        558,
+        684
+      ],
+      "purpose": "held-out metal landing, visually approximate"
+    },
+    {
+      "id": "fire_escape_lower_landing_right",
+      "pixel": [
+        743,
+        649
+      ],
+      "purpose": "held-out metal landing, visually approximate"
+    },
+    {
+      "id": "shutter_header_near_end",
+      "pixel": [
+        574,
+        894
+      ],
+      "purpose": "held-out ground retail band, visually approximate"
+    },
+    {
+      "id": "shutter_header_far_end",
+      "pixel": [
+        751,
+        840
+      ],
+      "purpose": "held-out ground retail band, visually approximate"
+    },
+    {
+      "id": "curb_at_foreground_road_debris",
+      "pixel": [
+        900,
+        1263
+      ],
+      "purpose": "held-out sidewalk edge, visually approximate"
+    },
+    {
+      "id": "curb_beyond_hero",
+      "pixel": [
+        1120,
+        1011
+      ],
+      "purpose": "held-out sidewalk edge, visually approximate"
+    }
+  ]
+}

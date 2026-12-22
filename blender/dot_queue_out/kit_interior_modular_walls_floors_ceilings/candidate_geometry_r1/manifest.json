@@ -1,0 +1,144 @@
+{
+  "state": "candidate",
+  "scale": "m",
+  "axis": "Z up",
+  "grid_m": 0.25,
+  "preview_lights_not_exported": true,
+  "modules": [
+    {
+      "file": "full_wall.fbx",
+      "anchor_world_preview": [
+        -1.5,
+        0,
+        0
+      ],
+      "end": [
+        3,
+        0,
+        0
+      ],
+      "height": 3,
+      "grid_m": 0.25
+    },
+    {
+      "file": "door_wall.fbx",
+      "anchor_world_preview": [
+        1.5,
+        0,
+        0
+      ],
+      "end": [
+        3,
+        0,
+        0
+      ],
+      "height": 3,
+      "grid_m": 0.25,
+      "clear_m": [
+        1,
+        2.2
+      ]
+    },
+    {
+      "file": "window_wall.fbx",
+      "anchor_world_preview": [
+        4.5,
+        0,
+        0
+      ],
+      "end": [
+        3,
+        0,
+        0
+      ],
+      "height": 3,
+      "grid_m": 0.25
+    },
+    {
+      "file": "damage_wall.fbx",
+      "anchor_world_preview": [
+        7.5,
+        0,
+        0
+      ],
+      "end": [
+        3,
+        0,
+        0
+      ],
+      "height": 3,
+      "grid_m": 0.25
+    },
+    {
+      "file": "floor_tile.fbx",
+      "anchor_world_preview": [
+        -1.5,
+        1.5,
+        0
+      ],
+      "footprint_m": [
+        3,
+        3
+      ],
+      "structure_top_z": 0,
+      "finish_top_z": 0.0355
+    },
+    {
+      "file": "floor_tile_stripped.fbx",
+      "anchor_world_preview": [
+        1.5,
+        1.5,
+        0
+      ],
+      "footprint_m": [
+        3,
+        3
+      ],
+      "structure_top_z": 0,
+      "finish_top_z": 0.0355
+    },
+    {
+      "file": "collapsed_floor.fbx",
+      "anchor_world_preview": [
+        7.5,
+        1.5,
+        0
+      ],
+      "footprint_m": [
+        3,
+        3
+      ],
+      "warning": "through opening; place safety rail or block route where intended"
+    },
+    {
+      "file": "supported_ceiling.fbx",
+      "anchor_world_preview": [
+        -1.5,
+        4.25,
+        0
+      ],
+      "footprint_m": [
+        3,
+        3
+      ],
+      "support_datum_z": 0,
+      "deck_top_z": 3.21
+    },
+    {
+      "file": "stair_with_rail.fbx",
+      "anchor_world_preview": [
+        4.6,
+        4.75,
+        0
+      ],
+      "landing": [
+        0,
+        4.883,
+        3
+      ],
+      "going_m": 0.27,
+      "rises": 18,
+      "top_edge_requires_external_landing": true
+    }
+  ]
+}

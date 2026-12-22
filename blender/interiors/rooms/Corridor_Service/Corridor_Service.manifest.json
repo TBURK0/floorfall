@@ -1,0 +1,2634 @@
+{
+ "room": "Corridor_Service",
+ "units": "studs",
+ "studs_per_metre_for_props": 3.33,
+ "frame": "Roblox: +Y up; Blender (x,y,z) -> Roblox (x, z, -y); origin = room floor centre at (0,0,0)",
+ "fbx": "Corridor_Service.fbx",
+ "total_tris": 106123,
+ "parts": [
+  {
+   "name": "Corridor_Service_cor_floor",
+   "material": "cor_floor",
+   "tris": 12,
+   "maps": {
+    "color": "textures/cor_floor_albedo.png",
+    "roughness": "textures/cor_floor_roughness.png",
+    "normal": "textures/cor_floor_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -42.0,
+    -1.0,
+    -26.0
+   ],
+   "bbox_max": [
+    34.0,
+    0.0,
+    13.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_ceiling",
+   "material": "cor_ceiling",
+   "tris": 2130,
+   "maps": {
+    "color": "textures/cor_ceiling_albedo.png",
+    "roughness": "textures/cor_ceiling_roughness.png",
+    "normal": "textures/cor_ceiling_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -42.5,
+    1.534,
+    -26.0
+   ],
+   "bbox_max": [
+    33.5,
+    12.0,
+    13.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_wall_low",
+   "material": "cor_wall_low",
+   "tris": 3110,
+   "maps": {
+    "color": "textures/cor_wall_low_albedo.png",
+    "roughness": "textures/cor_wall_low_roughness.png",
+    "normal": "textures/cor_wall_low_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.5,
+    0.0,
+    -17.5
+   ],
+   "bbox_max": [
+    33.5,
+    4.0,
+    6.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_rust",
+   "material": "cor_rust",
+   "tris": 4152,
+   "maps": {
+    "color": "textures/cor_rust_albedo.png",
+    "roughness": "textures/cor_rust_roughness.png",
+    "normal": "textures/cor_rust_normal.png",
+    "metalness": "textures/cor_rust_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.65,
+    -0.225,
+    -17.65
+   ],
+   "bbox_max": [
+    31.5,
+    11.2,
+    11.1
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_curb",
+   "material": "cor_curb",
+   "tris": 2484,
+   "maps": {
+    "color": "textures/cor_curb_albedo.png",
+    "roughness": "textures/cor_curb_roughness.png",
+    "normal": "textures/cor_curb_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -33.62,
+    0.0,
+    -17.62
+   ],
+   "bbox_max": [
+    33.62,
+    1.3,
+    11.6
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_wall_up",
+   "material": "cor_wall_up",
+   "tris": 4496,
+   "maps": {
+    "color": "textures/cor_wall_up_albedo.png",
+    "roughness": "textures/cor_wall_up_roughness.png",
+    "normal": "textures/cor_wall_up_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -43.0,
+    0.0,
+    -26.5
+   ],
+   "bbox_max": [
+    33.5,
+    11.0,
+    13.0
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_debris",
+   "material": "cor_debris",
+   "tris": 9568,
+   "maps": {
+    "color": "textures/cor_debris_albedo.png",
+    "roughness": "textures/cor_debris_roughness.png",
+    "normal": "textures/cor_debris_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -40.475,
+    -0.501,
+    -24.37
+   ],
+   "bbox_max": [
+    31.139,
+    3.271,
+    5.871
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_leaves",
+   "material": "cor_leaves",
+   "tris": 6,
+   "maps": {
+    "color": "textures/cor_leaves_albedo.png",
+    "roughness": "textures/cor_leaves_roughness.png",
+    "normal": "textures/cor_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -40.674,
+    0.033,
+    -4.724
+   ],
+   "bbox_max": [
+    22.264,
+    0.035,
+    4.375
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_brick",
+   "material": "cor_brick",
+   "tris": 2894,
+   "maps": {
+    "color": "textures/cor_brick_albedo.png",
+    "roughness": "textures/cor_brick_roughness.png",
+    "normal": "textures/cor_brick_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    7.5,
+    0.0,
+    4.95
+   ],
+   "bbox_max": [
+    12.5,
+    6.8,
+    5.95
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_rollershutter_door__rollershutter_door",
+   "material": "rollershutter_door__rollershutter_door",
+   "tris": 552,
+   "maps": {
+    "color": "textures/rollershutter_door__rollershutter_door_albedo.png",
+    "roughness": "textures/rollershutter_door__rollershutter_door_roughness.png",
+    "normal": "textures/rollershutter_door__rollershutter_door_normal.png",
+    "metalness": "textures/rollershutter_door__rollershutter_door_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -11.499,
+    3.5,
+    -5.75
+   ],
+   "bbox_max": [
+    -6.501,
+    11.092,
+    -4.75
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_cable",
+   "material": "cor_cable",
+   "tris": 1268,
+   "maps": {
+    "color": "textures/cor_cable_albedo.png",
+    "roughness": "textures/cor_cable_roughness.png",
+    "normal": "textures/cor_cable_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -32.5,
+    0.1,
+    -3.93
+   ],
+   "bbox_max": [
+    31.5,
+    10.43,
+    11.2
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_barrel_03__barrel_03",
+   "material": "barrel_03__barrel_03",
+   "tris": 1473,
+   "maps": {
+    "color": "textures/barrel_03__barrel_03_albedo.png",
+    "roughness": "textures/barrel_03__barrel_03_roughness.png",
+    "normal": "textures/barrel_03__barrel_03_normal.png",
+    "metalness": "textures/barrel_03__barrel_03_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -25.056,
+    -0.0,
+    5.837
+   ],
+   "bbox_max": [
+    -22.944,
+    3.098,
+    7.963
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_plastic_crate_01__plastic_crate_01",
+   "material": "plastic_crate_01__plastic_crate_01",
+   "tris": 5000,
+   "maps": {
+    "color": "textures/plastic_crate_01__plastic_crate_01_albedo.png",
+    "roughness": "textures/plastic_crate_01__plastic_crate_01_roughness.png",
+    "normal": "textures/plastic_crate_01__plastic_crate_01_normal.png",
+    "metalness": "textures/plastic_crate_01__plastic_crate_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.898,
+    0.0,
+    2.814
+   ],
+   "bbox_max": [
+    -19.302,
+    1.78,
+    12.086
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cement_bag__cement_bag",
+   "material": "cement_bag__cement_bag",
+   "tris": 4220,
+   "maps": {
+    "color": "textures/cement_bag__cement_bag_albedo.png",
+    "roughness": "textures/cement_bag__cement_bag_roughness.png",
+    "normal": "textures/cement_bag__cement_bag_normal.png",
+    "metalness": "textures/cement_bag__cement_bag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.77,
+    0.0,
+    -4.365
+   ],
+   "bbox_max": [
+    -14.73,
+    1.199,
+    8.765
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_metal_jerrycan__metal_jerrycan",
+   "material": "metal_jerrycan__metal_jerrycan",
+   "tris": 2397,
+   "maps": {
+    "color": "textures/metal_jerrycan__metal_jerrycan_albedo.png",
+    "roughness": "textures/metal_jerrycan__metal_jerrycan_roughness.png",
+    "normal": "textures/metal_jerrycan__metal_jerrycan_normal.png",
+    "metalness": "textures/metal_jerrycan__metal_jerrycan_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -24.578,
+    0.003,
+    -4.082
+   ],
+   "bbox_max": [
+    24.082,
+    1.513,
+    11.482
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_puddle",
+   "material": "puddle",
+   "tris": 24,
+   "maps": {
+    "color": "textures/puddle_albedo.png",
+    "roughness": "textures/puddle_roughness.png",
+    "normal": "textures/puddle_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -32.3,
+    0.04,
+    -12.734
+   ],
+   "bbox_max": [
+    30.033,
+    0.044,
+    8.138
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_rebar",
+   "material": "cor_rebar",
+   "tris": 36,
+   "maps": {
+    "color": "textures/cor_rebar_albedo.png",
+    "roughness": "textures/cor_rebar_roughness.png",
+    "normal": "textures/cor_rebar_normal.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": true,
+   "bbox_min": [
+    -2.351,
+    8.658,
+    0.246
+   ],
+   "bbox_max": [
+    1.544,
+    11.742,
+    2.498
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_weed_plant_02__weed_plant_02",
+   "material": "weed_plant_02__weed_plant_02",
+   "tris": 8040,
+   "maps": {
+    "color": "textures/weed_plant_02__weed_plant_02_albedo.png",
+    "roughness": "textures/weed_plant_02__weed_plant_02_roughness.png",
+    "normal": "textures/weed_plant_02__weed_plant_02_normal.png",
+    "metalness": "textures/weed_plant_02__weed_plant_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -5.539,
+    0.0,
+    -4.284
+   ],
+   "bbox_max": [
+    25.339,
+    12.015,
+    4.027
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_ivy_leaves",
+   "material": "ivy_leaves",
+   "tris": 500,
+   "maps": {
+    "color": "textures/ivy_leaves_albedo.png",
+    "roughness": "textures/ivy_leaves_roughness.png",
+    "normal": "textures/ivy_leaves_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -3.809,
+    1.792,
+    0.5
+   ],
+   "bbox_max": [
+    3.815,
+    11.749,
+    4.771
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_moss_a",
+   "material": "cor_moss_a",
+   "tris": 16,
+   "maps": {
+    "color": "textures/cor_moss_a_albedo.png",
+    "roughness": "textures/cor_moss_a_roughness.png",
+    "normal": "textures/cor_moss_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -32.0,
+    0.0,
+    -16.0
+   ],
+   "bbox_max": [
+    31.86,
+    3.327,
+    4.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_stain_a",
+   "material": "cor_stain_a",
+   "tris": 18,
+   "maps": {
+    "color": "textures/cor_stain_a_albedo.png",
+    "roughness": "textures/cor_stain_a_roughness.png",
+    "normal": "textures/cor_stain_a_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -32.0,
+    4.596,
+    -16.0
+   ],
+   "bbox_max": [
+    31.94,
+    13.183,
+    4.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_stain_b",
+   "material": "cor_stain_b",
+   "tris": 16,
+   "maps": {
+    "color": "textures/cor_stain_b_albedo.png",
+    "roughness": "textures/cor_stain_b_roughness.png",
+    "normal": "textures/cor_stain_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -32.0,
+    0.0,
+    -16.0
+   ],
+   "bbox_max": [
+    32.0,
+    13.492,
+    4.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_moss_b",
+   "material": "cor_moss_b",
+   "tris": 6,
+   "maps": {
+    "color": "textures/cor_moss_b_albedo.png",
+    "roughness": "textures/cor_moss_b_roughness.png",
+    "normal": "textures/cor_moss_b_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -31.86,
+    0.0,
+    -4.5
+   ],
+   "bbox_max": [
+    23.0,
+    3.0,
+    4.5
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_rust_strip",
+   "material": "cor_rust_strip",
+   "tris": 2,
+   "maps": {
+    "color": "textures/cor_rust_strip_albedo.png",
+    "roughness": "textures/cor_rust_strip_roughness.png",
+    "normal": "textures/cor_rust_strip_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -19.0,
+    2.5,
+    4.42
+   ],
+   "bbox_max": [
+    -9.0,
+    11.0,
+    4.42
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_cor_grime",
+   "material": "cor_grime",
+   "tris": 14,
+   "maps": {
+    "color": "textures/cor_grime_albedo.png",
+    "roughness": "textures/cor_grime_roughness.png",
+    "normal": "textures/cor_grime_normal.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -32.5,
+    0.025,
+    -15.055
+   ],
+   "bbox_max": [
+    31.964,
+    0.027,
+    4.967
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_utility_box_01__utility_box_01",
+   "material": "utility_box_01__utility_box_01",
+   "tris": 5000,
+   "maps": {
+    "color": "textures/utility_box_01__utility_box_01_albedo.png",
+    "roughness": "textures/utility_box_01__utility_box_01_roughness.png",
+    "normal": "textures/utility_box_01__utility_box_01_normal.png",
+    "metalness": "textures/utility_box_01__utility_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -18.366,
+    2.8,
+    -4.519
+   ],
+   "bbox_max": [
+    3.666,
+    6.931,
+    4.519
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_power_box_01__power_box_01",
+   "material": "power_box_01__power_box_01",
+   "tris": 4998,
+   "maps": {
+    "color": "textures/power_box_01__power_box_01_albedo.png",
+    "roughness": "textures/power_box_01__power_box_01_roughness.png",
+    "normal": "textures/power_box_01__power_box_01_normal.png",
+    "metalness": "textures/power_box_01__power_box_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -25.922,
+    2.599,
+    -4.648
+   ],
+   "bbox_max": [
+    31.266,
+    5.312,
+    4.665
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_fire_alarm__fire_alarm",
+   "material": "fire_alarm__fire_alarm",
+   "tris": 2705,
+   "maps": {
+    "color": "textures/fire_alarm__fire_alarm_albedo.png",
+    "roughness": "textures/fire_alarm__fire_alarm_roughness.png",
+    "normal": "textures/fire_alarm__fire_alarm_normal.png",
+    "metalness": "textures/fire_alarm__fire_alarm_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -15.164,
+    5.5,
+    -4.517
+   ],
+   "bbox_max": [
+    -14.436,
+    6.552,
+    -4.323
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_modular_industrial_pipes_01__modular_industrial_pipes_01_group02",
+   "material": "modular_industrial_pipes_01__modular_industrial_pipes_01_group02",
+   "tris": 3216,
+   "maps": {
+    "color": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_albedo.png",
+    "roughness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_roughness.png",
+    "normal": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_normal.png",
+    "metalness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group02_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    13.672,
+    0.115,
+    2.83
+   ],
+   "bbox_max": [
+    20.551,
+    9.648,
+    4.367
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_WetFloorSign_01__WetFloorSign_01",
+   "material": "WetFloorSign_01__WetFloorSign_01",
+   "tris": 228,
+   "maps": {
+    "color": "textures/WetFloorSign_01__WetFloorSign_01_albedo.png",
+    "roughness": "textures/WetFloorSign_01__WetFloorSign_01_roughness.png",
+    "normal": "textures/WetFloorSign_01__WetFloorSign_01_normal.png",
+    "metalness": "textures/WetFloorSign_01__WetFloorSign_01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -12.9,
+    0.0,
+    0.703
+   ],
+   "bbox_max": [
+    -11.9,
+    2.096,
+    1.897
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_metal_trash_can__metal_trash_can",
+   "material": "metal_trash_can__metal_trash_can",
+   "tris": 5000,
+   "maps": {
+    "color": "textures/metal_trash_can__metal_trash_can_albedo.png",
+    "roughness": "textures/metal_trash_can__metal_trash_can_roughness.png",
+    "normal": "textures/metal_trash_can__metal_trash_can_normal.png",
+    "metalness": "textures/metal_trash_can__metal_trash_can_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    11.417,
+    0.0,
+    -4.119
+   ],
+   "bbox_max": [
+    21.583,
+    3.368,
+    -1.981
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_old_tyre__old_tyre",
+   "material": "old_tyre__old_tyre",
+   "tris": 3998,
+   "maps": {
+    "color": "textures/old_tyre__old_tyre_albedo.png",
+    "roughness": "textures/old_tyre__old_tyre_roughness.png",
+    "normal": "textures/old_tyre__old_tyre_normal.png",
+    "metalness": "textures/old_tyre__old_tyre_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -27.499,
+    0.25,
+    -3.075
+   ],
+   "bbox_max": [
+    8.499,
+    2.248,
+    3.475
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_trashbag__trashbag",
+   "material": "trashbag__trashbag",
+   "tris": 4497,
+   "maps": {
+    "color": "textures/trashbag__trashbag_albedo.png",
+    "roughness": "textures/trashbag__trashbag_roughness.png",
+    "normal": "textures/trashbag__trashbag_normal.png",
+    "metalness": "textures/trashbag__trashbag_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -20.704,
+    -0.002,
+    -15.567
+   ],
+   "bbox_max": [
+    26.866,
+    1.914,
+    4.618
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_caged_hanging_light__caged_hanging_light",
+   "material": "caged_hanging_light__caged_hanging_light",
+   "tris": 2999,
+   "maps": {
+    "color": "textures/caged_hanging_light__caged_hanging_light_albedo.png",
+    "roughness": "textures/caged_hanging_light__caged_hanging_light_roughness.png",
+    "normal": "textures/caged_hanging_light__caged_hanging_light_normal.png",
+    "metalness": "textures/caged_hanging_light__caged_hanging_light_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.944,
+    8.5,
+    -0.524
+   ],
+   "bbox_max": [
+    -27.056,
+    10.998,
+    0.524
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_glow_a",
+   "material": "glow_a",
+   "tris": 336,
+   "maps": {},
+   "alpha": false,
+   "glow": true,
+   "uv_tiles": false,
+   "bbox_min": [
+    -29.18,
+    6.12,
+    -0.18
+   ],
+   "bbox_max": [
+    31.18,
+    9.18,
+    0.18
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_industrial_caged_sconce__industrial_caged_sconce",
+   "material": "industrial_caged_sconce__industrial_caged_sconce",
+   "tris": 5000,
+   "maps": {
+    "color": "textures/industrial_caged_sconce__industrial_caged_sconce_albedo.png",
+    "roughness": "textures/industrial_caged_sconce__industrial_caged_sconce_roughness.png",
+    "normal": "textures/industrial_caged_sconce__industrial_caged_sconce_normal.png",
+    "metalness": "textures/industrial_caged_sconce__industrial_caged_sconce_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    7.15,
+    5.6,
+    -4.493
+   ],
+   "bbox_max": [
+    32.0,
+    7.874,
+    0.344
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_fern_02__fern_02",
+   "material": "fern_02__fern_02",
+   "tris": 12500,
+   "maps": {
+    "color": "textures/fern_02__fern_02_albedo.png",
+    "roughness": "textures/fern_02__fern_02_roughness.png",
+    "normal": "textures/fern_02__fern_02_normal.png",
+    "metalness": "textures/fern_02__fern_02_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -6.456,
+    -0.005,
+    -17.298
+   ],
+   "bbox_max": [
+    29.63,
+    1.414,
+    3.77
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_moss_01__moss_01",
+   "material": "moss_01__moss_01",
+   "tris": 1428,
+   "maps": {
+    "color": "textures/moss_01__moss_01_albedo.png",
+    "roughness": "textures/moss_01__moss_01_roughness.png",
+    "normal": "textures/moss_01__moss_01_normal.png",
+    "metalness": "textures/moss_01__moss_01_metalness.png"
+   },
+   "alpha": true,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    -30.573,
+    0.0,
+    -15.578
+   ],
+   "bbox_max": [
+    31.073,
+    0.215,
+    3.978
+   ],
+   "collide": false
+  },
+  {
+   "name": "Corridor_Service_modular_industrial_pipes_01__modular_industrial_pipes_01_group01",
+   "material": "modular_industrial_pipes_01__modular_industrial_pipes_01_group01",
+   "tris": 1784,
+   "maps": {
+    "color": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_albedo.png",
+    "roughness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_roughness.png",
+    "normal": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_normal.png",
+    "metalness": "textures/modular_industrial_pipes_01__modular_industrial_pipes_01_group01_metalness.png"
+   },
+   "alpha": false,
+   "glow": false,
+   "uv_tiles": false,
+   "bbox_min": [
+    13.459,
+    0.0,
+    2.83
+   ],
+   "bbox_max": [
+    19.526,
+    9.763,
+    3.866
+   ],
+   "collide": false
+  }
+ ],
+ "colliders": [
+  {
+   "name": "floor",
+   "kind": "box",
+   "center": [
+    -4,
+    -0.5,
+    -6.25
+   ],
+   "size": [
+    76,
+    1,
+    39.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_a",
+   "kind": "box",
+   "center": [
+    0,
+    11.5,
+    0
+   ],
+   "size": [
+    67,
+    1,
+    12
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_b",
+   "kind": "box",
+   "center": [
+    27.5,
+    11.5,
+    -11.75
+   ],
+   "size": [
+    12,
+    1,
+    11.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_c",
+   "kind": "box",
+   "center": [
+    16,
+    11.5,
+    -9.5
+   ],
+   "size": [
+    13.5,
+    1,
+    8.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_d",
+   "kind": "box",
+   "center": [
+    -22,
+    11.5,
+    9.5
+   ],
+   "size": [
+    8,
+    1,
+    7
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_0",
+   "kind": "box",
+   "center": [
+    -28.5,
+    2.0,
+    5.25
+   ],
+   "size": [
+    7.0,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_1",
+   "kind": "box",
+   "center": [
+    -5.75,
+    2.0,
+    5.25
+   ],
+   "size": [
+    26.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_lo_2",
+   "kind": "box",
+   "center": [
+    22.25,
+    2.0,
+    5.25
+   ],
+   "size": [
+    19.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_0",
+   "kind": "box",
+   "center": [
+    -28.5,
+    7.5,
+    5.25
+   ],
+   "size": [
+    7.0,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_1",
+   "kind": "box",
+   "center": [
+    -22.0,
+    9.25,
+    5.25
+   ],
+   "size": [
+    6,
+    3.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_2",
+   "kind": "box",
+   "center": [
+    -5.75,
+    7.5,
+    5.25
+   ],
+   "size": [
+    26.5,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_3",
+   "kind": "box",
+   "center": [
+    10.0,
+    9.25,
+    5.25
+   ],
+   "size": [
+    5.0,
+    3.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_S_up_4",
+   "kind": "box",
+   "center": [
+    22.25,
+    7.5,
+    5.25
+   ],
+   "size": [
+    19.5,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_lo_0",
+   "kind": "box",
+   "center": [
+    -21.75,
+    2.0,
+    -5.25
+   ],
+   "size": [
+    20.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_lo_1",
+   "kind": "box",
+   "center": [
+    7.5,
+    2.0,
+    -5.25
+   ],
+   "size": [
+    28.0,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_0",
+   "kind": "box",
+   "center": [
+    -21.75,
+    7.5,
+    -5.25
+   ],
+   "size": [
+    20.5,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_1",
+   "kind": "box",
+   "center": [
+    -9.0,
+    9.25,
+    -5.25
+   ],
+   "size": [
+    5.0,
+    3.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_N_up_2",
+   "kind": "box",
+   "center": [
+    7.5,
+    7.5,
+    -5.25
+   ],
+   "size": [
+    28.0,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_Wend_lo_0",
+   "kind": "box",
+   "center": [
+    -32.75,
+    2.0,
+    4.25
+   ],
+   "size": [
+    3.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_Wend_lo_1",
+   "kind": "box",
+   "center": [
+    -32.75,
+    2.0,
+    -4.25
+   ],
+   "size": [
+    3.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_Wend_up_0",
+   "kind": "box",
+   "center": [
+    -32.75,
+    7.5,
+    4.25
+   ],
+   "size": [
+    3.5,
+    7,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_Wend_up_1",
+   "kind": "box",
+   "center": [
+    -32.75,
+    9.25,
+    -0.0
+   ],
+   "size": [
+    5.0,
+    3.5,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_Wend_up_2",
+   "kind": "box",
+   "center": [
+    -32.75,
+    7.5,
+    -4.25
+   ],
+   "size": [
+    3.5,
+    7,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_lo_0",
+   "kind": "box",
+   "center": [
+    32.75,
+    2.0,
+    -5.75
+   ],
+   "size": [
+    23.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_E_up_0",
+   "kind": "box",
+   "center": [
+    32.75,
+    7.5,
+    -5.75
+   ],
+   "size": [
+    23.5,
+    7,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_armW_lo_0",
+   "kind": "box",
+   "center": [
+    22.25,
+    2.0,
+    -10.25
+   ],
+   "size": [
+    11.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_armW_up_0",
+   "kind": "box",
+   "center": [
+    22.25,
+    7.5,
+    -10.25
+   ],
+   "size": [
+    11.5,
+    7,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "wall_armN_lo_0",
+   "kind": "box",
+   "center": [
+    23.25,
+    2.0,
+    -16.75
+   ],
+   "size": [
+    3.5,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_armN_lo_1",
+   "kind": "box",
+   "center": [
+    31.0,
+    2.0,
+    -16.75
+   ],
+   "size": [
+    2.0,
+    4.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_armN_up_0",
+   "kind": "box",
+   "center": [
+    23.25,
+    7.5,
+    -16.75
+   ],
+   "size": [
+    3.5,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_armN_up_1",
+   "kind": "box",
+   "center": [
+    27.5,
+    9.25,
+    -16.75
+   ],
+   "size": [
+    5.0,
+    3.5,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "wall_armN_up_2",
+   "kind": "box",
+   "center": [
+    31.0,
+    7.5,
+    -16.75
+   ],
+   "size": [
+    2.0,
+    7,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "pocket_W_0",
+   "kind": "box",
+   "center": [
+    10.25,
+    5.5,
+    -9.0
+   ],
+   "size": [
+    6.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "pocket_B_0",
+   "kind": "box",
+   "center": [
+    15.5,
+    5.5,
+    -12.75
+   ],
+   "size": [
+    12.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "brick_fill",
+   "kind": "box",
+   "center": [
+    10,
+    3.4,
+    5.45
+   ],
+   "size": [
+    5,
+    6.8,
+    1.0
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "shutter_block",
+   "kind": "box",
+   "center": [
+    -9,
+    3.75,
+    -5.25
+   ],
+   "size": [
+    5,
+    7.5,
+    0.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "alc_wL",
+   "kind": "box",
+   "center": [
+    -25.5,
+    5.5,
+    9.0
+   ],
+   "size": [
+    1,
+    11.0,
+    6
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "alc_wR",
+   "kind": "box",
+   "center": [
+    -18.5,
+    5.5,
+    9.0
+   ],
+   "size": [
+    1,
+    11.0,
+    6
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "alc_back",
+   "kind": "box",
+   "center": [
+    -22,
+    5.5,
+    12.5
+   ],
+   "size": [
+    8,
+    11.0,
+    1
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "boiler",
+   "kind": "box",
+   "center": [
+    -22,
+    3.6,
+    9.4
+   ],
+   "size": [
+    3.6,
+    7.2,
+    3.6
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "barrel_03_1",
+   "kind": "box",
+   "center": [
+    -24,
+    1.549,
+    6.9
+   ],
+   "size": [
+    2.1110317707061768,
+    3.0984771251678467,
+    2.1265363693237305
+   ],
+   "yaw": 30,
+   "yaw_deg_about_up": 30
+  },
+  {
+   "name": "plastic_crate_01_2",
+   "kind": "box",
+   "center": [
+    -19.9,
+    0.44,
+    11.3
+   ],
+   "size": [
+    0.996086061000824,
+    0.8796610832214355,
+    1.3720953464508057
+   ],
+   "yaw": 10,
+   "yaw_deg_about_up": 10
+  },
+  {
+   "name": "collapse_pile",
+   "kind": "box",
+   "center": [
+    0,
+    1.4,
+    3.0
+   ],
+   "size": [
+    8,
+    2.8,
+    3.8
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "vW_N_0",
+   "kind": "box",
+   "center": [
+    -37.5,
+    5.5,
+    -5.25
+   ],
+   "size": [
+    8.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "vW_S_0",
+   "kind": "box",
+   "center": [
+    -37.5,
+    5.5,
+    5.25
+   ],
+   "size": [
+    8.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "vW_end_0",
+   "kind": "box",
+   "center": [
+    -42.25,
+    5.5,
+    -0.0
+   ],
+   "size": [
+    12.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "vN_W_0",
+   "kind": "box",
+   "center": [
+    22.25,
+    5.5,
+    -21.25
+   ],
+   "size": [
+    7.5,
+    11.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "vN_E_0",
+   "kind": "box",
+   "center": [
+    32.75,
+    5.5,
+    -21.25
+   ],
+   "size": [
+    7.5,
+    11.0,
+    1.5
+   ],
+   "yaw": 90.0,
+   "yaw_deg_about_up": 90.0
+  },
+  {
+   "name": "vN_end_0",
+   "kind": "box",
+   "center": [
+    27.5,
+    5.5,
+    -25.75
+   ],
+   "size": [
+    12.0,
+    11.0,
+    1.5
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_vW",
+   "kind": "box",
+   "center": [
+    -38,
+    11.5,
+    0
+   ],
+   "size": [
+    9,
+    1,
+    12
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "ceiling_vN",
+   "kind": "box",
+   "center": [
+    27.5,
+    11.5,
+    -21.5
+   ],
+   "size": [
+    12,
+    1,
+    9
+   ],
+   "yaw": 0.0,
+   "yaw_deg_about_up": 0.0
+  },
+  {
+   "name": "modular_industrial_pipes_01_11",
+   "kind": "box",
+   "center": [
+    17.0,
+    4.882,
+    3.6
+   ],
+   "size": [
+    7.091166973114014,
+    9.76342487335205,
+    1.537386417388916
+   ],
+   "yaw": 180,
+   "yaw_deg_about_up": 180
+  },
+  {
+   "name": "metal_trash_can_14",
+   "kind": "box",
+   "center": [
+    12.5,
+    1.509,
+    -3.2
+   ],
+   "size": [
+    2.1669538021087646,
+    3.017512798309326,
+    1.8387987613677979
+   ],
+   "yaw": 20,
+   "yaw_deg_about_up": 20
+  },
+  {
+   "name": "plastic_crate_01_16",
+   "kind": "box",
+   "center": [
+    -30.4,
+    0.44,
+    3.6
+   ],
+   "size": [
+    0.996086061000824,
+    0.8796610832214355,
+    1.3720953464508057
+   ],
+   "yaw": 5,
+   "yaw_deg_about_up": 5
+  },
+  {
+   "name": "plastic_crate_01_18",
+   "kind": "box",
+   "center": [
+    -28.6,
+    0.44,
+    3.8
+   ],
+   "size": [
+    0.996086061000824,
+    0.8796610832214355,
+    1.3720953464508057
+   ],
+   "yaw": -15,
+   "yaw_deg_about_up": -15
+  },
+  {
+   "name": "cement_bag_19",
+   "kind": "box",
+   "center": [
+    -16.5,
+    0.3,
+    -3.2
+   ],
+   "size": [
+    1.5400378704071045,
+    0.5990998148918152,
+    2.3296151161193848
+   ],
+   "yaw": 100,
+   "yaw_deg_about_up": 100
+  },
+  {
+   "name": "metal_jerrycan_25",
+   "kind": "box",
+   "center": [
+    23.5,
+    0.755,
+    3.8
+   ],
+   "size": [
+    1.1596782207489014,
+    1.5098799467086792,
+    0.5641357898712158
+   ],
+   "yaw": 200,
+   "yaw_deg_about_up": 200
+  }
+ ],
+ "lights": [
+  {
+   "name": "lamp_west",
+   "pos": [
+    -29,
+    9.0,
+    0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 5.78
+  },
+  {
+   "name": "lamp_east",
+   "pos": [
+    31.0,
+    6.3,
+    0
+   ],
+   "color": [
+    1.0,
+    0.84,
+    0.52
+   ],
+   "range": 24,
+   "brightness_hint": 4.67
+  }
+ ],
+ "doors": [
+  {
+   "name": "door_west",
+   "center": [
+    -32.75,
+    3.75,
+    0
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 90,
+   "leads_to": "stairwell_west"
+  },
+  {
+   "name": "door_north",
+   "center": [
+    27.5,
+    3.75,
+    -16.75
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 0,
+   "leads_to": "plant_hall"
+  },
+  {
+   "name": "door_alcove",
+   "center": [
+    -22,
+    3.75,
+    5.25
+   ],
+   "width": 6,
+   "height": 7.5,
+   "yaw": 0,
+   "leads_to": "boiler_alcove"
+  },
+  {
+   "name": "door_shutter",
+   "center": [
+    -9,
+    3.75,
+    -5.25
+   ],
+   "width": 5,
+   "height": 7.5,
+   "yaw": 0,
+   "leads_to": "storage_closed"
+  }
+ ],
+ "spawn": {
+  "pos": [
+   -29.5,
+   0,
+   -1.5
+  ],
+  "yaw": 270
+ },
+ "props": [
+  {
+   "asset": "rollershutter_door",
+   "pos": [
+    -9,
+    3.5,
+    -5.25
+   ],
+   "yaw": 0.0,
+   "dims_studs": [
+    3.596400022506714,
+    0.9992853999137878,
+    7.9919114112854
+   ]
+  },
+  {
+   "asset": "barrel_03",
+   "pos": [
+    -24,
+    0,
+    6.9
+   ],
+   "yaw": 30,
+   "dims_studs": [
+    2.1110317707061768,
+    2.1265363693237305,
+    3.0984771251678467
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -19.9,
+    0,
+    11.3
+   ],
+   "yaw": 10,
+   "dims_studs": [
+    0.996086061000824,
+    1.3720953464508057,
+    0.8796610832214355
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -19.8,
+    0.9,
+    11.4
+   ],
+   "yaw": 35,
+   "dims_studs": [
+    0.996086061000824,
+    1.3720953464508057,
+    0.8796610832214355
+   ]
+  },
+  {
+   "asset": "cement_bag",
+   "pos": [
+    -20,
+    0,
+    7.0
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.5400378704071045,
+    2.3296151161193848,
+    0.5990998148918152
+   ]
+  },
+  {
+   "asset": "cement_bag",
+   "pos": [
+    -19.6,
+    0.6,
+    7.6
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    1.5400378704071045,
+    2.3296151161193848,
+    0.5990998148918152
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    -24,
+    0,
+    11.2
+   ],
+   "yaw": -30,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "utility_box_01",
+   "pos": [
+    -17.5,
+    3.2,
+    -3.8
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.7316011190414429,
+    1.4385610818862915,
+    3.7307355403900146
+   ]
+  },
+  {
+   "asset": "power_box_01",
+   "pos": [
+    -25,
+    3.3,
+    -3.85
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.8415753841400146,
+    1.5960829257965088,
+    2.0126843452453613
+   ]
+  },
+  {
+   "asset": "fire_alarm",
+   "pos": [
+    -14.8,
+    5.5,
+    -4.42
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    0.7285614609718323,
+    0.19322116672992706,
+    1.0523252487182617
+   ]
+  },
+  {
+   "asset": "utility_box_01",
+   "pos": [
+    2.8,
+    2.8,
+    3.8
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.7316011190414429,
+    1.4385610818862915,
+    3.7307355403900146
+   ]
+  },
+  {
+   "asset": "modular_industrial_pipes_01",
+   "pos": [
+    17.0,
+    0,
+    3.6
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    7.091166973114014,
+    1.537386417388916,
+    9.76342487335205
+   ]
+  },
+  {
+   "asset": "power_box_01",
+   "pos": [
+    30.5,
+    2.6,
+    4.0
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.5346461534500122,
+    1.3300690650939941,
+    1.6772370338439941
+   ]
+  },
+  {
+   "asset": "WetFloorSign_01",
+   "pos": [
+    -12.4,
+    0,
+    1.3
+   ],
+   "yaw": 25,
+   "dims_studs": [
+    0.9991825819015503,
+    1.193835973739624,
+    2.096381425857544
+   ]
+  },
+  {
+   "asset": "metal_trash_can",
+   "pos": [
+    12.5,
+    0,
+    -3.2
+   ],
+   "yaw": 20,
+   "dims_studs": [
+    2.1669538021087646,
+    1.8387987613677979,
+    3.017512798309326
+   ]
+  },
+  {
+   "asset": "metal_trash_can",
+   "pos": [
+    20.5,
+    0.35,
+    -2.9
+   ],
+   "yaw": -30,
+   "dims_studs": [
+    2.1669538021087646,
+    1.8387987613677979,
+    3.017512798309326
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -30.4,
+    0,
+    3.6
+   ],
+   "yaw": 5,
+   "dims_studs": [
+    0.996086061000824,
+    1.3720953464508057,
+    0.8796610832214355
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -30.3,
+    0.9,
+    3.5
+   ],
+   "yaw": 40,
+   "dims_studs": [
+    0.996086061000824,
+    1.3720953464508057,
+    0.8796610832214355
+   ]
+  },
+  {
+   "asset": "plastic_crate_01",
+   "pos": [
+    -28.6,
+    0,
+    3.8
+   ],
+   "yaw": -15,
+   "dims_studs": [
+    0.996086061000824,
+    1.3720953464508057,
+    0.8796610832214355
+   ]
+  },
+  {
+   "asset": "cement_bag",
+   "pos": [
+    -16.5,
+    0,
+    -3.2
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    1.5400378704071045,
+    2.3296151161193848,
+    0.5990998148918152
+   ]
+  },
+  {
+   "asset": "cement_bag",
+   "pos": [
+    -15.5,
+    0,
+    -2.8
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.5400378704071045,
+    2.3296151161193848,
+    0.5990998148918152
+   ]
+  },
+  {
+   "asset": "cement_bag",
+   "pos": [
+    -16.2,
+    0.6,
+    -3.0
+   ],
+   "yaw": 15,
+   "dims_studs": [
+    1.5400378704071045,
+    2.3296151161193848,
+    0.5990998148918152
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    7.5,
+    0.25,
+    3.2
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.998547077178955,
+    0.5496745109558105,
+    1.9980000257492065
+   ]
+  },
+  {
+   "asset": "old_tyre",
+   "pos": [
+    -26.5,
+    0.25,
+    -2.8
+   ],
+   "yaw": 60,
+   "dims_studs": [
+    1.998547077178955,
+    0.5496745109558105,
+    1.9980000257492065
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    -5,
+    0,
+    -3.8
+   ],
+   "yaw": 15,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "metal_jerrycan",
+   "pos": [
+    23.5,
+    0,
+    3.8
+   ],
+   "yaw": 200,
+   "dims_studs": [
+    1.1596782207489014,
+    0.5641357898712158,
+    1.5098799467086792
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    4.4,
+    0,
+    -3.7
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    1.746825933456421,
+    1.539651870727539,
+    1.9152231216430664
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    26.0,
+    0,
+    -14.8
+   ],
+   "yaw": -20,
+   "dims_studs": [
+    1.746825933456421,
+    1.539651870727539,
+    1.9152231216430664
+   ]
+  },
+  {
+   "asset": "trashbag",
+   "pos": [
+    -20.0,
+    0,
+    4.0
+   ],
+   "yaw": 150,
+   "dims_studs": [
+    1.397460699081421,
+    1.2317215204238892,
+    1.532178521156311
+   ]
+  },
+  {
+   "asset": "caged_hanging_light",
+   "pos": [
+    -29,
+    8.5,
+    0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    3.8873322010040283,
+    1.0478013753890991,
+    2.497753143310547
+   ]
+  },
+  {
+   "asset": "industrial_caged_sconce",
+   "pos": [
+    31.65,
+    5.6,
+    0
+   ],
+   "yaw": -90,
+   "dims_studs": [
+    0.6999033689498901,
+    0.6863959431648254,
+    1.2737456560134888
+   ]
+  },
+  {
+   "asset": "industrial_caged_sconce",
+   "pos": [
+    7.5,
+    6.6,
+    -4.15
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    0.6999033689498901,
+    0.6863959431648254,
+    1.2737456560134888
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    -3.5,
+    0,
+    1.0
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    5.914240837097168,
+    5.167782783508301,
+    1.277002215385437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    1.6,
+    0,
+    0.9
+   ],
+   "yaw": 70,
+   "dims_studs": [
+    6.571378707885742,
+    5.741981029510498,
+    1.4188913106918335
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    16.5,
+    0,
+    -2.0
+   ],
+   "yaw": 140,
+   "dims_studs": [
+    5.914240837097168,
+    5.167782783508301,
+    1.277002215385437
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    15,
+    0,
+    -4.0
+   ],
+   "yaw": 210,
+   "dims_studs": [
+    5.257102966308594,
+    4.593585014343262,
+    1.135113000869751
+   ]
+  },
+  {
+   "asset": "fern_02",
+   "pos": [
+    27,
+    0,
+    -15.0
+   ],
+   "yaw": 280,
+   "dims_studs": [
+    5.257102966308594,
+    4.593585014343262,
+    1.135113000869751
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    -2.0,
+    0,
+    1.2
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    7.077545166015625,
+    0.9689264297485352,
+    0.24974660575389862
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    13.5,
+    0,
+    -3.8
+   ],
+   "yaw": 50,
+   "dims_studs": [
+    7.077545166015625,
+    0.9689264297485352,
+    0.24974660575389862
+   ]
+  },
+  {
+   "asset": "weed_plant_02",
+   "pos": [
+    21.8,
+    0,
+    -2.6
+   ],
+   "yaw": 100,
+   "dims_studs": [
+    7.077545166015625,
+    0.9689264297485352,
+    0.24974660575389862
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -30,
+    0,
+    -3.9
+   ],
+   "yaw": 0,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -9,
+    0,
+    3.9
+   ],
+   "yaw": 90,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -1,
+    0,
+    -3.9
+   ],
+   "yaw": 180,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    21,
+    0,
+    3.9
+   ],
+   "yaw": 270,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    27,
+    0,
+    -5.0
+   ],
+   "yaw": 360,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    30.5,
+    0,
+    -15.5
+   ],
+   "yaw": 450,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  },
+  {
+   "asset": "moss_01",
+   "pos": [
+    -18,
+    0,
+    3.9
+   ],
+   "yaw": 540,
+   "dims_studs": [
+    1.1469051837921143,
+    0.15675434470176697,
+    0.21508058905601501
+   ]
+  }
+ ],
+ "notes": [
+  "Collapse at x 0: pile+slab collider fills y[-4.9,-1.1]; walkable gap y[-1.1,4.5] (5.6 studs). Ceiling hole is capped by a collider at z=11.",
+  "North wall blast hole (x 17) and bricked door (x 10) and shutter door (x -9) are visual/blocked: solid colliders. Pocket room behind the hole is unreachable.",
+  "Corridor ends: west door (-32.75, 0) and north arm door (27.5, 16.75). Alcove (x -22) is open, 6 deep.",
+  "Visual MeshParts: CanCollide=false; build collision from 'colliders' as invisible anchored Parts.",
+  "Shell parts use world-space tiling UVs (uv_tiles): textures must repeat (default MeshPart wrap).",
+  "Recreate lights as PointLight (pale yellow) at 'lights'; glow_a parts are tiny bulbs only."
+ ]
+}

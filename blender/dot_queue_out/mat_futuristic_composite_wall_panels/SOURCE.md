@@ -1,0 +1,8 @@
+# Futuristic composite wall panels
+
+- Source: [ambientCG Metal Plates 016 A](https://ambientcg.com/view?id=MetalPlates016A), [CC0](https://docs.ambientcg.com/license/), exact [2K PNG package](https://ambientcg.com/get?file=MetalPlates016A_2K-PNG.zip), SHA-256 `54da7b38f792557da475325cfdfa9c017a27e3dd32f5e6cd5f3500d9521167f0`. The archive's source preview was examined. It is an overly decorative octagonal pattern for this district, so only a small plate interior's color/roughness microtexture was retained; no source octagons, trim, logos, paint scheme, 3D files or normals shipped. Normal GL is authored from wrap-aware height differences of the rebuilt panel profile.
+- Original layout: dark charcoal composite faces, offset removable service panels, two dark louver zones, recessed joints, limited dull fastener heads, gravity-weathered runoff and small chips. Poured/metal and futuristic wall scheme only, no brick, masonry, red accent, or emission.
+- One seamless 2.4 × 2.4 m repeat. Albedo sRGB; Normal GL, Roughness and optional Metallic are linear/Non-Color. The dark vent gaps here are texture recesses, not real holes. In a hero placement, model casing, actual vent depth and facility wall conduits separately.
+- The `refs/` board informs panel scale hierarchy and deep housings (especially references 4, 6, 8, 10, and 13); no reference imagery included in the textures. `preview_*` are actual Blender front, shifted repeat and oblique views.
+
+- Supplemental pitting: exact adjacent queue material derived from Poly Haven [Rusty Metal Sheet](https://polyhaven.com/a/rusty_metal_sheet), [CC0](https://polyhaven.com/license), consulted only for real steel grain and edge oxidation tone. No earlier brick map was used.

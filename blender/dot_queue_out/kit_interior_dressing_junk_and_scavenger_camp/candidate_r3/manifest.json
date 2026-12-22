@@ -1,0 +1,26 @@
+{
+  "units": "meters",
+  "axis_up": "Z",
+  "layout": "parts named by module; use atlas bounds to choose individual pivots",
+  "objects": {
+    "Bedroll_Bunk": 3331,
+    "CRT_Salvage": 9636,
+    "Cable_Junk_1": 13280,
+    "Cable_Junk_2": 12664,
+    "Cable_Junk_3": 12804,
+    "Cable_Junk_4": 3330,
+    "Supply_Crates_1": 12347,
+    "Supply_Crates_2": 10476,
+    "Supply_Crates_3": 4705,
+    "Junk_Bags_1": 9216,
+    "Junk_Bags_2": 9492,
+    "Stove_Cold": 1676,
+    "Barricade": 396,
+    "Shrine": 528,
+    "Tarp_Canopy": 208,
+    "Laundry": 844,
+    "Rack_Dead": 924
+  },
+  "lights": [],
+  "collision_note": "Use furnishings as static hulls and leave existing room path open; no gameplay doors, fuels, or electrical function."
+}

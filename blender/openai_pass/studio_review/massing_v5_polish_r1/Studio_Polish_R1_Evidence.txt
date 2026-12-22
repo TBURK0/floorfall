@@ -1,0 +1,60 @@
+0.751.0.7511598_20261221T013516Z_Studio_C165D_last.log
+BABBE61E717D2C2DB4C18A17E6C647DADB21FFA7BCE8BAC934A967069BB9184D
+2026-12-21T01:35:34.656Z [V4 GRADE] {"outside":0,"count":156,"blocked":0}
+2026-12-21T01:35:34.701Z [V4 SHAPE] {"dominant":"6:3","score":7.903855957854277,"reach":2,"group":"02:02","changed":2,"dominantTrace":[{"host":false,"floors":10,"lot":"6:3","hit":131,"upper":131,"reason":"same exact podium and next-tier footprint"}],"dominantHost":false,"dominantUpperHits":131,"crown":"5:5","shoulder":"6:3","dominantHits":131}
+2026-12-21T01:35:34.712Z [V4 CAMERA] Street VFOV=64 -11.2000,5.5000,-303.2000,-0.9899,-0.0099,-0.1417,0.0000,0.9976,-0.0698,0.1420,-0.0691,-0.9875
+2026-12-21T01:35:34.712Z [V4 CAMERA] Terrace VFOV=64 -91.8200,18.0000,-204.0000,-0.9119,-0.0052,-0.4104,0.0000,0.9999,-0.0128,0.4104,-0.0116,-0.9118
+2026-12-21T01:35:34.712Z [V4 CAMERA] Edge VFOV=64 0.0000,5.4000,-280.0000,1.0000,0.0000,-0.0000,-0.0000,1.0000,-0.0040,0.0000,0.0040,1.0000
+2026-12-21T01:35:34.712Z [V4 CAMERA] Approach VFOV=64 0.0000,5.4000,-246.0000,1.0000,0.0000,-0.0000,-0.0000,1.0000,-0.0030,0.0000,0.0030,1.0000
+2026-12-21T01:35:34.719Z [V5 POLISH] shopStencil=1 fascia=1.60x0.46 collision=0 emittedLight=0
+2026-12-21T01:35:34.725Z [V4 CAMERA] Shop VFOV=64 -12.3400,5.4000,-291.0000,-0.7348,-0.0176,0.6781,0.0000,0.9997,0.0260,-0.6783,0.0191,-0.7346
+2026-12-21T01:35:34.725Z [V4 CAMERA] Pocket VFOV=64 -20.3400,5.4000,-283.8000,-0.8232,-0.2005,0.5311,0.0000,0.9355,0.3532,-0.5677,0.2908,-0.7702
+2026-12-21T01:35:34.725Z [V4 SHOP] lot=6:0 nominalDepth=0.56
+2026-12-21T01:35:34.729Z [V4 PRACTICAL] {"detail":{"housings":4,"overages":0,"neon":1,"surfaces":6,"blocked":0,"trace":[{"normal":[1,0,0],"role":"Warm","support":[-24.56999969482422,5.519999980926514,-278],"lot":"6:0","source":"Continuous connected shop lintel","bulb":[-24.209999084472658,5.465000152587891,-278],"aim":[-23.869998931884767,2.0399999618530275,-278]},{"normal":[-1,0,0],"role":"Cool","support":[25,4.25,-273.1000061035156],"lot":"8:0","source":"Main volume","bulb":[24.639999389648439,4.195000171661377,-273.1000061035156],"aim":[24.540000915527345,1.3900001049041749,-272.75]}],"lights":4,"parts":6},"actual":{"blocked":0,"neon":1,"newLights":4,"parts":6}}
+2026-12-21T01:35:34.732Z [V4 DRESSING] {"placement":{"lights":0,"missing":[],"visiblePieces":69,"usedFrontage":5.719,"partsPer10":120.65046336772163,"maxProjection":0.5254995115101337,"clusters":[{"normal":[1,0,0],"source":"Main volume","lot":"6:0","clearance":3.814500488489866,"usedFrontage":2.95,"partsPer10":142.3728813559322,"allocatedRouteWidth":4.34,"role":"Warm","support":[-25,3.1500000953674318,-283.32000732421877],"practicalFixture":[-24.209999084472658,5.465000152587891,-278],"maxProjection":0.5254995115101337,"freeSpan":8.759985542297363,"offsetFromPractical":5.320014457702637,"parts":42},{"normal":[-1,0,0],"source":"Main volume","lot":"8:0","clearance":3.9310005196928978,"usedFrontage":2.769,"partsPer10":97.50812567713976,"allocatedRouteWidth":4.34,"role":"Cool","support":[25,3.1500000953674318,-273.95001220703127],"practicalFixture":[24.639999389648439,4.195000171661377,-273.1000061035156],"maxProjection":0.4089994803071022,"freeSpan":10.04998788833618
+2026-12-21T01:35:34.733Z [V4 FACADE] {"actualDepth":{"min":0.5599965676665306,"bad":0,"warm":14,"openings":36,"max":0.5600270852446556,"glazing":27},"newLights":0,"blocking":0,"baseParts":296,"details":{"center":"7:1","darkGroups":13,"plotHalf":20,"baseGroups":9,"minDepth":0.56,"warmGroups":14,"budgetDropped":0,"clearanceMin":4.339986816406251,"extentFailures":0,"recessFailures":0,"groups":27,"noncollidingFailures":0,"maxDepth":0.56,"lotCount":4,"perLot":[{"groups":5,"lot":"6:0","weather":1,"warmGroups":4,"baseGroups":3,"parts":77},{"groups":8,"lot":"6:2","weather":1,"warmGroups":7,"baseGroups":2,"parts":77},{"groups":7,"lot":"8:0","weather":1,"warmGroups":3,"baseGroups":2,"parts":69},{"groups":7,"lot":"8:2","weather":1,"warmGroups":0,"baseGroups":2,"parts":73}],"parts":296}}
+2026-12-21T01:35:34.756Z [V4 AB] practical=true structuralSignature=2e1ee2ab clock=17.6200 brightness=1.250 fog=0.75, 0.75, 0.75 shadows=true clouds=true {"haze":1.899999976158142,"surface":"Coarse Concrete .065; preexisting separated puddles .12-.174","roadCount":10,"mutedOvals":1,"spec":0.4099999964237213,"groundMossMuted":2,"density":0.3400000035762787,"maxProjection":0.0325,"roadColor":"100:98:90","patchParts":7,"clock":17.6200008392334,"brightness":1.25,"thresholdOverlays":0,"puddleCount":178}
+2026-12-21T01:35:34.779Z [V4 AB] dressing=false base=2e1ee2ab clock=17.6200 brightness=1.250 fog=0.75, 0.75, 0.75 shadows=true clouds=true practical=44187485 {"haze":1.899999976158142,"surface":"Coarse Concrete .065; preexisting separated puddles .12-.174","roadCount":10,"mutedOvals":1,"spec":0.4099999964237213,"groundMossMuted":2,"density":0.3400000035762787,"maxProjection":0.0325,"roadColor":"100:98:90","patchParts":7,"clock":17.6200008392334,"brightness":1.25,"thresholdOverlays":0,"puddleCount":178}
+2026-12-21T01:35:34.800Z [V4 AB] dressing=true base=2e1ee2ab clock=17.6200 brightness=1.250 fog=0.75, 0.75, 0.75 shadows=true clouds=true practical=44187485 {"haze":1.899999976158142,"surface":"Coarse Concrete .065; preexisting separated puddles .12-.174","roadCount":10,"mutedOvals":1,"spec":0.4099999964237213,"groundMossMuted":2,"density":0.3400000035762787,"maxProjection":0.0325,"roadColor":"100:98:90","patchParts":7,"clock":17.6200008392334,"brightness":1.25,"thresholdOverlays":0,"puddleCount":178}
+2026-12-21T01:35:34.822Z [V4 CLEAR] {"roof":{"bad":0,"gradeMin":12.600000381469727,"samples":51,"gradeMax":12.600000381469727,"visualIntrusions":0},"street":{"bad":0,"gradeMin":0,"samples":159,"gradeMax":0,"visualIntrusions":0}}
+2026-12-21T01:35:34.845Z [V4 QA] seed=20261220 layout=318f7113 volumesSignature=36b77388 {"adjacencyViolations":0,"pairs":59,"lots":69,"parameters":0,"unchangedLayout":true,"minGap":13,"tiered":57,"strict":{"signedInsetErrors":0,"offsetMax":2,"realSplits":3,"supportFailures":0,"lotDeltaFailures":0,"distinctBlocks":5,"profileCounts":[12,24,30,2,1],"offsetMin":0,"shuffledReplay":true},"minFootprintDelta":4,"envelope":0}
+2026-12-21T01:35:34.845Z [V4 ENGINE] {"volumes":129,"visibleSolids":129,"terraceClear":57,"terraceExpected":57,"ceilingGaps":0,"streetProbes":138,"streetMisses":0} eligibleRoadRoute=true visibleStreetLot=6:0 visibleRoofLot=5:2
+2026-12-21T01:35:35.092Z [V4 QA] seed=1 layout=10925af2 volumesSignature=44a07a7d {"adjacencyViolations":0,"pairs":56,"lots":67,"parameters":0,"unchangedLayout":true,"minGap":13,"tiered":54,"strict":{"signedInsetErrors":0,"offsetMax":2,"realSplits":3,"supportFailures":0,"lotDeltaFailures":0,"distinctBlocks":6,"profileCounts":[13,22,29,2,1],"offsetMin":0,"shuffledReplay":true},"minFootprintDelta":4,"envelope":0}
+2026-12-21T01:35:35.322Z [V4 QA] seed=446267238 layout=5c83503b volumesSignature=7addddf9 {"adjacencyViolations":0,"pairs":62,"lots":71,"parameters":0,"unchangedLayout":true,"minGap":13,"tiered":53,"strict":{"signedInsetErrors":0,"offsetMax":2,"realSplits":2,"supportFailures":0,"lotDeltaFailures":0,"distinctBlocks":7,"profileCounts":[18,20,30,2,1],"offsetMin":0,"shuffledReplay":true},"minFootprintDelta":4,"envelope":0}
+2026-12-21T01:35:35.559Z [V4 QA] seed=987654321 layout=1df46ddd volumesSignature=1ea608a3 {"adjacencyViolations":0,"pairs":60,"lots":70,"parameters":0,"unchangedLayout":true,"minGap":13,"tiered":56,"strict":{"signedInsetErrors":0,"offsetMax":2,"realSplits":4,"supportFailures":0,"lotDeltaFailures":0,"distinctBlocks":8,"profileCounts":[14,21,31,3,1],"offsetMin":0,"shuffledReplay":true},"minFootprintDelta":4,"envelope":0}
+2026-12-21T01:35:35.712Z [V5 MODE] mode=standard t=0.00 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:35.789Z [V4 QA] seed=20261220 layout=318f7113 volumesSignature=36b77388 {"adjacencyViolations":0,"pairs":59,"lots":69,"parameters":0,"unchangedLayout":true,"minGap":13,"tiered":57,"strict":{"signedInsetErrors":0,"offsetMax":2,"realSplits":3,"supportFailures":0,"lotDeltaFailures":0,"distinctBlocks":5,"profileCounts":[12,24,30,2,1],"offsetMin":0,"shuffledReplay":true},"minFootprintDelta":4,"envelope":0}
+2026-12-21T01:35:35.789Z [V4 REPEAT] layoutExact=true realVolumeExact=true hash=36b77388
+2026-12-21T01:35:37.339Z [V5 MODE] mode=standard t=1.95 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:37.456Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:37.457Z [V5 SAMPLE] mode=standard t=2.07 rain=32 steam=4 alpha=0.249 first=12.946900367736816, 7.790963649749756, -272.95330810546875
+2026-12-21T01:35:41.272Z [V5 MODE] mode=standard t=5.89 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:41.390Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:41.390Z [V5 SAMPLE] mode=standard t=6.00 rain=32 steam=4 alpha=0.491 first=12.802210807800293, 5.456618785858154, -272.8637390136719
+2026-12-21T01:35:45.021Z [V5 MODE] mode=standard t=9.63 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:45.138Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:45.138Z [V5 SAMPLE] mode=standard t=9.75 rain=32 steam=4 alpha=0.140 first=12.75049877166748, 4.622313022613525, -272.83172607421875
+2026-12-21T01:35:48.505Z [V5 MODE] mode=standard t=13.12 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:48.621Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:48.621Z [V5 SAMPLE] mode=standard t=13.23 rain=32 steam=4 alpha=0.432 first=12.806476593017578, 5.525432109832764, -272.86639404296875
+2026-12-21T01:35:52.339Z [V5 MODE] mode=standard t=16.95 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:52.454Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:52.454Z [V5 SAMPLE] mode=standard t=17.07 rain=32 steam=4 alpha=0.391 first=12.70798397064209, 3.9363999366760254, -272.805419921875
+2026-12-21T01:35:56.005Z [V5 MODE] mode=standard t=20.62 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:56.123Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:56.123Z [V5 SAMPLE] mode=standard t=20.74 rain=32 steam=4 alpha=0.143 first=12.685980796813965, 3.5814082622528076, -272.79180908203125
+2026-12-21T01:35:59.789Z [V5 MODE] mode=standard t=24.40 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:35:59.888Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:35:59.888Z [V5 SAMPLE] mode=standard t=24.50 rain=32 steam=4 alpha=0.499 first=12.618751525878906, 2.4967703819274902, -272.75018310546875
+2026-12-21T01:36:03.322Z [V5 MODE] mode=standard t=27.93 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:36:03.422Z [V5 POLISH] visibleRain=32 roofBlocked=0
+2026-12-21T01:36:03.422Z [V5 SAMPLE] mode=standard t=28.03 rain=32 steam=4 alpha=0.234 first=12.659504890441895, 3.1542677879333496, -272.7754211425781
+2026-12-21T01:36:18.737Z [V5 MODE] mode=reduced t=43.35 rain=8 steam=2 fixture=Clouded register face
+2026-12-21T01:36:18.840Z [V5 POLISH] visibleRain=8 roofBlocked=0
+2026-12-21T01:36:18.840Z [V5 SAMPLE] mode=reduced t=43.45 rain=8 steam=2 alpha=0.150 first=12.654751777648926, 3.0775766372680664, -272.7724609375
+2026-12-21T01:36:22.104Z [V5 MODE] mode=off t=46.72 rain=0 steam=0 fixture=Clouded register face
+2026-12-21T01:36:22.204Z [V5 POLISH] visibleRain=0 roofBlocked=0
+2026-12-21T01:36:22.204Z [V5 SAMPLE] mode=off t=46.82 rain=0 steam=0 alpha=0.000 first=off
+2026-12-21T01:36:25.887Z [V5 MODE] mode=standard t=50.50 rain=32 steam=4 fixture=Clouded register face
+2026-12-21T01:36:29.771Z [V4 WALK] street out=true back=true
+2026-12-21T01:36:33.485Z [V4 WALK] terrace out=true back=true

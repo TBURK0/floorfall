@@ -1,0 +1,2 @@
+# Hospital: candidate frontage/triage overlay
+Original geometry. Canonical Wardline Hospital FBX files are imported unchanged for review only; their SOURCE.md documents Poly Haven (CC0) old bed frame, modular duct and surfaces plus one ambientCG (CC0) surface contribution. No new donor meshes. Reuses origin. No municipal, lamplit street, or reference textures reproduced. No brick/neon/emissives added. Overlay is not a canonical replacement. No promotion or game claim.

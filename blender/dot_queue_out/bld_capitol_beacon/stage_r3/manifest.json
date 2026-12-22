@@ -1,0 +1,367 @@
+{
+  "units": "meters",
+  "unit_scale": 1,
+  "axis_up": "Z",
+  "plot_m": [
+    24,
+    24
+  ],
+  "floor_count": 1,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "triangles_by_object": {
+    "shell_slab": 44,
+    "inside_grade": 44,
+    "shell_wall": 264,
+    "shell_roof": 2904,
+    "shell_front": 6936,
+    "shell_side": 1584,
+    "shell_beacon": 1232,
+    "Lantern_01_RouterFace": 36,
+    "shell_util": 2340,
+    "inside_partitions": 572,
+    "inside_stairs": 572,
+    "inside_fittings": 1492,
+    "Lantern_02_DispatchDais": 44,
+    "inside_contents": 1584,
+    "inside_kitservice_1": 14856,
+    "inside_kitservice_2": 5404,
+    "inside_kitservice_3": 12598,
+    "shell_growth": 3552,
+    "inside_growth": 936,
+    "Lantern_03_EntryCage": 44
+  },
+  "doors": [
+    {
+      "id": "Canopy_Entry",
+      "x": 0,
+      "y": -9.55,
+      "z": 0.025,
+      "clear_width": 2.54,
+      "clear_height": 2.48
+    },
+    {
+      "id": "Left_Bay",
+      "xyz": [
+        -3.36,
+        -4,
+        0.025
+      ],
+      "clear_height": 2.45
+    },
+    {
+      "id": "Right_Bay",
+      "xyz": [
+        3.36,
+        -4,
+        0.025
+      ],
+      "clear_height": 2.45
+    },
+    {
+      "id": "Rain_Court",
+      "xyz": [
+        0,
+        1.24,
+        0.025
+      ],
+      "clear_height": 2.48
+    },
+    {
+      "id": "West_Rear",
+      "xyz": [
+        -6.48,
+        1.24,
+        0.025
+      ],
+      "clear_height": 2.48
+    },
+    {
+      "id": "East_Rear",
+      "xyz": [
+        6.48,
+        1.24,
+        0.025
+      ],
+      "clear_height": 2.48
+    }
+  ],
+  "short_stairs": [
+    {
+      "id": "Dispatch_Stair",
+      "start": [
+        0,
+        6.17,
+        0.025
+      ],
+      "finish": [
+        0,
+        7.54,
+        0.665
+      ],
+      "riser_m": 0.16,
+      "run_m": 0.29,
+      "width_m": 1.72
+    },
+    {
+      "id": "East_Return",
+      "start": [
+        4.06,
+        8.49,
+        0.025
+      ],
+      "finish": [
+        2.7,
+        8.49,
+        0.665
+      ],
+      "riser_m": 0.16,
+      "run_m": 0.29,
+      "width_m": 1.77
+    },
+    {
+      "id": "West_Return",
+      "start": [
+        -4.06,
+        8.49,
+        0.025
+      ],
+      "finish": [
+        -2.7,
+        8.49,
+        0.665
+      ],
+      "riser_m": 0.16,
+      "run_m": 0.29,
+      "width_m": 1.77
+    }
+  ],
+  "chest_slots": [
+    {
+      "id": "Service_Bay_Salvage",
+      "xyz": [
+        -7.54,
+        7.89,
+        0.025
+      ],
+      "footprint_clear_m": [
+        1.25,
+        1.18
+      ]
+    },
+    {
+      "id": "Dispatch_Dais_Kit",
+      "xyz": [
+        -1.89,
+        8.94,
+        0.665
+      ],
+      "footprint_clear_m": [
+        1.22,
+        0.91
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_01_RouterFace",
+      "material": "glow_a",
+      "rgb_linear": [
+        0.86,
+        0.78,
+        0.44
+      ],
+      "xyz": [
+        -0.27,
+        -4.013,
+        9.62
+      ]
+    },
+    {
+      "mesh": "Lantern_02_DispatchDais",
+      "material": "glow_a",
+      "rgb_linear": [
+        0.86,
+        0.78,
+        0.44
+      ],
+      "xyz": [
+        0,
+        9.42,
+        2.57
+      ]
+    },
+    {
+      "mesh": "Lantern_03_EntryCage",
+      "material": "glow_a",
+      "rgb_linear": [
+        0.86,
+        0.78,
+        0.44
+      ],
+      "xyz": [
+        -0.83,
+        -9.65,
+        2.43
+      ]
+    }
+  ],
+  "walking_paths": {
+    "Main_room": [
+      [
+        0,
+        -11.44,
+        0.0
+      ],
+      [
+        0,
+        -9.35,
+        0.025
+      ],
+      [
+        0,
+        -6,
+        0.025
+      ],
+      [
+        0,
+        -4,
+        0.025
+      ],
+      [
+        0,
+        1.78,
+        0.025
+      ],
+      [
+        0,
+        5.84,
+        0.025
+      ]
+    ],
+    "Left_bay": [
+      [
+        0,
+        -4,
+        0.025
+      ],
+      [
+        -4.56,
+        -4,
+        0.025
+      ],
+      [
+        -6.48,
+        -4,
+        0.025
+      ],
+      [
+        -6.48,
+        2.4,
+        0.025
+      ],
+      [
+        -6.48,
+        6.0,
+        0.025
+      ],
+      [
+        0,
+        5.86,
+        0.025
+      ]
+    ],
+    "Right_bay": [
+      [
+        0,
+        -4,
+        0.025
+      ],
+      [
+        4.56,
+        -4,
+        0.025
+      ],
+      [
+        6.48,
+        -4,
+        0.025
+      ],
+      [
+        6.48,
+        2.4,
+        0.025
+      ],
+      [
+        6.48,
+        6.0,
+        0.025
+      ],
+      [
+        0,
+        5.86,
+        0.025
+      ]
+    ],
+    "Dispatch_Dais": [
+      [
+        0,
+        5.86,
+        0.025
+      ],
+      [
+        0,
+        6.16,
+        0.025
+      ],
+      [
+        0,
+        7.56,
+        0.665
+      ],
+      [
+        0,
+        8.47,
+        0.665
+      ],
+      [
+        2.55,
+        8.47,
+        0.665
+      ],
+      [
+        4.45,
+        8.47,
+        0.025
+      ],
+      [
+        5.73,
+        7.05,
+        0.025
+      ],
+      [
+        5.73,
+        5.99,
+        0.025
+      ],
+      [
+        1.65,
+        5.99,
+        0.025
+      ],
+      [
+        1.13,
+        5.73,
+        0.025
+      ],
+      [
+        0,
+        5.86,
+        0.025
+      ]
+    ]
+  }
+}

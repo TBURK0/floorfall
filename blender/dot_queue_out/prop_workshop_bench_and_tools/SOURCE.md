@@ -1,0 +1,8 @@
+# #58 Salvaged workshop benches / source receipts
+A is a deeper corner repair bench with clamping vice and shelf, B a low hall bench with braced backstop and low catch tray. Original local bench structures, scars, salvaged plates and hardware placement; static scenery. Both metric, Z-up, external textures, no emissive.
+- [Poly Haven Bench Vice 01](https://polyhaven.com/a/bench_vice_01): retained mesh and 2K maps in A; actual curved base seated separately from lower handle.
+- [Poly Haven Wooden Hammer 01](https://polyhaven.com/a/wooden_hammer_01): retained mesh and 2K maps in A/B.
+- [Poly Haven Flathead Screwdriver](https://polyhaven.com/a/flathead_screwdriver): retained mesh and 2K maps in A/B.
+Local input manifest `official_inputs/verified_sources.json` identifies the exact input mesh and texture URLs and MD5 values checked against provider size/checksums. Source meshes tuned and retained UVs. No suitable full bench verified in named sources; no other geometry donor. 
+Sidecar surfaces reuse local 2048-square approved Wood Planks https://polyhaven.com/a/wood_planks on slats, Rusty Metal Sheet https://polyhaven.com/a/rusty_metal_sheet on structural metal, Metal Plate https://polyhaven.com/a/metal_plate on rear plate, Green Metal Rust https://polyhaven.com/a/green_metal_rust on reused painted patches and Concrete Moss https://polyhaven.com/a/concrete_moss for bearing pads. Per-map pins/edits in each material queue folder. [Poly Haven CC0](https://polyhaven.com/license); Powered by Poly Haven.
+Exact R3 FBXs validated individually after offline fresh Blender import; see QA.txt. These are static art meshes, not tested in-game.

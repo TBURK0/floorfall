@@ -1,0 +1,12 @@
+# Salvaged refrigerator and vending units
+
+Original pinned license-verified CC0 3DAssets.dev geometry donors (provider discloses use of AI tools):
+- A Cozy Home Interiors fridge https://3dassets.dev/assets/cozy-home-interiors-fridge-c9568818 ; https://cdn.3dassets.dev/assets/17169/v1/model.glb.
+- B Home Appliances French-door fridge (doors and lower slab only) https://3dassets.dev/assets/home-appliances-and-utility-fridge-french-door-6b1493b2 ; https://cdn.3dassets.dev/assets/14035/v1/model.glb.
+- A Clinic vending machine (shelf base protection detail) https://3dassets.dev/assets/hospital-wards-and-clinic-operations-vending-machine-182e7184 ; https://cdn.3dassets.dev/assets/23636/v1/model.glb.
+- B Retro Diner vending machine (lower skirt/flap) https://3dassets.dev/assets/retro-diner-and-roadside-motel-vending-machine-d4308d04 ; https://cdn.3dassets.dev/assets/37350/v1/model.glb.
+- Universal deed https://creativecommons.org/publicdomain/zero/1.0/. Derived ivory and juniper albedo coatings and shared linear steel maps come from material job mat_corroded_steel_plate, whose SOURCE.md has the exact Poly Haven CC0 upstream maps. Concrete preview only.
+
+Both assemblies are two distinct metric meshes. Real rebuilt vending recess, intact supported shelves, fixed unlit cash interface and worn matte original signage; the lower pane remnant is geometry, not illuminated. A closed service fridge; B authentic cut-out fridge cavity, hinged-open retained donor leaf in fixed pose, real frame, support rails, four wire shelves and physically closed independent lower freezer. Sample camera showing this cavity is an actual fresh FBX reimport render, not an editor-only model.
+
+Independent fresh Blender FBX reimport: A refrigerator/vending 7,400 / 11,726 tris; B 7,732 / 11,818. Zero collapsed UVs, all five actual linked maps decode 2048x2048, twelve simulated line probes through the open merchandising window per variant, eight reach B fridge back and four intersect the visible hinged leaf as a negative aperture control. Static props, no collision, doors-in-motion, power, or Roblox testing implied. The isolated vending package models intentionally show no original brand graphics; hero label legibility is intentionally reserved for the machine header.

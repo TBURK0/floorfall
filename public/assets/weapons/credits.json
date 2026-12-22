@@ -1,0 +1,30 @@
+{
+ "m4a1": {
+  "name": "M4A1 Assault Rifle",
+  "files": ["m4a1/m4a1.glb"],
+  "authors": {"nisu": "All"},
+  "source": "https://opengameart.org/content/m4a1-assault-rifle",
+  "download": "https://opengameart.org/sites/default/files/m4a1_0.zip",
+  "upstream": "https://www.3dmodelscc0.com/model/m4a1-assault-rifle (as stated on the OpenGameArt page; not fetched)",
+  "license": "CC0 1.0",
+  "licenseSeen": "OpenGameArt page licence field 'CC0' linking creativecommons.org/publicdomain/zero/1.0/; description reads 'Public Domain (CC0)'",
+  "retrieved": "2026-11-05",
+  "changes": "FBX + 2048px PBR maps converted to glTF binary with three.js r180 FBXLoader/GLTFExporter; maps resized to 1024px, metallic+roughness packed; geometry indexed; unit scale cm -> m on the root node. Rear flip-up sight and stock are hidden in the viewmodel; the red-dot optic is modelled in public/viewmodel.js."
+ },
+ "fps_arms": {
+  "name": "fps arms (rigged only)",
+  "files": ["fps-arms/fps_arms.glb"],
+  "authors": {"para": "Mesh clean-up, rig, re-baked texture", "MakeHuman team": "Base mesh (credited by the author)"},
+  "source": "https://opengameart.org/content/fps-arms-rigged-only",
+  "download": "https://opengameart.org/sites/default/files/fps%20arms.7z",
+  "license": "CC0 1.0",
+  "licenseSeen": "OpenGameArt page licence field 'CC0' linking creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-11-05",
+  "changes": "'FPS ARMS RIG 1.fbx' (T-pose rig, 50 bones) converted to glTF binary with three.js r180; skin texture and sample animation dropped; geometry indexed. At runtime the skin is re-dressed as gloves + sleeves (split by bone weight, procedural bump textures) and posed with two-bone IK."
+ },
+ "considered_not_used": {
+  "Low Poly FPS Rifle and Hands (Robin Lamb, CC0) https://opengameart.org/content/low-poly-fps-rifle-and-hands": "too blocky for the requested look",
+  "low poly arms rigged (DevMops, CC0) https://opengameart.org/content/low-poly-arms-rigged": "FBX contains the mesh only, rig is .blend-only",
+  "A5 Carbine / R90 (CuiGames, CC-BY 4.0)": "files hosted on itch.io (not reachable from this environment)"
+ }
+}

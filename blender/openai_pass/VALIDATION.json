@@ -1,0 +1,2463 @@
+{
+  "blender": "5.2.2 LTS",
+  "coordinate_note": "One coordinate unit per intended Roblox stud; Roblox scale and collision not verified.",
+  "models": [
+    {
+      "fbx": "Tenement_CinderCourt.fbx",
+      "sha256": "c38387070178e84dc6281dbe245c1ff9cc92286d3b8742d9490945ff9bf31fa3",
+      "bytes": 457596,
+      "bounds_min": [
+        -14.35,
+        -14.5,
+        -0.0
+      ],
+      "bounds_max": [
+        14.35,
+        14.5,
+        32.36
+      ],
+      "dimensions_xyz": [
+        28.7,
+        29.0,
+        32.36
+      ],
+      "plot_center_floor_origin": [
+        0,
+        0,
+        0
+      ],
+      "max_chunk_triangles": 6180,
+      "triangles": 18828,
+      "mesh_chunks": 49,
+      "collision_roles": {
+        "decorative / no collision": 44,
+        "primary proxy candidate": 5
+      },
+      "materials": [
+        "brick",
+        "concrete",
+        "cool",
+        "dark",
+        "darkglass",
+        "fence",
+        "gold",
+        "iron",
+        "ivory",
+        "paint",
+        "pink",
+        "red",
+        "rubber",
+        "teal",
+        "warm",
+        "white",
+        "zinc"
+      ],
+      "intended_pbr_paths": [
+        "textures/concrete_color.png",
+        "textures/concrete_roughness.png",
+        "textures/concrete_normal.png",
+        "textures/brick_color.png",
+        "textures/brick_roughness.png",
+        "textures/brick_normal.png",
+        "textures/zinc_color.png",
+        "textures/zinc_roughness.png",
+        "textures/zinc_normal.png",
+        "textures/paint_color.png",
+        "textures/paint_roughness.png",
+        "textures/paint_normal.png",
+        "textures/ivory_color.png",
+        "textures/ivory_roughness.png",
+        "textures/ivory_normal.png"
+      ],
+      "fbx_images": [
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_roughness.png",
+          "file_exists": true,
+          "packed": false
+        }
+      ],
+      "previews": [
+        {
+          "file": "Tenement_CinderCourt_overview.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "2b86dd007e69569835a5365b5dbddb3988a56466ce7553d4b4f8ab5c759ad99b"
+        },
+        {
+          "file": "Tenement_CinderCourt_street.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "d3c85878e5a57cb2420a100b3c309fec35bcd281fd848f5926e125ffdaf0a385"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "Tenement_CinderCourt_ACVents_iron_1",
+          "triangles": 828,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_AC_ivory_1",
+          "triangles": 276,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_AwningShadow_dark_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Awning_gold_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Awning_red_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "red"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Awning_teal_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "teal"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Drainpipes_zinc_1",
+          "triangles": 56,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_EscapeLadder_fence_1",
+          "triangles": 580,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_EscapeLandings_iron_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Foundation_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glass_cool_1",
+          "triangles": 132,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glass_darkglass_1",
+          "triangles": 792,
+          "uv_layers": 1,
+          "materials": [
+            "darkglass"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glass_warm_1",
+          "triangles": 384,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_00",
+          "triangles": 460,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_01",
+          "triangles": 636,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_02",
+          "triangles": 900,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_03",
+          "triangles": 852,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_04",
+          "triangles": 432,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Glyph_05",
+          "triangles": 792,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Latch_gold_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_LouvreSlots_dark_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Louvres_dark_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_PipeStraps_iron_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "brick"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "Tenement_CinderCourt_PrimaryMassing_concrete_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "Tenement_CinderCourt_PrimaryMassing_paint_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "Tenement_CinderCourt_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "Tenement_CinderCourt_Riser_zinc_1",
+          "triangles": 40,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_RoofAerial_iron_1",
+          "triangles": 80,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_RoofPlant_iron_1",
+          "triangles": 176,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_RoofPlant_paint_1",
+          "triangles": 52,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_RoofPlant_zinc_1",
+          "triangles": 76,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_ServiceCables_rubber_1",
+          "triangles": 640,
+          "uv_layers": 1,
+          "materials": [
+            "rubber"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_ServiceDoor_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_ServiceFrames_iron_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_ServiceStair_concrete_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_ShopFrames_iron_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_SignEdge_pink_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_SignEdge_warm_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_SignEdge_white_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Signs_dark_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Sills_dark_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_Sills_iron_1",
+          "triangles": 1236,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_SlabEdges_iron_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_StreetBollards_fence_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_TerraceRail_fence_1",
+          "triangles": 576,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_WindowFrames_dark_1",
+          "triangles": 360,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_WindowFrames_iron_1",
+          "triangles": 6180,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "Tenement_CinderCourt_WindowPockets_dark_1",
+          "triangles": 1308,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        }
+      ]
+    },
+    {
+      "fbx": "CorpTower_Heliostat.fbx",
+      "sha256": "6490aa6381c46d5d2862bd7ebe299e81614210a4043d21158cd5a2b4941a5703",
+      "bytes": 342684,
+      "bounds_min": [
+        -14.2,
+        -14.2,
+        -0.0
+      ],
+      "bounds_max": [
+        14.2,
+        14.2,
+        51.75
+      ],
+      "dimensions_xyz": [
+        28.4,
+        28.4,
+        51.75
+      ],
+      "plot_center_floor_origin": [
+        0,
+        0,
+        0
+      ],
+      "max_chunk_triangles": 5904,
+      "triangles": 15672,
+      "mesh_chunks": 37,
+      "collision_roles": {
+        "decorative / no collision": 33,
+        "primary proxy candidate": 4
+      },
+      "materials": [
+        "concrete",
+        "cool",
+        "dark",
+        "darkglass",
+        "fence",
+        "iron",
+        "ivory",
+        "paint",
+        "rubber",
+        "warm",
+        "zinc"
+      ],
+      "intended_pbr_paths": [
+        "textures/concrete_color.png",
+        "textures/concrete_roughness.png",
+        "textures/concrete_normal.png",
+        "textures/zinc_color.png",
+        "textures/zinc_roughness.png",
+        "textures/zinc_normal.png",
+        "textures/paint_color.png",
+        "textures/paint_roughness.png",
+        "textures/paint_normal.png",
+        "textures/ivory_color.png",
+        "textures/ivory_roughness.png",
+        "textures/ivory_normal.png"
+      ],
+      "fbx_images": [
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_roughness.png",
+          "file_exists": true,
+          "packed": false
+        }
+      ],
+      "previews": [
+        {
+          "file": "CorpTower_Heliostat_overview.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "88f9a44a7742cb26d5d22671466869e2cf99dbaebdd26515984e6f8c210e130c"
+        },
+        {
+          "file": "CorpTower_Heliostat_street.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "a9268730fee527a1dcafceed12492e2c2ead3fc87e7dd7ac911fe6f2e6e308b2"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "CorpTower_Heliostat_CanopyLights_cool_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Canopy_iron_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_CrownBriseSoleil_zinc_1",
+          "triangles": 84,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_DeepStonePiers_ivory_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_EntryPlanters_concrete_1",
+          "triangles": 96,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Foundation_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glass_cool_1",
+          "triangles": 756,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glass_darkglass_1",
+          "triangles": 1212,
+          "uv_layers": 1,
+          "materials": [
+            "darkglass"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glass_warm_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glyph_00",
+          "triangles": 836,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glyph_01",
+          "triangles": 524,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glyph_02",
+          "triangles": 496,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Glyph_03",
+          "triangles": 528,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Latch_fence_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_LouvreSlots_dark_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Louvres_dark_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_PodiumLightwash_ivory_1",
+          "triangles": 84,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_PodiumShadow_iron_1",
+          "triangles": 84,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "CorpTower_Heliostat_PrimaryMassing_paint_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "CorpTower_Heliostat_PrimaryMassing_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "CorpTower_Heliostat_RoofAerial_iron_1",
+          "triangles": 40,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_RoofPlant_iron_1",
+          "triangles": 88,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_RoofPlant_zinc_1",
+          "triangles": 64,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_ServiceCables_rubber_1",
+          "triangles": 160,
+          "uv_layers": 1,
+          "materials": [
+            "rubber"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_ServiceDoor_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_ServiceFrames_iron_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_SignEdge_cool_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Signs_dark_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Sills_fence_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_Sills_iron_1",
+          "triangles": 1968,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_SlabEdges_iron_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_TransferTruss_iron_1",
+          "triangles": 84,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_VerticalFins_ivory_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_WindowFrames_fence_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_WindowFrames_iron_1",
+          "triangles": 5904,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "CorpTower_Heliostat_WindowPockets_dark_1",
+          "triangles": 1980,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        }
+      ]
+    },
+    {
+      "fbx": "FabPlant_Condensate.fbx",
+      "sha256": "8ba31e9aa4486a576a397d00f83cd7daea4ce6d70272d26d80d7b0d37b8e2251",
+      "bytes": 272076,
+      "bounds_min": [
+        -14.8,
+        -14.25,
+        -0.0
+      ],
+      "bounds_max": [
+        14.8,
+        14.25,
+        27.23
+      ],
+      "dimensions_xyz": [
+        29.6,
+        28.5,
+        27.23
+      ],
+      "plot_center_floor_origin": [
+        0,
+        0,
+        0
+      ],
+      "max_chunk_triangles": 920,
+      "triangles": 6784,
+      "mesh_chunks": 45,
+      "collision_roles": {
+        "decorative / no collision": 40,
+        "primary proxy candidate": 5
+      },
+      "materials": [
+        "brick",
+        "concrete",
+        "cool",
+        "dark",
+        "darkglass",
+        "fence",
+        "gold",
+        "iron",
+        "ivory",
+        "paint",
+        "rubber",
+        "teal",
+        "warm",
+        "white",
+        "zinc"
+      ],
+      "intended_pbr_paths": [
+        "textures/concrete_color.png",
+        "textures/concrete_roughness.png",
+        "textures/concrete_normal.png",
+        "textures/brick_color.png",
+        "textures/brick_roughness.png",
+        "textures/brick_normal.png",
+        "textures/zinc_color.png",
+        "textures/zinc_roughness.png",
+        "textures/zinc_normal.png",
+        "textures/paint_color.png",
+        "textures/paint_roughness.png",
+        "textures/paint_normal.png",
+        "textures/ivory_color.png",
+        "textures/ivory_roughness.png",
+        "textures/ivory_normal.png"
+      ],
+      "fbx_images": [
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_roughness.png",
+          "file_exists": true,
+          "packed": false
+        }
+      ],
+      "previews": [
+        {
+          "file": "FabPlant_Condensate_overview.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "3c7c1a2e192877b85b5a81eb685bcd9d132664304fdf184b198b064a1dee3bfb"
+        },
+        {
+          "file": "FabPlant_Condensate_street.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "dfa9173cf3b04efbc2d14670245eab0ecc22ac2cfea0d3350e41b0df85a5fe16"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "FabPlant_Condensate_EscapeLadder_fence_1",
+          "triangles": 640,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_ExternalReturn_teal_1",
+          "triangles": 140,
+          "uv_layers": 1,
+          "materials": [
+            "teal"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_ExternalTrays_iron_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Foundation_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "FabPlant_Condensate_Glass_cool_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Glyph_00",
+          "triangles": 920,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Glyph_01",
+          "triangles": 612,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Glyph_02",
+          "triangles": 460,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Glyph_03",
+          "triangles": 784,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_HighClerestory_darkglass_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "darkglass"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Ladder_iron_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Latch_fence_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Latch_gold_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_LoadingFrame_gold_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_LouvreSlots_dark_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Louvres_dark_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_OpenStoveCap_dark_1",
+          "triangles": 180,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_PressureVessels_iron_1",
+          "triangles": 156,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_PressureVessels_ivory_1",
+          "triangles": 156,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "brick"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "FabPlant_Condensate_PrimaryMassing_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "FabPlant_Condensate_PrimaryMassing_paint_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "FabPlant_Condensate_PrimaryMassing_zinc_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "FabPlant_Condensate_ProfileCladding_iron_1",
+          "triangles": 96,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_RollerDoor_dark_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_RollerDoor_iron_1",
+          "triangles": 360,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_RoofAerial_iron_1",
+          "triangles": 40,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_RoofPlant_iron_1",
+          "triangles": 88,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_RoofPlant_zinc_1",
+          "triangles": 64,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SawRoof_ivory_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SawRoof_zinc_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_ServiceCables_rubber_1",
+          "triangles": 320,
+          "uv_layers": 1,
+          "materials": [
+            "rubber"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_ServiceDoor_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_ServiceFrames_iron_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SignEdge_cool_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SignEdge_warm_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SignEdge_white_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Signs_dark_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Sills_iron_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_SlabEdges_iron_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_StackBands_iron_1",
+          "triangles": 540,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_Stacks_paint_1",
+          "triangles": 180,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_TransferHeader_teal_1",
+          "triangles": 88,
+          "uv_layers": 1,
+          "materials": [
+            "teal"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_WindowFrames_iron_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "FabPlant_Condensate_WindowPockets_dark_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        }
+      ]
+    },
+    {
+      "fbx": "MarketArcade_MothAlley.fbx",
+      "sha256": "32ed720f54f1e2d8f2fec392d6a9426682197de03e3f0a2050d1afdf0e97bb94",
+      "bytes": 491260,
+      "bounds_min": [
+        -14.75,
+        -14.75,
+        -0.0
+      ],
+      "bounds_max": [
+        14.75,
+        14.75,
+        23.26
+      ],
+      "dimensions_xyz": [
+        29.5,
+        29.5,
+        23.26
+      ],
+      "plot_center_floor_origin": [
+        0,
+        0,
+        0
+      ],
+      "max_chunk_triangles": 3600,
+      "triangles": 17100,
+      "mesh_chunks": 61,
+      "collision_roles": {
+        "decorative / no collision": 55,
+        "primary proxy candidate": 6
+      },
+      "materials": [
+        "brick",
+        "concrete",
+        "cool",
+        "dark",
+        "darkglass",
+        "fence",
+        "gold",
+        "iron",
+        "ivory",
+        "paint",
+        "pink",
+        "red",
+        "rubber",
+        "teal",
+        "warm",
+        "white",
+        "zinc"
+      ],
+      "intended_pbr_paths": [
+        "textures/concrete_color.png",
+        "textures/concrete_roughness.png",
+        "textures/concrete_normal.png",
+        "textures/brick_color.png",
+        "textures/brick_roughness.png",
+        "textures/brick_normal.png",
+        "textures/zinc_color.png",
+        "textures/zinc_roughness.png",
+        "textures/zinc_normal.png",
+        "textures/paint_color.png",
+        "textures/paint_roughness.png",
+        "textures/paint_normal.png",
+        "textures/ivory_color.png",
+        "textures/ivory_roughness.png",
+        "textures/ivory_normal.png"
+      ],
+      "fbx_images": [
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\brick_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\concrete_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\ivory_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\paint_roughness.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_color.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_normal.png",
+          "file_exists": true,
+          "packed": false
+        },
+        {
+          "fbx_path": "C:\\Users\\thoma\\outside-the-wall\\blender\\openai_pass\\textures\\zinc_roughness.png",
+          "file_exists": true,
+          "packed": false
+        }
+      ],
+      "previews": [
+        {
+          "file": "MarketArcade_MothAlley_overview.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "ec43a7d4ea7b400a3ef1a93087bd82659b88b5795ea24b9d079cdef92ab40220"
+        },
+        {
+          "file": "MarketArcade_MothAlley_street.png",
+          "size": [
+            840,
+            690
+          ],
+          "sha256": "289e8b41da647b74f909916c6e83b04e1a7966d2084f58f4c2008c0797122304"
+        }
+      ],
+      "chunks": [
+        {
+          "name": "MarketArcade_MothAlley_ACVents_iron_1",
+          "triangles": 576,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_AC_ivory_1",
+          "triangles": 192,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_ArcadePortal_iron_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_AwningShadow_dark_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Awning_gold_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Awning_red_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "red"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Awning_teal_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "teal"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Bridge_iron_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Foundation_concrete_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glass_darkglass_1",
+          "triangles": 456,
+          "uv_layers": 1,
+          "materials": [
+            "darkglass"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glass_pink_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glass_warm_1",
+          "triangles": 288,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_00",
+          "triangles": 408,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_01",
+          "triangles": 116,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_02",
+          "triangles": 340,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_03",
+          "triangles": 280,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_04",
+          "triangles": 424,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_05",
+          "triangles": 116,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_06",
+          "triangles": 340,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_07",
+          "triangles": 280,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_08",
+          "triangles": 424,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_09",
+          "triangles": 784,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_10",
+          "triangles": 644,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_11",
+          "triangles": 416,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_12",
+          "triangles": 524,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_13",
+          "triangles": 960,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Glyph_14",
+          "triangles": 416,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_HangingBeacon_cool_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "cool"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_HangingBeacon_pink_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_HangingBeacon_warm_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_LanePavers_concrete_1",
+          "triangles": 84,
+          "uv_layers": 1,
+          "materials": [
+            "concrete"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Latch_gold_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "gold"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_LouvreSlots_dark_1",
+          "triangles": 120,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Louvres_dark_1",
+          "triangles": 72,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_PrimaryMassing_brick_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "brick"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_PrimaryMassing_ivory_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "ivory"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_PrimaryMassing_paint_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_PrimaryMassing_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "primary proxy candidate"
+        },
+        {
+          "name": "MarketArcade_MothAlley_RoofAerial_iron_1",
+          "triangles": 80,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_RoofPlant_iron_1",
+          "triangles": 176,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_RoofPlant_paint_1",
+          "triangles": 52,
+          "uv_layers": 1,
+          "materials": [
+            "paint"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_RoofPlant_zinc_1",
+          "triangles": 76,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_ServiceCables_rubber_1",
+          "triangles": 800,
+          "uv_layers": 1,
+          "materials": [
+            "rubber"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_ServiceDoor_zinc_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_ServiceFrames_iron_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_ShopFrames_iron_1",
+          "triangles": 24,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_SignEdge_pink_1",
+          "triangles": 12,
+          "uv_layers": 1,
+          "materials": [
+            "pink"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_SignEdge_warm_1",
+          "triangles": 132,
+          "uv_layers": 1,
+          "materials": [
+            "warm"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_SignEdge_white_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "white"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Signs_dark_1",
+          "triangles": 180,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Sills_dark_1",
+          "triangles": 144,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_Sills_iron_1",
+          "triangles": 720,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_SlabEdges_iron_1",
+          "triangles": 60,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_StreetBollards_fence_1",
+          "triangles": 48,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_StreetScreen_iron_1",
+          "triangles": 36,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_TerraceRail_fence_1",
+          "triangles": 144,
+          "uv_layers": 1,
+          "materials": [
+            "fence"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_VendorCounter_iron_1",
+          "triangles": 96,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_VentSlot_zinc_1",
+          "triangles": 180,
+          "uv_layers": 1,
+          "materials": [
+            "zinc"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_WindowFrames_dark_1",
+          "triangles": 720,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_WindowFrames_iron_1",
+          "triangles": 3600,
+          "uv_layers": 1,
+          "materials": [
+            "iron"
+          ],
+          "collision_guidance": "decorative / no collision"
+        },
+        {
+          "name": "MarketArcade_MothAlley_WindowPockets_dark_1",
+          "triangles": 864,
+          "uv_layers": 1,
+          "materials": [
+            "dark"
+          ],
+          "collision_guidance": "decorative / no collision"
+        }
+      ]
+    }
+  ]
+}

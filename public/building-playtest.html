@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Floorfall building exploration</title><body>
+<p>Opening building exploration with full game movement…</p>
+<a href="index.html?world=1&amp;templates=1&amp;seed=floorfall-templates-5">Open building exploration</a>
+<script>
+const parameters=new URLSearchParams(location.search);
+parameters.set('world','1');parameters.set('templates','1');
+if(!parameters.has('seed'))parameters.set('seed','floorfall-templates-5');
+location.replace('index.html?'+parameters);
+</script></body></html>

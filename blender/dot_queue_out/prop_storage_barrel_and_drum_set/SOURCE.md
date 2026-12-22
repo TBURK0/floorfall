@@ -1,0 +1,9 @@
+# Grounded storage barrels and drums
+
+- Plastic Barrel 02 by Jorge Camacho: https://polyhaven.com/a/Barrel_02, pinned original https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/Barrel_02/Barrel_02_2k.fbx.
+- Metal Barrel 03 by Serhii Khromov: https://polyhaven.com/a/barrel_03, original https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/barrel_03/barrel_03_2k.fbx.
+- Both CC0 from the original artist source under https://polyhaven.com/license. Powered by Poly Haven. Both exact 2K downloads and all six map checksums verified against the respective archived official provider JSON, which also lists URLs. Authored colors use the retinted sRGB albedo; GL normal and roughness remain verified original linear values. B barrel body is newly lathed/dented, with matched aesthetic scale, and uses the corroded steel PBR from verified sibling mat_corroded_steel_plate (its own source/URL record). Staging uses mat_mossy_concrete_wall only outside selected export.
+
+Storage containers only: no contents, activation, brands, fuel behavior or hazard effects. A closed steel with physically added rounded seams/bungs; B open deep steel with closed bottom, deformed rim, oxidized interior and detached lid. Both include molded plastic with contour-fitted raised gasket. Static high-detail mesh; B lid intentionally belongs to its steel asset role, can be separated in Blender by loose part.
+
+Independent metric Blender FBX reimport, A steel/poly 6,473 / 6,136 tris and B steel/poly 7,410 / 6,136; zero collapsed UV triangles and decoded 2048x2048 PBR sets. Twelve top-down probes in A hit the lid near 0.899m; twelve in B reach the actual bottom at 0.047–0.049m, rather than a dark top cap. Three Blender renders actually inspected. Not tested as a runtime asset or collision object.

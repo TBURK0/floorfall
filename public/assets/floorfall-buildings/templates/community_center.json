@@ -1,0 +1,361 @@
+{
+  "id": "community_center",
+  "name": "Community center",
+  "bounds": [
+    27.5,
+    11.4,
+    25.0
+  ],
+  "spawn": [
+    0.0,
+    1.7,
+    16.25
+  ],
+  "floors": 2,
+  "basements": 0,
+  "colliders": [
+    {
+      "x": 0.0,
+      "z": 0.0,
+      "w": 28.125,
+      "d": 25.625,
+      "yMin": 11.4,
+      "yMax": 11.639999999999999
+    },
+    {
+      "x": -8.125,
+      "z": 12.5,
+      "w": 11.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 8.125,
+      "z": 12.5,
+      "w": 11.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 0.0,
+      "z": 12.5,
+      "w": 5.0,
+      "d": 0.3125,
+      "yMin": 4.799999999999999,
+      "yMax": 11.4
+    },
+    {
+      "x": -7.625000000000001,
+      "z": -12.5,
+      "w": 12.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 7.625000000000001,
+      "z": -12.5,
+      "w": 12.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 0.0,
+      "z": -12.5,
+      "w": 3.0,
+      "d": 0.3125,
+      "yMin": 4.799999999999999,
+      "yMax": 11.4
+    },
+    {
+      "x": -13.75,
+      "z": 0.0,
+      "w": 0.3125,
+      "d": 25.0,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 13.75,
+      "z": 0.0,
+      "w": 0.3125,
+      "d": 25.0,
+      "yMin": 0.0,
+      "yMax": 11.4
+    },
+    {
+      "x": 10.275,
+      "z": 0.0,
+      "w": 0.15,
+      "d": 20.0,
+      "yMin": -2.5,
+      "yMax": 8.1,
+      "walkingGuard": true
+    },
+    {
+      "x": 13.225,
+      "z": 0.0,
+      "w": 0.15,
+      "d": 20.0,
+      "yMin": -2.5,
+      "yMax": 8.1,
+      "walkingGuard": true
+    },
+    {
+      "x": -2.625,
+      "z": -6.25,
+      "w": 18.75,
+      "d": 0.15,
+      "yMin": 5.6,
+      "yMax": 6.699999999999999
+    },
+    {
+      "x": 0.0,
+      "z": -8.75,
+      "w": 12.5,
+      "d": 3.75,
+      "yMin": 0.0,
+      "yMax": 0.36
+    },
+    {
+      "x": -6.25,
+      "z": 5.0,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": -6.25,
+      "z": 0.0,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": -6.25,
+      "z": -3.75,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": 5.0,
+      "z": 5.0,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": 5.0,
+      "z": 0.0,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": 5.0,
+      "z": -3.75,
+      "w": 3.75,
+      "d": 0.875,
+      "yMin": 0.0,
+      "yMax": 0.8
+    },
+    {
+      "x": -10.0,
+      "z": -8.75,
+      "w": 3.125,
+      "d": 1.25,
+      "yMin": 0.0,
+      "yMax": 1.0
+    }
+  ],
+  "platforms": [
+    {
+      "x": -1.6874999999999996,
+      "z": -9.375,
+      "w": 23.75,
+      "d": 6.25,
+      "y": 5.6
+    },
+    {
+      "x": 13.4375,
+      "z": -9.375,
+      "w": 0.2499999999999991,
+      "d": 6.25,
+      "y": 5.6
+    },
+    {
+      "x": 11.75,
+      "z": -11.25,
+      "w": 3.125,
+      "d": 2.5,
+      "y": 5.6
+    }
+  ],
+  "ramps": [
+    {
+      "x": 11.75,
+      "width": 2.625,
+      "z0": 10.0,
+      "z1": -10.0,
+      "y0": 0.0,
+      "y1": 5.6
+    }
+  ],
+  "slots": [
+    {
+      "id": "community_center-aid",
+      "buildingId": "community_center",
+      "kind": "loot",
+      "position": [
+        -10.0,
+        0,
+        -6.25
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -10.0,
+        0,
+        -4.375
+      ]
+    },
+    {
+      "id": "community_center-kitchen",
+      "buildingId": "community_center",
+      "kind": "loot",
+      "position": [
+        -7.5,
+        0,
+        -8.75
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -7.5,
+        0,
+        -6.875
+      ]
+    },
+    {
+      "id": "community_center-balcony",
+      "buildingId": "community_center",
+      "kind": "loot",
+      "position": [
+        -6.25,
+        5.6,
+        -10.0
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -6.25,
+        5.6,
+        -8.375
+      ]
+    },
+    {
+      "id": "community_center-recovery",
+      "buildingId": "community_center",
+      "kind": "respawn",
+      "position": [
+        8.75,
+        0,
+        1.25
+      ],
+      "reservedSize": [
+        2.75,
+        2.7,
+        2.75
+      ],
+      "spawnChance": 0.55,
+      "lootTable": "supplies",
+      "approach": [
+        8.75,
+        0,
+        3.125
+      ]
+    },
+    {
+      "id": "community_center-public-terminal",
+      "buildingId": "community_center",
+      "kind": "special",
+      "position": [
+        8.75,
+        0,
+        -8.75
+      ],
+      "reservedSize": [
+        2.0,
+        2.2,
+        2.0
+      ],
+      "spawnChance": 0.35,
+      "lootTable": "supplies",
+      "approach": [
+        8.75,
+        0,
+        -6.875
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "interior",
+      "position": [
+        0.0,
+        10.55,
+        2.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0.0,
+        10.55,
+        -2.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "street",
+      "position": [
+        13.55,
+        4.5,
+        14.5
+      ],
+      "color": "#ffda96",
+      "intensity": 90,
+      "distance": 15
+    }
+  ],
+  "floorHeight": 5.6
+}

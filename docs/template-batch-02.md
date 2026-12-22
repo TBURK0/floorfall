@@ -1,0 +1,32 @@
+# Batch 02: eight building templates
+
+Design contract before construction. Keep the PS2-inspired soft-filtered materials, readable lighting, sparse routes and fixed feature reservations. These are original Floorfall interpretations, not extracted game buildings. Optional features leave their volume empty when absent.
+
+| Template | Recognizable former function | Failed-society adaptation | Floors and reservations |
+|---|---|---|---|
+| Safehouse | Fortified shelter, bunks, kitchen, supply lockers, radio loft | Salvaged shutters, battery bank, roof antenna and communal recovery pod | Two floors; kitchen, supplies and radio loot; optional chamber and comms salvage |
+| Garage | Wide vehicle service bays, hydraulic lift, raised vehicle, tire/tool storage | Abandoned municipal utility vehicle, charging equipment, hazard-painted lift | One tall floor; tools, parts and charging loot; optional diagnostics salvage |
+| Workshop | Heavy repair benches, lathe, robot arm, component cabinets | Seized machine tools and a cannibalized industrial manipulator | One floor; bench, spare parts and cabinet loot; optional machine-control salvage |
+| Rowhouse | Narrow attached-house proportions, party walls, stacked living and sleeping rooms | Patched facade, ration kitchen, cramped domestic survival beside a clear access stair | Two floors; kitchen, bedroom and household storage loot; optional ration terminal |
+| Grocery | Broad sales floor, long stocked aisles, cold cases, checkout bank and receiving storage | Dead cold-chain infrastructure, emergency ration distribution signage | One floor; stockroom, cold-chain supplies and checkout loot; optional refrigeration salvage |
+| Community center | Large assembly hall, stage, seating, aid kitchen and balcony | Civic assembly converted to ration distribution and emergency shelter | Double-height hall plus balcony; kitchen, aid supplies and balcony loot; optional recovery chamber and public terminal |
+| Low-rise apartment | Shared lobby/mailboxes, central corridors, repeated homes and utility storage | Dense worker housing with patched utilities and austere repeated units | Three floors; lobby, two upper residential caches; optional utility salvage |
+| Industrial office | Dispatch desks, records storage, upstairs control floor, antenna equipment | Former logistics administration with obsolete workstations and damaged communications | Two floors; records, dispatch and control loot; optional comms salvage |
+
+Each template needs two real exits, an unobstructed approach for each reserved feature, supported walking access to upper floors, visible supports for furniture and lights, and a purpose-specific player-height review. Service ramps stand in for final stair animation in this exploration prototype. No extra rooms merely to fill floor area. Crates and special equipment belong beside work zones rather than in circulation. Respawn chambers are reserved only in safehouse and community-center shelter zones in this batch.
+
+## Implementation and reusable outputs
+
+The eight individual local-origin `.glb` assets and `.json` manifests are in `public/assets/floorfall-buildings/templates/`. Each manifest includes a street spawn, dimensions, floor count, collision, floor supports, ramps, loot/chamber/equipment reservations and fixture settings. Individually editable `.blend` projects are in `docs/blender/templates/`, round-tripped from the exact matching GLBs with packed textures and metre units. The combined yard GLB remains the playable preview, and the shared editable Blender source includes all twelve buildings. Rebuild with `blender --background --python tools/build_buildings.py`; that script executes the trusted local batch builder `tools/build_template_batch.py` before exporting individual assets and batching the yard by material, then runs `tools/export_template_sources.py` for the separate Blender projects.
+
+Façades reinforce purpose: boarded ground-floor safehouse windows, high service-bay windows, repeated upper residential windows, grocery display glazing and office glazing. Each window is cut through its actual wall substrate; fixed glass retains the physical barrier. These are not interactive/breakable windows. The rear exit and all upper access routes remain available. Fixtures are authored per building, while the preview enables the eight nearest point lights with continuous distance weighting to bound rendering cost. This is a template yard, not procedural-city placement or full multiplayer integration.
+
+## Abandoned future-city art revision
+
+The user's newer direction supersedes the original brick survival-town palette. Hyper Scape's Neo Arcadia is a reference for layered civic infrastructure, strong vertical framing, glazing and technological signage. The original Floorfall adaptation uses composite cladding, structural spines, entry hoods, service parapets, roof air processors and exposed risers. Industrial buildings retain their corrugated freight/service identity. Stripped service panels reveal conduits; salvaged patches, dead displays and obsolete equipment communicate abandonment without making every building a brick ruin.
+
+The industrial office has broad two-storey curtain-wall bays, projecting fins, a cantilevered crown, a disconnected billboard, dispatch displays and cable raceways. Residential, retail and shelter functions retain their distinct furnishings and clear routes. Reference: [Ubisoft's Neo Arcadia 2.0 overview](https://news.ubisoft.com/en-ca/article/51Way0zk4bVPBH8PRGuqkq/hyper-scape-season-3-brings-a-revamped-world-map-on-march-11). No source-game meshes or textures were extracted.
+
+The yard now reuses the game's full movement and camera through `template-world.js`: sprint, slide, jump, wall rebound and class abilities. Floor and ceiling surfaces come from the same manifest. Jumpable rails replace the old walking-only invisible side guards. The template-specific eye height fits beneath the collision capsule's head, avoiding ceiling clipping. Rendering uses 540p with linear texture filtering, antialiasing, a wider color range and subtle dithering. F9 compares native rendering. Hardware performance is unmeasured.
+
+The later [batch 03 scale revision](template-batch-03.md) broadens these eight plans by 25% and raises floor spacing to 5.6 m while retaining furniture heights. The current exports supersede the original smaller dimensions.

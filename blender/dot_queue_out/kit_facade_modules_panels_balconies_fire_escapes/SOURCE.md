@@ -1,0 +1,2 @@
+# Facade module study
+Original parametric geometry inspired by the composition and structural layering in local ref 13 and alley photo 10. No reference image pixels used. Concrete: Rob Tuytel, https://polyhaven.com/a/concrete_moss (CC0), derived via mat_mossy_concrete_wall. Steel: Charlotte Baglioni, https://polyhaven.com/a/rusty_corrugated_iron (CC0), derived via mat_rusted_corrugated_metal. Exact provider URLs documented in each original job SOURCE.md. No brick, neon or emissives. Native vision only; no Studio integration.

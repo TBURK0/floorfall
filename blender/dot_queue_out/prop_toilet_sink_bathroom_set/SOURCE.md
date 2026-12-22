@@ -1,0 +1,11 @@
+# Bathroom fixtures: flat and service station
+
+All retained geometry donors are creator-reported CC0 at 3DAssets.dev, which discloses AI-assisted donor modeling. CC0 deed https://creativecommons.org/publicdomain/zero/1.0/.
+- A WC flush part / dimensional donor: https://3dassets.dev/assets/cozy-home-interiors-toilet-a3169629  https://cdn.3dassets.dev/assets/17194/v1/model.glb.
+- B WC lid and hinge donor: https://3dassets.dev/assets/fitted-kitchen-and-bathroom-builder-wc-back-to-wall-d02a8d04  https://cdn.3dassets.dev/assets/17871/v1/model.glb.
+- A mixer donor: https://3dassets.dev/assets/suburban-outbreak-interiors-bathroom-basin-bf004956  https://cdn.3dassets.dev/assets/19988/v1/model.glb.
+- B mixer donor: https://3dassets.dev/assets/squash-club-and-racket-workshop-washbasin-84eb8ca8  https://cdn.3dassets.dev/assets/29772/v1/model.glb.
+
+Both deeply hollow sanitary bowls, frames, trap and supports are newly modeled here. Porcelain coating generated in Blender script with periodic weathering from the approved sibling mat_mossy_concrete_wall agglomeration albedo as a grayscale mask. Shared CC0 masonry/steel/wood PBR origins in exact sibling mat_mossy_concrete_wall, mat_corroded_steel_plate and mat_rotted_wood_planks SOURCE.md, with their exact provider URLs and license terms. No blood effects, power or neon content. Continuous arc-length UV reduces stretch over rolled bowls; mouth cavity is geometry. The station has a fixed lifted lid and a recessed supported basin; domestic version uses a slightly ajar vanity. Source hues are softly aged, not white tile seams on ceramic.
+
+Fresh Blender FBX reimport: A basin/WC 5,396 / 5,576 tris, B 5,936 / 5,504. Two named metric objects each, zero collapsed UV triangles, at least nine decoded 2K maps each, 18 verified downward surface samples per variant demonstrate deep working volumes in both basins and toilet pans (nine each, start positions isolate cavity below projected taps). Three actual Blender PNGs inspected. Artist scene collision, plumbing simulation, lid animation and Roblox are not tested.

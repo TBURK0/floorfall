@@ -1,0 +1,133 @@
+{
+  "status": "candidate only",
+  "units": "meters",
+  "modules": {
+    "PrecastWindowBank": {
+      "fbx": "PrecastWindowBank.fbx",
+      "triangles": 2596,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_m": [
+        -3.2799999713897705,
+        -0.35999998450279236,
+        0.0
+      ],
+      "max_m": [
+        3.2799997329711914,
+        0.5,
+        7.8525004386901855
+      ],
+      "materials": [
+        "Damp precast",
+        "Dusty dark glass",
+        "Blackened angle steel",
+        "Oxidized cladding"
+      ]
+    },
+    "ShutterCanopy": {
+      "fbx": "ShutterCanopy.fbx",
+      "triangles": 1364,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_m": [
+        -3.184999942779541,
+        -1.170861005783081,
+        -0.11000001430511475
+      ],
+      "max_m": [
+        3.185000419616699,
+        0.581000030040741,
+        2.8400001525878906
+      ],
+      "materials": [
+        "Damp precast",
+        "Oxidized cladding",
+        "Blackened angle steel",
+        "Dusty dark glass"
+      ]
+    },
+    "AnchoredFireEscape": {
+      "fbx": "AnchoredFireEscape.fbx",
+      "triangles": 11000,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_m": [
+        -3.1649999618530273,
+        -2.1440000534057617,
+        1.4081213474273682
+      ],
+      "max_m": [
+        3.1649999618530273,
+        -0.1709999442100525,
+        6.690018177032471
+      ],
+      "materials": [
+        "Blackened angle steel",
+        "Oxidized cladding",
+        "Clinging growth"
+      ]
+    },
+    "PrecastLouverBank": {
+      "fbx": "PrecastLouverBank.fbx",
+      "triangles": 2156,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_m": [
+        -3.2799999713897705,
+        -0.2199999988079071,
+        0.0
+      ],
+      "max_m": [
+        3.2799999713897705,
+        0.5,
+        7.820000171661377
+      ],
+      "materials": [
+        "Damp precast",
+        "Dusty dark glass",
+        "Oxidized cladding",
+        "Blackened angle steel"
+      ]
+    },
+    "SetbackCornerSocket": {
+      "fbx": "SetbackCornerSocket.fbx",
+      "triangles": 440,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_m": [
+        -0.6499999761581421,
+        -0.27250000834465027,
+        0.0
+      ],
+      "max_m": [
+        0.7249999046325684,
+        1.2949999570846558,
+        7.800000190734863
+      ],
+      "materials": [
+        "Damp precast",
+        "Blackened angle steel"
+      ]
+    }
+  },
+  "matching_offsets_m": {
+    "setback": 0.88,
+    "closed_corner_nominal_width": 1.27
+  },
+  "lights": []
+}

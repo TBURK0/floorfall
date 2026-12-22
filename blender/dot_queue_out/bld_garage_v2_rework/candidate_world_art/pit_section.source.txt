@@ -1,0 +1,31 @@
+# Omit just the affected grade cell: four solids leave a real 1.16 x 3.64 m through opening.
+PIT=(13.55,15.0)
+for x in (2.75,8.15,13.55,18.95):
+ for y in (3,9,15,21):
+  if (x,y)==PIT:continue
+  block('Grade_WetPrecast',(x,y,-.13),(5.37,5.94,.26),con)
+px,py=PIT
+for s in (-1,1):
+ block('PitFlank_SlabReturn',(px+s*1.6325,py,-.13),(2.105,5.94,.26),con)
+ block('PitEnd_SlabReturn',(px,py+s*2.395,-.13),(1.16,1.15,.26),con)
+ block('PitLinedWall',(px+s*.68,py,-.79),(.20,3.83,1.58),con)
+ block('PitLinedEnd',(px,py+s*1.91,-.79),(1.56,.18,1.58),con)
+block('Pit_DrainBed',(px,py,-1.70),(1.56,4.0,.24),con)
+for s in (-1,1):
+ x=px+s*.81
+ for i in range(4):
+  y=py-1.75+i*1.17
+  block('PitGuard_Footplate',(x,y,.023),(.17,.18,.047),met)
+  rod('PitGuard_Stanchion',(x,y,.04),(x,y,1.025),.025,met)
+ for h in (.47,1.02):rod('PitGuard_ContinuousHandrail',(x,py-1.79,h),(x,py+1.79,h),.033,met)
+# Close the north head; south ladder is accessed through a narrow visually marked safety gate.
+for h in (.47,1.02):rod('PitGuard_ClosedNorthHead',(px-.81,py+1.79,h),(px+.81,py+1.79,h),.03,met)
+for s in (-1,1):
+ x=px+s*.21
+ rod('PitLadder_FixedRail',(x,py-1.62,-1.61),(x,py-1.73,.61),.022,met)
+for i in range(7):
+ z=-1.49+i*.275
+ rod('PitLadder_Rung',(px-.21,py-1.64,z),(px+.21,py-1.64,z),.014,met)
+marker('InspectionPit_SouthLadder',(px,py-1.93,0),'inspection-pit ladder')
+marker('InspectionPit_GuardedEastBypass',(px+1.62,py,0),'see 1.27 m clear design corridor to stair zone')
+

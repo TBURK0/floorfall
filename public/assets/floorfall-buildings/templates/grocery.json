@@ -1,0 +1,298 @@
+{
+  "id": "grocery",
+  "name": "Grocery",
+  "bounds": [
+    27.5,
+    6.5,
+    22.5
+  ],
+  "spawn": [
+    0.0,
+    1.7,
+    15.0
+  ],
+  "floors": 1,
+  "basements": 0,
+  "colliders": [
+    {
+      "x": 0.0,
+      "z": 0.0,
+      "w": 28.125,
+      "d": 23.125,
+      "yMin": 6.5,
+      "yMax": 6.74
+    },
+    {
+      "x": -8.125,
+      "z": 11.25,
+      "w": 11.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": 8.125,
+      "z": 11.25,
+      "w": 11.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": 0.0,
+      "z": 11.25,
+      "w": 5.0,
+      "d": 0.3125,
+      "yMin": 4.800000000000001,
+      "yMax": 6.5
+    },
+    {
+      "x": -7.625000000000001,
+      "z": -11.25,
+      "w": 12.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": 7.625000000000001,
+      "z": -11.25,
+      "w": 12.25,
+      "d": 0.3125,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": 0.0,
+      "z": -11.25,
+      "w": 3.0,
+      "d": 0.3125,
+      "yMin": 4.800000000000001,
+      "yMax": 6.5
+    },
+    {
+      "x": -13.75,
+      "z": 0.0,
+      "w": 0.3125,
+      "d": 22.5,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": 13.75,
+      "z": 0.0,
+      "w": 0.3125,
+      "d": 22.5,
+      "yMin": 0.0,
+      "yMax": 6.5
+    },
+    {
+      "x": -8.75,
+      "z": 0.0,
+      "w": 1.125,
+      "d": 7.5,
+      "yMin": 0.0,
+      "yMax": 1.45
+    },
+    {
+      "x": -3.75,
+      "z": 0.0,
+      "w": 1.125,
+      "d": 7.5,
+      "yMin": 0.0,
+      "yMax": 1.45
+    },
+    {
+      "x": 1.25,
+      "z": 0.0,
+      "w": 1.125,
+      "d": 7.5,
+      "yMin": 0.0,
+      "yMax": 1.45
+    },
+    {
+      "x": 6.25,
+      "z": 0.0,
+      "w": 1.125,
+      "d": 7.5,
+      "yMin": 0.0,
+      "yMax": 1.45
+    },
+    {
+      "x": -10.0,
+      "z": -8.75,
+      "w": 3.0,
+      "d": 1.125,
+      "yMin": 0.0,
+      "yMax": 2.3
+    },
+    {
+      "x": -6.25,
+      "z": -8.75,
+      "w": 3.0,
+      "d": 1.125,
+      "yMin": 0.0,
+      "yMax": 2.3
+    },
+    {
+      "x": 5.0,
+      "z": -8.75,
+      "w": 3.0,
+      "d": 1.125,
+      "yMin": 0.0,
+      "yMax": 2.3
+    },
+    {
+      "x": -8.75,
+      "z": 6.25,
+      "w": 1.625,
+      "d": 2.25,
+      "yMin": 0.0,
+      "yMax": 1.2
+    },
+    {
+      "x": -3.75,
+      "z": 6.25,
+      "w": 1.625,
+      "d": 2.25,
+      "yMin": 0.0,
+      "yMax": 1.2
+    },
+    {
+      "x": 3.75,
+      "z": 6.25,
+      "w": 1.625,
+      "d": 2.25,
+      "yMin": 0.0,
+      "yMax": 1.2
+    }
+  ],
+  "platforms": [],
+  "ramps": [],
+  "slots": [
+    {
+      "id": "grocery-receiving",
+      "buildingId": "grocery",
+      "kind": "loot",
+      "position": [
+        -8.75,
+        0,
+        -6.25
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        -8.75,
+        0,
+        -4.375
+      ]
+    },
+    {
+      "id": "grocery-cold-chain",
+      "buildingId": "grocery",
+      "kind": "loot",
+      "position": [
+        1.25,
+        0,
+        -8.75
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        1.25,
+        0,
+        -6.875
+      ]
+    },
+    {
+      "id": "grocery-checkout",
+      "buildingId": "grocery",
+      "kind": "loot",
+      "position": [
+        7.5,
+        0,
+        6.25
+      ],
+      "reservedSize": [
+        1.5,
+        1.4,
+        1.5
+      ],
+      "spawnChance": 1,
+      "lootTable": "supplies",
+      "approach": [
+        7.5,
+        0,
+        8.125
+      ]
+    },
+    {
+      "id": "grocery-refrigeration",
+      "buildingId": "grocery",
+      "kind": "special",
+      "position": [
+        10.0,
+        0,
+        -7.5
+      ],
+      "reservedSize": [
+        2.0,
+        2.2,
+        2.0
+      ],
+      "spawnChance": 0.35,
+      "lootTable": "supplies",
+      "approach": [
+        10.0,
+        0,
+        -5.625
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "interior",
+      "position": [
+        0.0,
+        5.6499999999999995,
+        2.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "interior",
+      "position": [
+        0.0,
+        5.6499999999999995,
+        -2.0
+      ],
+      "color": "#d6eaff",
+      "intensity": 130,
+      "distance": 15
+    },
+    {
+      "kind": "street",
+      "position": [
+        13.549999999999997,
+        4.5,
+        13.25
+      ],
+      "color": "#ffda96",
+      "intensity": 90,
+      "distance": 15
+    }
+  ],
+  "floorHeight": 5.6
+}

@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OUTSIDE THE WALL — PLAYTEST 24 / RETRO SURVIVAL HORROR</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head><body>
+<canvas id="game"></canvas>
+<div id="menu"><div class="eyebrow">PLAYTEST 24 — RETRO SURVIVAL HORROR</div><h1>OUTSIDE<br><span>THE WALL</span></h1><p>Movement first. No enemies, loot or time pressure. Test downhill ramp slides, launch pads, flintlock recoil boosts, wall jumps, and sideways peeking.</p><section id="class-select" aria-label="Choose a playable class">
+ <div class="class-section-heading"><strong>CHOOSE YOUR CLASS</strong><span>Each class keeps the Playtest 14 camera and core movement.</span></div>
+ <div class="class-grid">
+  <button type="button" class="class-card selected" data-class="basic" aria-pressed="true">
+   <span class="class-icon">◈</span><strong>BASIC</strong><span class="class-role">GENERALIST</span>
+   <span class="class-card-desc">Pure movement baseline. Short momentum step.</span><span class="class-ability-tag">F · MOMENTUM STEP</span>
+  </button>
+  <button type="button" class="class-card" data-class="crafter" aria-pressed="false">
+   <span class="class-icon">⌘</span><strong>CRAFTER</strong><span class="class-role">SUPPORT / BUILDER</span>
+   <span class="class-card-desc">Deploy temporary launch pads for traversal.</span><span class="class-ability-tag">F · FIELD LAUNCH PAD</span>
+  </button>
+  <button type="button" class="class-card" data-class="fighter" aria-pressed="false">
+   <span class="class-icon">✦</span><strong>FIGHTER</strong><span class="class-role">FRONTLINE</span>
+   <span class="class-card-desc">Explosive forward charge for closing gaps.</span><span class="class-ability-tag">F · BREACH RUSH</span>
+  </button>
+  <button type="button" class="class-card" data-class="acrobat" aria-pressed="false">
+   <span class="class-icon">⤴</span><strong>ACROBAT</strong><span class="class-role">MOBILITY</span>
+   <span class="class-card-desc">Extra aerial control, higher rebounds and air dash.</span><span class="class-ability-tag">F · AIR DASH</span>
+  </button>
+ </div>
+ <div id="class-detail">
+  <div><span class="class-detail-label">SELECTED CLASS</span><strong id="selected-class-name">BASIC</strong><span id="selected-class-role">The Generalist</span></div>
+  <div class="class-detail-copy"><span id="selected-class-description">Your original Playtest 14 movement.</span><span class="class-detail-label">PASSIVE</span><span id="selected-class-passive">Baseline movement.</span></div>
+  <div class="class-detail-copy"><span class="class-detail-label">ABILITY [F]</span><strong id="selected-class-ability">Momentum Step</strong><span id="selected-class-ability-description">Short directional burst.</span></div>
+ </div>
+</section>
+<div id="world-portal">
+ <div class="world-portal-info"><strong>PROCEDURAL CITY / FIRST WORLD PLAYTEST</strong><span>Multi-block hospitals and compounds · clustered housing · local roads · parks · river bridges · traversable multi-floor buildings and basements</span></div>
+ <div class="world-portal-controls"><label for="world-seed">WORLD SEED</label><input id="world-seed" value="outside-the-wall-001" spellcheck="false" maxlength="60">
+ <button type="button" id="world-launch">GENERATE & EXPLORE WORLD ↗</button><button type="button" id="world-random">RANDOM SEED</button><button type="button" id="world-house-launch">RESIDENTIAL HOUSE VISUAL TEST ↗</button><a id="house-showroom-link" class="house-showroom-link" href="house-showroom.html">RETRO HOUSE 3D SHOWROOM ↗</a></div>
+ <p id="world-load-status" hidden></p>
+</div>
+<a class="map-preview-link" href="index.html?world=1&amp;templates=1&amp;match=1">PLAY FLOORFALL · RESOURCE WARS ↗</a><a class="map-preview-link" href="building-playtest.html">PLAY BLENDER BUILDINGS · FIRST PERSON ↗</a><button id="start">ENTER MOVEMENT LAB</button><a class="map-preview-link" href="map-preview.html">OPEN 2D WORLD SCHEMA PREVIEW ↗</a><p id="load-error" hidden role="alert"></p><p class="muted">F class ability · B change class · G laser scanner · M tactical map · Left click cannon recoil · V toggle POV · Q/E lean · WASD move · Mouse look · Shift sprint · Space jump · Hold Ctrl crouch / slide · Hold Space at wall to slow descent · Tap Space again at wall to rebound · F3 camera debug · F9 retro rendering · C tune settings</p></div>
+<div id="hud" hidden><div id="motion-vignette" aria-hidden="true"></div><div id="motion-flash" aria-hidden="true"></div><div id="camera-debug" hidden></div><div id="top"><div><strong>OUTSIDE THE WALL</strong><small>PLAYTEST 22 — OPEN HOUSE INTERIORS</small></div><div class="counter speed-counter">SPEED <b id="speed">0</b><div id="speed-track"><div id="speed-fill"></div></div></div><div class="counter">STATE <b id="state">IDLE</b></div><div class="counter class-counter">CLASS <b id="class-name">BASIC</b></div><div class="counter">VIEW <b id="view">THIRD PERSON</b></div><div class="counter">FPS <b id="fps">—</b></div></div><div id="crosshair">+</div><div id="recon-crosshair" hidden><div class="recon-reticle">◇</div><div id="recon-target">AIM AT A BUILDING OR TECH</div></div><div id="ability-panel"><span id="ability-key">F</span><div><strong id="ability-name">MOMENTUM STEP</strong><small id="ability-status">READY · PRESS F</small></div></div><div id="ability-note" hidden></div><div id="bottom"><div id="hint">Movement sandbox · Tune the feel before world design</div><div id="status">Left click cannon recoil · V toggle POV · Q/E lean · WASD move · Mouse look · Shift sprint · Space jump · Hold Ctrl crouch / slide · Hold Space at wall to slow descent · Tap Space again at wall to rebound · F3 camera debug · C camera + movement settings</div></div><div id="lockhint" hidden>CLICK GAME TO RESUME MOUSE LOOK</div><button id="toggle">SETTINGS [C]</button><button id="change-class">CLASS [B]</button><button id="recon-tool">SCANNER [G]</button><button id="recon-open">TEAM MAP [M]</button><div id="recon-state">SCANNER STOWED · PRESS G</div><div id="recon-feed" aria-live="polite"></div>
+<section id="sandbox-crafting" aria-label="Sandbox equipment"><div>HEALTH <b id="health">100</b> · CRYSTAL <b id="crystal">50</b></div><div>SATCHEL <b id="satchel">0/12</b> · <span id="satchel-detail">empty</span></div><div id="body-mods">BARE</div><small>Workbench / Forge: number keys · X Heat · K test death</small></section>
+<div id="bench-panel" hidden><strong>WORKBENCH</strong><div id="bench-list"></div></div><div id="forge-panel" hidden><strong>CRYSTAL FORGE</strong><div id="forge-list"></div></div>
+<div id="world-panel" hidden><div class="world-panel-tag">PROCEDURAL CITY · PLAYTEST 22</div>
+ <strong id="world-district">OUTER NEIGHBORHOODS</strong><div id="world-interior">STREETS / PUBLIC SPACE</div>
+ <div id="world-chunks">LOADING DISTRICTS…</div>
+ <div id="world-perf">ACTUAL FPS + FRAME HITCHES · READY</div>
+<div id="retro-status">RETRO 288P · DITHER · F9 TO TOGGLE ORIGINAL</div>
+ <div id="world-total">CALCULATING BUILDING QUOTAS…</div>
+ <div class="world-seed-row">SEED <span id="world-seed-value">—</span></div>
+ <div class="world-home-note"><strong>RESIDENTIAL REFERENCE / QUALITY PLAYTEST</strong><span>Clear central routes · sparse nonblocking furniture · flat floor details · cellar</span></div>
+<button id="world-house" type="button">VISIT REFERENCE HOUSE [H]</button>
+<div class="world-dev-heading">LOCATION INSPECTOR / PLAYTEST ONLY</div>
+<div class="world-dev-controls"><select id="world-jump-target" aria-label="Site type to inspect"><option value="">SELECT A LOCATION…</option></select><button id="world-jump" type="button">VISIT SITE [T]</button></div>
+<div class="world-dev-controls"><button id="world-colliders" type="button">SHOW COLLIDERS [F6]</button></div>
+<div class="world-dev-controls"><button id="house-qa-open" type="button">VISUAL QUALITY STUDIO [F8]</button></div>
+<div id="world-collider-status">COLLISION WIREFRAME · OFF</div>
+<button id="world-reroll" type="button">NEW WORLD [N]</button>
+ <a href="index.html">RETURN TO MOVEMENT LAB ↗</a>
+</div></div>
+<section id="house-qa-panel" hidden aria-label="Residential house visual quality studio">
+<div class="house-qa-header"><div><span class="house-qa-eyebrow">OUTSIDE THE WALL / PLAYTEST 21</span><strong>HOUSE VISUAL STUDIO</strong><small>Real 3D renderer · same house geometry · seven repeatable camera positions</small></div><button id="house-qa-exit" title="Close visual quality studio">×</button></div>
+<div class="house-qa-section-title">VIEWPOINT</div>
+<div class="house-qa-view-grid">
+<button class="house-shot selected" data-view="street">01 · Street</button>
+<button class="house-shot" data-view="front">02 · Porch</button>
+<button class="house-shot" data-view="living">03 · Living</button>
+<button class="house-shot" data-view="kitchen">04 · Kitchen</button>
+<button class="house-shot" data-view="upstairs">05 · Upstairs</button>
+<button class="house-shot" data-view="cellar">06 · Cellar</button>
+<button class="house-shot" data-view="roof">07 · Roof</button>
+</div>
+<div class="house-qa-section-title">LIGHTING STUDY</div>
+<div class="house-qa-light-grid">
+<button class="house-light selected" data-light="day">Overcast day</button>
+<button class="house-light" data-light="dusk">Golden dusk</button>
+<button class="house-light" data-light="night">Blue night</button>
+</div>
+<div id="house-qa-readout" role="status" aria-live="polite">VIEW READY · STREET EXTERIOR</div>
+<button id="house-qa-capture">CAPTURE GAME RENDER AS PNG ↓</button>
+<div class="house-qa-helper">F8 exit studio · F6 collision geometry · Export captures the canvas without controls · No images are artificially generated</div>
+</section>
+<section id="recon-map" hidden aria-label="Team reconnaissance map">
+ <div class="recon-header"><div><small>RECONNAISSANCE / LOCAL TEAM INTEL PROTOTYPE</small><h2>TACTICAL TEAM MAP</h2><p>Unknown territory is obscured. Walk to survey; laser-tag buildings or technology to create labeled pins.</p></div><button id="recon-close">CLOSE [M]</button></div>
+ <div class="recon-layout"><canvas id="recon-canvas" width="720" height="720" aria-label="Exploration map; click to add a labeled waypoint"></canvas>
+ <aside><strong id="recon-count">0 TEAM MARKERS</strong><p><b>G</b> Equip / stow laser scanner<br><b>Left click</b> Tag aimed structure, loot, or technology<br><b>M</b> Open / close tactical map<br><b>Click map</b> Place a custom labeled waypoint</p><div class="recon-notice">SIMULATED TEAM INTEL · This single-player prototype shows what teammates would receive. Multiplayer synchronization is not implemented yet.</div><button id="recon-clear">CLEAR TEAM PINS</button></aside></div>
+</section>
+<section id="settings" hidden><div class="camera-heading"><strong>SPRING CAMERA + MOVEMENT LAB</strong><button id="close">×</button></div><p>Changes apply instantly. Rotation and position use separate damping; F3 shows collision and mouse diagnostics.</p>
+<label>Camera distance <output id="v-distance"></output><input type="range" id="s-distance" min="3" max="20" step="0.5"></label>
+<label>Camera pivot height <output id="v-height"></output><input type="range" id="s-height" min="0.5" max="5" step="0.1"></label>
+<label>Fixed camera angle <output id="v-angle"></output><input type="range" id="s-angle" min="-15" max="55" step="1"></label>
+<label>Field of view <output id="v-fov"></output><input type="range" id="s-fov" min="45" max="110" step="1"></label>
+<label>Shoulder offset <output id="v-shoulder"></output><input type="range" id="s-shoulder" min="-3" max="3" step="0.1"></label>
+<label>Mouse sensitivity <output id="v-sensitivity"></output><input type="range" id="s-sensitivity" min="0.2" max="3" step="0.1"></label>
+<label>Walk speed <output id="v-walk"></output><input type="range" id="s-walk" min="3" max="18" step="0.5"></label>
+<label>Sprint speed <output id="v-sprint"></output><input type="range" id="s-sprint" min="7" max="28" step="0.5"></label>
+<label>Acceleration <output id="v-accel"></output><input type="range" id="s-accel" min="2" max="30" step="1"></label>
+<label>Jump strength <output id="v-jump"></output><input type="range" id="s-jump" min="4" max="17" step="0.5"></label>
+<label>Slide boost <output id="v-slideBoost"></output><input type="range" id="s-slideBoost" min="1" max="2.5" step=".05"></label><label>Slide friction <output id="v-slideFriction"></output><input type="range" id="s-slideFriction" min=".2" max="7" step=".2"></label><label>Air control <output id="v-airControl"></output><input type="range" id="s-airControl" min="1" max="20" step=".5"></label><label>Wall slide speed <output id="v-wallSlideSpeed"></output><input type="range" id="s-wallSlideSpeed" min=".5" max="8" step=".5"></label><label>Wall rebound <output id="v-wallRebound"></output><input type="range" id="s-wallRebound" min="3" max="20" step=".5"></label><label>Wall jump reach <output id="v-wallBuffer"></output><input type="range" id="s-wallBuffer" min=".1" max="2" step=".1"></label><label>Jump timing buffer <output id="v-jumpBuffer"></output><input type="range" id="s-jumpBuffer" min=".05" max=".35" step=".01"></label><label>Air drag <output id="v-airDrag"></output><input type="range" id="s-airDrag" min="0" max="4" step=".05"></label><label>Ground drag <output id="v-groundDrag"></output><input type="range" id="s-groundDrag" min="1" max="20" step=".5"></label><label>Falling gravity multiplier <output id="v-fallGravity"></output><input type="range" id="s-fallGravity" min="1" max="3" step=".1"></label><label>Lean angle <output id="v-lean"></output><input type="range" id="s-lean" min="0" max="25" step="1"></label><label>Wall rebound vertical lift <output id="v-wallLift"></output><input type="range" id="s-wallLift" min=".4" max="2" step=".05"></label><label>Lean camera side shift <output id="v-leanShift"></output><input type="range" id="s-leanShift" min="0" max="6" step=".25"></label><label>Ramp acceleration <output id="v-rampBoost"></output><input type="range" id="s-rampBoost" min="0" max="55" step="1"></label><label>Jump pad power <output id="v-padPower"></output><input type="range" id="s-padPower" min="5" max="35" step=".5"></label><label>Cannon recoil force <output id="v-cannonForce"></output><input type="range" id="s-cannonForce" min="5" max="50" step="1"></label><label>Cannon fixed vertical offset <output id="v-cannonUp"></output><input type="range" id="s-cannonUp" min="0" max="20" step=".5"></label><label>Cannon vertical recoil scale <output id="v-cannonVertical"></output><input type="range" id="s-cannonVertical" min="0" max="1.5" step=".05"></label><label>Cannon cooldown <output id="v-cannonCooldown"></output><input type="range" id="s-cannonCooldown" min=".2" max="3" step=".1"></label>
+<div class="settings-subheading">CAMERA STABILITY</div>
+<label>Camera rotation smoothing (seconds) <output id="v-cameraTurnLag"></output><input type="range" id="s-cameraTurnLag" min=".005" max=".20" step=".005"></label>
+<label>Camera follow smoothing (seconds) <output id="v-cameraFollowLag"></output><input type="range" id="s-cameraFollowLag" min=".01" max=".30" step=".005"></label>
+<label>Collision probe radius <output id="v-cameraRadius"></output><input type="range" id="s-cameraRadius" min=".08" max=".6" step=".02"></label>
+<div class="settings-subheading">MOMENTUM FEEDBACK</div>
+<label>Speed FOV increase (degrees) <output id="v-speedFov"></output><input type="range" id="s-speedFov" min="0" max="16" step=".5"></label>
+<label>Directional camera bank (degrees) <output id="v-turnBank"></output><input type="range" id="s-turnBank" min="0" max="5" step=".1"></label>
+<label>Movement camera bob <output id="v-motionBob"></output><input type="range" id="s-motionBob" min="0" max=".12" step=".005"></label>
+<label>Landing camera dip <output id="v-landingKick"></output><input type="range" id="s-landingKick" min="0" max=".5" step=".01"></label>
+<label>Overall visual effects intensity <output id="v-visualFX"></output><input type="range" id="s-visualFX" min="0" max="1.5" step=".05"></label>
+<textarea id="report" readonly rows="14"></textarea><div class="camera-actions"><button id="copy">COPY SETTINGS</button><button id="reset">RESET</button></div></section>
+<script>
+(function(){
+ const note=(message)=>{
+  const el=document.getElementById('load-error');
+  if(!el)return;
+  el.hidden=false;
+  el.textContent='LOAD ERROR: '+(message||'Script failed to start')+'. Open the browser console (F12) for details.';
+ };
+ window.addEventListener('error',event=>{
+  if(!document.getElementById('hud')?.hidden)return;
+  note(event.message || 'Could not load the movement module');
+ });
+ window.addEventListener('unhandledrejection',event=>{
+  if(!document.getElementById('hud')?.hidden)return;
+  note(String(event.reason?.message || event.reason || 'Module rejected'));
+ });
+})();
+</script><script type="module" src="movement.js"></script></body></html>

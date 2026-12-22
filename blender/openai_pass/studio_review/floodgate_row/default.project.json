@@ -1,0 +1,24 @@
+{
+  "name": "FloorfallFloodgateRow",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace"
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "Future"
+      }
+    },
+    "ServerScriptService": {
+      "$path": "server"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$path": "client"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+
+# Grade office: 3.4 x 3.6 m envelope, 1.0 m clear door facing north, 2.2 m clear height.
+for x in (1.14,4.54):
+ block('Office_SideWall',(x,17.72,1.48),(.18,3.6,2.96),con)
+block('Office_BackWall',(2.84,15.94,1.48),(3.4,.18,2.96),pan)
+for x in (1.725,3.955):
+ block('Office_DoorSideReturn',(x,19.50,1.48),(1.23,.18,2.96),con)
+block('Office_TrueDoorLintel',(2.84,19.50,2.58),(1.0,.18,.76),con)
+for s in (-1,1):block('Office_ThinDoorTrim',(2.84+s*.53,19.49,1.098),(.06,.25,2.196),met)
+block('Office_ClosedCeiling_3m',(2.84,17.72,3.05),(3.56,3.72,.18),con)
+block('Office_FadedWallDesk',(2.78,16.33,.88),(1.67,.61,.13),pan)
+for x in (2.10,3.46):block('Office_DeskLeg',(x,16.33,.41),(.09,.57,.82),met)
+block('Office_DeadWallTerminal',(1.48,17.21,1.39),(.23,.58,.49),pan)
+block('Office_ScorchedInactiveFace',(1.605,17.21,1.40),(.025,.43,.33),dark)
+marker('Office_DoorNorth_1mBy2p2m',(2.84,19.62,0),'door')
+marker('Office_DeskSalvageSlot',(2.72,16.36,.96),'chest-slot')
+

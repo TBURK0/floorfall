@@ -1,0 +1,3 @@
+# Rowhouse A source candidate
+Original walled-city row lodging splice, not a townhouse. References 7.jpg and 11.jpg informed compressed passage, canopy layers, steel braces, cables and service volume; no brick, image bytes, vivid lighting or brands are incorporated. No other model imported. Route and treads are manifest data for later exact authoring and FBX verification, not proof that the asset is already walkable.
+Concrete Moss (Rob Tuytel): https://polyhaven.com/a/concrete_moss ; Rusty Metal Sheet (Amal Kumar): https://polyhaven.com/a/rusty_metal_sheet ; both CC0 https://polyhaven.com/license . These are verified 2K sibling maps from mat_mossy_concrete_wall and mat_corroded_steel_plate; exact source pins in those files. No outside-list dependencies.

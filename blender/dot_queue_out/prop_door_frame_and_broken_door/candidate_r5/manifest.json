@@ -1,0 +1,140 @@
+[
+  {
+    "variant": "A_splintered_service_door",
+    "source_fbx": "Door_DoorFrame_Broken_Single_1.fbx",
+    "metric": {
+      "extents": [
+        [
+          -2.2281,
+          -1.3753,
+          -0.0005
+        ],
+        [
+          0.6845,
+          0.4637,
+          2.2505
+        ]
+      ],
+      "units": "1 Blender unit = 1 m",
+      "Z_up": true,
+      "hinge_pivot_m": [
+        -0.539,
+        -0.134,
+        0.0
+      ],
+      "nominal_opening_min_m": [
+        1.08,
+        2.15
+      ]
+    },
+    "triangles": 15756,
+    "groups": {
+      "frame": [
+        "FRAME_static_metric_three_sided_jamb"
+      ],
+      "leaf": [
+        "LEAF_hinged_open_split_assembly"
+      ],
+      "debris": [
+        "DEBRIS_side_bay_original_fragments"
+      ]
+    },
+    "probe_street_plane": {
+      "rays": 45,
+      "blocked": 0,
+      "width_sample_m": 0.74,
+      "height_top_sample_m": 2.1
+    },
+    "relative_maps": {
+      "Wood": [
+        "wood_albedo.png",
+        "wood_normal_gl.png",
+        "wood_roughness.png"
+      ],
+      "Steel": [
+        "steel_albedo.png",
+        "steel_normal_gl.png",
+        "steel_roughness.png"
+      ],
+      "Paint": [
+        "paint_albedo.png",
+        "paint_normal_gl.png",
+        "paint_roughness.png"
+      ],
+      "Masonry": [
+        "masonry_albedo.png",
+        "masonry_normal_gl.png",
+        "masonry_roughness.png"
+      ]
+    }
+  },
+  {
+    "variant": "B_utility_door_torn_open",
+    "source_fbx": "Door_DoorFrame_Broken_single_2.fbx",
+    "metric": {
+      "extents": [
+        [
+          -0.5845,
+          -0.4405,
+          -0.0005
+        ],
+        [
+          2.0244,
+          1.8721,
+          2.2505
+        ]
+      ],
+      "units": "1 Blender unit = 1 m",
+      "Z_up": true,
+      "hinge_pivot_m": [
+        0.439,
+        -0.134,
+        0.0
+      ],
+      "nominal_opening_min_m": [
+        0.88,
+        2.15
+      ]
+    },
+    "triangles": 15948,
+    "groups": {
+      "frame": [
+        "FRAME_static_metric_three_sided_jamb"
+      ],
+      "leaf": [
+        "LEAF_hinged_open_split_assembly"
+      ],
+      "debris": [
+        "DEBRIS_side_bay_original_fragments"
+      ]
+    },
+    "probe_street_plane": {
+      "rays": 45,
+      "blocked": 0,
+      "width_sample_m": 0.74,
+      "height_top_sample_m": 2.1
+    },
+    "relative_maps": {
+      "Wood": [
+        "wood_albedo.png",
+        "wood_normal_gl.png",
+        "wood_roughness.png"
+      ],
+      "Steel": [
+        "steel_albedo.png",
+        "steel_normal_gl.png",
+        "steel_roughness.png"
+      ],
+      "Paint": [
+        "paint_albedo.png",
+        "paint_normal_gl.png",
+        "paint_roughness.png"
+      ],
+      "Masonry": [
+        "masonry_albedo.png",
+        "masonry_normal_gl.png",
+        "masonry_roughness.png"
+      ]
+    }
+  }
+]

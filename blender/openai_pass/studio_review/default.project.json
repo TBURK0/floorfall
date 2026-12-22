@@ -1,0 +1,96 @@
+{
+  "name": "FloorfallStreetReview",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "shared"
+      }
+    },
+    "ServerScriptService": {
+      "$path": "server"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$path": "client"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace"
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "Future"
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "TexSA": {
+        "$className": "Folder",
+        "tex_tenement": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://122432949972847"
+          }
+        },
+        "tex_industrial": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://134948796788752"
+          }
+        },
+        "tex_concrete": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://132167798619696"
+          }
+        },
+        "tex_corp": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://90616804174265"
+          }
+        },
+        "board": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://106503721768640"
+          }
+        },
+        "concrete": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://75963282060547"
+          }
+        },
+        "rust": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://140610355113194"
+          }
+        },
+        "ivory": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://108225628483010"
+          }
+        },
+        "brick": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://131899307612301"
+          }
+        },
+        "zinc": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://90257342991929"
+          }
+        }
+      }
+    }
+  }
+}

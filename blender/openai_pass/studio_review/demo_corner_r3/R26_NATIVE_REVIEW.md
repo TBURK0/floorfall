@@ -1,0 +1,8 @@
+# R26 reverse-road review
+Exact place: Floorfall_Photo_Corner_R26.rbxlx; SHA-256 b9c484fbac402f0f9b39a817393c58f1b98fb6b3b78f4e408e6f53eca2f1caab. R25 preserved as independently accepted foreground alley baseline. Standalone local files only; no publish.
+
+C is the identical locked reverse camera. In R25 the pale underside wedge was visible at x about 3–62, y about 514–528 of the 1536 x 816 Studio window. R26 adds continuous curved asphalt on full-width fill behind a grounded utility building, with a stepped roof, plinth and wrapped curb. C actual Play no longer shows the prior under-slab wedge or long sky/floor horizon. Q shifts aim slightly roadward without moving the eye; shows real gap between distant structures and no prior under-floor shape. Far buildings are still less detailed than the hero. B actual Play preserved upper alley layers, warm curb spill and right-hand service bay. No files exported from Studio capture.
+ 
+Studio last log 0.751.0.7511598_20261221T211950Z_Studio_D15E7_last.log: R26 supports/head probes at 21:28:57.651Z side turn 7/7 each and 21:28:57.659Z alley 8/8 each. These inherited probes do not test the newly modeled remote bend guidance. Linking test P uses the separately validated 30-leg junction-to-alley Humanoid route; no validated roof climb or remote road gameplay. H in R25 was an elevated fixed camera only.
+
+Independent review: KEEP exact R26 C for the reverse-road fix. Original wedge and flat cutoff gone in fixed C; physically connected enclosed street turn and close foreground retained. 21:29:32.218Z actual P 30/30, one setup. Left isolated native Play on C. No durable screenshots were exported.

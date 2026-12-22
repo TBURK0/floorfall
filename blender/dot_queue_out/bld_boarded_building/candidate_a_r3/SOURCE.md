@@ -1,0 +1,4 @@
+# Boarded building candidate A provenance
+Original model with live openings in a layered precast wall; selective boards and bars are real geometry. Reference 7.jpg informs narrow overhangs, utility silhouette and perpendicular signs; 11.jpg informs aged damp character and joint depth. No reference imagery/brick added.
+- Concrete Moss by Rob Tuytel, https://polyhaven.com/a/concrete_moss and Rusty Metal Sheet by Amal Kumar, https://polyhaven.com/a/rusty_metal_sheet ; both CC0 at https://polyhaven.com/license. Approved sibling 2K sources mat_mossy_concrete_wall and mat_corroded_steel_plate preserve the exact provider maps and derivatives.
+- Occupied ground, upper, and basement vertical routes intentionally have aligned floor holes, real 20-tread stair geometries, and walkable room intent. Notes and probe coordinates are authored, not validation.

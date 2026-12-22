@@ -1,0 +1,52 @@
+{
+  "triangle_chunks": {
+    "01 Old red pressed brick": 1104,
+    "07 Recess interior": 840,
+    "09 Clouded glass": 108,
+    "06 Oxidized painted trims": 1332,
+    "04 Pale limestone": 240,
+    "03 Sooted carved sandstone": 1500,
+    "08 Old glass deep slate": 756,
+    "10 Dull galvanized rolling gate": 24,
+    "05 Black iron": 3684,
+    "02 Weathered coal-side brick": 156,
+    "12 Walk concrete": 24,
+    "16 Zinc roof": 48,
+    "17 Damp deep-red brick at runoff": 36,
+    "18 Sooted coal brick splashback": 48
+  },
+  "bounds_xyz_studs": [
+    [
+      -14.40999984741211,
+      15.014999389648438
+    ],
+    [
+      -14.680000305175781,
+      14.40999984741211
+    ],
+    [
+      0.0,
+      33.54999923706055
+    ]
+  ],
+  "scale": "1 Blender unit = 1 stud",
+  "route": {
+    "tested_ground_xy_samples": 103,
+    "walk_surface_z": 0.316,
+    "through_bounds": [
+      14,
+      21.3,
+      -82.5,
+      42.5
+    ],
+    "return_bounds": [
+      -23.1,
+      14,
+      -19.6,
+      -14
+    ],
+    "note": "Deck coverage analytical; actual avatar/collision not tested by Blender."
+  },
+  "source": "city-03 geometry reference only; all material/source original. Procedural BSDFs are for Blender; exported base colors not texture-baked.",
+  "unobserved": "North/back plain representative returns, not reconstructed."
+}

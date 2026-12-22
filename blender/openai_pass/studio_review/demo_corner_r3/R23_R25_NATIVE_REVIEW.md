@@ -1,0 +1,7 @@
+# R23–R25 local alley finish
+No changes to the main place or asset queue; nothing published. R23 and R24 preserved. Studio screenshots were inspected during Play, not exported to files.
+
+- R23: 27aff057f20e3a9cb2fc81a315c3475160a5d3bc5f6d319d77f7b6f314936ca4. Independent targeted KEEP: narrower far shoulder made route visible; single original workshop practical begins to lead along curb past the counter. Native P 30/30 twice (21:24:33.014Z and 21:25:05.030Z).
+- R24: c033467e1114c52df6b282efaecb7c033abc66dedffebb82709d1c90f67b6e87. Independent targeted KEEP: raised gallery gave far turn depth; near-right brick shifts to a service recess and quieter concrete. Native P 30/30 (21:26:01.128Z).
+- R25: 24c9ead9a13df6212a81810b71d182c350d443217951cd7df559d03914dbfefc. Native B shows the new grounded utility riser, recessed near service leaf and visible cast lintel, and unchanged lit workshop in middle depth. C reverse retained inherited shell, shutters, curb and warm door, but background still falls away toward a bright seam. H roof bench preserved inherited arched hero and real raised rail; not a roof traversal test. Main street's inherited cyan practical remains; no new alley neon.
+- R25 startup checks: alley 8/8 floor and head, branch 7/7 floor and head. Native log 0.751.0.7511598_20261221T211950Z_Studio_D15E7_last.log. B tracked at the same unchanged camera from R20 (near eye). C reverse, H elevated/roof, P avatar test. No full-game sign-off or exact photo likeness.

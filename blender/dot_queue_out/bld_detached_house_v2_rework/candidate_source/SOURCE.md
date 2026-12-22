@@ -1,0 +1,6 @@
+# Detached-house V2 candidate source
+The original local V1 detached house manifest gives street-facing route, 3.33 studs/m for prop scale, a barricade gap and an upper staircase. V2 is independently authored in metric as a stacked slum yard extension; no V1 files copied into output. The grade-level approach has actual support and a nominally flush threshold; the connected upper stair, housing and shaft are modeled separately from scenic facade service stairs. References refs/7.jpg (tight doorway, dense overhead casing) and refs/11.jpg (fire-escape/leasehold clutter, wet street) are observed style context only, not embedded. No brick, no colored lighting.
+- Poly Haven Concrete Moss / Rob Tuytel: https://polyhaven.com/a/concrete_moss
+- Poly Haven Rusty Metal Sheet / Amal Kumar: https://polyhaven.com/a/rusty_metal_sheet
+- Both CC0: https://polyhaven.com/license. Sources and hashes are additionally preserved in approved sibling material jobs mat_mossy_concrete_wall and mat_corroded_steel_plate whose 2K maps are referenced.
+Source only. A later exact FBX reimport must verify step-free support, ≥2.1m doorway, stair tread/landing clearances, practical count, render quality and format under the stated scope.

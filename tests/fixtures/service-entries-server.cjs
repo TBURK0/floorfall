@@ -1,0 +1,3 @@
+// Only starting supplies/positions are seeded; entry checks, collision, costs and snapshots are production.
+const {FloorfallMatch}=require('../../lib/floorfall-match.cjs'),join=FloorfallMatch.prototype.join;
+FloorfallMatch.prototype.join=function(...args){const p=join.apply(this,args);if(args[0].startsWith('Entry QA')&&!p.entryFixture){p.entryFixture=true;this.npcs=[];const e=this.entries.find(e=>e.building===(this.seed.endsWith('WK')?'workshop':this.seed.endsWith('CAP')?'capitol_beacon':'small_warehouse'));p.position=[e.box.x,0,e.box.z-2.4];p.inventory={scrap:8,battery:3,parts:3}}return p};require('../../server.js');

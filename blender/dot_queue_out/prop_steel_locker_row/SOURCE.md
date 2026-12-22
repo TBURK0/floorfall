@@ -1,0 +1,9 @@
+# Floorfall steel locker rows
+CC0 1.0 3DAssets.dev donor models, both with creator-reported AI tooling, license https://creativecommons.org/publicdomain/zero/1.0/:
+- Full-height Club Locker https://3dassets.dev/assets/curling-club-and-ice-maintenance-club-locker-f8d03291, exact https://cdn.3dassets.dev/assets/31276/v1/model.glb, SHA-256 e1e5e7fadd05eb3bf2210e19d261388c1003fbb1a83bd125671b4bf4b5a023bd.
+- Staff locker bank with open door https://3dassets.dev/assets/office-lobby-and-facilities-staff-locker-bank-open-207d0929; exact https://cdn.3dassets.dev/assets/26256/v1/model.glb, SHA-256 4a14728433136de84900522b1e6bc110b78739af1e5648b37246b00202bc1655.
+- Rusty Metal Sheet https://polyhaven.com/a/rusty_metal_sheet by Amal Kumar (CC0 https://polyhaven.com/license); existing 2K queue material and its provenance are reused for rust hardware and two original muted locker albedo grades. Concrete Moss https://polyhaven.com/a/concrete_moss by Rob Tuytel appears only in staging. All retained maps at 2048x2048.
+
+A uses original full-height doors and formed bodies, triple array with common plinth, repaired frames and different faded enamel. B retains original six door meshes, including already-open pose; the original solid donor case did not honor its opening, so this build replaces it with an actual thin-walled hollow folded compartment, base, hooks, separators and front hardware. Both are static visual props with an integrated ground reference and -Y side doors. No animator, collisions, clip, or Roblox import; keep the open door clear of active routes when placing.
+
+Fresh Blender 5.2.2 reimport: 19,576 / 12,792 triangles, zero collapsed UV triangles, five decoded 2K images per variant in intended color spaces, and 9/9 face probes per variant. A consistently hits the front at y=-0.2700m; B travels through the open bay to its far backing at y=+0.1695m. Organized CASE/DOOR/DETAIL roles and renders exclude staging walls/ground.

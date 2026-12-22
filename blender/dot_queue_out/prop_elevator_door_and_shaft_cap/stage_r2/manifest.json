@@ -1,0 +1,48 @@
+[
+  {
+    "variant": "A_sealed_service_lift",
+    "triangles": 15200,
+    "extents_m": [
+      [
+        -0.6479,
+        -0.1188,
+        -0.0445
+      ],
+      [
+        0.91,
+        0.392,
+        2.6
+      ]
+    ],
+    "cap_blocker_rays": 121,
+    "opening_plane_width_m": 1.058,
+    "undelivered": [
+      "animation",
+      "ship collision",
+      "host wall"
+    ]
+  },
+  {
+    "variant": "B_capped_jammed_lift",
+    "triangles": 18248,
+    "extents_m": [
+      [
+        -0.8352,
+        -0.1188,
+        -0.0445
+      ],
+      [
+        1.06,
+        0.392,
+        2.6
+      ]
+    ],
+    "cap_blocker_rays": 121,
+    "opening_plane_width_m": 1.176,
+    "undelivered": [
+      "animation",
+      "ship collision",
+      "host wall"
+    ]
+  }
+]
