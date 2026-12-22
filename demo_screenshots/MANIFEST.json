@@ -1,22 +1,22 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 95,
+  "queue_done_cutoff": 96,
   "queue_total": 129,
-  "eligible_finished_jobs": 76,
-  "image_count": 134,
+  "eligible_finished_jobs": 77,
+  "image_count": 137,
   "jobs_by_kind": {
     "building": 26,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 3
+    "outdoor": 4
   },
   "images_by_kind": {
     "building": 78,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 9
+    "outdoor": 12
   },
   "source_dependencies": [
     {
@@ -98,6 +98,11 @@
       "source": "v014",
       "physical_index_path": "snapshot_versions/v014/progress/v014/index.json",
       "sha256": "35ff90ce64ec5fe30cd001c266e56d89f8968755f4466bca8061d4ad6c6e6abf"
+    },
+    {
+      "source": "v015",
+      "physical_index_path": "snapshot_versions/v015/progress/v015/index.json",
+      "sha256": "fbe181a762b7005aef9f990eb26c809ee2a3805e427af08a977d1100985247dd"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -121,7 +126,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 34,
+  "unfinished_at_cutoff": 33,
   "images": [
     {
       "version": "v007",
@@ -2052,9 +2057,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical bounded modular building baseline; HERO RETURN 40/100; severe 899360 triangle and 374 mesh runtime LOD/streaming debt; 30 actual 2K bound maps; runtime collider/performance validation required; no playable integration/Studio acceptance"
+    },
+    {
+      "version": "v015",
+      "source_path": "snapshot_versions/v015/blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_street_eye.png",
+      "source_index": "snapshot_versions/v015/progress/v015/index.json",
+      "sha256": "55519657a7586d245259bcf0675978fa311e357dcb0278052d87694888c028f8",
+      "bytes": 2744422,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "20bf8f5e5965a5872fc945380447475b1fd3a43fca0b8f4e5e772a159bdbda9b",
+      "job_id": "bld_civic_plaza",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_civic_plaza/preview_r2_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular outdoor static asset baseline; HERO RETURN 42/100; severe 2544 meshes / 481576 triangles and runtime LOD debt; 92 actual bound maps (20 2K, 72 original 1K); no Studio/playable acceptance; no raw defect screenshot"
+    },
+    {
+      "version": "v015",
+      "source_path": "snapshot_versions/v015/blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_wide_complete.png",
+      "source_index": "snapshot_versions/v015/progress/v015/index.json",
+      "sha256": "e9145bcc37df0e071e4d42e6efea70f46ad60efe22b7dfff3a3817cc2cf06eb3",
+      "bytes": 2580020,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "20bf8f5e5965a5872fc945380447475b1fd3a43fca0b8f4e5e772a159bdbda9b",
+      "job_id": "bld_civic_plaza",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_civic_plaza/preview_r2_exact_wide_complete.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular outdoor static asset baseline; HERO RETURN 42/100; severe 2544 meshes / 481576 triangles and runtime LOD debt; 92 actual bound maps (20 2K, 72 original 1K); no Studio/playable acceptance; no raw defect screenshot"
+    },
+    {
+      "version": "v015",
+      "source_path": "snapshot_versions/v015/blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_reclaimed_basin.png",
+      "source_index": "snapshot_versions/v015/progress/v015/index.json",
+      "sha256": "c2d4cc54cbef63a969faf06252abb73be40b84bfe24d64fbd151facb623ed4e7",
+      "bytes": 2690231,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "20bf8f5e5965a5872fc945380447475b1fd3a43fca0b8f4e5e772a159bdbda9b",
+      "job_id": "bld_civic_plaza",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_civic_plaza/preview_r2_exact_reclaimed_basin.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular outdoor static asset baseline; HERO RETURN 42/100; severe 2544 meshes / 481576 triangles and runtime LOD debt; 92 actual bound maps (20 2K, 72 original 1K); no Studio/playable acceptance; no raw defect screenshot"
     }
   ],
-  "readme_sha256": "7b4e756bcb9d80923db5deb29ecc4de573fe2fdbcd21ec0869bc9e4cc267574f",
+  "readme_sha256": "a6583350e316900ee682baed470fdbeea08f4668094fda80f698133b84964b7f",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

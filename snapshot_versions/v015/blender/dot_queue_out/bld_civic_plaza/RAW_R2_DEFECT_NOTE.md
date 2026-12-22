@@ -1,0 +1,2 @@
+# Actual R2 visual defect preserved
+The actual predecessor screenshot candidate_cinder_commons_r2_blockout_only/preview_blockout_salvage_exchange.png shows a white faceted object on the desk rather than valid vice. Predecessor source SHA de06a66d43d098c2049807376a9697607c66bae0715f8ddb786f4898eeee59b4 remains untouched. Actual glTF bench_vice_01 contains skin and rig control bones (def_dial, ctrl_bar, tgt_clamp, rig_bench_vice). Source texture provenance is valid CC0, but static conversion is faulty; remove entire donor from exact source, no camera workaround.

@@ -1,0 +1,1135 @@
+{
+  "schema": "floorfall-private-increment-v015",
+  "queueDone": 96,
+  "queueTotal": 129,
+  "baselineDone": 95,
+  "jobIds": [
+    "bld_civic_plaza"
+  ],
+  "scope": "Original Cinder Commons Civic Plaza exact static outdoor bounded modular KEEP; HERO RETURN 42/100. Nine genuine 1920 previews, 92 actual bound 20 2K +72 1K maps, 22 raw/stage-only native maps, separate white placeholder defect preserved only as rejected evidence, fresh independent QA. No Studio/runtime validation; severe mesh/triangle overhead.",
+  "dependencies": [
+    {
+      "dependency": "snapshot",
+      "folder": "Floorfall-private-snapshot",
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "archiveIndex": "SNAPSHOT_INCLUDED.jsonl",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde"
+    },
+    {
+      "dependency": "v002",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v002",
+      "index": "INCREMENT.jsonl",
+      "archiveIndex": "snapshot_versions/v002/INCREMENT.jsonl",
+      "sha256": "90a17075de5ed6bb789769958f9992135a251046ffc733d57866aecf67b9c323"
+    },
+    {
+      "dependency": "v007",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v007",
+      "index": "progress/v007/index.json",
+      "archiveIndex": "snapshot_versions/v007/progress/v007/index.json",
+      "sha256": "60e16a991f062ea400419ae0c50198a4838bf3ae8e9526cec57c439b4aabe821"
+    },
+    {
+      "dependency": "v008",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v008",
+      "index": "progress/v008/index.json",
+      "archiveIndex": "snapshot_versions/v008/progress/v008/index.json",
+      "sha256": "2f2c00a94a95ff233cc9725f887350824e094665db536f04a24b32b9742caac6"
+    },
+    {
+      "dependency": "v009",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v009",
+      "index": "progress/v009/index.json",
+      "archiveIndex": "snapshot_versions/v009/progress/v009/index.json",
+      "sha256": "1ddcfd6cabbc95a5b82f200727ea4b00d9b7f910017c53b46d47ac9e29b02904"
+    },
+    {
+      "dependency": "v010",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v010",
+      "index": "progress/v010/index.json",
+      "archiveIndex": "snapshot_versions/v010/progress/v010/index.json",
+      "sha256": "acf269768995f8ebc2807a6e0dc01933bdc98bb9ff8720b7ac228a8cc32504ab"
+    },
+    {
+      "dependency": "v011",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v011",
+      "index": "progress/v011/index.json",
+      "archiveIndex": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "2768feea99bb4e1a84f39569a6afde9140ba9ef097b5bd69332e3eaadc3731d9"
+    }
+  ],
+  "sourceReceipts": [
+    {
+      "jobId": "bld_civic_plaza",
+      "candidate": "candidate_cinder_commons_r2_exact",
+      "rootReceipt": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "receiptSha256": "20bf8f5e5965a5872fc945380447475b1fd3a43fca0b8f4e5e772a159bdbda9b",
+      "technicalSha256": "e42d291278b2d8dd11f7b86499da592ca3d59c1832bef7df2274fbf0d2671fe4",
+      "technicalState": "PASS fresh geometry, routes, guards, donor and structural contacts",
+      "exactOutdoorSha256": "460605e8fe59e691482059200a33132e92fcbd74a799a09c719970ad374b9144",
+      "exactNativeSha256": "1e7b4045f9df3fd0df5de0733efe43e5507db5e3829aa5d2b3ec8b003b574a15",
+      "canonicalLogicalFiles": 137,
+      "actual1920Previews": 9,
+      "actualBoundSidecars": 92,
+      "actualBound2kSidecars": 20,
+      "actualBound1kSidecars": 72,
+      "nativeExtraMaps": [
+        "can_rusted_arm_1k.jpg",
+        "fern_02_arm_1k.jpg",
+        "futuristic_composite_albedo.png",
+        "futuristic_composite_metalness.png",
+        "futuristic_composite_normal_gl.png",
+        "futuristic_composite_roughness.png",
+        "hand_truck_arm_1k.jpg",
+        "metal_jug_arm_1k.jpg",
+        "metal_office_desk_arm_1k.jpg",
+        "metal_toolbox_arm_1k.jpg",
+        "metal_trash_can_arm_1k.jpg",
+        "metal_trash_can_rust_arm_1k.jpg",
+        "modular_industrial_pipes_01_group01_arm_1k.jpg",
+        "modular_industrial_pipes_01_group02_arm_1k.jpg",
+        "old_tyre_arm_1k.jpg",
+        "plastic_bottle_gallon_arm_1k.jpg",
+        "steel_frame_shelves_01_arm_1k.jpg",
+        "tire_pump_arm_1k.jpg",
+        "trashbag_arm_1k.jpg",
+        "utility_box_02_arm_1k.jpg",
+        "weed_plant_02_arm_1k.jpg",
+        "wooden_crate_01_arm_1k.jpg"
+      ],
+      "rawRejectedDefectEvidence": "blender/dot_queue_out/bld_civic_plaza/EVIDENCE_R2_WHITE_PLACEHOLDER.png",
+      "rawRejectedDefectSha256": "7cbb89bb891778c1a53506329d2761e04b99e66bd3ef859655a32fe671d8eb6b",
+      "hero": "RETURN 42/100; bounded modular KEEP only",
+      "totalTris": 481576,
+      "maxTrisPerChunk": 13728,
+      "meshCount": 2544,
+      "playableIntegration": "not tested; severe runtime overhead, consolidation, collider/performance and LOD validation required"
+    }
+  ],
+  "canonicalLogicalFiles": 137,
+  "files": [
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/ART_REVIEW.md",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/ART_REVIEW.md",
+      "channel": "canonical_baseline",
+      "sha256": "4303f0650a773797a69631148987edc651f1f7d77d916a337beca80ae665e2ba",
+      "bytes": 3819
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/build_civic_exact.py",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/build_civic_exact.py",
+      "channel": "canonical_baseline",
+      "sha256": "f0d14ae3c20f3f0e0d5f04235536cef4437720fe049b7142f4dba75a93582a65",
+      "bytes": 61085
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/can_rusted_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/can_rusted_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "6eecce9e19962d1f987b71478ea907beab563a387664dfac6805f62ff3d2d351",
+      "bytes": 830558
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/can_rusted_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/can_rusted_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "e7acf7770d43390619c24e66e1f74232f9ce452098e54822bf944c45bad2cb2f",
+      "bytes": 774779
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/can_rusted_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/can_rusted_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "d1eb839ad1f4c3eca3032de0298176ce5ef7ae49e10cd0c13dd789945ce36849",
+      "bytes": 609708
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/can_rusted_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/can_rusted_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "ed838bd8c1f0bd73d5a2914cebb68b394d97b18e191785f214b919a233b4b246",
+      "bytes": 739913
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/can_rusted_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/can_rusted_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "f4f049846ec80e39d65b29dee588ea643643e0e3ca12b56d6f6374acffefd366",
+      "bytes": 663638
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/CANONICAL_COPY_RECEIPT.json",
+      "channel": "canonical_baseline",
+      "sha256": "20bf8f5e5965a5872fc945380447475b1fd3a43fca0b8f4e5e772a159bdbda9b",
+      "bytes": 36253
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/CHANGES.md",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/CHANGES.md",
+      "channel": "canonical_baseline",
+      "sha256": "1ded87a558dcd5b52059666427c00d1af24a37fc9a5c1e20f0c9224c264e0e1f",
+      "bytes": 1583
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/civic_plaza.fbx",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/civic_plaza.fbx",
+      "channel": "canonical_baseline",
+      "sha256": "460605e8fe59e691482059200a33132e92fcbd74a799a09c719970ad374b9144",
+      "bytes": 22164172
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/civic_plaza_master.blend",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/civic_plaza_master.blend",
+      "channel": "canonical_baseline",
+      "sha256": "1e7b4045f9df3fd0df5de0733efe43e5507db5e3829aa5d2b3ec8b003b574a15",
+      "bytes": 71561126
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/EVIDENCE_R2_WHITE_PLACEHOLDER.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/EVIDENCE_R2_WHITE_PLACEHOLDER.png",
+      "channel": "raw_rejected_defect_evidence",
+      "sha256": "7cbb89bb891778c1a53506329d2761e04b99e66bd3ef859655a32fe671d8eb6b",
+      "bytes": 338247
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/manifest.json",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/manifest.json",
+      "channel": "canonical_baseline",
+      "sha256": "741d815bb0927c375f283c710c9d0a285fff817b57b3a1f6be04b2bf1450511e",
+      "bytes": 164584
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_jug_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_jug_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "d20ee5e0581217f5680948b2667805803dab1572033295f087067a1a13201920",
+      "bytes": 540917
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_jug_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_jug_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "37dbf785da9488c9a22005c9d40fe279b3a15dea4b6328fecb88944996c93898",
+      "bytes": 822901
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_jug_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_jug_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "d3e085f6292bed3ec645fbffd7de4e2667035a6fd184a4272ace795df77f712f",
+      "bytes": 565389
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_jug_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_jug_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "66586743bdb15719955bc2b71740cc3fb07da96936e25b18afb14a92809c8c31",
+      "bytes": 476536
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_jug_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_jug_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "cbcf2f03640e7671542ce98ddb7ad71c322098da0ba2ccecffb0af3de65691c6",
+      "bytes": 605048
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "21adee613e4ba2bc99399a4173c1d95ce8b518c03ad53d9d736e849803da8f9a",
+      "bytes": 749288
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "e93f7e07a2c6972a45a5bd0d88293eab7b239127ebdf8b01341f0b1fef43d982",
+      "bytes": 941328
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "752916dd9bf8a163dc7e0d3673900791ee6d558bbe23894263ac92b42387f51b",
+      "bytes": 721614
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139",
+      "bytes": 470831
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_office_desk_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "f57eb004937e46392151b803e0cb1d88983958d01ad11d93df78a82cfcc6c407",
+      "bytes": 170875
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "c90d0938f5150709bf212fc8fce910a4230df967257586f083e08d647374df06",
+      "bytes": 937090
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "b35cc581161fcebf4f700ca768e77ee62c49454a353b7e004dd0307c54f89ebd",
+      "bytes": 1179766
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "97676b2324b105b710904b20bfdeb32bfce3c6b4ccaaf215827b37961fc22763",
+      "bytes": 1033149
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "21e1d21880e49db3fde0457d53b78a70db61234a201da9f0181dd0880b110473",
+      "bytes": 661804
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_toolbox_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "7ba19a233bcfff9c3d95b62c3a992c8e19cb2d6355c98d6e12bdc756a8af44cf",
+      "bytes": 572273
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "fb6129faf6c311fc19c83aa9c3f331a2d0d5b93b4f670c14055df84b2bff93cb",
+      "bytes": 990760
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "24a708d86aca7f44d339b121438ecd4c96e4493690c7f02c4efba47f0c313e55",
+      "bytes": 904422
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+      "bytes": 731776
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f",
+      "bytes": 551939
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4",
+      "bytes": 842945
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "77df26db13c32457976c653c9df5846eee0618b767d0ee423df36cbd3745e982",
+      "bytes": 898829
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "14db4a62fd38edb60390abf57ff3b5493f523844cb51598b7245a544e35f7391",
+      "bytes": 804117
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+      "bytes": 620549
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1",
+      "bytes": 768161
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/metal_trash_can_rust_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b",
+      "bytes": 1085844
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "8d435073d2dcfea7e653e3e6254523d9adc1d729507aa7fcb02c8f972f6fceb3",
+      "bytes": 1002470
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "befc71f228d7bf69d807bc9ac1540e4251c5d3a7f7d68969d61bb76030d4e83e",
+      "bytes": 1015955
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "7fff7d4604491eeb7531ad5f7520517015c72ec7316d1e865d62f23f976dfed6",
+      "bytes": 860825
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "c0233f66b18e3374dfbbb8c8078a41f6571a0809d3eb14dd9d3c332265cfde7b",
+      "bytes": 553576
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group01_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "ed4728fde567efe420e3a6e1bdc4238b26c2782218737c7e2de88eeca1e91fb2",
+      "bytes": 674568
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "5898414af7f897d894bc208b00ce66796fbbb74bab3086e3ec9790a0ce21516b",
+      "bytes": 1018894
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "13e24c5592fc093f3061798c8e478448caecaa475181a511ceb6a1d406fd2e72",
+      "bytes": 1050982
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "4c65dcb651a3d345517fa93ad7c6e48f2388f4e8bb347446f70317c16049867b",
+      "bytes": 898932
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "ef8a75c402a8871903dcaa147b023d57c640d0de4c7a8acdfdee822861656a92",
+      "bytes": 580676
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/modular_industrial_pipes_01_group02_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "84a43ca11a4f1ac84f7fc8336a4e9b7b333d30c13e540f3ff42e662dc6f91b53",
+      "bytes": 725187
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "15568bd07542bd92d82aaab187beaca79ccbc686c60d5df22def089145bf9d0d",
+      "bytes": 413209
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "8c8b53d7a29afbcafaa206f65725d21ba9f0631aaa422a9ef959d6e73860a6fb",
+      "bytes": 613024
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "9586b0b81719f6a97213f59682822331e77dbf5291b29869413ee526b18403d4",
+      "bytes": 343990
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "b763c4dd071baf9aa319eb3a94e8045614fa7f52404fda9e61c660164f8444f2",
+      "bytes": 317396
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/plastic_bottle_gallon_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "8cefc29b47a68200fa9c8b4330a6c76a9c21153d0e5e95ef45a4c45793d110a6",
+      "bytes": 407414
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_rear_exit.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_rear_exit.png",
+      "channel": "canonical_baseline",
+      "sha256": "8ed86e42cc05ed01b892cbeddd406ed81fe074a015ccc4c9081f3ffbb9102ea4",
+      "bytes": 2711089
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_reclaimed_basin.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_reclaimed_basin.png",
+      "channel": "canonical_baseline",
+      "sha256": "c2d4cc54cbef63a969faf06252abb73be40b84bfe24d64fbd151facb623ed4e7",
+      "bytes": 2690231
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_salvage_exchange.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_salvage_exchange.png",
+      "channel": "canonical_baseline",
+      "sha256": "18342a33337dcc2abcc4e4e176c0b0bbdc5f91eeef444fc6648adc6f2029a911",
+      "bytes": 3022055
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_stair_link.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_stair_link.png",
+      "channel": "canonical_baseline",
+      "sha256": "51a0e60c5bc6db8ceece2c5113dc7e1c83b893f05090fae8a6353df4ce4700b3",
+      "bytes": 3118926
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_street_eye.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_street_eye.png",
+      "channel": "canonical_baseline",
+      "sha256": "55519657a7586d245259bcf0675978fa311e357dcb0278052d87694888c028f8",
+      "bytes": 2744422
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_transfer_underpass.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_transfer_underpass.png",
+      "channel": "canonical_baseline",
+      "sha256": "1e8a45be57e64f46c3375059c324fecbe3491460143a80aefec878cfd2fcc19c",
+      "bytes": 2754627
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_upper_transfer.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_upper_transfer.png",
+      "channel": "canonical_baseline",
+      "sha256": "423807fa4e3be1f68d8ee933855aa0c09271f235ef5e257d73b249efdfd6dc90",
+      "bytes": 2931600
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_water_exchange.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_water_exchange.png",
+      "channel": "canonical_baseline",
+      "sha256": "fbfed891a372b08b66416401d821fe0df555079097310dea38676698b151cb50",
+      "bytes": 2962393
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_wide_complete.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/preview_r2_exact_wide_complete.png",
+      "channel": "canonical_baseline",
+      "sha256": "e9145bcc37df0e071e4d42e6efea70f46ad60efe22b7dfff3a3817cc2cf06eb3",
+      "bytes": 2580020
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/QA_INDEPENDENT.json",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/QA_INDEPENDENT.json",
+      "channel": "canonical_baseline",
+      "sha256": "e42d291278b2d8dd11f7b86499da592ca3d59c1832bef7df2274fbf0d2671fe4",
+      "bytes": 200996
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/QA_PLAN.md",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/QA_PLAN.md",
+      "channel": "canonical_baseline",
+      "sha256": "77afc8879654ebe30e4e3419fd305787f0e440c0625937e087d57582fc6d6ade",
+      "bytes": 2339
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/RAW_R2_DEFECT_NOTE.md",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/RAW_R2_DEFECT_NOTE.md",
+      "channel": "canonical_baseline",
+      "sha256": "2f850036a8369488275965fae5cbcf0d06f4a830479729d7eb25398a9c9766cd",
+      "bytes": 569
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/render_civic_exact_1920.py",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/render_civic_exact_1920.py",
+      "channel": "canonical_baseline",
+      "sha256": "55a65e52f1020a93ba384ffdab49230a17a368a243cf675af8b7d687d276b421",
+      "bytes": 2863
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/SOURCE.md",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/SOURCE.md",
+      "channel": "canonical_baseline",
+      "sha256": "be517509fa4612d89bcbaf7db7470846024d0d689a806cc83783733203cd92d8",
+      "bytes": 3716
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/tire_pump_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/tire_pump_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "a8dc1ad49fe41a712cced149e8c808f576dce8bc366cfb9cc5257aca3187e053",
+      "bytes": 591050
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/tire_pump_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/tire_pump_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "221c359cdca43bd3c06e410acd31b9f9a2e7d8f107d331d1cec0d7a4cd244cb3",
+      "bytes": 807383
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/tire_pump_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/tire_pump_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "987630f97ed7bb0f89736b3cddd2700a03c94f6e9e7da18ce0c63b7acb6208b0",
+      "bytes": 562270
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/tire_pump_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/tire_pump_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "881eea889b7206dcd393adc8dd0c91e55f7f647722ebe6ff4a1ffe340dfd5002",
+      "bytes": 337653
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/tire_pump_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/tire_pump_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "c86d1e2f5606ee856a70be126630048774c2699e2f8a31cf6eb47ad5fae1c813",
+      "bytes": 569506
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/validate_civic_exact.py",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/validate_civic_exact.py",
+      "channel": "canonical_baseline",
+      "sha256": "c169f07fb62da952e90c0768f31dff42eb7eb8413fc6d1e247a00e95564120c6",
+      "bytes": 13472
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_1k_metalness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_1k_metalness.png",
+      "channel": "canonical_baseline",
+      "sha256": "a46d90e4a039f20f2fd86264f2f37035e34dbcf610b17ade3dc812a4f603c4b3",
+      "bytes": 543904
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_1k_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_1k_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "b0736e0fd13a15aa38aa6b962fc8f66064d6e8aa5d3c095ad1039ec9f42eb9e7",
+      "bytes": 819157
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_arm_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_arm_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "82dd00b135a605aecf09d46bdaa6e71cdfc221d7b53e20e6f446da6e9e5bf942",
+      "bytes": 571490
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_diff_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_diff_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "6bcbf7f0b8eaf5156b9021f998dd9233ba4b095aa590f3621b94f47550e21eb9",
+      "bytes": 457595
+    },
+    {
+      "path": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_nor_gl_1k.jpg",
+      "repoSource": "blender/dot_queue_out/bld_civic_plaza/weed_plant_02_nor_gl_1k.jpg",
+      "channel": "canonical_baseline",
+      "sha256": "53e277362656eaea87a59bc7c5b551e73d2cdb5b852b21d0ffb84becfc7b941d",
+      "bytes": 679362
+    }
+  ],
+  "restoreAliases": [
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/asphalt02_calibrated_albedo.png",
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "bytes": 7457641,
+      "dependency": "v010",
+      "copyFrom": "blender/dot_queue_out/bld_rail_siding/asphalt02_calibrated_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/asphalt02_raw_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "bytes": 9122344,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/asphalt02_raw_roughness.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "bytes": 2987659,
+      "dependency": "v008",
+      "copyFrom": "blender/dot_queue_out/bld_boarded_building/asphalt02_original_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/corroded_steel_plate_metalness.png",
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "bytes": 2764815,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/mat_corroded_steel_plate/corroded_steel_plate_metalness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/fern_02_1k_metalness.png",
+      "sha256": "77d8bc5bcf0f10b69e535861c432a95579051ed3a4f3b3669d66bb055cf769f4",
+      "bytes": 283829,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/ebfb5d76ce9c_metallic.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/fern_02_1k_roughness.png",
+      "sha256": "976a4c746bf63bd90541667aa1987b7f918a4da0bfbd0f70b9f945f408e6f9dd",
+      "bytes": 338291,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/ebfb5d76ce9c_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/fern_02_arm_1k.jpg",
+      "sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7",
+      "bytes": 280359,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/ebfb5d76ce9c_fern_02_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/fern_02_diff_1k.jpg",
+      "sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029",
+      "bytes": 315705,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/a828a6e7b4c0_fern_02_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/fern_02_nor_gl_1k.jpg",
+      "sha256": "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+      "bytes": 367222,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/45bce132c6e9_fern_02_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "bytes": 3810980,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/futuristic_composite_metalness.png",
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "bytes": 163548,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/mat_futuristic_composite_wall_panels/futuristic_composite_metalness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "bytes": 1199035,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "bytes": 1491721,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/hand_truck_1k_metalness.png",
+      "sha256": "1edc37a152965af29ba988c0bffc192350f945dc1e13b9e22fde798ed08d244e",
+      "bytes": 993874,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/30ceadb1fa30_metallic.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/hand_truck_1k_roughness.png",
+      "sha256": "e23727c17333a371fd103b5bdfe1828fb0fefab15b5261e48e39e023e7a2958f",
+      "bytes": 1036352,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/30ceadb1fa30_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/hand_truck_arm_1k.jpg",
+      "sha256": "30ceadb1fa303f36dc0372a5681203e69715546219838e1bc0634c274407204c",
+      "bytes": 894412,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/30ceadb1fa30_hand_truck_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/hand_truck_diff_1k.jpg",
+      "sha256": "a1c528e0c88a03a96b89215eab228083f9dd66a502174936bccc0fe427ce345a",
+      "bytes": 802329,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/a1c528e0c88a_hand_truck_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/hand_truck_nor_gl_1k.jpg",
+      "sha256": "8674bbaa5562c24efceef0ab77f374ffe32fa583ef5dc2a44846305aa0fd8f79",
+      "bytes": 944148,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/8674bbaa5562_hand_truck_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/old_tyre_1k_metalness.png",
+      "sha256": "d799f1c9120e79c9f87e81080d7b4cea6289b9806ca4aecb7bcd774454a944ae",
+      "bytes": 623206,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/3bcf192f5b99_metallic.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/old_tyre_1k_roughness.png",
+      "sha256": "9777767d01422e8a5f2342147ee28c5ab11454d5f0e3c0b26b8275275c3d6fed",
+      "bytes": 934012,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/3bcf192f5b99_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/old_tyre_arm_1k.jpg",
+      "sha256": "3bcf192f5b99a7a574f9e21e75927043e6726c601a5da15e3210a31db05e12d4",
+      "bytes": 776823,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/3bcf192f5b99_old_tyre_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/old_tyre_diff_1k.jpg",
+      "sha256": "0e34ce658c0844c0c94022233226d495930d514c917a5fa15ffee4760567439e",
+      "bytes": 650708,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/0e34ce658c08_old_tyre_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/old_tyre_nor_gl_1k.jpg",
+      "sha256": "34b716e140408985ddbab7d4bf1d8d430edf834cd2fd4639d82b14cb393fa73e",
+      "bytes": 722778,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/34b716e14040_old_tyre_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "bytes": 6321549,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "bytes": 10655546,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "bytes": 1913412,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/steel_frame_shelves_01_1k_metalness.png",
+      "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6",
+      "bytes": 661722,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_retail_block/steel_frame_shelves_01_1k_metalness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/steel_frame_shelves_01_1k_roughness.png",
+      "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c",
+      "bytes": 828076,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_retail_block/steel_frame_shelves_01_1k_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/steel_frame_shelves_01_arm_1k.jpg",
+      "sha256": "858629eeaa8f68ddb4fc1a813afe6ed988ded3d6d49184ec45a14611760f0bb3",
+      "bytes": 655560,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_retail_block/steel_frame_shelves_01_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/steel_frame_shelves_01_diff_1k.jpg",
+      "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415",
+      "bytes": 477882,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_retail_block/steel_frame_shelves_01_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/steel_frame_shelves_01_nor_gl_1k.jpg",
+      "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed",
+      "bytes": 318836,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_retail_block/steel_frame_shelves_01_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/trashbag_1k_metalness.png",
+      "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92",
+      "bytes": 553556,
+      "dependency": "v007",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_1k_metalness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/trashbag_1k_roughness.png",
+      "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d",
+      "bytes": 829276,
+      "dependency": "v007",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_1k_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/trashbag_arm_1k.jpg",
+      "sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+      "bytes": 684660,
+      "dependency": "v007",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/trashbag_diff_1k.jpg",
+      "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f",
+      "bytes": 332301,
+      "dependency": "v007",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/trashbag_nor_gl_1k.jpg",
+      "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf",
+      "bytes": 573449,
+      "dependency": "v007",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/unmarked_painted_albedo.png",
+      "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da",
+      "bytes": 4267214,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/mat_painted_metal_panel_worn/unmarked_painted_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/utility_box_02_1k_metalness.png",
+      "sha256": "f7d1aeac475ea873ae4ff2bca05aee1eefe21f501652177638c146023f146719",
+      "bytes": 836970,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/f85575f891c9_metallic.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/utility_box_02_1k_roughness.png",
+      "sha256": "ef62ccf371957355189b8028f9184e8009f8a92d0891b146334c85703e698876",
+      "bytes": 883785,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/f85575f891c9_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/utility_box_02_arm_1k.jpg",
+      "sha256": "f85575f891c97354d2fff11d5d0e2bc5f7d3aeab853ff3d75100c30c177a9cc5",
+      "bytes": 720694,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/f85575f891c9_utility_box_02_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/utility_box_02_diff_1k.jpg",
+      "sha256": "78a0c93b1d8d394beee5989c0d3470a9c8c4e902f708acf3c11cd4edafbe08b1",
+      "bytes": 553096,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/78a0c93b1d8d_utility_box_02_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/utility_box_02_nor_gl_1k.jpg",
+      "sha256": "e7c85b37fa5420591b6fa5dcef7875c927c8dc51f38c39c5844d53284ef37c74",
+      "bytes": 552902,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/e7c85b37fa54_utility_box_02_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "bytes": 5171144,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "bytes": 26447974,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "bytes": 1592170,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/wooden_crate_01_1k_metalness.png",
+      "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2",
+      "bytes": 920755,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/cd0b031c3924_metallic.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/wooden_crate_01_1k_roughness.png",
+      "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb",
+      "bytes": 975663,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/cd0b031c3924_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/wooden_crate_01_arm_1k.jpg",
+      "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+      "bytes": 776699,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/cd0b031c3924_wooden_crate_01_arm_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/wooden_crate_01_diff_1k.jpg",
+      "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "bytes": 711292,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/16653f4abaf4_wooden_crate_01_diff_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/wooden_crate_01_nor_gl_1k.jpg",
+      "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "bytes": 594076,
+      "dependency": "v009",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/f4ea44c7dc16_wooden_crate_01_nor_gl_1k.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/worn_painted_metalness.png",
+      "sha256": "978c243fb80312efa49128581d6b9c1d58e565acc0c68f1cb4d7d2b379602a6a",
+      "bytes": 1436026,
+      "dependency": "v002",
+      "copyFrom": "blender/dot_queue_out/mat_painted_metal_panel_worn/worn_painted_metalness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/worn_painted_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "bytes": 5727689,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_civic_plaza/worn_painted_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "bytes": 2048757,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "channel": "canonical_baseline"
+    }
+  ],
+  "notes": [
+    "Only verified indexed physical prior payloads serve as hash aliases; no alias chains. Production and extra native maps remain distinct. Raw white placeholder is rejected historical defect evidence, not a gallery preview. All canonical copies independently byte verified against source stage and receipt."
+  ]
+}
