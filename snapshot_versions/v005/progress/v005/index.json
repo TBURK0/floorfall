@@ -1,0 +1,477 @@
+{
+  "schema": "floorfall-private-increment-v005",
+  "queueDone": 83,
+  "queueTotal": 129,
+  "baselineDone": 82,
+  "scope": "Workshop R3 modular baseline only; original private review and Ashline visual RETURN selected records; no Studio, Git or upload",
+  "dependencies": [
+    {
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "folder": "Floorfall-private-snapshot",
+      "dependency": "snapshot",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde"
+    },
+    {
+      "index": "progress/v003/index.json",
+      "folder": "Floorfall-private-increment-v003",
+      "dependency": "v003",
+      "sha256": "ba290795cab6460bf96dacab7290296ea67bd78af7eca7d165907c6dd1427ab6"
+    },
+    {
+      "index": "progress/v004/index.json",
+      "folder": "Floorfall-private-increment-v004",
+      "dependency": "v004",
+      "sha256": "c48fc622d791971734cc9635c4322fc0334ad8d0b2d4557558d56e137e6f14ac"
+    }
+  ],
+  "canonicalLogicalFiles": 48,
+  "actual2kSidecars": 33,
+  "files": [
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3186908,
+      "sha256": "5fe48ed308fae145c7fd41f4345e3a8b9c07e26aa8bd2e73ab05911a82cdea39",
+      "repoSource": "blender/dot_queue_out/bld_workshop/keel_workshop_shell.fbx",
+      "path": "blender/dot_queue_out/bld_workshop/keel_workshop_shell.fbx"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1766972,
+      "sha256": "a57a6361d3df142dccb30384d0c3754f68403866291b7a6cf3a9a7556c08fc31",
+      "repoSource": "blender/dot_queue_out/bld_workshop/keel_workshop_interior.fbx",
+      "path": "blender/dot_queue_out/bld_workshop/keel_workshop_interior.fbx"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 861667,
+      "sha256": "34bce1491848b0e030a186a772fdc47ff5b5f51fb12b746af25ef452ad6366e4",
+      "repoSource": "blender/dot_queue_out/bld_workshop/workshop.blend",
+      "path": "blender/dot_queue_out/bld_workshop/workshop.blend"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2371321,
+      "sha256": "1e57d2668b3fe8cd32eafaebebadd5f8a415dd92fe3a7892f02503367eddaa7b",
+      "repoSource": "blender/dot_queue_out/bld_workshop/preview_streetside.png",
+      "path": "blender/dot_queue_out/bld_workshop/preview_streetside.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2662878,
+      "sha256": "051770e28e0cc61c11a8743ad55e773382857895687b23fd87819179e84ec94d",
+      "repoSource": "blender/dot_queue_out/bld_workshop/preview_workbench.png",
+      "path": "blender/dot_queue_out/bld_workshop/preview_workbench.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2349408,
+      "sha256": "6f96eb5be21a1bae85aca80cf35e2578dab91d1b88f0adc4d475038f7fee41db",
+      "repoSource": "blender/dot_queue_out/bld_workshop/preview_interior.png",
+      "path": "blender/dot_queue_out/bld_workshop/preview_interior.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2621707,
+      "sha256": "4a7eae71cedec07ee4962107dbc3de65806679b2e602dee3fd1f6e5d1d839a12",
+      "repoSource": "blender/dot_queue_out/bld_workshop/preview_rear_roof.png",
+      "path": "blender/dot_queue_out/bld_workshop/preview_rear_roof.png"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5131,
+      "sha256": "0f4257151e9701820b40b5b635d8902ab8b36de18a3f781f16d3ad57f5162b6e",
+      "repoSource": "blender/dot_queue_out/bld_workshop/manifest.json",
+      "path": "blender/dot_queue_out/bld_workshop/manifest.json"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 7190,
+      "sha256": "7fecd5134f598b0282434db88f4c7dba18f775b1baee8cb409ef01c525789509",
+      "repoSource": "blender/dot_queue_out/bld_workshop/SOURCE.md",
+      "path": "blender/dot_queue_out/bld_workshop/SOURCE.md"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 929,
+      "sha256": "ed19e4d13933f0e5923a5d2acff47627e4ba6e50c2a6009bb07d3978ae90042b",
+      "repoSource": "blender/dot_queue_out/bld_workshop/CHANGES.md",
+      "path": "blender/dot_queue_out/bld_workshop/CHANGES.md"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1103,
+      "sha256": "6145f57db056de5d495a5dd65db272c55ca910b07a780cf203cececcb752ec96",
+      "repoSource": "blender/dot_queue_out/bld_workshop/ART_REVIEW.md",
+      "path": "blender/dot_queue_out/bld_workshop/ART_REVIEW.md"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 18639,
+      "sha256": "56a859fc93e1b09cfdd3fd8fac03e74473abc7d1418442e6c26e90405ccd629d",
+      "repoSource": "blender/dot_queue_out/bld_workshop/QA_INDEPENDENT.json",
+      "path": "blender/dot_queue_out/bld_workshop/QA_INDEPENDENT.json"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 22822,
+      "sha256": "4fa525243bf913cc39ce74dab35cd24dc0d04b1acdd7ddb28a20e5eb9c2c94d4",
+      "repoSource": "blender/dot_queue_out/bld_workshop/build.py",
+      "path": "blender/dot_queue_out/bld_workshop/build.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3995,
+      "sha256": "2a3a2abc98db34bae9739de83f6184666d135184974de069ac76f63de1f70cda",
+      "repoSource": "blender/dot_queue_out/bld_workshop/qa_independent.py",
+      "path": "blender/dot_queue_out/bld_workshop/qa_independent.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 833,
+      "sha256": "1b8378f684b7651aa2c1faa5feb1ac5146ddf9e8dd7c46f1651b00b06395f22e",
+      "repoSource": "blender/dot_queue_out/bld_workshop/render_final.py",
+      "path": "blender/dot_queue_out/bld_workshop/render_final.py"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2680037,
+      "sha256": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+      "repoSource": "blender/dot_queue_out/bld_workshop/bench_vice_01_albedo.jpg",
+      "path": "blender/dot_queue_out/bld_workshop/bench_vice_01_albedo.jpg"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2044442,
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+      "repoSource": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_albedo.jpg",
+      "path": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_albedo.jpg"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 1775890,
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+      "repoSource": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_albedo.jpg",
+      "path": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_albedo.jpg"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 8327750,
+      "sha256": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+      "repoSource": "blender/dot_queue_out/bld_workshop/bench_vice_01_normal_gl.exr",
+      "path": "blender/dot_queue_out/bld_workshop/bench_vice_01_normal_gl.exr"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3875847,
+      "sha256": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+      "repoSource": "blender/dot_queue_out/bld_workshop/bench_vice_01_roughness.exr",
+      "path": "blender/dot_queue_out/bld_workshop/bench_vice_01_roughness.exr"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5963492,
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+      "repoSource": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_normal_gl.exr",
+      "path": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_normal_gl.exr"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 2629418,
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+      "repoSource": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_roughness.exr",
+      "path": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_roughness.exr"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 5380519,
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+      "repoSource": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_normal_gl.exr",
+      "path": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_normal_gl.exr"
+    },
+    {
+      "channel": "canonical_baseline",
+      "bytes": 3929897,
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+      "repoSource": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_roughness.exr",
+      "path": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_roughness.exr"
+    },
+    {
+      "channel": "original_review_record",
+      "bytes": 2982,
+      "sha256": "94aaa31b4ca44b15aed28632f177331e0371aab523826127d679ec47e621541a",
+      "repoSource": "blender/dot_queue_out/CRITIQUE_FOR_DOT.md",
+      "path": "progress/v005/review/CRITIQUE_FOR_DOT.md"
+    },
+    {
+      "channel": "original_review_record",
+      "bytes": 30903,
+      "sha256": "66dd26bc84ff41b80c47f5e2f13ebd9c64eba6b00e8b27f7eb2bdb58081604bc",
+      "repoSource": "blender/dot_queue_out/REVIEW.md",
+      "path": "progress/v005/review/REVIEW.md"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 2811,
+      "sha256": "228bf481b638e94051fee824510f1fe3d4a9fb9f8708a3c68a6d98f5b635fb09",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r1/SOURCE.md",
+      "path": "progress/v005/art_return/ashline_r1/SOURCE.md"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 466,
+      "sha256": "bcecf8c54cbe67299bcae7b3162b09748eebe891d49d2eb2a4851dd0524da4ed",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r1/CHANGES.md",
+      "path": "progress/v005/art_return/ashline_r1/CHANGES.md"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 13763,
+      "sha256": "9741a1481526e9541489e7b82ccf8de0cdf53ea967d3228e3811f25ec719fc75",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r1/QA_INDEPENDENT.json",
+      "path": "progress/v005/art_return/ashline_r1/QA_INDEPENDENT.json"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 2324602,
+      "sha256": "534a80e878625a739c84e3c46ce23c8c0c83d686598fda7752f6f3663fdf03c8",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r1/preview_r2_street_eye.png",
+      "path": "progress/v005/art_return/ashline_r1/preview_r2_street_eye.png"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 2184761,
+      "sha256": "acca8049bbb992a2026637ca45b3f8ce09b55a8fa8f8694523196175bfa22d7a",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r1/preview_r2_street_wide.png",
+      "path": "progress/v005/art_return/ashline_r1/preview_r2_street_wide.png"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 2811,
+      "sha256": "228bf481b638e94051fee824510f1fe3d4a9fb9f8708a3c68a6d98f5b635fb09",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r2/SOURCE.md",
+      "path": "progress/v005/art_return/ashline_r2/SOURCE.md"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 715,
+      "sha256": "ac3a5aab97cbec92063c68ee0301738aca94eba05bbd481211bf970a45d28d0c",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r2/CHANGES.md",
+      "path": "progress/v005/art_return/ashline_r2/CHANGES.md"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 17889,
+      "sha256": "a6c6f5787536841c2fe14bebfdb69df70086b528512a848b52f510541087eff7",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r2/QA_INDEPENDENT.json",
+      "path": "progress/v005/art_return/ashline_r2/QA_INDEPENDENT.json"
+    },
+    {
+      "channel": "historical_art_return",
+      "bytes": 2263264,
+      "sha256": "4d6768552c502cf23ed3c72fceeab72a2145931809059d2216e71fb18a063ed3",
+      "repoSource": "blender/dot_queue_out/bld_transit_hub/candidate_reference_r2/preview_r2_street_eye.png",
+      "path": "progress/v005/art_return/ashline_r2/preview_r2_street_eye.png"
+    },
+    {
+      "channel": "archive_note",
+      "bytes": 1239,
+      "sha256": "a368bd27927608b6fbd613a3d36781f7e3cbe2ce249c9c2de7e6652c6b9cad58",
+      "path": "progress/v005/README.md"
+    }
+  ],
+  "restoreAliases": [
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "bytes": 3810980,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "bytes": 1199035,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "bytes": 1491721,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/stained_ceramic_tile_albedo.png",
+      "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6",
+      "bytes": 8046805,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/stained_ceramic_tile_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/stained_ceramic_tile_normal_gl.png",
+      "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f",
+      "bytes": 21448668,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/stained_ceramic_tile_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/stained_ceramic_tile_roughness.png",
+      "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d",
+      "bytes": 3054966,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/stained_ceramic_tile_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/steel_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/steel_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/steel_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wet_cracked_asphalt_albedo.png",
+      "sha256": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e",
+      "bytes": 8986969,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wet_cracked_asphalt_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "bytes": 9122344,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wet_cracked_asphalt_roughness.png",
+      "sha256": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc",
+      "bytes": 3457072,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wood_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "bytes": 6346412,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wood_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "bytes": 7133779,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/wood_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "bytes": 1527560,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/worn_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "bytes": 4281131,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/worn_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "bytes": 5727689,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_workshop/worn_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "bytes": 2048757,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "channel": "canonical_baseline"
+    }
+  ],
+  "notes": "Index written last; source and destination hashes verified; historical media not accepted assets."
+}
