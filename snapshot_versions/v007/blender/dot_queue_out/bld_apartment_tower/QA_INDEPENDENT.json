@@ -1,0 +1,1065 @@
+{
+  "mesh": {
+    "shell": {
+      "sha256": "cfbada19746cea573594aaa2801559a83afd00ba3957a66b59d7eed4fdd8e5f6",
+      "meshes": 1023,
+      "max_triangles": 288,
+      "total_triangles": 15532,
+      "bounds": [
+        [
+          -9.81,
+          -16.875,
+          -0.0
+        ],
+        [
+          8.635,
+          13.365,
+          25.34
+        ]
+      ],
+      "brick_materials": []
+    },
+    "interior": {
+      "sha256": "e6bd997331df2b9968957b76a31506e1e6b55b5e28d622b8670816c826270821",
+      "meshes": 730,
+      "max_triangles": 10106,
+      "total_triangles": 50680,
+      "bounds": [
+        [
+          -8.22,
+          -15.9,
+          -0.24
+        ],
+        [
+          8.1,
+          13.0,
+          22.1704
+        ]
+      ],
+      "brick_materials": []
+    }
+  },
+  "uv_degenerate_count": 0,
+  "uv_first": [],
+  "geometry_degenerate_count": 0,
+  "geometry_first": [],
+  "routes": {
+    "arrival_out": {
+      "probes": 81,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "arrival_back": {
+      "probes": 81,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_0_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_0_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_0_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_0_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_0_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_0_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_1_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_1_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_1_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_1_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_2_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_2_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_2_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_2_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_3_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_3_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_3_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_3_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_4_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_4_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_4_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_4_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_5_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_5_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_5_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_5_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "roof_egress_out": {
+      "probes": 117,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "roof_egress_back": {
+      "probes": 117,
+      "missing_floor": [],
+      "head_or_sweep": []
+    }
+  },
+  "route_fails": [],
+  "tread_probes": 1080,
+  "tread_fail": [],
+  "door_count": 31,
+  "door_fail": [],
+  "cache_count": 24,
+  "cache_fail": [],
+  "light_count": 7,
+  "light_fail": [],
+  "bindings": {
+    "Weathered folded steel": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Blackened angle iron": {},
+    "Water-stained plaster infill": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Service wing neutral composite": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Rooted dull foliage": {},
+    "Neutral cast ribbed cement": {
+      "ribbed_precast_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "ribbed_precast_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ribbed_precast_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Cement stained poured panels": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Dusty dark window glass": {},
+    "Faded mended sage cotton": {},
+    "Worn buff fabric repair": {},
+    "Cement stained poured panels.001": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Old padded upholstery": {},
+    "Weathered folded steel.001": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Blackened angle iron.001": {},
+    "Water-stained plaster infill.001": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Faded mended sage cotton.001": {},
+    "Worn buff fabric repair.001": {},
+    "Pale lamp lens": {},
+    "electric_stove": {
+      "electric_stove_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "electric_stove_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "electric_stove_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "electric_stove_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "trashbag": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Service wing neutral composite.001": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "electric_stove_glass": {
+      "electric_stove_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "electric_stove_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "electric_stove_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "electric_stove_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "sofa_02": {
+      "sofa_02_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "sofa_02_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "sofa_02_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "sofa_02_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "trashbag.001": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "dining_table": {
+      "dining_table_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "dining_table_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "dining_table_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "dining_table_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "wooden_bookshelf_worn": {
+      "wooden_bookshelf_worn_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "wooden_bookshelf_worn_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "wooden_bookshelf_worn_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "wooden_bookshelf_worn_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    }
+  },
+  "missing_core_or_donor_maps": [],
+  "grade": "PASS"
+}

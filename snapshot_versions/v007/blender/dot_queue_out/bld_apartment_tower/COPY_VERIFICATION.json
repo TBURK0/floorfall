@@ -1,0 +1,438 @@
+{
+  "status": "bounded modular baseline accepted; hero art RETURN (~50/100); Blender reimport only; no Studio/Runtime acceptance",
+  "candidate": "candidate_canyon_r3_exact_material",
+  "technical_receipt_sha256": "ea128474d25310ba0a6ee54f34c97469036dc7c7a08d96657f1a1f86141c934d",
+  "verified_files": 71,
+  "all_37_actual_bound_maps_copied_byte_identically": true,
+  "bound_primary_2K": 17,
+  "bound_donor_1K": 20,
+  "actual_1920_preview_count": 9,
+  "rows": [
+    {
+      "file": "apartment_tower_interior.fbx",
+      "bytes": 3373500,
+      "sha256": "e6bd997331df2b9968957b76a31506e1e6b55b5e28d622b8670816c826270821",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "apartment_tower_master.blend",
+      "bytes": 19105632,
+      "sha256": "36423618f8580d34031fda5f571e47720d49150eb962a48ce577c91ea7cc4900",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "apartment_tower_shell.fbx",
+      "bytes": 2915884,
+      "sha256": "cfbada19746cea573594aaa2801559a83afd00ba3957a66b59d7eed4fdd8e5f6",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "ART_REVIEW.md",
+      "bytes": 3059,
+      "sha256": "bcd71977e582bc2296193246b8812e0c49c9354a582aae4f16474647d8111dea",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "build_apartment_exact.py",
+      "bytes": 31756,
+      "sha256": "2ffc2630d1109a7fdf3acb611863f211cd6d5ea367fecd154de4a3324a5036bd",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "CHANGES.md",
+      "bytes": 1434,
+      "sha256": "1666f9c980e9ae51de0a61bcb3349dbcacadad61eafb32dfeb06f9d874f4863d",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "corroded_steel_plate_metalness.png",
+      "bytes": 2764815,
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "dining_table_1k_metalness.png",
+      "bytes": 645611,
+      "sha256": "333d70c86f0039c1f3b52e2bf324f05d15e50e4566310efd77d5b6cffb3f3ccd",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "dining_table_1k_roughness.png",
+      "bytes": 885401,
+      "sha256": "240973830ecfac6d22253295a92724cfb383211839522e99ede154e40135b77e",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "dining_table_arm_1k.jpg",
+      "bytes": 689497,
+      "sha256": "f50a5105bb4c25985c726b1fa65b04bbfc5972794d08a970bd1a97c435159ad4",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "dining_table_diff_1k.jpg",
+      "bytes": 852259,
+      "sha256": "af239dc33b8444c5d9ca653d502ee1a1f0bac1845a7a522a00eae6c3a0d62b97",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "dining_table_nor_gl_1k.jpg",
+      "bytes": 707020,
+      "sha256": "156d4bd665864b806973290c1c702dda3fc80736c91623311992f2ca2e773d84",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "electric_stove_1k_metalness.png",
+      "bytes": 790876,
+      "sha256": "013a24a9e7ff6f4ea5e2ae80612da0c6e0c05f58908e2c6a4c54158e01b2a126",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "electric_stove_1k_roughness.png",
+      "bytes": 864660,
+      "sha256": "1ab99d8016a3ed584fcf101bb6065109e005ba3fe8242c87ddcff06b342542f3",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "electric_stove_arm_1k.jpg",
+      "bytes": 677547,
+      "sha256": "8ca9f3f56a8e4ba6f67b6748af09aed2b02bf76c451a71ee962374e52e0b4aa2",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "electric_stove_diff_1k.jpg",
+      "bytes": 446916,
+      "sha256": "61bc269714bf37f2bf057c113c17664e224c998c78ea50f1ed85b5d2e6f2e938",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "electric_stove_nor_gl_1k.jpg",
+      "bytes": 427043,
+      "sha256": "66a2f47cd0f218dc4650927e11c169b438251521b4efc556f031aa3a3b57c4f6",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "futuristic_composite_metalness.png",
+      "bytes": 163548,
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 86444,
+      "sha256": "8c7fb9f2090e378ffb939245f221da740be9f7fbdd22d5824c8f066c0a3c7b6c",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "plastic_crate_01_1k_metalness.png",
+      "bytes": 757368,
+      "sha256": "6d2ab142d407fc84c58ee5e8370291377d9c3412f67ea4e1b01a91f512b705c3",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "plastic_crate_01_1k_roughness.png",
+      "bytes": 1074648,
+      "sha256": "62da183c3064777f26ea3c4373537081a6f57326322979e214cdb0ef79f13c64",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "plastic_crate_01_arm_1k.jpg",
+      "bytes": 993636,
+      "sha256": "9a4af28d6fe8d5459a3c1a8706c0f8877221873ac9b83de580e6cfa63c3ecaa0",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "plastic_crate_01_diff_1k.jpg",
+      "bytes": 518288,
+      "sha256": "d9109a42e397e39bbd7f42976d93122dbd5ccdef8ff64bce353571e1c1b994f6",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "plastic_crate_01_nor_gl_1k.jpg",
+      "bytes": 884228,
+      "sha256": "6f0c44778216d50672d6a23660b22dec8b96bb6e71518d699c24630c34cf9217",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "preview_r3_exact_facade_detail.png",
+      "bytes": 3072748,
+      "sha256": "07788e972745fa9d73e19401ee1939f68b4774dcc302c1e994b26a8d5605412f",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_flat.png",
+      "bytes": 3104131,
+      "sha256": "ea05549be3434dad548b3c5766f1633c7416d4e20e01f7b263ddf73f97692714",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_flat_kitchen.png",
+      "bytes": 3008274,
+      "sha256": "6a25d2b1a2775a5df450d8c006a2599f4f7d621989b1e4433fe93543ee135f8d",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_hall.png",
+      "bytes": 3283140,
+      "sha256": "4777ca746ef34cde007318c5dadcc0986955c9250948d3e71c0d95e341d97817",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_roof_isolated.png",
+      "bytes": 2759257,
+      "sha256": "e9e8b9a58d6d2e15fbf721d8062668dcb9c6294baaec9be8f4b56f635524774e",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_stairs.png",
+      "bytes": 3236618,
+      "sha256": "3ce65a40d20931d5e7b3eacb5d97f351add468fd36502f192fd4e1dc91753773",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_street_eye.png",
+      "bytes": 3160653,
+      "sha256": "33947690e8db5868507ba5ce4577534efd61e8b81b8f23169081eaa146787e66",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_wide_complete.png",
+      "bytes": 2499788,
+      "sha256": "2840f1df14435edaf6e259f1c79e2f4300a5cb2c741bee7ed2d24cf6fdad58f7",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "preview_r3_exact_wide_full.png",
+      "bytes": 2638144,
+      "sha256": "ca9db9891b2369a854717fbe20db04a9e7811da09c388f7d30ed7e55eb862c09",
+      "role": "1920 exact native review image; wide/roof isolated context"
+    },
+    {
+      "file": "QA_INDEPENDENT.json",
+      "bytes": 23888,
+      "sha256": "ea128474d25310ba0a6ee54f34c97469036dc7c7a08d96657f1a1f86141c934d",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "render_complete_wide.py",
+      "bytes": 2988,
+      "sha256": "c44d92c00fcbb0bae4f3fecb71f58174ac262cacf5873b5985ae739c1fe43f16",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "render_exact_1920.py",
+      "bytes": 3390,
+      "sha256": "0e984d3c08211ac534016841b1d96bbc09fb02652749abb8fd285610fb0b8fe0",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "ribbed_precast_albedo.png",
+      "bytes": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "ribbed_precast_normal_gl.png",
+      "bytes": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "ribbed_precast_roughness.png",
+      "bytes": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "sofa_02_1k_metalness.png",
+      "bytes": 501011,
+      "sha256": "d3c9b70f6a109f46942b7645e0e7d28f4d4a48b276eb39d2fb54f90719c65467",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "sofa_02_1k_roughness.png",
+      "bytes": 671111,
+      "sha256": "0f8242f3cd6657c146a7e6b2f33d2de151ffc4c9a3e284f8de4b34e07cb307f6",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "sofa_02_arm_1k.jpg",
+      "bytes": 121752,
+      "sha256": "f2813f32cd9ec42a9080590d0953ac9e272d9baa0b22fdb5910bf325157393c6",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "sofa_02_diff_1k.jpg",
+      "bytes": 86514,
+      "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "sofa_02_nor_gl_1k.jpg",
+      "bytes": 139858,
+      "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "SOURCE.md",
+      "bytes": 1650,
+      "sha256": "bc070198a64ce0c4cf054da2010a66253634aff74529c69f572d2f8fa2f5ed42",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "trashbag_1k_metalness.png",
+      "bytes": 553556,
+      "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "trashbag_1k_roughness.png",
+      "bytes": 829276,
+      "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "trashbag_arm_1k.jpg",
+      "bytes": 684660,
+      "sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "trashbag_diff_1k.jpg",
+      "bytes": 332301,
+      "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "trashbag_nor_gl_1k.jpg",
+      "bytes": 573449,
+      "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "validate_exact.py",
+      "bytes": 7349,
+      "sha256": "f2ee27f30b4908d5e2d69b0c5989b8ef7dff4ea639db64171c303cba8f212276",
+      "role": "exact package/native/source/review/receipt"
+    },
+    {
+      "file": "water_stained_plaster_albedo.png",
+      "bytes": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "water_stained_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "water_stained_plaster_roughness.png",
+      "bytes": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "wet_cracked_asphalt_albedo.png",
+      "bytes": 8986969,
+      "sha256": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "wet_cracked_asphalt_normal_gl.png",
+      "bytes": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "wet_cracked_asphalt_roughness.png",
+      "bytes": 3457072,
+      "sha256": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "wooden_bookshelf_worn_1k_metalness.png",
+      "bytes": 680792,
+      "sha256": "f3f3ecaaee8be6ea5f6417e74b7babad83d7742568f7d3d787a04c8ebd19ecc1",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "wooden_bookshelf_worn_1k_roughness.png",
+      "bytes": 886627,
+      "sha256": "8473411b85c2bd5e059a31e02e731564c15c477466842c5782631eb5e231fc94",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "wooden_bookshelf_worn_arm_1k.jpg",
+      "bytes": 713979,
+      "sha256": "41b3aca38fb55cb300d971016a597c80425da3744a6d33d82fe78f9dbe609eaa",
+      "role": "licensed source or native review-context map (not in exported FBX binding list)"
+    },
+    {
+      "file": "wooden_bookshelf_worn_diff_1k.jpg",
+      "bytes": 799126,
+      "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56",
+      "role": "actual FBX-bound map"
+    },
+    {
+      "file": "wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "bytes": 993276,
+      "sha256": "90ffb1b3f7bb638d5a7e1a2b244a260d623e314a6010a6b8c23c57203e510ac9",
+      "role": "actual FBX-bound map"
+    }
+  ]
+}

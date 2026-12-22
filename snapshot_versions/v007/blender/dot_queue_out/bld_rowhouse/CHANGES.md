@@ -1,0 +1,10 @@
+# R6 Courtyard attempt
+- R5 unchanged: real slab origin, basement/upper flights, partition pass retained; R6 route reimport pending.
+- R6 addition: rib/patched cladding and trim; anchored AC brackets/drain; two-face non-emissive blade signs; roof supported scenic tin shack, parapets and antenna; rooted vines; physical shoulder/two grounded poles and overhead entry catenary.
+- Approved caretaker kit actual mapped crates/junk bags, CRT/desk + cable salvage and replacement upper bed instead of primitive blocks. Exact imported group/sidecar test in source; no claim until run.
+- Actual mounted pale-yellow entry and task practicals, no neon. Stage-only adjacent mixed-height context walls, stepped distant silhouettes, irregular gutter puddles on real asphalt, haze volume, 3 view-depth strata.
+- Cheap 640x360, two threads default EEVEE; --cycles fallback only if authorized. --full emits 1920px six views, canonical FBX and manifest within candidate only, after visual gate. Never overwrites R5. Exact QA and actual render inspection required.
+
+R7: actual second raised front roof annex and stepped service cover, blind side buttresses and damp patch panels; corrected camera and TV/bed facing; physical shelving/stool/kitchen and carcass dresser+clothing; actual anchored task lamp, added visible sparse stage practical fixtures, less haze, grounded surrounding context substrate, edge clutter linked to vetted caretaker meshes, actual irregular surface cracks/grates. Exact R7 route/FBX proof still pending.
+
+R7 targeted technical correction: preserve prior R7 failed gate and exports. Actual first balcony right compression knee moves from x=-0.44m to x=-1.30m on solid structural wall outside the doorway; original overly wide two-segment bevels replaced with one-segment bevel capped by thin dimension, weld genuine sub-10-micron overlaps then clean near-zero surfaces before FBX; no design revision. Correct actual lamp marker selector to include existing diffuse lens geometry names. Exact fresh QA before 1920.

@@ -1,0 +1,612 @@
+{
+  "id": "bld_rowhouse",
+  "stage": "R7 Courtyard bounded technical repair; exact fresh QA required",
+  "units": "meters Z up",
+  "plot_m": [
+    24,
+    24
+  ],
+  "pivot_m": [
+    0,
+    0,
+    0
+  ],
+  "triangles_evaluated": {
+    "shell": 64324,
+    "interior": 64021
+  },
+  "basement_draw": {
+    "seed": 197,
+    "recorded_roll": 0.5398766325066929,
+    "threshold": 0.6,
+    "authored": true
+  },
+  "kit_modules": {
+    "Junk_Bags": {
+      "group": "shell",
+      "anchor_m": [
+        -2.95,
+        -8.84,
+        0
+      ],
+      "rotation_z": 0.13
+    },
+    "Supply_Crates": {
+      "group": "shell",
+      "anchor_m": [
+        2.25,
+        -8.67,
+        0
+      ],
+      "rotation_z": 0.04
+    },
+    "CRT_Salvage": {
+      "group": "interior",
+      "anchor_m": [
+        2.75,
+        -5.07,
+        0
+      ],
+      "rotation_z": 0.0
+    },
+    "Bedroll_Bunk": {
+      "group": "interior",
+      "anchor_m": [
+        2.5,
+        7.21,
+        3.5
+      ],
+      "rotation_z": -1.5707963267948966
+    },
+    "Cable_Junk": {
+      "group": "interior",
+      "anchor_m": [
+        3.57,
+        -4.89,
+        0
+      ],
+      "rotation_z": 3.141592653589793
+    }
+  },
+  "kit_used_maps": [
+    "camp_plaster_albedo.png",
+    "camp_plaster_normal_gl.png",
+    "camp_plaster_roughness.png",
+    "camp_worn_albedo.png",
+    "camp_worn_normal_gl.png",
+    "camp_worn_roughness.png"
+  ],
+  "stage_excluded_from_fbx": true,
+  "normalization": {
+    "shell": {
+      "zero_area_removed": 0,
+      "uv_triangles_repaired": 336,
+      "meshes_baked": 474
+    },
+    "interior": {
+      "zero_area_removed": 0,
+      "uv_triangles_repaired": 0,
+      "meshes_baked": 202
+    }
+  },
+  "routes_for_offline_probe": {
+    "entry_to_ground_rear": [
+      [
+        0,
+        -8.42,
+        0
+      ],
+      [
+        0,
+        -7.1,
+        0
+      ],
+      [
+        0,
+        0.8,
+        0
+      ],
+      [
+        -0.25,
+        3.1,
+        0
+      ],
+      [
+        -0.25,
+        6.9,
+        0
+      ]
+    ],
+    "entry_to_basement_top": [
+      [
+        0,
+        -6.9,
+        0
+      ],
+      [
+        0,
+        0.61,
+        0
+      ],
+      [
+        -2.71,
+        0.64,
+        0
+      ]
+    ],
+    "basement_bottom_to_store": [
+      [
+        -2.71,
+        -6.26,
+        -3.5
+      ],
+      [
+        0,
+        -6.26,
+        -3.5
+      ],
+      [
+        0,
+        5.24,
+        -3.5
+      ],
+      [
+        -0.25,
+        7,
+        -3.5
+      ]
+    ],
+    "entry_to_upper_bottom": [
+      [
+        0,
+        -6.9,
+        0
+      ],
+      [
+        0,
+        -1.87,
+        0
+      ],
+      [
+        2.67,
+        -1.87,
+        0
+      ]
+    ],
+    "upper_landing_to_room": [
+      [
+        2.67,
+        4.81,
+        3.5
+      ],
+      [
+        0,
+        4.85,
+        3.5
+      ],
+      [
+        -0.25,
+        7.21,
+        3.5
+      ]
+    ]
+  },
+  "doors": [
+    {
+      "name": "rear room at -3.5",
+      "center_m": [
+        -0.26,
+        5.65,
+        -3.5
+      ],
+      "clear_m": [
+        1.77,
+        2.335
+      ]
+    },
+    {
+      "name": "rear room at 0",
+      "center_m": [
+        -0.26,
+        5.0,
+        0
+      ],
+      "clear_m": [
+        1.77,
+        2.335
+      ]
+    },
+    {
+      "name": "rear room at 3.5",
+      "center_m": [
+        -0.26,
+        5.65,
+        3.5
+      ],
+      "clear_m": [
+        1.77,
+        2.335
+      ]
+    },
+    {
+      "name": "covered lane",
+      "center_m": [
+        0,
+        -7.5,
+        0
+      ],
+      "clear_m": [
+        1.91,
+        2.345
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "name": "West Basement Flight",
+      "tread_centers_m": [
+        [
+          -2.71,
+          -5.54,
+          -3.325
+        ],
+        [
+          -2.71,
+          -5.255,
+          -3.15
+        ],
+        [
+          -2.71,
+          -4.97,
+          -2.975
+        ],
+        [
+          -2.71,
+          -4.6850000000000005,
+          -2.8
+        ],
+        [
+          -2.71,
+          -4.4,
+          -2.625
+        ],
+        [
+          -2.71,
+          -4.115,
+          -2.45
+        ],
+        [
+          -2.71,
+          -3.83,
+          -2.2750000000000004
+        ],
+        [
+          -2.71,
+          -3.545,
+          -2.1
+        ],
+        [
+          -2.71,
+          -3.2600000000000002,
+          -1.925
+        ],
+        [
+          -2.71,
+          -2.975,
+          -1.75
+        ],
+        [
+          -2.71,
+          -2.6900000000000004,
+          -1.5750000000000002
+        ],
+        [
+          -2.71,
+          -2.4050000000000002,
+          -1.4000000000000004
+        ],
+        [
+          -2.71,
+          -2.12,
+          -1.225
+        ],
+        [
+          -2.71,
+          -1.8350000000000004,
+          -1.0500000000000003
+        ],
+        [
+          -2.71,
+          -1.5500000000000003,
+          -0.875
+        ],
+        [
+          -2.71,
+          -1.2650000000000006,
+          -0.7000000000000002
+        ],
+        [
+          -2.71,
+          -0.9800000000000004,
+          -0.5250000000000004
+        ],
+        [
+          -2.71,
+          -0.6950000000000003,
+          -0.3500000000000001
+        ],
+        [
+          -2.71,
+          -0.41000000000000014,
+          -0.17500000000000027
+        ],
+        [
+          -2.71,
+          -0.1250000000000009,
+          0.0
+        ]
+      ],
+      "riser_m": 0.175,
+      "run_m": 0.285,
+      "clear_width_m": 1.69,
+      "landings_m": [
+        [
+          -2.71,
+          -6.24,
+          -3.5
+        ],
+        [
+          -2.71,
+          0.4400000000000004,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "East Upper Flight",
+      "tread_centers_m": [
+        [
+          2.67,
+          -1.17,
+          0.175
+        ],
+        [
+          2.67,
+          -0.885,
+          0.35
+        ],
+        [
+          2.67,
+          -0.6,
+          0.5249999999999999
+        ],
+        [
+          2.67,
+          -0.31499999999999995,
+          0.7
+        ],
+        [
+          2.67,
+          -0.030000000000000027,
+          0.875
+        ],
+        [
+          2.67,
+          0.2549999999999999,
+          1.0499999999999998
+        ],
+        [
+          2.67,
+          0.54,
+          1.2249999999999999
+        ],
+        [
+          2.67,
+          0.825,
+          1.4
+        ],
+        [
+          2.67,
+          1.1099999999999999,
+          1.575
+        ],
+        [
+          2.67,
+          1.395,
+          1.75
+        ],
+        [
+          2.67,
+          1.6799999999999997,
+          1.9249999999999998
+        ],
+        [
+          2.67,
+          1.9649999999999999,
+          2.0999999999999996
+        ],
+        [
+          2.67,
+          2.25,
+          2.275
+        ],
+        [
+          2.67,
+          2.5349999999999997,
+          2.4499999999999997
+        ],
+        [
+          2.67,
+          2.82,
+          2.625
+        ],
+        [
+          2.67,
+          3.1049999999999995,
+          2.8
+        ],
+        [
+          2.67,
+          3.3899999999999997,
+          2.9749999999999996
+        ],
+        [
+          2.67,
+          3.675,
+          3.15
+        ],
+        [
+          2.67,
+          3.96,
+          3.3249999999999997
+        ],
+        [
+          2.67,
+          4.244999999999999,
+          3.5
+        ]
+      ],
+      "riser_m": 0.175,
+      "run_m": 0.285,
+      "clear_width_m": 1.69,
+      "landings_m": [
+        [
+          2.67,
+          -1.8699999999999999,
+          0
+        ],
+        [
+          2.67,
+          4.8100000000000005,
+          3.5
+        ]
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "name": "Lantern_Glow pale-yellow reclaimed diffuser",
+      "position_m": [
+        0,
+        -4.35,
+        3.12
+      ],
+      "target_m": [
+        0,
+        -0.4,
+        0.6
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_Glow pale-yellow reclaimed diffuser",
+      "position_m": [
+        -0.36,
+        4.13,
+        3.12
+      ],
+      "target_m": [
+        -0.3,
+        5.6,
+        0.58
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_Glow pale-yellow reclaimed diffuser",
+      "position_m": [
+        2.04,
+        6.95,
+        6.6000000000000005
+      ],
+      "target_m": [
+        2.51,
+        7.22,
+        4.32
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_Glow pale-yellow reclaimed diffuser",
+      "position_m": [
+        -1.1,
+        -3.47,
+        -0.39
+      ],
+      "target_m": [
+        -0.4,
+        -5.0,
+        -2.5
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_R6 pale-yellow diffuse lens",
+      "position_m": [
+        0,
+        -8.54,
+        2.4149999999999996
+      ],
+      "target_m": [
+        0,
+        -7.2,
+        0.42
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Lantern_R6 pale-yellow diffuse lens",
+      "position_m": [
+        2.74,
+        -5.2,
+        3.0749999999999997
+      ],
+      "target_m": [
+        2.75,
+        -5.05,
+        0.94
+      ],
+      "palette": "pale yellow"
+    },
+    {
+      "name": "Kitchen pale task lamp diffuser",
+      "position_m": [
+        -3.92,
+        2.31,
+        2.17
+      ],
+      "target_m": [
+        -3.45,
+        2.4,
+        0.95
+      ],
+      "palette": "pale yellow"
+    }
+  ],
+  "chest_slots": [
+    {
+      "position_m": [
+        0.8,
+        7.1,
+        -3.5
+      ],
+      "room": "cellar box store"
+    },
+    {
+      "position_m": [
+        -2.2,
+        7,
+        0
+      ],
+      "room": "ground family back room"
+    },
+    {
+      "position_m": [
+        0.2,
+        7.45,
+        3.5
+      ],
+      "room": "upper lodging nook"
+    }
+  ]
+}
