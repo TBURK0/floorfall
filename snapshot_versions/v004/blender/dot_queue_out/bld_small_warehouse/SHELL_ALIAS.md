@@ -1,0 +1,2 @@
+# Warehouse R2 shell filename alias
+small_warehouse_shell.fbx and small_warehouse_exterior.fbx are byte-identical copies of the SAME exterior shell mesh role. Import only one, together with small_warehouse_interior.fbx. The manifest exterior role is unchanged.

@@ -1,0 +1,1082 @@
+{
+  "units": "meters, Z up",
+  "lot_m": [
+    48,
+    24
+  ],
+  "floor_count": 2,
+  "partial_upper": true,
+  "basement": false,
+  "placement_origin": [
+    0,
+    0,
+    0
+  ],
+  "ext_and_int_common_control_points": [
+    [
+      15.45,
+      2.24,
+      0
+    ],
+    [
+      17,
+      21.93,
+      0
+    ],
+    [
+      14.71,
+      19.65,
+      3.9
+    ]
+  ],
+  "fixtures": "pale visual emitter meshes only (no exported light objects); markers separate",
+  "markers": [
+    {
+      "name": "Shipping_GradeEntrance",
+      "kind": "door",
+      "xyz": [
+        4.699999809265137,
+        2.049999952316284,
+        0.0
+      ]
+    },
+    {
+      "name": "Shipping_GradeEntrance.001",
+      "kind": "door",
+      "xyz": [
+        15.449999809265137,
+        2.049999952316284,
+        0.0
+      ]
+    },
+    {
+      "name": "Shipping_GradeEntrance.002",
+      "kind": "door",
+      "xyz": [
+        31.959999084472656,
+        2.049999952316284,
+        0.0
+      ]
+    },
+    {
+      "name": "Shipping_GradeEntrance.003",
+      "kind": "door",
+      "xyz": [
+        42.88999938964844,
+        2.049999952316284,
+        0.0
+      ]
+    },
+    {
+      "name": "Service_OpenEgress_Center",
+      "kind": "door",
+      "xyz": [
+        17.0,
+        21.940000534057617,
+        0.0
+      ]
+    },
+    {
+      "name": "ServiceStair_Ground",
+      "kind": "stair",
+      "xyz": [
+        14.710000038146973,
+        12.9399995803833,
+        0.0
+      ]
+    },
+    {
+      "name": "ServiceStair_Upper",
+      "kind": "stair",
+      "xyz": [
+        14.710000038146973,
+        19.559999465942383,
+        3.9000000953674316
+      ]
+    },
+    {
+      "name": "Salvage_Mezzanine_RearPallet",
+      "kind": "chest-slot",
+      "xyz": [
+        25.149999618530273,
+        20.209999084472656,
+        4.28000020980835
+      ]
+    },
+    {
+      "name": "DocumentedClearRoute_MainLane",
+      "kind": "circulation",
+      "xyz": [
+        17.040000915527344,
+        9.029999732971191,
+        0.0
+      ]
+    },
+    {
+      "name": "Fixture_Marker_PaleYellow",
+      "kind": "practical emitter",
+      "xyz": [
+        15.9399995803833,
+        13.84000015258789,
+        3.384999990463257
+      ],
+      "emitter_mesh": "Lantern_ServiceBulb"
+    },
+    {
+      "name": "Fixture_Marker_PaleYellow.001",
+      "kind": "practical emitter",
+      "xyz": [
+        16.93000030517578,
+        20.170000076293945,
+        3.3399999141693115
+      ],
+      "emitter_mesh": "Lantern_ServiceBulb.001"
+    },
+    {
+      "name": "Dispatch_Door",
+      "kind": "door",
+      "xyz": [
+        33.63999938964844,
+        15.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Dispatch_Slot",
+      "kind": "chest-slot",
+      "xyz": [
+        34.209999084472656,
+        18.290000915527344,
+        1.0800000429153442
+      ]
+    }
+  ],
+  "nominal_route_candidates": {
+    "south_to_rear_ground": [
+      [
+        15.45,
+        2.15,
+        0
+      ],
+      [
+        15.45,
+        4.0,
+        0
+      ],
+      [
+        17.04,
+        5.3,
+        0
+      ],
+      [
+        17.04,
+        21.96,
+        0
+      ]
+    ],
+    "dispatch": [
+      [
+        17.04,
+        12.13,
+        0
+      ],
+      [
+        33.64,
+        12.13,
+        0
+      ],
+      [
+        33.64,
+        16.1,
+        0
+      ],
+      [
+        33.64,
+        17.3,
+        0
+      ]
+    ],
+    "stairs_ground_approach": [
+      [
+        17.04,
+        10.75,
+        0
+      ],
+      [
+        14.71,
+        11.9,
+        0
+      ],
+      [
+        14.71,
+        13.0,
+        0
+      ]
+    ],
+    "stairs_tread_centers": [
+      [
+        14.71,
+        13.16,
+        0.17727272727272728
+      ],
+      [
+        14.71,
+        13.449,
+        0.35454545454545455
+      ],
+      [
+        14.71,
+        13.738,
+        0.5318181818181817
+      ],
+      [
+        14.71,
+        14.027000000000001,
+        0.7090909090909091
+      ],
+      [
+        14.71,
+        14.316,
+        0.8863636363636364
+      ],
+      [
+        14.71,
+        14.605,
+        1.0636363636363635
+      ],
+      [
+        14.71,
+        14.894,
+        1.240909090909091
+      ],
+      [
+        14.71,
+        15.183,
+        1.4181818181818182
+      ],
+      [
+        14.71,
+        15.472,
+        1.5954545454545455
+      ],
+      [
+        14.71,
+        15.761,
+        1.7727272727272727
+      ],
+      [
+        14.71,
+        16.05,
+        1.95
+      ],
+      [
+        14.71,
+        16.339,
+        2.127272727272727
+      ],
+      [
+        14.71,
+        16.628,
+        2.3045454545454542
+      ],
+      [
+        14.71,
+        16.917,
+        2.481818181818182
+      ],
+      [
+        14.71,
+        17.206,
+        2.659090909090909
+      ],
+      [
+        14.71,
+        17.495,
+        2.8363636363636364
+      ],
+      [
+        14.71,
+        17.784,
+        3.0136363636363637
+      ],
+      [
+        14.71,
+        18.073,
+        3.190909090909091
+      ],
+      [
+        14.71,
+        18.362000000000002,
+        3.3681818181818177
+      ],
+      [
+        14.71,
+        18.651,
+        3.5454545454545454
+      ],
+      [
+        14.71,
+        18.939999999999998,
+        3.722727272727272
+      ],
+      [
+        14.71,
+        19.229,
+        3.9
+      ]
+    ],
+    "stairs_upper_to_stash": [
+      [
+        14.71,
+        19.14,
+        3.9
+      ],
+      [
+        14.71,
+        19.84,
+        3.9
+      ],
+      [
+        24.8,
+        19.84,
+        3.9
+      ]
+    ]
+  },
+  "clearance": "see reimport receipt when available; no custom collision or engine tests",
+  "pbr_maps": [
+    {
+      "name": "corroded_steel_plate_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "corroded_steel_plate_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "corroded_steel_plate_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "futuristic_composite_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "futuristic_composite_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "futuristic_composite_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "mossy_concrete_albedo.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "mossy_concrete_normal_gl.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "mossy_concrete_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "WetFactorySlab_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "PrecastColumn_TrueSupport_Batch00",
+      "role": "exterior",
+      "triangles": 1944,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "TallPartyWall_Batch00",
+      "role": "exterior",
+      "triangles": 864,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Dock_HeadSpandrel_Batch00",
+      "role": "exterior",
+      "triangles": 864,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Dock_ShutterDrum_Batch00",
+      "role": "exterior",
+      "triangles": 864,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DockRecess_SteelGuide_Batch00",
+      "role": "exterior",
+      "triangles": 1728,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Dock_ParkedTruckBumper_Batch00",
+      "role": "exterior",
+      "triangles": 1728,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DeadRollerCurtain_Fold_Batch00",
+      "role": "exterior",
+      "triangles": 11016,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Upper_WeatherBaffle_Batch00",
+      "role": "exterior",
+      "triangles": 2160,
+      "materials": [
+        "Corroded flange steel",
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "ConcreteUpper_Sill_Batch00",
+      "role": "exterior",
+      "triangles": 864,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "NorthWall_OffsetReturn_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Service_Door_ConcreteLintel_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Service_Door_Frame_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Mezzanine_270mm_RealSlab_Batch00",
+      "role": "interior",
+      "triangles": 324,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Mezzanine_SeatPillar_Batch00",
+      "role": "interior",
+      "triangles": 1944,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "ServiceStair_Tread_Batch00",
+      "role": "interior",
+      "triangles": 2376,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "ServiceStair_Post_Batch00",
+      "role": "interior",
+      "triangles": 528,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "ServiceStair_Handrail_Batch00",
+      "role": "interior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "ServiceStair_Stringer_Batch00",
+      "role": "interior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DeckFront_TopRail_Batch00",
+      "role": "interior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DeckFront_MidRail_Batch00",
+      "role": "interior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DeckFront_RailPost_Batch00",
+      "role": "interior",
+      "triangles": 1584,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "LongSpan_Truss_LowerChord_Batch00",
+      "role": "exterior",
+      "triangles": 396,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "LongSpan_Truss_UpperChord_Batch00",
+      "role": "exterior",
+      "triangles": 2376,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Truss_WebDiagonal_Batch00",
+      "role": "exterior",
+      "triangles": 2376,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Truss_TiedVertical_Batch00",
+      "role": "exterior",
+      "triangles": 2376,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "PatchedStandingSeam_Slope_Batch00",
+      "role": "exterior",
+      "triangles": 1620,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "TornRoof_ReturnLip_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "StackedRoofServiceVent_Housing_Batch00",
+      "role": "exterior",
+      "triangles": 324,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "ServiceVent_DuctBoot_Batch00",
+      "role": "exterior",
+      "triangles": 648,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "DeadRoofVentLouvre_Batch00",
+      "role": "exterior",
+      "triangles": 2916,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "PalletRack_Upright_Batch00",
+      "role": "interior",
+      "triangles": 2592,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Rack_PalletBeam_Batch00",
+      "role": "interior",
+      "triangles": 3888,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "LootedCrate_OnRack_Batch00",
+      "role": "interior",
+      "triangles": 648,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "LoadingServiceBench_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "LoadingServiceBenchLeg_Batch00",
+      "role": "interior",
+      "triangles": 432,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "CagedFixture_MutedHousing_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_CantileverRelease_PierSeat_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_ServiceCanopy_Knee_Batch00",
+      "role": "exterior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_ServiceCanopy_Header_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_SalvagedCanopyOverlappingFold_Batch00",
+      "role": "exterior",
+      "triangles": 1620,
+      "materials": [
+        "Corroded flange steel",
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Shell_CanopyBeamPocket_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_CanopyUpperTie_Batch00",
+      "role": "exterior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_PatchShutterBackingFin_Batch00",
+      "role": "exterior",
+      "triangles": 1944,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_ConduitVertical_Batch00",
+      "role": "exterior",
+      "triangles": 528,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_ConduitReturn_Batch00",
+      "role": "exterior",
+      "triangles": 528,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_ConduitSaddle_Batch00",
+      "role": "exterior",
+      "triangles": 2592,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_RootedDrainVine_Batch00",
+      "role": "exterior",
+      "triangles": 3168,
+      "materials": [
+        "Desaturated rooted sleeve and foliage"
+      ]
+    },
+    {
+      "name": "Shell_VineLeafExploded_Batch00",
+      "role": "exterior",
+      "triangles": 7776,
+      "materials": [
+        "Desaturated rooted sleeve and foliage"
+      ]
+    },
+    {
+      "name": "Dispatch_Partition_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Dispatch_Back_Batch00",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Dispatch_Front_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Dispatch_Lintel_Batch00",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Dispatch_Jamb_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Dispatch_WorkSurface_Batch00",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Dispatch_WorkLeg_Batch00",
+      "role": "interior",
+      "triangles": 216,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Dispatch_DeadTerminal_Batch00",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Dead dark panel gaps"
+      ]
+    },
+    {
+      "name": "Dispatch_RepairBackplate_Batch00",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Rack_PalletDeckStrip_Batch00",
+      "role": "interior",
+      "triangles": 5184,
+      "materials": [
+        "Corroded flange steel",
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Rack_FootPlate_Batch00",
+      "role": "interior",
+      "triangles": 2592,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "FreightPallet_Bearer_Batch00",
+      "role": "interior",
+      "triangles": 972,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "FreightPallet_Deck_Batch00",
+      "role": "interior",
+      "triangles": 1944,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "ServiceDeck_SalvageRibbedCabinet_Batch00",
+      "role": "interior",
+      "triangles": 432,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "ServiceDeck_CabinetSlot_Batch00",
+      "role": "interior",
+      "triangles": 2160,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "UnderDeck_PracticalDualAnchor_Batch00",
+      "role": "interior",
+      "triangles": 432,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "UnderDeck_PracticalHanger_Batch00",
+      "role": "interior",
+      "triangles": 432,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_ClerestoryBackingLintel_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_ClerestorySolidPier_Batch00",
+      "role": "exterior",
+      "triangles": 648,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_EgressUpperSeatedPanel_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_ClerestoryWindowSill_Batch00",
+      "role": "exterior",
+      "triangles": 432,
+      "materials": [
+        "Moss-wet precast"
+      ]
+    },
+    {
+      "name": "Shell_ClerestoryMullion_Batch00",
+      "role": "exterior",
+      "triangles": 1296,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BreachCricketPost_Batch00",
+      "role": "exterior",
+      "triangles": 432,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BreachSeatDiagonal_Batch00",
+      "role": "exterior",
+      "triangles": 176,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BreachEdgePurlin_Batch00",
+      "role": "exterior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BreachSupportedRaisedEdge_Batch00",
+      "role": "exterior",
+      "triangles": 88,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BreachResheetedWeatherHood_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Shell_BladeBracketArm_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Corroded flange steel"
+      ]
+    },
+    {
+      "name": "Shell_BladePanel_Batch00",
+      "role": "exterior",
+      "triangles": 108,
+      "materials": [
+        "Patched composite"
+      ]
+    },
+    {
+      "name": "Shell_BladeMarkStem_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Localized bare concrete scab"
+      ]
+    },
+    {
+      "name": "Shell_BladeMarkBend_Batch00",
+      "role": "exterior",
+      "triangles": 216,
+      "materials": [
+        "Localized bare concrete scab"
+      ]
+    },
+    {
+      "name": "Lantern_ServiceBulb",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Service fixture pale yellow"
+      ]
+    },
+    {
+      "name": "Lantern_ServiceBulb.001",
+      "role": "interior",
+      "triangles": 108,
+      "materials": [
+        "Service fixture pale yellow"
+      ]
+    }
+  ]
+}
