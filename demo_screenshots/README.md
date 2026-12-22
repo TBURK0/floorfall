@@ -1,6 +1,6 @@
 # Floorfall — canonical demo screenshots
 
-Private, source-faithful gallery at queue cutoff **97/129**. Includes all 78 eligible finished jobs, 140 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
+Private, source-faithful gallery at queue cutoff **98/129**. Includes all 79 eligible finished jobs, 143 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
 
 See [MANIFEST.json](MANIFEST.json) for each source path, version, exact SHA-256, dimensions and size. The gallery is an evidence index, not the game model export.
 
@@ -95,9 +95,11 @@ Add only independently approved canonical previews and their exact source/index 
 
 | bld_neighborhood_block | building - Modular baseline; HERO RETURN 48/100; severe 785654 tris / 383 meshes LOD and streaming debt; playable integration not accepted | [street eye (1920x1080)](bld_neighborhood_block/preview_r2_exact_street_eye.png) / [wide plot (1920x1080)](bld_neighborhood_block/preview_r2_exact_wide_plot.png) / [inner court (1920x1080)](bld_neighborhood_block/preview_r2_exact_inner_court.png) | v016 |
 
+| bld_transit_hub_polish | building - Modular baseline; HERO RETURN 45/100; 426991 tris / 214 meshes; actual paired FBX PBR channel QA; runtime LOD, collider and streaming validation needed | [street eye (1920x1080)](bld_transit_hub_polish/preview_polish_exact_street_eye.png) / [wide plot (1920x1080)](bld_transit_hub_polish/preview_polish_exact_wide_plot.png) / [near platform (1920x1080)](bld_transit_hub_polish/preview_polish_exact_near_platform.png) | v017 |
+
 ## Excluded source records (19 already file-counted)
 
-Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 34 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
+Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 31 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
 
 - mat_peeling_painted_brick
 - prop_bed_frame_mattress

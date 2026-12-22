@@ -1,0 +1,3220 @@
+{
+  "units": "meters",
+  "unit_scale": 1,
+  "axis_up": "Z",
+  "plot_m": [
+    72,
+    48
+  ],
+  "floor_count": 2,
+  "floor_elevations_m": [
+    -3.84,
+    0,
+    3.84
+  ],
+  "basement": {
+    "chance": 0.65,
+    "seed": 61,
+    "roll": 0.4944874359794347,
+    "included": true
+  },
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "triangles_by_object": {
+    "s_grade": 176,
+    "i_floor_ground": 220,
+    "i_floor_upper": 308,
+    "i_floor_below": 44,
+    "s_track": 2728,
+    "s_flyover": 2112,
+    "s_coaches_1": 4916,
+    "s_coaches_2": 12740,
+    "s_coaches_3": 8996,
+    "s_coaches_4": 4916,
+    "s_coaches_5": 12740,
+    "s_coaches_6": 8996,
+    "s_wall": 704,
+    "i_rooms": 1188,
+    "s_ceiling": 88,
+    "s_canopy": 10120,
+    "s_roof_skin": 5280,
+    "s_plant": 732,
+    "s_street_front": 3432,
+    "i_steps": 4576,
+    "i_guard": 3388,
+    "i_props": 3168,
+    "i_util": 3000,
+    "i_water": 220,
+    "Lantern_01_OldEntrypoint": 44,
+    "Lantern_02_TicketBooths": 44,
+    "Lantern_03_FlightStart": 44,
+    "Lantern_04_EndTransferControl": 44,
+    "Lantern_05_DryPumps": 44,
+    "Lantern_06_DampPumps": 44,
+    "s_conduit": 1500,
+    "s_plants": 6864,
+    "s_lower_graft": 2068,
+    "s_west_end": 880,
+    "s_plant_joints": 540
+  },
+  "doors": [
+    {
+      "name": "Ticket_hall",
+      "xyz": [
+        0.0,
+        -16,
+        0
+      ],
+      "width": 5.82,
+      "height": 2.8
+    },
+    {
+      "name": "Lightwell_side_stores",
+      "xyz": [
+        13.809999999999999,
+        -16,
+        0
+      ],
+      "width": 2.74,
+      "height": 2.5
+    },
+    {
+      "name": "Repair_Desk",
+      "xyz": [
+        -16.1,
+        -12.94,
+        0
+      ],
+      "width": 3.1999999999999993,
+      "height": 2.59
+    },
+    {
+      "name": "Main_Fare_Link",
+      "xyz": [
+        0.0,
+        -12.94,
+        0
+      ],
+      "width": 4.2,
+      "height": 2.65
+    },
+    {
+      "name": "Covered_Arrival_Bypass",
+      "xyz": [
+        15.2,
+        -12.94,
+        0
+      ],
+      "width": 3.200000000000001,
+      "height": 2.52
+    },
+    {
+      "name": "Dry_Electrical_Walk",
+      "xyz": [
+        -6.699999999999999,
+        -1.6,
+        -3.84
+      ],
+      "width": 2.999999999999999,
+      "height": 2.54
+    },
+    {
+      "name": "Lower_Pump_Access",
+      "xyz": [
+        4.449999999999999,
+        -1.6,
+        -3.84
+      ],
+      "width": 2.3,
+      "height": 2.49
+    },
+    {
+      "name": "East_Signals_Control",
+      "xyz": [
+        17.0,
+        -8.45,
+        3.84
+      ],
+      "width": 2.700000000000001,
+      "height": 2.54
+    }
+  ],
+  "tread_samples": [
+    {
+      "name": "Street_to_platform_1",
+      "p": [
+        6.53,
+        -10.437,
+        0.17454545454545453
+      ]
+    },
+    {
+      "name": "Street_to_platform_2",
+      "p": [
+        6.53,
+        -10.110999999999999,
+        0.34909090909090906
+      ]
+    },
+    {
+      "name": "Street_to_platform_3",
+      "p": [
+        6.53,
+        -9.785,
+        0.5236363636363636
+      ]
+    },
+    {
+      "name": "Street_to_platform_4",
+      "p": [
+        6.53,
+        -9.459,
+        0.6981818181818181
+      ]
+    },
+    {
+      "name": "Street_to_platform_5",
+      "p": [
+        6.53,
+        -9.133,
+        0.8727272727272727
+      ]
+    },
+    {
+      "name": "Street_to_platform_6",
+      "p": [
+        6.53,
+        -8.806999999999999,
+        1.0472727272727271
+      ]
+    },
+    {
+      "name": "Street_to_platform_7",
+      "p": [
+        6.53,
+        -8.481,
+        1.2218181818181817
+      ]
+    },
+    {
+      "name": "Street_to_platform_8",
+      "p": [
+        6.53,
+        -8.155,
+        1.3963636363636363
+      ]
+    },
+    {
+      "name": "Street_to_platform_9",
+      "p": [
+        6.53,
+        -7.829,
+        1.570909090909091
+      ]
+    },
+    {
+      "name": "Street_to_platform_10",
+      "p": [
+        6.53,
+        -7.503,
+        1.7454545454545454
+      ]
+    },
+    {
+      "name": "Street_to_platform_11",
+      "p": [
+        6.53,
+        -7.177,
+        1.9199999999999997
+      ]
+    },
+    {
+      "name": "Street_to_platform_12",
+      "p": [
+        6.53,
+        -6.850999999999999,
+        2.0945454545454543
+      ]
+    },
+    {
+      "name": "Street_to_platform_13",
+      "p": [
+        6.53,
+        -6.5249999999999995,
+        2.269090909090909
+      ]
+    },
+    {
+      "name": "Street_to_platform_14",
+      "p": [
+        6.53,
+        -6.199,
+        2.4436363636363634
+      ]
+    },
+    {
+      "name": "Street_to_platform_15",
+      "p": [
+        6.53,
+        -5.872999999999999,
+        2.6181818181818177
+      ]
+    },
+    {
+      "name": "Street_to_platform_16",
+      "p": [
+        6.53,
+        -5.547,
+        2.7927272727272725
+      ]
+    },
+    {
+      "name": "Street_to_platform_17",
+      "p": [
+        6.53,
+        -5.220999999999999,
+        2.9672727272727273
+      ]
+    },
+    {
+      "name": "Street_to_platform_18",
+      "p": [
+        6.53,
+        -4.895,
+        3.141818181818182
+      ]
+    },
+    {
+      "name": "Street_to_platform_19",
+      "p": [
+        6.53,
+        -4.568999999999999,
+        3.316363636363636
+      ]
+    },
+    {
+      "name": "Street_to_platform_20",
+      "p": [
+        6.53,
+        -4.242999999999999,
+        3.4909090909090907
+      ]
+    },
+    {
+      "name": "Street_to_platform_21",
+      "p": [
+        6.53,
+        -3.917,
+        3.6654545454545455
+      ]
+    },
+    {
+      "name": "Street_to_platform_22",
+      "p": [
+        6.53,
+        -3.5909999999999993,
+        3.8399999999999994
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "p": [
+        -8.67,
+        4.603000000000001,
+        -3.6654545454545455
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "p": [
+        -8.67,
+        4.929,
+        -3.4909090909090907
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "p": [
+        -8.67,
+        5.255000000000001,
+        -3.3163636363636364
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "p": [
+        -8.67,
+        5.581,
+        -3.1418181818181816
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "p": [
+        -8.67,
+        5.907,
+        -2.9672727272727273
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "p": [
+        -8.67,
+        6.2330000000000005,
+        -2.792727272727273
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "p": [
+        -8.67,
+        6.559000000000001,
+        -2.618181818181818
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "p": [
+        -8.67,
+        6.885000000000001,
+        -2.4436363636363634
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "p": [
+        -8.67,
+        7.211,
+        -2.2690909090909086
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "p": [
+        -8.67,
+        7.537000000000001,
+        -2.0945454545454547
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "p": [
+        -8.67,
+        7.863,
+        -1.9200000000000002
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "p": [
+        -8.67,
+        8.189,
+        -1.7454545454545456
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "p": [
+        -8.67,
+        8.515,
+        -1.5709090909090908
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "p": [
+        -8.67,
+        8.841000000000001,
+        -1.3963636363636365
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "p": [
+        -8.67,
+        9.167000000000002,
+        -1.2218181818181821
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "p": [
+        -8.67,
+        9.493,
+        -1.0472727272727274
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "p": [
+        -8.67,
+        9.819,
+        -0.8727272727272726
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "p": [
+        -8.67,
+        10.145,
+        -0.6981818181818178
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "p": [
+        -8.67,
+        10.471,
+        -0.5236363636363639
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "p": [
+        -8.67,
+        10.797,
+        -0.3490909090909091
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "p": [
+        -8.67,
+        11.123000000000001,
+        -0.17454545454545434
+      ]
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "p": [
+        -8.67,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ]
+    }
+  ],
+  "chest_slots": [
+    {
+      "name": "ticket drawers",
+      "xyz": [
+        -15.13,
+        -11.58,
+        0
+      ],
+      "clear": [
+        1.08,
+        1.08
+      ]
+    },
+    {
+      "name": "north platform service kit",
+      "xyz": [
+        19.57,
+        11.65,
+        3.84
+      ],
+      "clear": [
+        1.06,
+        1.06
+      ]
+    },
+    {
+      "name": "upper east conduit",
+      "xyz": [
+        24.23,
+        -7.25,
+        3.84
+      ],
+      "clear": [
+        0.96,
+        1.18
+      ]
+    },
+    {
+      "name": "dry lower electrical",
+      "xyz": [
+        4.32,
+        6.17,
+        -3.84
+      ],
+      "clear": [
+        1.0,
+        1.09
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_01_OldEntrypoint",
+      "name": "OldEntrypoint",
+      "material": "glow_a",
+      "xyz": [
+        0,
+        -15.96,
+        2.62
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        0,
+        -15.21,
+        1.7200000000000002
+      ]
+    },
+    {
+      "mesh": "Lantern_02_TicketBooths",
+      "name": "TicketBooths",
+      "material": "glow_a",
+      "xyz": [
+        -5.33,
+        -10.19,
+        3.43
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        -5.33,
+        -9.44,
+        2.5300000000000002
+      ]
+    },
+    {
+      "mesh": "Lantern_03_FlightStart",
+      "name": "FlightStart",
+      "material": "glow_a",
+      "xyz": [
+        6.54,
+        -11.15,
+        3.52
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        6.54,
+        -10.4,
+        2.62
+      ]
+    },
+    {
+      "mesh": "Lantern_04_EndTransferControl",
+      "name": "EndTransferControl",
+      "material": "glow_a",
+      "xyz": [
+        23.9,
+        7.16,
+        6.96
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        23.9,
+        7.91,
+        6.06
+      ]
+    },
+    {
+      "mesh": "Lantern_05_DryPumps",
+      "name": "DryPumps",
+      "material": "glow_a",
+      "xyz": [
+        -5.98,
+        -0.7,
+        -0.26
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        -5.98,
+        0.050000000000000044,
+        -1.1600000000000001
+      ]
+    },
+    {
+      "mesh": "Lantern_06_DampPumps",
+      "name": "DampPumps",
+      "material": "glow_a",
+      "xyz": [
+        10.66,
+        8.02,
+        -0.37
+      ],
+      "rgb_linear": [
+        0.92,
+        0.83,
+        0.48
+      ],
+      "aim": [
+        10.66,
+        8.77,
+        -1.27
+      ]
+    },
+    {
+      "mesh": "Sign_TicketMachineDyingAmber",
+      "xyz": [
+        -8.95,
+        -11.133000000000001,
+        1.42
+      ],
+      "aim": [
+        -8.95,
+        -10.68,
+        0.8
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_NewViaduct_4.75_L",
+      "xyz": [
+        -4.75,
+        -19.5,
+        7.04
+      ],
+      "aim": [
+        -4.75,
+        -18.0,
+        0
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_NewViaduct_4.75_R",
+      "xyz": [
+        4.75,
+        -19.5,
+        7.04
+      ],
+      "aim": [
+        4.75,
+        -18.0,
+        0
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_NewTicket_-9.7",
+      "xyz": [
+        -9.7,
+        -12.04,
+        3.39
+      ],
+      "aim": [
+        -9.7,
+        -11.25,
+        0.9
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_NewTicket_15.95",
+      "xyz": [
+        15.95,
+        -12.1,
+        7.01
+      ],
+      "aim": [
+        16.0,
+        -10.3,
+        4.4
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_Arrival_-3.35",
+      "xyz": [
+        -3.35,
+        -16.72,
+        2.78
+      ],
+      "aim": [
+        -0.9380000000000002,
+        -15.3,
+        1.0
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_Arrival_3.42",
+      "xyz": [
+        3.42,
+        -16.72,
+        2.78
+      ],
+      "aim": [
+        0.9576000000000001,
+        -15.3,
+        1.0
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_TrussPlatform_-19.0",
+      "xyz": [
+        -19.0,
+        -1.0,
+        6.65
+      ],
+      "aim": [
+        -20.0,
+        3.9,
+        4.8
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_TrussPlatform_-12.18",
+      "xyz": [
+        -12.18,
+        -1.0,
+        6.65
+      ],
+      "aim": [
+        -13.0,
+        3.7,
+        4.7
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_TrussPlatform_-4.15",
+      "xyz": [
+        -4.15,
+        -1.0,
+        6.65
+      ],
+      "aim": [
+        -6.3,
+        3.3,
+        4.8
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_TrussPlatform_10.68",
+      "xyz": [
+        10.68,
+        -1.0,
+        6.78
+      ],
+      "aim": [
+        8.7,
+        -1.34,
+        4.1
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_UpperTransferPedestal",
+      "xyz": [
+        8.75,
+        -4.35,
+        6.0169999999999995
+      ],
+      "aim": [
+        6.53,
+        -5.4,
+        2.9
+      ],
+      "rgb_linear": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_PumpService_5.64",
+      "xyz": [
+        5.64,
+        3.22,
+        -0.65
+      ],
+      "aim": [
+        4.43,
+        5.23,
+        -3.0
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_PumpService_13.2",
+      "xyz": [
+        13.2,
+        10.43,
+        -0.65
+      ],
+      "aim": [
+        13.0,
+        11.68,
+        -2.8
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_PumpService_-19.7",
+      "xyz": [
+        -19.7,
+        6.13,
+        -0.65
+      ],
+      "aim": [
+        -18.93,
+        6.13,
+        -2.85
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    }
+  ],
+  "walking_paths": {
+    "Ticket_concourse": [
+      [
+        0,
+        -21.9,
+        0
+      ],
+      [
+        0,
+        -15.5,
+        0
+      ],
+      [
+        0,
+        -8.98,
+        0
+      ],
+      [
+        0,
+        -6.01,
+        0
+      ],
+      [
+        -13.58,
+        -6.01,
+        0
+      ],
+      [
+        -16.1,
+        -6.05,
+        0
+      ],
+      [
+        -16.1,
+        -11.43,
+        0
+      ]
+    ],
+    "Street_to_platform": [
+      [
+        0,
+        -12.29,
+        0
+      ],
+      [
+        4.63,
+        -12.02,
+        0
+      ],
+      [
+        6.53,
+        -11.03,
+        0
+      ],
+      [
+        6.53,
+        -10.6,
+        0
+      ],
+      [
+        6.53,
+        -3.29,
+        3.84
+      ],
+      [
+        6.53,
+        -1.34,
+        3.84
+      ],
+      [
+        0.72,
+        -1.34,
+        3.84
+      ],
+      [
+        -20.15,
+        -1.34,
+        3.84
+      ]
+    ],
+    "East_transfer_and_annex": [
+      [
+        6.53,
+        -2.11,
+        3.84
+      ],
+      [
+        14.35,
+        -4.45,
+        3.84
+      ],
+      [
+        15.45,
+        -7.36,
+        3.84
+      ],
+      [
+        18.16,
+        -8.44,
+        3.84
+      ],
+      [
+        22.18,
+        -8.44,
+        3.84
+      ],
+      [
+        27.12,
+        -8.45,
+        3.84
+      ],
+      [
+        27.12,
+        -3.1,
+        3.84
+      ],
+      [
+        27.12,
+        5.33,
+        3.84
+      ],
+      [
+        27.12,
+        10.45,
+        3.84
+      ],
+      [
+        22.0,
+        11.76,
+        3.84
+      ],
+      [
+        -12.8,
+        11.76,
+        3.84
+      ]
+    ],
+    "Dry_culvert_and_pumps": [
+      [
+        -6.02,
+        -6.92,
+        0
+      ],
+      [
+        -6.02,
+        4.14,
+        0
+      ],
+      [
+        -6.02,
+        12.23,
+        0
+      ],
+      [
+        -8.67,
+        12.23,
+        0
+      ],
+      [
+        -8.67,
+        11.51,
+        0
+      ],
+      [
+        -8.67,
+        4.36,
+        -3.84
+      ],
+      [
+        -8.67,
+        3.6,
+        -3.84
+      ],
+      [
+        -6.77,
+        2.79,
+        -3.84
+      ],
+      [
+        -6.77,
+        -3.93,
+        -3.84
+      ],
+      [
+        -6.77,
+        -4.56,
+        -3.84
+      ],
+      [
+        4.43,
+        -4.56,
+        -3.84
+      ],
+      [
+        4.43,
+        5.23,
+        -3.84
+      ]
+    ]
+  },
+  "rail_lane": "static inaccessible car lane; route around east end; no physics",
+  "title": "Ashline Crown original Transit Hub polish",
+  "source_baseline_unchanged": true,
+  "original_baseline_manifest_sha256": "abf006376cf56b268e7441410761e0e996293de83a81f550a52d2a867204aa23",
+  "triangle_chunks": {
+    "Base_Lantern_01_OldEntrypoint_Chunk00": 44,
+    "Base_s_canopy_Chunk00": 10120,
+    "Base_s_ceiling_Chunk00": 88,
+    "Base_s_coaches_1_Chunk00": 4916,
+    "Base_s_coaches_2_Chunk00": 12740,
+    "Base_s_coaches_3_Chunk00": 8996,
+    "Base_s_coaches_4_Chunk00": 4916,
+    "Base_s_coaches_5_Chunk00": 12740,
+    "Base_s_coaches_6_Chunk00": 8996,
+    "Base_s_conduit_Chunk00": 1500,
+    "Base_s_flyover_Chunk00": 2112,
+    "Base_s_grade_Chunk00": 176,
+    "Base_s_lower_graft_Chunk00": 2068,
+    "Base_s_plant_Chunk00": 732,
+    "Base_s_plant_joints_Chunk00": 540,
+    "Base_s_plants_Chunk00": 6864,
+    "Base_s_roof_skin_Chunk00": 5280,
+    "Base_s_street_front_Chunk00": 3432,
+    "Base_s_track_Chunk00": 2728,
+    "Base_s_wall_Chunk00": 704,
+    "Base_s_west_end_Chunk00": 880,
+    "Base_Lantern_02_TicketBooths_Chunk00": 44,
+    "Base_Lantern_03_FlightStart_Chunk00": 44,
+    "Base_Lantern_04_EndTransferControl_Chunk00": 44,
+    "Base_Lantern_05_DryPumps_Chunk00": 44,
+    "Base_Lantern_06_DampPumps_Chunk00": 44,
+    "Base_i_floor_below_Chunk00": 44,
+    "Base_i_floor_ground_Chunk00": 220,
+    "Base_i_floor_upper_Chunk00": 308,
+    "Base_i_guard_Chunk00": 3388,
+    "Base_i_props_Chunk00": 3168,
+    "Base_i_rooms_Chunk00": 1188,
+    "Base_i_steps_Chunk00": 4576,
+    "Base_i_util_Chunk00": 3000,
+    "Base_i_water_Chunk00": 220,
+    "SignalTowerGradeFoot_Chunk00": 864,
+    "SignalTowerLoadPier_Chunk00": 864,
+    "SignalTowerTopPlate_Chunk00": 216,
+    "SignalTowerReturn_Chunk00": 432,
+    "SignalTowerRear_Chunk00": 216,
+    "PH_rollershutter_window_01_000_Chunk00": 552,
+    "DeadShutterBack_Chunk00": 108,
+    "SignalTowerFront_Chunk00": 4320,
+    "PH_window_centered_large_03_001_Chunk00": 730,
+    "DeadRecessBack_Chunk00": 1080,
+    "PH_window_centered_small_03_002_Chunk00": 405,
+    "SignalTowerTransferBeam_Chunk00": 540,
+    "PH_cornice_standard_standard_01_003_Chunk00": 18,
+    "PH_cornice_standard_standard_01_004_Chunk00": 18,
+    "PH_window_centered_large_03_005_Chunk00": 730,
+    "PH_window_centered_double_02_006_Chunk00": 1614,
+    "PH_cornice_standard_standard_01_007_Chunk00": 18,
+    "PH_cornice_standard_standard_01_008_Chunk00": 18,
+    "PH_window_centered_large_03_009_Chunk00": 730,
+    "PH_window_centered_small_03_010_Chunk00": 405,
+    "PH_cornice_standard_standard_01_011_Chunk00": 18,
+    "PH_cornice_standard_standard_01_012_Chunk00": 18,
+    "PH_crown_standard_standard_01_013_Chunk00": 684,
+    "PH_crown_standard_standard_01_014_Chunk00": 684,
+    "CrownParapet_Chunk00": 216,
+    "CrownReturnParapet_Chunk00": 432,
+    "CrownMechanicalFoot_Chunk00": 432,
+    "CrownMechanicalCase_Chunk00": 432,
+    "CrownMechanicalLouver_Chunk00": 2160,
+    "CrownDownpipe_Chunk00": 224,
+    "DownpipeBracket_Chunk00": 2160,
+    "PH_window_centered_large_03_015_Chunk00": 730,
+    "PH_window_centered_small_03_016_Chunk00": 405,
+    "PH_cornice_standard_standard_01_017_Chunk00": 18,
+    "PH_cornice_standard_standard_01_018_Chunk00": 18,
+    "PH_window_centered_large_03_019_Chunk00": 730,
+    "PH_window_centered_double_02_020_Chunk00": 1614,
+    "PH_cornice_standard_standard_01_021_Chunk00": 18,
+    "PH_cornice_standard_standard_01_022_Chunk00": 18,
+    "PH_crown_standard_standard_01_023_Chunk00": 684,
+    "PH_crown_standard_standard_01_024_Chunk00": 684,
+    "SignalMastBearingPad_Chunk00": 432,
+    "SignalMastLeg_Chunk00": 432,
+    "SignalMastCrossbar_Chunk00": 324,
+    "StationClockRustedRim_Chunk00": 188,
+    "StationClockFace_Chunk00": 188,
+    "ClockTick_Chunk00": 1296,
+    "DeadClockHand_Chunk00": 216,
+    "ViaductPierFoot_Chunk00": 864,
+    "ViaductTaperPier_Chunk00": 864,
+    "ViaductPierCapital_Chunk00": 864,
+    "ViaductSteelKnee_Chunk00": 864,
+    "ViaductActualDeck_Chunk00": 108,
+    "ViaductContinuousBearingGirder_Chunk00": 216,
+    "ViaductGuardPost_Chunk00": 12312,
+    "ViaductGuardRail_Chunk00": 648,
+    "ViaductCrossTie_Chunk00": 972,
+    "ViaductMasonrySocket_Chunk00": 216,
+    "Sign_AshlineMainDirectory_Chunk00": 108,
+    "Sign_AshlineMainDirectory_Mount_Chunk00": 216,
+    "Sign_AshlineMainDirectory_Glyph_Chunk00": 2592,
+    "Sign_WestSignalTower_Chunk00": 108,
+    "Sign_WestSignalTower_Mount_Chunk00": 216,
+    "Sign_WestSignalTower_Glyph_Chunk00": 1620,
+    "Sign_EastDispatch_Chunk00": 108,
+    "Sign_EastDispatch_Mount_Chunk00": 216,
+    "Sign_EastDispatch_Glyph_Chunk00": 1296,
+    "Blade_WestTransfer_Chunk00": 108,
+    "Blade_WestTransfer_WallSocket_Chunk00": 216,
+    "Blade_WestTransfer_Glyph_Chunk00": 2592,
+    "Blade_EastService_Chunk00": 108,
+    "Blade_EastService_WallSocket_Chunk00": 216,
+    "Blade_EastService_Glyph_Chunk00": 2592,
+    "StationOverheadUtilityCable_Chunk00": 3984,
+    "CableBundleMount_Chunk00": 648,
+    "TicketMachineBase_Chunk00": 432,
+    "TicketMachineUpright_Chunk00": 432,
+    "TicketMachineScreenHousing_Chunk00": 432,
+    "TicketMachineScreenDead_Chunk00": 432,
+    "TicketMachineCoinReturn_Chunk00": 432,
+    "TicketMachineBolt_Chunk00": 864,
+    "Sign_TicketMachineDyingAmber_Chunk00": 108,
+    "LuggageTrolleyDeck_Chunk00": 324,
+    "TrolleyWheel_Chunk00": 720,
+    "WheelAxleFork_Chunk00": 1296,
+    "TrolleyHandle_Chunk00": 648,
+    "TrolleyCrossHandle_Chunk00": 324,
+    "TrolleySalvageFootedCase_Chunk00": 648,
+    "CC0_Junk_Bags_025_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_025_Junk_Bags_2_Chunk00": 9492,
+    "CC0_Junk_Bags_026_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_026_Junk_Bags_2_Chunk00": 9492,
+    "CC0_Junk_Bags_027_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_027_Junk_Bags_2_Chunk00": 9492,
+    "CC0_Junk_Bags_028_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_028_Junk_Bags_2_Chunk00": 9492,
+    "CC0_Supply_Crates_029_Supply_Crates_1_Chunk00": 12347,
+    "CC0_Supply_Crates_029_Supply_Crates_2_Chunk00": 10476,
+    "CC0_Supply_Crates_029_Supply_Crates_3_Chunk00": 4705,
+    "CC0_Supply_Crates_030_Supply_Crates_1_Chunk00": 12347,
+    "CC0_Supply_Crates_030_Supply_Crates_2_Chunk00": 10476,
+    "CC0_Supply_Crates_030_Supply_Crates_3_Chunk00": 4705,
+    "CC0_Supply_Crates_031_Supply_Crates_1_Chunk00": 12347,
+    "CC0_Supply_Crates_031_Supply_Crates_2_Chunk00": 10476,
+    "CC0_Supply_Crates_031_Supply_Crates_3_Chunk00": 4705,
+    "CC0_Supply_Crates_032_Supply_Crates_1_Chunk00": 12347,
+    "CC0_Supply_Crates_032_Supply_Crates_2_Chunk00": 10476,
+    "CC0_Supply_Crates_032_Supply_Crates_3_Chunk00": 4705,
+    "CurbRainBasinWater_Chunk00": 58,
+    "CurbRainBasinLip_Chunk00": 6264,
+    "RootedSalvagePlanter_Chunk00": 432,
+    "PlanterSoil_Chunk00": 432,
+    "RootedShrubStem_Chunk00": 4680,
+    "ShrubLeaf_Chunk00": 936,
+    "Housing_Lantern_NewViaduct_4.75_L_Chunk00": 108,
+    "LampMount_Chunk00": 120,
+    "Lantern_NewViaduct_4.75_L_Chunk00": 108,
+    "Housing_Lantern_NewViaduct_4.75_R_Chunk00": 108,
+    "Lantern_NewViaduct_4.75_R_Chunk00": 108,
+    "Housing_Lantern_NewTicket_-9.7_Chunk00": 108,
+    "Lantern_NewTicket_-9.7_Chunk00": 108,
+    "Housing_Lantern_NewTicket_15.95_Chunk00": 108,
+    "Lantern_NewTicket_15.95_Chunk00": 108,
+    "ArrivalPortalWallBracket_Chunk00": 216,
+    "ArrivalPortalLampHousing_Chunk00": 216,
+    "Lantern_Arrival_-3.35_Chunk00": 108,
+    "Lantern_Arrival_3.42_Chunk00": 108,
+    "Sign_EntryLeftDirection_Chunk00": 108,
+    "Sign_EntryLeftDirection_Mount_Chunk00": 216,
+    "Sign_EntryLeftDirection_Glyph_Chunk00": 648,
+    "Sign_RightFareDirection_Chunk00": 108,
+    "Sign_RightFareDirection_Mount_Chunk00": 216,
+    "Sign_RightFareDirection_Glyph_Chunk00": 648,
+    "WaitBenchSeat_Chunk00": 216,
+    "WaitBenchLeg_Chunk00": 864,
+    "WaitBenchBack_Chunk00": 216,
+    "WaitBenchBackPost_Chunk00": 432,
+    "Sign_TicketCounterInformation_Chunk00": 108,
+    "TicketInformationWallSocket_Chunk00": 216,
+    "Sign_TicketMapGlyph_Chunk00": 1296,
+    "PlatformDirectionBearing_Chunk00": 216,
+    "PlatformDirectionPost_Chunk00": 88,
+    "Sign_PlatformDirectionBoard_Chunk00": 216,
+    "Sign_PlatformDirectionGlyph_Chunk00": 648,
+    "TrussActualDropRod_Chunk00": 176,
+    "TrussLampCrossbar_Chunk00": 432,
+    "TrussLampHousing_Chunk00": 432,
+    "Lantern_TrussPlatform_-19.0_Chunk00": 108,
+    "Lantern_TrussPlatform_-12.18_Chunk00": 108,
+    "Lantern_TrussPlatform_-4.15_Chunk00": 108,
+    "Lantern_TrussPlatform_10.68_Chunk00": 108,
+    "LandingLightPedestal_Chunk00": 108,
+    "LandingLightPost_Chunk00": 52,
+    "LandingLightArm_Chunk00": 108,
+    "LandingLightHousing_Chunk00": 108,
+    "Lantern_UpperTransferPedestal_Chunk00": 108,
+    "Housing_Lantern_PumpService_5.64_Chunk00": 108,
+    "Lantern_PumpService_5.64_Chunk00": 108,
+    "Housing_Lantern_PumpService_13.2_Chunk00": 108,
+    "Lantern_PumpService_13.2_Chunk00": 108,
+    "Housing_Lantern_PumpService_-19.7_Chunk00": 108,
+    "Lantern_PumpService_-19.7_Chunk00": 108,
+    "CompressorFoot_Chunk00": 432,
+    "InertCompressorTank_Chunk00": 124,
+    "CompressorSaddle_Chunk00": 216,
+    "CompressorMotorSeat_Chunk00": 108,
+    "CompressorUnpoweredMotor_Chunk00": 108,
+    "CompressorDeadPressurePipe_Chunk00": 92,
+    "CompressorGaugeHousing_Chunk00": 76,
+    "CC0_Junk_Bags_033_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_033_Junk_Bags_2_Chunk00": 9492,
+    "GritBrokenCementOffcut_Chunk00": 864,
+    "CC0_Junk_Bags_034_Junk_Bags_1_Chunk00": 9216,
+    "CC0_Junk_Bags_034_Junk_Bags_2_Chunk00": 9492
+  },
+  "maps": [
+    {
+      "file": "steel_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/steel_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "steel_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/steel_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "steel_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/steel_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/worn_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "worn_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/worn_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/worn_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "panel_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/panel_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "panel_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/panel_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "panel_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/panel_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/concrete_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/concrete_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/concrete_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "asphalt02_calibrated_albedo.png",
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_rail_siding/candidate_dead_rail_canyon_r2/asphalt02_calibrated_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "input_nor_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/mat_wet_cracked_asphalt/input_nor_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "input_rough.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/mat_wet_cracked_asphalt/input_rough.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+      "sha256": "6446a76c4b45a88101f2ba14723ca53f5f2269721249461fcff4c666914b626a",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_01_roughness_2k.png",
+      "sha256": "b3ddd7160a8ec3165bc065e9250ddfb0acc7b25f4e3e7fa672cb55b195f41d70",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+      "source_sha256": "c34c3eb081a60a8d5daacc217bdca889c945225be79b272135abd08fb6b8aa85",
+      "colorspace": "Non-Color",
+      "packed_channel": "roughness",
+      "source_channel_index": 1
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_01_metallic_2k.png",
+      "sha256": "fb453203b38d4760d5080860711305f33e202a817226d603b53a556e23a27a39",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+      "source_sha256": "c34c3eb081a60a8d5daacc217bdca889c945225be79b272135abd08fb6b8aa85",
+      "colorspace": "Non-Color",
+      "packed_channel": "metallic",
+      "source_channel_index": 2
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+      "sha256": "30ccd932eec895bffb2c73d7e32d59802b3d1815ed47ff7186f87f212d687bbc",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+      "source_sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+      "colorspace": "Non-Color",
+      "packed_channel": "roughness",
+      "source_channel_index": 1
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+      "sha256": "6eaa68dacea88b8a318ef9560da6855573414567de2f84c7e6222c7d03a7d4cb",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+      "source_sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+      "colorspace": "Non-Color",
+      "packed_channel": "metallic",
+      "source_channel_index": 2
+    },
+    {
+      "file": "ribbed_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/ribbed_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "ribbed_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/ribbed_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/ribbed_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "concrete_wall_007_diff_2k.jpg",
+      "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "concrete_wall_007_nor_gl_2k.jpg",
+      "sha256": "5ac45b016bcb9bac58c82b5c81bd4b2d49e14cb704795e6cc6b0e82a2db42969",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "concrete_wall_007_rough_2k.jpg",
+      "sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_rough_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rollershutter_window_01_diff_2k.jpg",
+      "sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rollershutter_window_01_nor_gl_2k.jpg",
+      "sha256": "9db824a282945e6367bd6e2669c5f46c0f07722d5eed9673cf81d23c8b7bd488",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rollershutter_window_01_roughness_2k.png",
+      "sha256": "1031461ae61edf2dc37fe2a4037de4fbe23b89e976c8f816ad1ab47694b73554",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_arm_2k.jpg",
+      "source_sha256": "6596dc7f190e8720bbc65a598da09128837261c28aba77daf965368e32c0c8a1",
+      "colorspace": "Non-Color",
+      "packed_channel": "roughness",
+      "source_channel_index": 1
+    },
+    {
+      "file": "rollershutter_window_01_metallic_2k.png",
+      "sha256": "ba78f88db68ae31275f51382b60ae950a58a43ce0482986c11aeb7fbbdf288e6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_arm_2k.jpg",
+      "source_sha256": "6596dc7f190e8720bbc65a598da09128837261c28aba77daf965368e32c0c8a1",
+      "colorspace": "Non-Color",
+      "packed_channel": "metallic",
+      "source_channel_index": 2
+    },
+    {
+      "file": "concrete_wall_005_diff_2k.jpg",
+      "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "concrete_wall_005_nor_gl_2k.jpg",
+      "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "concrete_wall_005_rough_2k.jpg",
+      "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_rough_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+      "sha256": "9fa34f2f5c1c421f700b16bd21e143d34c0b5e65423b8d7b5203d2b8761594e4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+      "sha256": "eef1cf6efafd3cb92a23d382d09db5817f51dd3f1c09b5785e192bf4561e70c5",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_roughness_2k.png",
+      "sha256": "70f66d914990954d9ff429ec09353bc71ef030d7308d1f8ec2ba544e91ead524",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+      "source_sha256": "bab306cc2a40a9f699e5c33fd97e0f3a4ac1817e71afa47518861fb452011e86",
+      "colorspace": "Non-Color",
+      "packed_channel": "roughness",
+      "source_channel_index": 1
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_metallic_2k.png",
+      "sha256": "b50190e0729cb7d891a88c2e35eb35c3a1eac42f7aabfd5b8e50803e4d0bb19f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+      "source_sha256": "bab306cc2a40a9f699e5c33fd97e0f3a4ac1817e71afa47518861fb452011e86",
+      "colorspace": "Non-Color",
+      "packed_channel": "metallic",
+      "source_channel_index": 2
+    },
+    {
+      "file": "metal_albedo.png",
+      "sha256": "bd9bd13a94eeda21571b684a66dfa162855bd0216c1f6fb3ab234ac31d10a3e9",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/metal_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "metal_normal_gl.png",
+      "sha256": "538c30c27d4c11070b6efc54a36091ae4b9b4dca46a4c4184dd9173c372b6f2c",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/metal_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "metal_roughness.png",
+      "sha256": "090add65eb807407f5d9c3207d9bfac84ff7c5a862d55438b8972260289f19b7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/metal_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/plaster_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/plaster_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "blender/dot_queue_out/bld_transit_hub/plaster_roughness.png",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "native_bindings": {
+    "Transit structural rust steel": [
+      {
+        "channel": "Base Color",
+        "file": "steel_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+      },
+      {
+        "channel": "Normal",
+        "file": "steel_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+      },
+      {
+        "channel": "Roughness",
+        "file": "steel_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+      }
+    ],
+    "Transit reclaimed green panel": [
+      {
+        "channel": "Base Color",
+        "file": "worn_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+      },
+      {
+        "channel": "Normal",
+        "file": "worn_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+      },
+      {
+        "channel": "Roughness",
+        "file": "worn_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+      }
+    ],
+    "Transit signal black composite": [
+      {
+        "channel": "Base Color",
+        "file": "panel_albedo.png",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+      },
+      {
+        "channel": "Normal",
+        "file": "panel_normal_gl.png",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+      },
+      {
+        "channel": "Roughness",
+        "file": "panel_roughness.png",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+      }
+    ],
+    "Panel": [
+      {
+        "channel": "Base Color",
+        "file": "panel_albedo.png",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+      },
+      {
+        "channel": "Normal",
+        "file": "panel_normal_gl.png",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+      },
+      {
+        "channel": "Roughness",
+        "file": "panel_roughness.png",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+      }
+    ],
+    "Concrete": [
+      {
+        "channel": "Base Color",
+        "file": "concrete_albedo.png",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+      },
+      {
+        "channel": "Normal",
+        "file": "concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+      },
+      {
+        "channel": "Roughness",
+        "file": "concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+      }
+    ],
+    "Actual photo Asphalt02 calibrated": [
+      {
+        "channel": "Base Color",
+        "file": "asphalt02_calibrated_albedo.png",
+        "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a"
+      },
+      {
+        "channel": "Normal",
+        "file": "input_nor_gl.png",
+        "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e"
+      },
+      {
+        "channel": "Roughness",
+        "file": "input_rough.png",
+        "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff"
+      }
+    ],
+    "modular_urban_apartments_facade_trim_01": [
+      {
+        "channel": "Base Color",
+        "file": "modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+        "sha256": "6446a76c4b45a88101f2ba14723ca53f5f2269721249461fcff4c666914b626a"
+      },
+      {
+        "channel": "Normal",
+        "file": "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+        "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813"
+      },
+      {
+        "channel": "Roughness",
+        "file": "modular_urban_apartments_facade_trim_01_roughness_2k.png",
+        "sha256": "b3ddd7160a8ec3165bc065e9250ddfb0acc7b25f4e3e7fa672cb55b195f41d70"
+      },
+      {
+        "channel": "Metallic",
+        "file": "modular_urban_apartments_facade_trim_01_metallic_2k.png",
+        "sha256": "fb453203b38d4760d5080860711305f33e202a817226d603b53a556e23a27a39"
+      }
+    ],
+    "modular_urban_apartments_facade_glass": [
+      {
+        "channel": "Base Color",
+        "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+        "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26"
+      },
+      {
+        "channel": "Normal",
+        "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+        "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd"
+      },
+      {
+        "channel": "Roughness",
+        "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+        "sha256": "30ccd932eec895bffb2c73d7e32d59802b3d1815ed47ff7186f87f212d687bbc"
+      },
+      {
+        "channel": "Metallic",
+        "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+        "sha256": "6eaa68dacea88b8a318ef9560da6855573414567de2f84c7e6222c7d03a7d4cb"
+      }
+    ],
+    "Transit rubbed ribbed concrete": [
+      {
+        "channel": "Base Color",
+        "file": "ribbed_albedo.png",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+      },
+      {
+        "channel": "Normal",
+        "file": "ribbed_normal_gl.png",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+      },
+      {
+        "channel": "Roughness",
+        "file": "ribbed_roughness.png",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+      }
+    ],
+    "Concrete007 neutral worn": [
+      {
+        "channel": "Base Color",
+        "file": "concrete_wall_007_diff_2k.jpg",
+        "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4"
+      },
+      {
+        "channel": "Normal",
+        "file": "concrete_wall_007_nor_gl_2k.jpg",
+        "sha256": "5ac45b016bcb9bac58c82b5c81bd4b2d49e14cb704795e6cc6b0e82a2db42969"
+      },
+      {
+        "channel": "Roughness",
+        "file": "concrete_wall_007_rough_2k.jpg",
+        "sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379"
+      }
+    ],
+    "rollershutter_window_01": [
+      {
+        "channel": "Base Color",
+        "file": "rollershutter_window_01_diff_2k.jpg",
+        "sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1"
+      },
+      {
+        "channel": "Normal",
+        "file": "rollershutter_window_01_nor_gl_2k.jpg",
+        "sha256": "9db824a282945e6367bd6e2669c5f46c0f07722d5eed9673cf81d23c8b7bd488"
+      },
+      {
+        "channel": "Roughness",
+        "file": "rollershutter_window_01_roughness_2k.png",
+        "sha256": "1031461ae61edf2dc37fe2a4037de4fbe23b89e976c8f816ad1ab47694b73554"
+      },
+      {
+        "channel": "Metallic",
+        "file": "rollershutter_window_01_metallic_2k.png",
+        "sha256": "ba78f88db68ae31275f51382b60ae950a58a43ce0482986c11aeb7fbbdf288e6"
+      }
+    ],
+    "Concrete005 neutral pitted": [
+      {
+        "channel": "Base Color",
+        "file": "concrete_wall_005_diff_2k.jpg",
+        "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5"
+      },
+      {
+        "channel": "Normal",
+        "file": "concrete_wall_005_nor_gl_2k.jpg",
+        "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7"
+      },
+      {
+        "channel": "Roughness",
+        "file": "concrete_wall_005_rough_2k.jpg",
+        "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9"
+      }
+    ],
+    "modular_urban_apartments_facade_objects": [
+      {
+        "channel": "Base Color",
+        "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+        "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26"
+      },
+      {
+        "channel": "Normal",
+        "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+        "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd"
+      },
+      {
+        "channel": "Roughness",
+        "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+        "sha256": "30ccd932eec895bffb2c73d7e32d59802b3d1815ed47ff7186f87f212d687bbc"
+      },
+      {
+        "channel": "Metallic",
+        "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+        "sha256": "6eaa68dacea88b8a318ef9560da6855573414567de2f84c7e6222c7d03a7d4cb"
+      }
+    ],
+    "Steel": [
+      {
+        "channel": "Base Color",
+        "file": "steel_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+      },
+      {
+        "channel": "Normal",
+        "file": "steel_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+      },
+      {
+        "channel": "Roughness",
+        "file": "steel_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+      }
+    ],
+    "modular_urban_apartments_facade_trim_02": [
+      {
+        "channel": "Base Color",
+        "file": "modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+        "sha256": "9fa34f2f5c1c421f700b16bd21e143d34c0b5e65423b8d7b5203d2b8761594e4"
+      },
+      {
+        "channel": "Normal",
+        "file": "modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+        "sha256": "eef1cf6efafd3cb92a23d382d09db5817f51dd3f1c09b5785e192bf4561e70c5"
+      },
+      {
+        "channel": "Roughness",
+        "file": "modular_urban_apartments_facade_trim_02_roughness_2k.png",
+        "sha256": "70f66d914990954d9ff429ec09353bc71ef030d7308d1f8ec2ba544e91ead524"
+      },
+      {
+        "channel": "Metallic",
+        "file": "modular_urban_apartments_facade_trim_02_metallic_2k.png",
+        "sha256": "b50190e0729cb7d891a88c2e35eb35c3a1eac42f7aabfd5b8e50803e4d0bb19f"
+      }
+    ],
+    "Worn": [
+      {
+        "channel": "Base Color",
+        "file": "worn_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+      },
+      {
+        "channel": "Normal",
+        "file": "worn_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+      },
+      {
+        "channel": "Roughness",
+        "file": "worn_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+      }
+    ],
+    "Metal": [
+      {
+        "channel": "Base Color",
+        "file": "metal_albedo.png",
+        "sha256": "bd9bd13a94eeda21571b684a66dfa162855bd0216c1f6fb3ab234ac31d10a3e9"
+      },
+      {
+        "channel": "Normal",
+        "file": "metal_normal_gl.png",
+        "sha256": "538c30c27d4c11070b6efc54a36091ae4b9b4dca46a4c4184dd9173c372b6f2c"
+      },
+      {
+        "channel": "Roughness",
+        "file": "metal_roughness.png",
+        "sha256": "090add65eb807407f5d9c3207d9bfac84ff7c5a862d55438b8972260289f19b7"
+      }
+    ],
+    "Ribbed": [
+      {
+        "channel": "Base Color",
+        "file": "ribbed_albedo.png",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+      },
+      {
+        "channel": "Normal",
+        "file": "ribbed_normal_gl.png",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+      },
+      {
+        "channel": "Roughness",
+        "file": "ribbed_roughness.png",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+      }
+    ],
+    "Steel.001": [
+      {
+        "channel": "Base Color",
+        "file": "steel_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+      },
+      {
+        "channel": "Normal",
+        "file": "steel_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+      },
+      {
+        "channel": "Roughness",
+        "file": "steel_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+      }
+    ],
+    "Worn.001": [
+      {
+        "channel": "Base Color",
+        "file": "worn_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+      },
+      {
+        "channel": "Normal",
+        "file": "worn_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+      },
+      {
+        "channel": "Roughness",
+        "file": "worn_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+      }
+    ],
+    "Concrete.001": [
+      {
+        "channel": "Base Color",
+        "file": "concrete_albedo.png",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+      },
+      {
+        "channel": "Normal",
+        "file": "concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+      },
+      {
+        "channel": "Roughness",
+        "file": "concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+      }
+    ],
+    "Plaster": [
+      {
+        "channel": "Base Color",
+        "file": "plaster_albedo.png",
+        "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+      },
+      {
+        "channel": "Normal",
+        "file": "plaster_normal_gl.png",
+        "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+      },
+      {
+        "channel": "Roughness",
+        "file": "plaster_roughness.png",
+        "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+      }
+    ],
+    "Panel.001": [
+      {
+        "channel": "Base Color",
+        "file": "panel_albedo.png",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+      },
+      {
+        "channel": "Normal",
+        "file": "panel_normal_gl.png",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+      },
+      {
+        "channel": "Roughness",
+        "file": "panel_roughness.png",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+      }
+    ],
+    "Ribbed.001": [
+      {
+        "channel": "Base Color",
+        "file": "ribbed_albedo.png",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+      },
+      {
+        "channel": "Normal",
+        "file": "ribbed_normal_gl.png",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+      },
+      {
+        "channel": "Roughness",
+        "file": "ribbed_roughness.png",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+      }
+    ]
+  },
+  "donor_mesh_placements": [
+    {
+      "tag": "PH_rollershutter_window_01_000",
+      "name": "rollershutter_window_01",
+      "asset": "rollershutter_window_01",
+      "at": [
+        -26.122,
+        -21.445,
+        0.45
+      ],
+      "size": [
+        2.100001096725464,
+        0.3000859022140503,
+        1.8507245779037476
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -27.172000885009766,
+          -21.745084762573242,
+          0.44999998807907104
+        ],
+        [
+          -25.071998596191406,
+          -21.44499969482422,
+          2.300724506378174
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_large_03_001",
+      "name": "window_centered_large_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -26.962,
+        -21.435,
+        3.73
+      ],
+      "size": [
+        1.739999771118164,
+        0.20487438142299652,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -27.832000732421875,
+          -21.639873504638672,
+          3.7300000190734863
+        ],
+        [
+          -26.091999053955078,
+          -21.434999465942383,
+          5.414638042449951
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_small_03_002",
+      "name": "window_centered_small_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -23.602,
+        -21.435,
+        3.73
+      ],
+      "size": [
+        0.8400001525878906,
+        0.2548743784427643,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.02199935913086,
+          -21.68987464904785,
+          3.7300000190734863
+        ],
+        [
+          -23.18199920654297,
+          -21.434999465942383,
+          5.414638042449951
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_003",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -28.15,
+        -21.599999999999998,
+        3.31
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -29.649999618530273,
+          -21.64000129699707,
+          3.309999942779541
+        ],
+        [
+          -26.649999618530273,
+          -21.600000381469727,
+          3.509999990463257
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_004",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -22.75,
+        -21.599999999999998,
+        3.31
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.25,
+          -21.64000129699707,
+          3.309999942779541
+        ],
+        [
+          -21.25,
+          -21.600000381469727,
+          3.509999990463257
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_large_03_005",
+      "name": "window_centered_large_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -26.962,
+        -21.435,
+        6.98
+      ],
+      "size": [
+        1.739999771118164,
+        0.20487438142299652,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -27.832000732421875,
+          -21.639873504638672,
+          6.980000019073486
+        ],
+        [
+          -26.091999053955078,
+          -21.434999465942383,
+          8.66463851928711
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_double_02_006",
+      "name": "window_centered_double_02",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -23.602,
+        -21.435,
+        6.98
+      ],
+      "size": [
+        2.6200180053710938,
+        0.39000749588012695,
+        1.9999990463256836
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.91200828552246,
+          -21.82500648498535,
+          6.980000019073486
+        ],
+        [
+          -22.291990280151367,
+          -21.434999465942383,
+          8.979999542236328
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_007",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -28.15,
+        -21.599999999999998,
+        6.56
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -29.649999618530273,
+          -21.64000129699707,
+          6.559999942779541
+        ],
+        [
+          -26.649999618530273,
+          -21.600000381469727,
+          6.760000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_008",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -22.75,
+        -21.599999999999998,
+        6.56
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.25,
+          -21.64000129699707,
+          6.559999942779541
+        ],
+        [
+          -21.25,
+          -21.600000381469727,
+          6.760000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_large_03_009",
+      "name": "window_centered_large_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -26.962,
+        -21.435,
+        10.23
+      ],
+      "size": [
+        1.739999771118164,
+        0.20487438142299652,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -27.832000732421875,
+          -21.639873504638672,
+          10.229999542236328
+        ],
+        [
+          -26.091999053955078,
+          -21.434999465942383,
+          11.914637565612793
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_small_03_010",
+      "name": "window_centered_small_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -23.602,
+        -21.435,
+        10.23
+      ],
+      "size": [
+        0.8400001525878906,
+        0.2548743784427643,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.02199935913086,
+          -21.68987464904785,
+          10.229999542236328
+        ],
+        [
+          -23.18199920654297,
+          -21.434999465942383,
+          11.914637565612793
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_011",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -28.15,
+        -21.599999999999998,
+        9.81
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -29.649999618530273,
+          -21.64000129699707,
+          9.8100004196167
+        ],
+        [
+          -26.649999618530273,
+          -21.600000381469727,
+          10.010000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_012",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -22.75,
+        -21.599999999999998,
+        9.81
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.25,
+          -21.64000129699707,
+          9.8100004196167
+        ],
+        [
+          -21.25,
+          -21.600000381469727,
+          10.010000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_013",
+      "name": "crown_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -28.15,
+        -21.599999999999998,
+        12.54
+      ],
+      "size": [
+        3.0000016689300537,
+        0.429999977350235,
+        0.75
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -29.649999618530273,
+          -22.030000686645508,
+          12.539999961853027
+        ],
+        [
+          -26.649999618530273,
+          -21.600000381469727,
+          13.289999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_014",
+      "name": "crown_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        -22.75,
+        -21.599999999999998,
+        12.54
+      ],
+      "size": [
+        3.0000016689300537,
+        0.429999977350235,
+        0.75
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -24.25,
+          -22.030000686645508,
+          12.539999961853027
+        ],
+        [
+          -21.25,
+          -21.600000381469727,
+          13.289999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_large_03_015",
+      "name": "window_centered_large_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        21.1,
+        -20.985,
+        3.73
+      ],
+      "size": [
+        1.739999771118164,
+        0.20487438142299652,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          20.229999542236328,
+          -21.18987464904785,
+          3.7300000190734863
+        ],
+        [
+          21.970001220703125,
+          -20.985000610351562,
+          5.414638042449951
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_small_03_016",
+      "name": "window_centered_small_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        23.6,
+        -20.985,
+        3.73
+      ],
+      "size": [
+        0.8400001525878906,
+        0.2548743784427643,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          23.18000030517578,
+          -21.23987579345703,
+          3.7300000190734863
+        ],
+        [
+          24.020000457763672,
+          -20.985000610351562,
+          5.414638042449951
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_017",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        20.6,
+        -21.15,
+        3.31
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          19.100000381469727,
+          -21.190000534057617,
+          3.309999942779541
+        ],
+        [
+          22.100000381469727,
+          -21.149999618530273,
+          3.509999990463257
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_018",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        23.85,
+        -21.15,
+        3.31
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          22.350000381469727,
+          -21.190000534057617,
+          3.309999942779541
+        ],
+        [
+          25.350000381469727,
+          -21.149999618530273,
+          3.509999990463257
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_large_03_019",
+      "name": "window_centered_large_03",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        21.1,
+        -20.985,
+        6.98
+      ],
+      "size": [
+        1.739999771118164,
+        0.20487438142299652,
+        1.6846380233764648
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          20.229999542236328,
+          -21.18987464904785,
+          6.980000019073486
+        ],
+        [
+          21.970001220703125,
+          -20.985000610351562,
+          8.66463851928711
+        ]
+      ]
+    },
+    {
+      "tag": "PH_window_centered_double_02_020",
+      "name": "window_centered_double_02",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        23.6,
+        -20.985,
+        6.98
+      ],
+      "size": [
+        2.6200180053710938,
+        0.39000749588012695,
+        1.9999990463256836
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          22.28999137878418,
+          -21.37500762939453,
+          6.980000019073486
+        ],
+        [
+          24.910009384155273,
+          -20.985000610351562,
+          8.979999542236328
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_021",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        20.6,
+        -21.15,
+        6.56
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          19.100000381469727,
+          -21.190000534057617,
+          6.559999942779541
+        ],
+        [
+          22.100000381469727,
+          -21.149999618530273,
+          6.760000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_022",
+      "name": "cornice_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        23.85,
+        -21.15,
+        6.56
+      ],
+      "size": [
+        3.0,
+        0.03999999910593033,
+        0.20000004768371582
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          22.350000381469727,
+          -21.190000534057617,
+          6.559999942779541
+        ],
+        [
+          25.350000381469727,
+          -21.149999618530273,
+          6.760000228881836
+        ]
+      ]
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_023",
+      "name": "crown_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        20.6,
+        -21.15,
+        9.29
+      ],
+      "size": [
+        3.0000016689300537,
+        0.429999977350235,
+        0.75
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          19.100000381469727,
+          -21.579999923706055,
+          9.289999961853027
+        ],
+        [
+          22.100000381469727,
+          -21.149999618530273,
+          10.039999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_024",
+      "name": "crown_standard_standard_01",
+      "asset": "modular_urban_apartments_facade",
+      "at": [
+        23.85,
+        -21.15,
+        9.29
+      ],
+      "size": [
+        3.0000016689300537,
+        0.429999977350235,
+        0.75
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          22.350000381469727,
+          -21.579999923706055,
+          9.289999961853027
+        ],
+        [
+          25.350000381469727,
+          -21.149999618530273,
+          10.039999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_025",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        -19.7,
+        -20.75,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -20.122568130493164,
+          -21.088394165039062,
+          0.0
+        ],
+        [
+          -19.337223052978516,
+          -20.478883743286133,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_026",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        -17.8,
+        -18.7,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -18.222566604614258,
+          -19.038394927978516,
+          0.0
+        ],
+        [
+          -17.43722152709961,
+          -18.428884506225586,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_027",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        16.3,
+        -22.0,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          15.877431869506836,
+          -22.338394165039062,
+          0.0
+        ],
+        [
+          16.662776947021484,
+          -21.728883743286133,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_028",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        29.4,
+        -20.6,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          28.977432250976562,
+          -20.93839454650879,
+          0.0
+        ],
+        [
+          29.76277732849121,
+          -20.32888412475586,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Supply_Crates_029",
+      "name": "Supply_Crates",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        -18.6,
+        -10.1,
+        0
+      ],
+      "role": "interior",
+      "bbox": [
+        [
+          -18.948577880859375,
+          -10.347651481628418,
+          0.0
+        ],
+        [
+          -17.26698112487793,
+          -9.668147087097168,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Supply_Crates_030",
+      "name": "Supply_Crates",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        -23.0,
+        -8.0,
+        3.84
+      ],
+      "role": "interior",
+      "bbox": [
+        [
+          -23.34857749938965,
+          -8.247651100158691,
+          3.8399999141693115
+        ],
+        [
+          -21.666980743408203,
+          -7.568146228790283,
+          4.340000152587891
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Supply_Crates_031",
+      "name": "Supply_Crates",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        21.1,
+        13.3,
+        3.84
+      ],
+      "role": "interior",
+      "bbox": [
+        [
+          20.751422882080078,
+          13.052349090576172,
+          3.8399999141693115
+        ],
+        [
+          22.433019638061523,
+          13.731853485107422,
+          4.340000152587891
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Supply_Crates_032",
+      "name": "Supply_Crates",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        12.8,
+        -7.8,
+        -3.84
+      ],
+      "role": "interior",
+      "bbox": [
+        [
+          12.451421737670898,
+          -8.047651290893555,
+          -3.8399999141693115
+        ],
+        [
+          14.133018493652344,
+          -7.3681464195251465,
+          -3.3399999141693115
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_033",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        -5.6,
+        -21.62,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          -6.037684440612793,
+          -21.99457550048828,
+          0.0
+        ],
+        [
+          -5.207197189331055,
+          -21.21824073791504,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "CC0_Junk_Bags_034",
+      "name": "Junk_Bags",
+      "asset": "Caretaker exact original CC0 kit",
+      "at": [
+        5.7,
+        -22.03,
+        0
+      ],
+      "role": "shell",
+      "bbox": [
+        [
+          5.262315273284912,
+          -22.40457534790039,
+          0.0
+        ],
+        [
+          6.09280252456665,
+          -21.62824058532715,
+          0.6399999856948853
+        ]
+      ]
+    }
+  ],
+  "direct_packing_repairs": {
+    "zero_area_bevel_triangles_removed": 0,
+    "degenerate_uv_triangles_reprojected": 0
+  },
+  "preflight_sha": "c7b0708b1d110364af7f75715ebd30a9fb61c9c97d44580b37e025956849cb87",
+  "review_context_excluded": true,
+  "not_walkable": [
+    "scenic exterior viaduct and signal towers",
+    "rooftops",
+    "static fenced track"
+  ]
+}

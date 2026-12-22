@@ -1,0 +1,5111 @@
+{
+  "shell_sha256": "80b76f786fcd111335501f2007a77d7e5314800d075ce4980557e226fecfe727",
+  "interior_sha256": "f2c2763db429c97e4d8510052a2ceb0d1d2db7ca63b18e0f630cfd2e58eb91e6",
+  "native_sha256": "4b5cfb5a32cbf804cc3b1b9e4185d1666f774a910e09f815158bd61744016661",
+  "mesh_count": 214,
+  "total_triangles": 426991,
+  "max_chunk": 12740,
+  "bounds": [
+    [
+      -35.600002,
+      -22.600006,
+      -4.07
+    ],
+    [
+      34.900005,
+      17.100006,
+      17.52
+    ]
+  ],
+  "geo_zero_count": 0,
+  "uv_zero_count": 0,
+  "no_uv": [],
+  "geo_examples": [],
+  "uv_examples": [],
+  "routes": [
+    {
+      "name": "Ticket_concourse",
+      "direction": 1,
+      "floor_head_samples": 1485,
+      "sweep_samples": 4365,
+      "minimum_headroom_m": 2.5769999027252197,
+      "failure": []
+    },
+    {
+      "name": "Ticket_concourse",
+      "direction": -1,
+      "floor_head_samples": 1485,
+      "sweep_samples": 4365,
+      "minimum_headroom_m": 2.5769999027252197,
+      "failure": []
+    },
+    {
+      "name": "Street_to_platform",
+      "direction": 1,
+      "floor_head_samples": 1710,
+      "sweep_samples": 5025,
+      "minimum_headroom_m": 2.797499895095825,
+      "failure": []
+    },
+    {
+      "name": "Street_to_platform",
+      "direction": -1,
+      "floor_head_samples": 1710,
+      "sweep_samples": 5025,
+      "minimum_headroom_m": 2.797499895095825,
+      "failure": []
+    },
+    {
+      "name": "East_transfer_and_annex",
+      "direction": 1,
+      "floor_head_samples": 3230,
+      "sweep_samples": 9540,
+      "minimum_headroom_m": 2.5400002002716064,
+      "failure": []
+    },
+    {
+      "name": "East_transfer_and_annex",
+      "direction": -1,
+      "floor_head_samples": 3230,
+      "sweep_samples": 9540,
+      "minimum_headroom_m": 2.5400002002716064,
+      "failure": []
+    },
+    {
+      "name": "Dry_culvert_and_pumps",
+      "direction": 1,
+      "floor_head_samples": 2425,
+      "sweep_samples": 7110,
+      "minimum_headroom_m": 2.4819996058940887,
+      "failure": []
+    },
+    {
+      "name": "Dry_culvert_and_pumps",
+      "direction": -1,
+      "floor_head_samples": 2425,
+      "sweep_samples": 7110,
+      "minimum_headroom_m": 2.4819996058940887,
+      "failure": []
+    }
+  ],
+  "treads": [
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.140000000000001,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.53,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.92,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.140000000000001,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.53,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.92,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.140000000000001,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.53,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.92,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.140000000000001,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.53,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.92,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.140000000000001,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.53,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.92,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.140000000000001,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.53,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.92,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.140000000000001,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.53,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.92,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.140000000000001,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.53,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.92,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.140000000000001,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.53,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.92,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.140000000000001,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.53,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.92,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.140000000000001,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.53,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.92,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.140000000000001,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.53,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.92,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.140000000000001,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.53,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.92,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.140000000000001,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.53,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.92,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.140000000000001,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.53,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.92,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.140000000000001,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.53,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.92,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.140000000000001,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.53,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.92,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.140000000000001,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.53,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.92,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.140000000000001,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.53,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.92,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.140000000000001,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.53,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.92,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.140000000000001,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.53,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.92,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.140000000000001,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.53,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.92,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -9.06,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -8.67,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -8.28,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -9.06,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -8.67,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -8.28,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -9.06,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -8.67,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -8.28,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -9.06,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -8.67,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -8.28,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -9.06,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -8.67,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -8.28,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -9.06,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -8.67,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -8.28,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -9.06,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -8.67,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -8.28,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -9.06,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -8.67,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -8.28,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -9.06,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -8.67,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -8.28,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -9.06,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -8.67,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -8.28,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -9.06,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -8.67,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -8.28,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -9.06,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -8.67,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -8.28,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -9.06,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -8.67,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -8.28,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -9.06,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -8.67,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -8.28,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -9.06,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -8.67,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -8.28,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -9.06,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -8.67,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -8.28,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -9.06,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -8.67,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -8.28,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -9.06,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -8.67,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -8.28,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -9.06,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -8.67,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -8.28,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -9.06,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -8.67,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -8.28,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -9.06,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -8.67,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -8.28,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -9.06,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -8.67,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -8.28,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "Base_i_steps_Chunk00",
+      "head": null,
+      "ok": true
+    }
+  ],
+  "doors": [
+    {
+      "name": "Ticket_hall",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.9788000000000003,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.9788000000000003,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.9788000000000003,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Lightwell_side_stores",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.9316000000000001,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.9316000000000001,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.9316000000000001,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Repair_Desk",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0879999999999999,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0879999999999999,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0879999999999999,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Main_Fare_Link",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.4280000000000002,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.4280000000000002,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.4280000000000002,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Covered_Arrival_Bypass",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0880000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0880000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0880000000000005,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Dry_Electrical_Walk",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0199999999999998,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0199999999999998,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0199999999999998,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Lower_Pump_Access",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.782,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.782,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.782,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "East_Signals_Control",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.9180000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.9180000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.9180000000000005,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "name": "ticket drawers",
+      "ok": true
+    },
+    {
+      "name": "north platform service kit",
+      "ok": true
+    },
+    {
+      "name": "upper east conduit",
+      "ok": true
+    },
+    {
+      "name": "dry lower electrical",
+      "ok": true
+    }
+  ],
+  "rail_cars": [
+    {
+      "name": "('Base_s_coaches_1_', 'Base_s_coaches_2_', 'Base_s_coaches_3_')",
+      "base_z": 2.8615000247955322,
+      "contacts": 169,
+      "gaps_min_max": [
+        -0.023988962173461914,
+        0.005753755569458008
+      ],
+      "ok": true
+    },
+    {
+      "name": "('Base_s_coaches_4_', 'Base_s_coaches_5_', 'Base_s_coaches_6_')",
+      "base_z": 2.8615000247955322,
+      "contacts": 169,
+      "gaps_min_max": [
+        -0.01507711410522461,
+        0.005753755569458008
+      ],
+      "ok": true
+    }
+  ],
+  "guards": [
+    {
+      "xyz": [
+        -24.575,
+        1.54,
+        4.31
+      ],
+      "hit": [
+        -24.575000762939453,
+        1.5049968957901,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -24.575,
+        1.54,
+        4.79
+      ],
+      "hit": [
+        -24.575000762939453,
+        1.5049968957901,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -14.125000000000002,
+        1.54,
+        4.31
+      ],
+      "hit": [
+        -14.125,
+        1.5049982070922852,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -14.125000000000002,
+        1.54,
+        4.79
+      ],
+      "hit": [
+        -14.125,
+        1.5049982070922852,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -3.6750000000000007,
+        1.54,
+        4.31
+      ],
+      "hit": [
+        -3.674999952316284,
+        1.5034996271133423,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -3.6750000000000007,
+        1.54,
+        4.79
+      ],
+      "hit": [
+        -3.674999952316284,
+        1.5049996376037598,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.774999999999995,
+        1.54,
+        4.31
+      ],
+      "hit": [
+        6.775000095367432,
+        1.5050009489059448,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.774999999999995,
+        1.54,
+        4.79
+      ],
+      "hit": [
+        6.775000095367432,
+        1.5050009489059448,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        17.224999999999998,
+        1.54,
+        4.31
+      ],
+      "hit": [
+        17.225000381469727,
+        1.5050022602081299,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        17.224999999999998,
+        1.54,
+        4.79
+      ],
+      "hit": [
+        17.225000381469727,
+        1.5050022602081299,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -24.575,
+        7.8,
+        4.31
+      ],
+      "hit": [
+        -24.575000762939453,
+        7.764997482299805,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -24.575,
+        7.8,
+        4.79
+      ],
+      "hit": [
+        -24.575000762939453,
+        7.764997482299805,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -14.125000000000002,
+        7.8,
+        4.31
+      ],
+      "hit": [
+        -14.125,
+        7.764998912811279,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -14.125000000000002,
+        7.8,
+        4.79
+      ],
+      "hit": [
+        -14.125,
+        7.764998912811279,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -3.6750000000000007,
+        7.8,
+        4.31
+      ],
+      "hit": [
+        -3.674999952316284,
+        7.763499736785889,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -3.6750000000000007,
+        7.8,
+        4.79
+      ],
+      "hit": [
+        -3.674999952316284,
+        7.765000343322754,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.774999999999995,
+        7.8,
+        4.31
+      ],
+      "hit": [
+        6.775000095367432,
+        7.7650017738342285,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.774999999999995,
+        7.8,
+        4.79
+      ],
+      "hit": [
+        6.775000095367432,
+        7.7650017738342285,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        17.224999999999998,
+        7.8,
+        4.31
+      ],
+      "hit": [
+        17.225000381469727,
+        7.765003204345703,
+        4.309999942779541
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        17.224999999999998,
+        7.8,
+        4.79
+      ],
+      "hit": [
+        17.225000381469727,
+        7.765003204345703,
+        4.789999961853027
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.871,
+        4.27,
+        0.47
+      ],
+      "hit": [
+        -9.871000289916992,
+        4.23499870300293,
+        0.4699999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.871,
+        4.27,
+        0.95
+      ],
+      "hit": [
+        -9.871000289916992,
+        4.23499870300293,
+        0.949999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.273,
+        4.27,
+        0.47
+      ],
+      "hit": [
+        -9.27299976348877,
+        4.234999179840088,
+        0.4699999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.273,
+        4.27,
+        0.95
+      ],
+      "hit": [
+        -9.27299976348877,
+        4.234999179840088,
+        0.949999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -8.675,
+        4.27,
+        0.47
+      ],
+      "hit": [
+        -8.675000190734863,
+        4.234999179840088,
+        0.4699999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -8.675,
+        4.27,
+        0.95
+      ],
+      "hit": [
+        -8.675000190734863,
+        4.234999179840088,
+        0.949999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -8.077,
+        4.27,
+        0.47
+      ],
+      "hit": [
+        -8.07699966430664,
+        4.234999179840088,
+        0.4699999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -8.077,
+        4.27,
+        0.95
+      ],
+      "hit": [
+        -8.07699966430664,
+        4.234999179840088,
+        0.949999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -7.478999999999999,
+        4.27,
+        0.47
+      ],
+      "hit": [
+        -7.479000091552734,
+        4.234999656677246,
+        0.4699999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -7.478999999999999,
+        4.27,
+        0.95
+      ],
+      "hit": [
+        -7.479000091552734,
+        4.234999656677246,
+        0.949999988079071
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -17.215,
+        -20.95,
+        8.1
+      ],
+      "hit": [
+        -17.21500015258789,
+        -20.97100257873535,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -17.215,
+        -20.95,
+        8.57
+      ],
+      "hit": [
+        -17.21500015258789,
+        -20.97100257873535,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.145,
+        -20.95,
+        8.1
+      ],
+      "hit": [
+        -9.145000457763672,
+        -20.97100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.145,
+        -20.95,
+        8.57
+      ],
+      "hit": [
+        -9.145000457763672,
+        -20.97100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.0749999999999993,
+        -20.95,
+        8.1
+      ],
+      "hit": [
+        -1.0750000476837158,
+        -20.97100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.0749999999999993,
+        -20.95,
+        8.57
+      ],
+      "hit": [
+        -1.0750000476837158,
+        -20.97100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.994999999999997,
+        -20.95,
+        8.1
+      ],
+      "hit": [
+        6.994999885559082,
+        -20.97100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.994999999999997,
+        -20.95,
+        8.57
+      ],
+      "hit": [
+        6.994999885559082,
+        -20.97100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        15.065000000000005,
+        -20.95,
+        8.1
+      ],
+      "hit": [
+        15.0649995803833,
+        -20.970998764038086,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        15.065000000000005,
+        -20.95,
+        8.57
+      ],
+      "hit": [
+        15.0649995803833,
+        -20.970998764038086,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -17.215,
+        -18.45,
+        8.1
+      ],
+      "hit": [
+        -17.21500015258789,
+        -18.47100257873535,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -17.215,
+        -18.45,
+        8.57
+      ],
+      "hit": [
+        -17.21500015258789,
+        -18.47100257873535,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.145,
+        -18.45,
+        8.1
+      ],
+      "hit": [
+        -9.145000457763672,
+        -18.47100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -9.145,
+        -18.45,
+        8.57
+      ],
+      "hit": [
+        -9.145000457763672,
+        -18.47100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.0749999999999993,
+        -18.45,
+        8.1
+      ],
+      "hit": [
+        -1.0750000476837158,
+        -18.47100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        -1.0749999999999993,
+        -18.45,
+        8.57
+      ],
+      "hit": [
+        -1.0750000476837158,
+        -18.47100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.994999999999997,
+        -18.45,
+        8.1
+      ],
+      "hit": [
+        6.994999885559082,
+        -18.47100067138672,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        6.994999999999997,
+        -18.45,
+        8.57
+      ],
+      "hit": [
+        6.994999885559082,
+        -18.47100067138672,
+        8.569999694824219
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        15.065000000000005,
+        -18.45,
+        8.1
+      ],
+      "hit": [
+        15.0649995803833,
+        -18.470998764038086,
+        8.100000381469727
+      ],
+      "ok": true
+    },
+    {
+      "xyz": [
+        15.065000000000005,
+        -18.45,
+        8.57
+      ],
+      "hit": [
+        15.0649995803833,
+        -18.470998764038086,
+        8.569999694824219
+      ],
+      "ok": true
+    }
+  ],
+  "supports": [
+    {
+      "name": "Base_i_util",
+      "xyz": [
+        -22.8,
+        6.13,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.807000160217285,
+      "gap": 0.03299975395202637,
+      "ok": true
+    },
+    {
+      "name": "Base_i_util",
+      "xyz": [
+        -18.93,
+        6.13,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.807000160217285,
+      "gap": 0.03299975395202637,
+      "ok": true
+    },
+    {
+      "name": "Base_i_util",
+      "xyz": [
+        11.53,
+        11.68,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.807000160217285,
+      "gap": 0.03299975395202637,
+      "ok": true
+    },
+    {
+      "name": "Base_i_util",
+      "xyz": [
+        15.86,
+        11.68,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.807000160217285,
+      "gap": 0.03299975395202637,
+      "ok": true
+    },
+    {
+      "name": "Base_i_util",
+      "xyz": [
+        19.91,
+        11.68,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.807000160217285,
+      "gap": 0.03299975395202637,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        -29.29,
+        -21.06,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 3.725290298461914e-09,
+      "gap": 3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        -29.29,
+        -21.06,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        -29.29,
+        -17.19,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        -29.29,
+        -17.19,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        -21.61,
+        -21.06,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        -21.61,
+        -21.06,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        -21.61,
+        -17.19,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        -21.61,
+        -17.19,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        19.46,
+        -20.61,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        19.46,
+        -20.61,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        19.46,
+        -17.19,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        19.46,
+        -17.19,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        24.990000000000002,
+        -20.61,
+        0
+      ],
+      "host_z": -7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": 7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        24.990000000000002,
+        -20.61,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerGradeFoot",
+      "xyz": [
+        24.990000000000002,
+        -17.19,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "SignalTowerLoadPier",
+      "xyz": [
+        24.990000000000002,
+        -17.19,
+        0.32
+      ],
+      "host_z": 0.3199999928474426,
+      "foot_z": 0.3199999928474426,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        -20.2,
+        -20.93,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        -20.2,
+        -20.93,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        -20.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        -20.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        -20.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        -20.2,
+        -18.49,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": -3.725290298461914e-09,
+      "gap": -1.1175870895385742e-08,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        -20.2,
+        -18.49,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        -20.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        -20.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        -20.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        -11.6,
+        -20.93,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        -11.6,
+        -20.93,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        -11.6,
+        -20.93
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        -11.6,
+        -20.93
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        -11.6,
+        -20.93
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        -11.6,
+        -18.49,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        -11.6,
+        -18.49,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        -11.6,
+        -18.49
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        -11.6,
+        -18.49
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        -11.6,
+        -18.49
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        9.2,
+        -20.93,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        9.2,
+        -20.93,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        9.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        9.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        9.2,
+        -20.93
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        9.2,
+        -18.49,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        9.2,
+        -18.49,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        9.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        9.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        9.2,
+        -18.49
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        18.1,
+        -20.93,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        18.1,
+        -20.93,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        18.1,
+        -20.93
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        18.1,
+        -20.93
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        18.1,
+        -20.93
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierFoot",
+      "xyz": [
+        18.1,
+        -18.49,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": -3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "ViaductTaperPier",
+      "xyz": [
+        18.1,
+        -18.49,
+        0.42
+      ],
+      "host_z": 0.41999998688697815,
+      "foot_z": 0.41499999165534973,
+      "gap": -0.004999995231628418,
+      "ok": true
+    },
+    {
+      "name": "ViaductPierCapital seated ViaductTaperPier",
+      "xyz": [
+        18.1,
+        -18.49
+      ],
+      "actual_overlap_m": 0.2350001335144043,
+      "ok": true
+    },
+    {
+      "name": "ViaductContinuousBearingGirder seated ViaductPierCapital",
+      "xyz": [
+        18.1,
+        -18.49
+      ],
+      "actual_overlap_m": 0.13000059127807617,
+      "ok": true
+    },
+    {
+      "name": "ViaductActualDeck seated ViaductContinuousBearingGirder",
+      "xyz": [
+        18.1,
+        -18.49
+      ],
+      "actual_overlap_m": 0.05000019073486328,
+      "ok": true
+    },
+    {
+      "name": "TicketMachineBase",
+      "xyz": [
+        -8.95,
+        -11.47,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TicketMachineBase",
+      "xyz": [
+        -10.08,
+        -11.47,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TicketMachineBase",
+      "xyz": [
+        -18.85,
+        -10.08,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TicketMachineBase",
+      "xyz": [
+        15.95,
+        -10.3,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -7.5622,
+        -17.98,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 7.450580596923828e-09,
+      "gap": 7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -7.5622,
+        -17.639999999999997,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 7.450580596923828e-09,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -6.0378,
+        -17.98,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -6.0378,
+        -17.639999999999997,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -5.2305,
+        -15.54,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -5.2305,
+        -15.2,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -4.0095,
+        -15.54,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": -7.450580596923828e-09,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -4.0095,
+        -15.2,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": -7.450580596923828e-09,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -8.8901,
+        -5.08,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": -3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -8.8901,
+        -4.74,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": -3.725290298461914e-09,
+      "gap": -1.1175870895385742e-08,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -7.6099,
+        -5.08,
+        0
+      ],
+      "host_z": 1.4901161193847656e-08,
+      "foot_z": 0.0,
+      "gap": -1.4901161193847656e-08,
+      "ok": true
+    },
+    {
+      "name": "WaitBenchLeg",
+      "xyz": [
+        -7.6099,
+        -4.74,
+        0
+      ],
+      "host_z": 1.4901161193847656e-08,
+      "foot_z": 0.0,
+      "gap": -1.4901161193847656e-08,
+      "ok": true
+    },
+    {
+      "name": "PlatformDirectionBearing",
+      "xyz": [
+        -17.65,
+        -5.8,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "PlatformDirectionBearing",
+      "xyz": [
+        15.75,
+        -3.18,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "LandingLightPedestal",
+      "xyz": [
+        9.15,
+        -4.35,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CompressorFoot",
+      "xyz": [
+        10.360000000000001,
+        7.9399999999999995,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CompressorFoot",
+      "xyz": [
+        10.360000000000001,
+        8.459999999999999,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CompressorFoot",
+      "xyz": [
+        11.6,
+        7.9399999999999995,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CompressorFoot",
+      "xyz": [
+        11.6,
+        8.459999999999999,
+        -3.84
+      ],
+      "host_z": -3.8399999141693115,
+      "foot_z": -3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -23.34,
+        -6.470000000000001,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -23.34,
+        -5.93,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -22.459999999999997,
+        -6.470000000000001,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -22.459999999999997,
+        -5.93,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -8.04,
+        -7.77,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -8.04,
+        -7.23,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -7.159999999999999,
+        -7.77,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        -7.159999999999999,
+        -7.23,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8399999141693115,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        19.759999999999998,
+        13.25,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        19.759999999999998,
+        13.79,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        20.64,
+        13.25,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "TrolleyWheel",
+      "xyz": [
+        20.64,
+        13.79,
+        3.84
+      ],
+      "host_z": 3.8399999141693115,
+      "foot_z": 3.8400003910064697,
+      "gap": 4.76837158203125e-07,
+      "ok": true
+    },
+    {
+      "name": "RootedSalvagePlanter",
+      "xyz": [
+        -30.8,
+        -21.4,
+        0
+      ],
+      "host_z": 0.0,
+      "foot_z": 0.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "RootedSalvagePlanter",
+      "xyz": [
+        -19.65,
+        -17.85,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 0.0,
+      "gap": -7.450580596923828e-09,
+      "ok": true
+    },
+    {
+      "name": "RootedSalvagePlanter",
+      "xyz": [
+        26.11,
+        -19.58,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "RootedSalvagePlanter",
+      "xyz": [
+        30.2,
+        -21.6,
+        0
+      ],
+      "host_z": 7.450580596923828e-09,
+      "foot_z": 3.725290298461914e-09,
+      "gap": -3.725290298461914e-09,
+      "ok": true
+    },
+    {
+      "name": "CrownMechanicalFoot",
+      "xyz": [
+        -28.549999999999997,
+        -18.290000000000003,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CrownMechanicalFoot",
+      "xyz": [
+        -22.25,
+        -18.290000000000003,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CrownMechanicalFoot",
+      "xyz": [
+        20.200000000000003,
+        -18.290000000000003,
+        9.75
+      ],
+      "host_z": 9.75,
+      "foot_z": 9.75,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "CrownMechanicalFoot",
+      "xyz": [
+        24.35,
+        -18.290000000000003,
+        9.75
+      ],
+      "host_z": 9.75,
+      "foot_z": 9.75,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalMastBearingPad",
+      "xyz": [
+        -26.6,
+        -20.05,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalMastBearingPad",
+      "xyz": [
+        -26.6,
+        -18.55,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalMastBearingPad",
+      "xyz": [
+        -24.4,
+        -20.05,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    },
+    {
+      "name": "SignalMastBearingPad",
+      "xyz": [
+        -24.4,
+        -18.55,
+        13.0
+      ],
+      "host_z": 13.0,
+      "foot_z": 13.0,
+      "gap": 0.0,
+      "ok": true
+    }
+  ],
+  "donors": [
+    {
+      "tag": "PH_rollershutter_window_01_000",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 158,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_large_03_001",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 96,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_small_03_002",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 145,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_003",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_004",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_large_03_005",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 96,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_double_02_006",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 43,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_007",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_008",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_large_03_009",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 96,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_small_03_010",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 145,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_011",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_012",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_013",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 6,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_014",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 6,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_large_03_015",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 96,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_small_03_016",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 145,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_017",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_018",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_large_03_019",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 96,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_window_centered_double_02_020",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 43,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_021",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_cornice_standard_standard_01_022",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 54,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_023",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 6,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "tag": "PH_crown_standard_standard_01_024",
+      "bbox_error": 1.9073486328125e-06,
+      "host_near_contact_count": 6,
+      "kind": "cladding mounted",
+      "ok": true
+    },
+    {
+      "name": "('CC0_Junk_Bags_025_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566436305642128,
+        0.044287584722042084
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_025",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Junk_Bags_026_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566443756222725,
+        0.044287584722042084
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_026",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Junk_Bags_027_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566443756222725,
+        0.044287584722042084
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_027",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Junk_Bags_028_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566443756222725,
+        0.04428756982088089
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_028",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Supply_Crates_029_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        -7.450580596923828e-09,
+        0.0429353192448616
+      ],
+      "ok": true,
+      "tag": "CC0_Supply_Crates_029",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Supply_Crates_030_',)",
+      "base_z": 3.8399999141693115,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.0,
+        0.04293537139892578
+      ],
+      "ok": true,
+      "tag": "CC0_Supply_Crates_030",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Supply_Crates_031_',)",
+      "base_z": 3.8399999141693115,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.0,
+        0.04293537139892578
+      ],
+      "ok": true,
+      "tag": "CC0_Supply_Crates_031",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Supply_Crates_032_',)",
+      "base_z": -3.8399999141693115,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.0,
+        0.04293537139892578
+      ],
+      "ok": true,
+      "tag": "CC0_Supply_Crates_032",
+      "bbox_error": 1.430511474609375e-06
+    },
+    {
+      "name": "('CC0_Junk_Bags_033_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566436305642128,
+        0.04428756982088089
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_033",
+      "bbox_error": 1.9073486328125e-06
+    },
+    {
+      "name": "('CC0_Junk_Bags_034_',)",
+      "base_z": 0.0,
+      "contacts": 161,
+      "gaps_min_max": [
+        0.002566443756222725,
+        0.044287584722042084
+      ],
+      "ok": true,
+      "tag": "CC0_Junk_Bags_034",
+      "bbox_error": 1.9073486328125e-06
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "Lantern_01_OldEntrypoint",
+      "center": [
+        1.3932585716247559e-06,
+        -15.960000038146973,
+        2.619999885559082
+      ],
+      "housing_distance": 0.04250001907348633,
+      "mount_host_distance": 8.87288751982851e-06,
+      "materials": [
+        "glow_a"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_02_TicketBooths",
+      "center": [
+        -5.329998970031738,
+        -10.190000534057617,
+        3.430000066757202
+      ],
+      "housing_distance": 0.04250001907348633,
+      "mount_host_distance": 1.3696104588234448e-06,
+      "materials": [
+        "glow_a.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_03_FlightStart",
+      "center": [
+        6.540000915527344,
+        -11.149998664855957,
+        3.5199999809265137
+      ],
+      "housing_distance": 0.04250001907348633,
+      "mount_host_distance": 2.384185791015625e-07,
+      "materials": [
+        "glow_a.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_04_EndTransferControl",
+      "center": [
+        23.899999618530273,
+        7.160001754760742,
+        6.960000038146973
+      ],
+      "housing_distance": 0.04250001907348633,
+      "mount_host_distance": 0.003426447743549943,
+      "materials": [
+        "glow_a.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_05_DryPumps",
+      "center": [
+        -5.980000019073486,
+        -0.700000524520874,
+        -0.25999999046325684
+      ],
+      "housing_distance": 0.04249995946884155,
+      "mount_host_distance": 5.092622927804769e-07,
+      "materials": [
+        "glow_a.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_06_DampPumps",
+      "center": [
+        10.659998893737793,
+        8.020001411437988,
+        -0.3700000047683716
+      ],
+      "housing_distance": 0.04250001907348633,
+      "mount_host_distance": 9.5367431640625e-07,
+      "materials": [
+        "glow_a.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Sign_TicketMachineDyingAmber",
+      "center": [
+        -8.94999885559082,
+        -11.133001327514648,
+        1.4200000762939453
+      ],
+      "housing_distance": 0.09200096130371094,
+      "mount_host_distance": 0.09200096130371094,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_NewViaduct_4.75_L",
+      "center": [
+        -4.749998092651367,
+        -19.5,
+        7.039999961853027
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 2.384185791015625e-06,
+      "materials": [
+        "glow_a pale yellow"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_NewViaduct_4.75_R",
+      "center": [
+        4.750001907348633,
+        -19.5,
+        7.039999961853027
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 6.485686753876507e-06,
+      "materials": [
+        "glow_a pale yellow"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_NewTicket_-9.7",
+      "center": [
+        -9.69999885559082,
+        -12.040000915527344,
+        3.3899998664855957
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.3696104588234448e-06,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_NewTicket_15.95",
+      "center": [
+        15.950000762939453,
+        -12.099998474121094,
+        7.010000228881836
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.71926076291129e-05,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_Arrival_-3.35",
+      "center": [
+        -3.3499984741210938,
+        -16.709999084472656,
+        2.7799999713897705
+      ],
+      "housing_distance": 0.020394647493958473,
+      "mount_host_distance": 0.019998550415039062,
+      "materials": [
+        "glow_a pale yellow"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_Arrival_3.42",
+      "center": [
+        3.42000150680542,
+        -16.709999084472656,
+        2.7799999713897705
+      ],
+      "housing_distance": 0.020394647493958473,
+      "mount_host_distance": 0.019998550415039062,
+      "materials": [
+        "glow_a pale yellow"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_TrussPlatform_-19.0",
+      "center": [
+        -19.0,
+        -1.0000016689300537,
+        6.649999618530273
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.8196508335677208e-06,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_TrussPlatform_-12.18",
+      "center": [
+        -12.180000305175781,
+        -1.000001072883606,
+        6.649999618530273
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.922192041092785e-06,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_TrussPlatform_-4.15",
+      "center": [
+        -4.150000095367432,
+        -1.0000003576278687,
+        6.649999618530273
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 7.152557373046875e-07,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_TrussPlatform_10.68",
+      "center": [
+        10.680000305175781,
+        -0.9999990463256836,
+        6.779999732971191
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.7881393432617188e-07,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_UpperTransferPedestal",
+      "center": [
+        8.75,
+        -4.34999942779541,
+        6.017000198364258
+      ],
+      "housing_distance": 0.007999897003173828,
+      "mount_host_distance": 0.0,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_PumpService_5.64",
+      "center": [
+        5.6399993896484375,
+        3.2200005054473877,
+        -0.6499999761581421
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 1.0662403155947686e-06,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_PumpService_13.2",
+      "center": [
+        13.19999885559082,
+        10.430000305175781,
+        -0.6499999761581421
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 9.5367431640625e-07,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    },
+    {
+      "name": "Lantern_PumpService_-19.7",
+      "center": [
+        -19.700000762939453,
+        6.129998207092285,
+        -0.6499999761581421
+      ],
+      "housing_distance": 0.0,
+      "mount_host_distance": 9.5367431640625e-07,
+      "materials": [
+        "glow_a pale yellow.001"
+      ],
+      "ok": true
+    }
+  ],
+  "image_bindings": [
+    {
+      "material": "Actual photo Asphalt02 calibrated",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "asphalt02_calibrated_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "input_nor_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "input_rough.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Concrete",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "concrete_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "concrete_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "concrete_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Concrete.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "concrete_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "concrete_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "concrete_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Concrete005 neutral pitted",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "concrete_wall_005_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "concrete_wall_005_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "concrete_wall_005_rough_2k.jpg",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Concrete007 neutral worn",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "concrete_wall_007_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "concrete_wall_007_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "concrete_wall_007_rough_2k.jpg",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Concrete007 neutral worn.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "concrete_wall_007_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "concrete_wall_007_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "concrete_wall_007_rough_2k.jpg",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Metal",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "metal_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "metal_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "metal_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Panel",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "panel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "panel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "panel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Panel.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "panel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "panel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "panel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Plaster",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "plaster_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "plaster_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "plaster_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Ribbed",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "ribbed_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "ribbed_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "ribbed_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Ribbed.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "ribbed_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "ribbed_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "ribbed_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Steel",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "steel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "steel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "steel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Steel.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "steel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "steel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "steel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit reclaimed green panel",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "worn_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "worn_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "worn_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit reclaimed green panel.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "worn_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "worn_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "worn_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit rubbed ribbed concrete",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "ribbed_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "ribbed_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "ribbed_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit signal black composite",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "panel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "panel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "panel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit signal black composite.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "panel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "panel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "panel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit structural rust steel",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "steel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "steel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "steel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Transit structural rust steel.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "steel_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "steel_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "steel_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Worn",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "worn_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "worn_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "worn_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "Worn.001",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "worn_albedo.png",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "worn_normal_gl.png",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "worn_roughness.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "modular_urban_apartments_facade_glass",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+          "ok": true
+        },
+        {
+          "channel": "Metallic",
+          "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "modular_urban_apartments_facade_objects",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+          "ok": true
+        },
+        {
+          "channel": "Metallic",
+          "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "modular_urban_apartments_facade_trim_01",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "modular_urban_apartments_facade_trim_01_roughness_2k.png",
+          "ok": true
+        },
+        {
+          "channel": "Metallic",
+          "file": "modular_urban_apartments_facade_trim_01_metallic_2k.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "modular_urban_apartments_facade_trim_02",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "modular_urban_apartments_facade_trim_02_roughness_2k.png",
+          "ok": true
+        },
+        {
+          "channel": "Metallic",
+          "file": "modular_urban_apartments_facade_trim_02_metallic_2k.png",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "material": "rollershutter_window_01",
+      "bindings": [
+        {
+          "channel": "Base Color",
+          "file": "rollershutter_window_01_diff_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Normal",
+          "file": "rollershutter_window_01_nor_gl_2k.jpg",
+          "ok": true
+        },
+        {
+          "channel": "Roughness",
+          "file": "rollershutter_window_01_roughness_2k.png",
+          "ok": true
+        },
+        {
+          "channel": "Metallic",
+          "file": "rollershutter_window_01_metallic_2k.png",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "actual_bound_map_count": 46,
+  "missing_bound_maps": [],
+  "bad_maps": [],
+  "missing_material_signatures": [],
+  "extra_material_signatures": [],
+  "derived_arm_channel_validation": [
+    {
+      "file": "modular_urban_apartments_facade_trim_01_roughness_2k.png",
+      "channel": "roughness",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_01_metallic_2k.png",
+      "channel": "metallic",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_roughness_2k.png",
+      "channel": "roughness",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "modular_urban_apartments_facade_objects_metallic_2k.png",
+      "channel": "metallic",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "rollershutter_window_01_roughness_2k.png",
+      "channel": "roughness",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "rollershutter_window_01_metallic_2k.png",
+      "channel": "metallic",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_roughness_2k.png",
+      "channel": "roughness",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    },
+    {
+      "file": "modular_urban_apartments_facade_trim_02_metallic_2k.png",
+      "channel": "metallic",
+      "max_abs_sample_error": 0.0,
+      "ok": true
+    }
+  ],
+  "forbidden_materials": [],
+  "nonmesh_lights": 0,
+  "pass": true
+}

@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 97,
+  "queue_done_cutoff": 98,
   "queue_total": 129,
-  "eligible_finished_jobs": 78,
-  "image_count": 140,
+  "eligible_finished_jobs": 79,
+  "image_count": 143,
   "jobs_by_kind": {
-    "building": 27,
+    "building": 28,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 4
   },
   "images_by_kind": {
-    "building": 81,
+    "building": 84,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -108,6 +108,11 @@
       "source": "v016",
       "physical_index_path": "snapshot_versions/v016/progress/v016/index.json",
       "sha256": "2cac74c884e35959b58ed16375b5be02cce0b8cb8de39d4d808c07273683cdb9"
+    },
+    {
+      "source": "v017",
+      "physical_index_path": "snapshot_versions/v017/progress/v017/index.json",
+      "sha256": "482b0b47af2a4ff5ea07dd95ecd237110ce4a949e2b8ad5b595dc906f5def4ae"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -131,7 +136,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 32,
+  "unfinished_at_cutoff": 31,
   "images": [
     {
       "version": "v007",
@@ -2158,9 +2163,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical bounded modular building baseline; HERO RETURN 48/100; severe 785654 triangle and 383 mesh runtime LOD/streaming debt; 49 actual 2K bound maps; collider/performance validation required; no playable integration/Studio acceptance"
+    },
+    {
+      "version": "v017",
+      "source_path": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/preview_polish_exact_street_eye.png",
+      "source_index": "snapshot_versions/v017/progress/v017/index.json",
+      "sha256": "21e86b811a1b6ec4dd53b252d4f7791fdd20392cea5b14930a3a0fa4ef6d428f",
+      "bytes": 2811125,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_transit_hub_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "8da1b72b0ed9d85c61bce349ade733f01bdafefd5660b57ed487ab4c9fa65c39",
+      "job_id": "bld_transit_hub_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_transit_hub_polish/preview_polish_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular transit hub polish; HERO RETURN 45/100; 426991 imported triangles and 214 meshes, significant runtime LOD/streaming/collider debt; actual paired FBX shader channel QA and 46 genuine 2K maps, 8 ARM channel extracts; no playable integration/Studio/runtime acceptance; EEVEE shadow buffer warning"
+    },
+    {
+      "version": "v017",
+      "source_path": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/preview_polish_exact_wide_plot.png",
+      "source_index": "snapshot_versions/v017/progress/v017/index.json",
+      "sha256": "0b2c0d439426cc44cb6d985a8cc9daa3b634007697c396b36eedbaa99fb5f876",
+      "bytes": 2915726,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_transit_hub_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "8da1b72b0ed9d85c61bce349ade733f01bdafefd5660b57ed487ab4c9fa65c39",
+      "job_id": "bld_transit_hub_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_transit_hub_polish/preview_polish_exact_wide_plot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular transit hub polish; HERO RETURN 45/100; 426991 imported triangles and 214 meshes, significant runtime LOD/streaming/collider debt; actual paired FBX shader channel QA and 46 genuine 2K maps, 8 ARM channel extracts; no playable integration/Studio/runtime acceptance; EEVEE shadow buffer warning"
+    },
+    {
+      "version": "v017",
+      "source_path": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/preview_polish_exact_near_platform.png",
+      "source_index": "snapshot_versions/v017/progress/v017/index.json",
+      "sha256": "054324f83f61a432c2d34f086024a9a57322752b3f22bc8756e6c1ea12e21ab7",
+      "bytes": 3038551,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_transit_hub_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "8da1b72b0ed9d85c61bce349ade733f01bdafefd5660b57ed487ab4c9fa65c39",
+      "job_id": "bld_transit_hub_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_transit_hub_polish/preview_polish_exact_near_platform.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded modular transit hub polish; HERO RETURN 45/100; 426991 imported triangles and 214 meshes, significant runtime LOD/streaming/collider debt; actual paired FBX shader channel QA and 46 genuine 2K maps, 8 ARM channel extracts; no playable integration/Studio/runtime acceptance; EEVEE shadow buffer warning"
     }
   ],
-  "readme_sha256": "e7608f3d7495bd7a832a1044482f4a9eff92a38ed731965151e90b7839e047c1",
+  "readme_sha256": "6bfd96335dd77fefe10401275cd38b9b1a072019be55961a60561f414f83964f",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

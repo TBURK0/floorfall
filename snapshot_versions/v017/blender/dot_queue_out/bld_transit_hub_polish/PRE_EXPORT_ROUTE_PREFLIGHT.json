@@ -1,0 +1,1952 @@
+{
+  "source_sha256": "5bc07dd1b883e87d8572665d62104ae8c4bda85607a7ec1d056d56c13917e573",
+  "routes": [
+    {
+      "name": "Ticket_concourse",
+      "direction": 1,
+      "floor_head_samples": 1485,
+      "sweep_samples": 4365,
+      "minimum_headroom_m": 2.5769999027252197,
+      "failure": []
+    },
+    {
+      "name": "Ticket_concourse",
+      "direction": -1,
+      "floor_head_samples": 1485,
+      "sweep_samples": 4365,
+      "minimum_headroom_m": 2.5769999027252197,
+      "failure": []
+    },
+    {
+      "name": "Street_to_platform",
+      "direction": 1,
+      "floor_head_samples": 1710,
+      "sweep_samples": 5025,
+      "minimum_headroom_m": 2.797499895095825,
+      "failure": []
+    },
+    {
+      "name": "Street_to_platform",
+      "direction": -1,
+      "floor_head_samples": 1710,
+      "sweep_samples": 5025,
+      "minimum_headroom_m": 2.797499895095825,
+      "failure": []
+    },
+    {
+      "name": "East_transfer_and_annex",
+      "direction": 1,
+      "floor_head_samples": 3230,
+      "sweep_samples": 9540,
+      "minimum_headroom_m": 2.5400002002716064,
+      "failure": []
+    },
+    {
+      "name": "East_transfer_and_annex",
+      "direction": -1,
+      "floor_head_samples": 3230,
+      "sweep_samples": 9540,
+      "minimum_headroom_m": 2.5400002002716064,
+      "failure": []
+    },
+    {
+      "name": "Dry_culvert_and_pumps",
+      "direction": 1,
+      "floor_head_samples": 2425,
+      "sweep_samples": 7110,
+      "minimum_headroom_m": 2.481999397277832,
+      "failure": []
+    },
+    {
+      "name": "Dry_culvert_and_pumps",
+      "direction": -1,
+      "floor_head_samples": 2425,
+      "sweep_samples": 7110,
+      "minimum_headroom_m": 2.481999397277832,
+      "failure": []
+    }
+  ],
+  "treads": [
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.140000000000001,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.53,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_1",
+      "xyz": [
+        6.92,
+        -10.437,
+        0.17454545454545453
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.140000000000001,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.53,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_2",
+      "xyz": [
+        6.92,
+        -10.110999999999999,
+        0.34909090909090906
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.140000000000001,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.53,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_3",
+      "xyz": [
+        6.92,
+        -9.785,
+        0.5236363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.140000000000001,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.53,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_4",
+      "xyz": [
+        6.92,
+        -9.459,
+        0.6981818181818181
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.140000000000001,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.53,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_5",
+      "xyz": [
+        6.92,
+        -9.133,
+        0.8727272727272727
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.140000000000001,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.53,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_6",
+      "xyz": [
+        6.92,
+        -8.806999999999999,
+        1.0472727272727271
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.140000000000001,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.53,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_7",
+      "xyz": [
+        6.92,
+        -8.481,
+        1.2218181818181817
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.140000000000001,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.53,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_8",
+      "xyz": [
+        6.92,
+        -8.155,
+        1.3963636363636363
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.140000000000001,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.53,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_9",
+      "xyz": [
+        6.92,
+        -7.829,
+        1.570909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.140000000000001,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.53,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_10",
+      "xyz": [
+        6.92,
+        -7.503,
+        1.7454545454545454
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.140000000000001,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.53,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_11",
+      "xyz": [
+        6.92,
+        -7.177,
+        1.9199999999999997
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.140000000000001,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.53,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_12",
+      "xyz": [
+        6.92,
+        -6.850999999999999,
+        2.0945454545454543
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.140000000000001,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.53,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_13",
+      "xyz": [
+        6.92,
+        -6.5249999999999995,
+        2.269090909090909
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.140000000000001,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.53,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_14",
+      "xyz": [
+        6.92,
+        -6.199,
+        2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.140000000000001,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.53,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_15",
+      "xyz": [
+        6.92,
+        -5.872999999999999,
+        2.6181818181818177
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.140000000000001,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.53,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_16",
+      "xyz": [
+        6.92,
+        -5.547,
+        2.7927272727272725
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.140000000000001,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.53,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_17",
+      "xyz": [
+        6.92,
+        -5.220999999999999,
+        2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.140000000000001,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.53,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_18",
+      "xyz": [
+        6.92,
+        -4.895,
+        3.141818181818182
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.140000000000001,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.53,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_19",
+      "xyz": [
+        6.92,
+        -4.568999999999999,
+        3.316363636363636
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.140000000000001,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.53,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_20",
+      "xyz": [
+        6.92,
+        -4.242999999999999,
+        3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.140000000000001,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.53,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_21",
+      "xyz": [
+        6.92,
+        -3.917,
+        3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.140000000000001,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.53,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Street_to_platform_22",
+      "xyz": [
+        6.92,
+        -3.5909999999999993,
+        3.8399999999999994
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -9.06,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -8.67,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_1",
+      "xyz": [
+        -8.28,
+        4.603000000000001,
+        -3.6654545454545455
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -9.06,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -8.67,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_2",
+      "xyz": [
+        -8.28,
+        4.929,
+        -3.4909090909090907
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -9.06,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -8.67,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_3",
+      "xyz": [
+        -8.28,
+        5.255000000000001,
+        -3.3163636363636364
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -9.06,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -8.67,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_4",
+      "xyz": [
+        -8.28,
+        5.581,
+        -3.1418181818181816
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -9.06,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -8.67,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_5",
+      "xyz": [
+        -8.28,
+        5.907,
+        -2.9672727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -9.06,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -8.67,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_6",
+      "xyz": [
+        -8.28,
+        6.2330000000000005,
+        -2.792727272727273
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -9.06,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -8.67,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_7",
+      "xyz": [
+        -8.28,
+        6.559000000000001,
+        -2.618181818181818
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -9.06,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -8.67,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_8",
+      "xyz": [
+        -8.28,
+        6.885000000000001,
+        -2.4436363636363634
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -9.06,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -8.67,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_9",
+      "xyz": [
+        -8.28,
+        7.211,
+        -2.2690909090909086
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -9.06,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -8.67,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_10",
+      "xyz": [
+        -8.28,
+        7.537000000000001,
+        -2.0945454545454547
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -9.06,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -8.67,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_11",
+      "xyz": [
+        -8.28,
+        7.863,
+        -1.9200000000000002
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -9.06,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -8.67,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_12",
+      "xyz": [
+        -8.28,
+        8.189,
+        -1.7454545454545456
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -9.06,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -8.67,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_13",
+      "xyz": [
+        -8.28,
+        8.515,
+        -1.5709090909090908
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -9.06,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -8.67,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_14",
+      "xyz": [
+        -8.28,
+        8.841000000000001,
+        -1.3963636363636365
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -9.06,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -8.67,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_15",
+      "xyz": [
+        -8.28,
+        9.167000000000002,
+        -1.2218181818181821
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -9.06,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -8.67,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_16",
+      "xyz": [
+        -8.28,
+        9.493,
+        -1.0472727272727274
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -9.06,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -8.67,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_17",
+      "xyz": [
+        -8.28,
+        9.819,
+        -0.8727272727272726
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -9.06,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -8.67,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_18",
+      "xyz": [
+        -8.28,
+        10.145,
+        -0.6981818181818178
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -9.06,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -8.67,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_19",
+      "xyz": [
+        -8.28,
+        10.471,
+        -0.5236363636363639
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -9.06,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -8.67,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_20",
+      "xyz": [
+        -8.28,
+        10.797,
+        -0.3490909090909091
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -9.06,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -8.67,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_21",
+      "xyz": [
+        -8.28,
+        11.123000000000001,
+        -0.17454545454545434
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -9.06,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -8.67,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    },
+    {
+      "name": "Pump_to_ticket_22",
+      "xyz": [
+        -8.28,
+        11.449000000000002,
+        -4.440892098500626e-16
+      ],
+      "floor": "i_steps",
+      "head": null,
+      "ok": true
+    }
+  ],
+  "doors": [
+    {
+      "name": "Ticket_hall",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.9788000000000003,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.9788000000000003,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.9788000000000003,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.9788000000000003,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Lightwell_side_stores",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.9316000000000001,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.9316000000000001,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.9316000000000001,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.9316000000000001,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Repair_Desk",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0879999999999999,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0879999999999999,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0879999999999999,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0879999999999999,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Main_Fare_Link",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.4280000000000002,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.4280000000000002,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.4280000000000002,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.4280000000000002,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Covered_Arrival_Bypass",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0880000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0880000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0880000000000005,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0880000000000005,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Dry_Electrical_Walk",
+      "ok": true,
+      "hits": [
+        {
+          "off": -1.0199999999999998,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -1.0199999999999998,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -1.0199999999999998,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 1.0199999999999998,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "Lower_Pump_Access",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.782,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.782,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.782,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.782,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    },
+    {
+      "name": "East_Signals_Control",
+      "ok": true,
+      "hits": [
+        {
+          "off": -0.9180000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": -0.9180000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": -0.9180000000000005,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0,
+          "height": 2.1,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 0.14,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 1.04,
+          "block": null
+        },
+        {
+          "off": 0.9180000000000005,
+          "height": 2.1,
+          "block": null
+        }
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "name": "ticket drawers",
+      "ok": true
+    },
+    {
+      "name": "north platform service kit",
+      "ok": true
+    },
+    {
+      "name": "upper east conduit",
+      "ok": true
+    },
+    {
+      "name": "dry lower electrical",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
