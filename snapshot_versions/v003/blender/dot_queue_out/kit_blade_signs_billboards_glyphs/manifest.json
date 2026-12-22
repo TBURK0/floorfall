@@ -1,0 +1,92 @@
+{
+  "job_id": "kit_blade_signs_billboards_glyphs",
+  "unit": "meter",
+  "z_up": true,
+  "evaluated_triangles": 16384,
+  "pbr_file_hashes": {
+    "corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "futuristic_composite_albedo.png": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+    "futuristic_composite_normal_gl.png": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+    "futuristic_composite_roughness.png": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+    "unmarked_painted_albedo.png": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da",
+    "worn_painted_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+  },
+  "physical_emitter_markers": [
+    {
+      "name": "Blade_PaleYellow_Fixture_Marker",
+      "xyz_m": [
+        -0.98,
+        -0.108,
+        1.82
+      ],
+      "color": "pale yellow",
+      "mesh_emitters": [
+        "Blade_PaleYellow_Glyph_0_0.001",
+        "Blade_PaleYellow_Glyph_0_0.002",
+        "Blade_PaleYellow_Glyph_0_0.004",
+        "Blade_PaleYellow_Glyph_0_0.006",
+        "Blade_PaleYellow_Glyph_0_0.007",
+        "Blade_PaleYellow_Glyph_0_0.009",
+        "Blade_PaleYellow_Glyph_0_1.001",
+        "Blade_PaleYellow_Glyph_0_1.002",
+        "Blade_PaleYellow_Glyph_0_1.004",
+        "Blade_PaleYellow_Glyph_0_1.006",
+        "Blade_PaleYellow_Glyph_0_1.007",
+        "Blade_PaleYellow_Glyph_0_1.009",
+        "Blade_PaleYellow_Glyph_0_2.001",
+        "Blade_PaleYellow_Glyph_0_2.002",
+        "Blade_PaleYellow_Glyph_0_2.004",
+        "Blade_PaleYellow_Glyph_0_2.006",
+        "Blade_PaleYellow_Glyph_0_2.007",
+        "Blade_PaleYellow_Glyph_0_2.009",
+        "Blade_PaleYellow_Glyph_1_0.001",
+        "Blade_PaleYellow_Glyph_1_0.002",
+        "Blade_PaleYellow_Glyph_1_0.004",
+        "Blade_PaleYellow_Glyph_1_0.006",
+        "Blade_PaleYellow_Glyph_1_0.007",
+        "Blade_PaleYellow_Glyph_1_0.009",
+        "Blade_PaleYellow_Glyph_1_1.001",
+        "Blade_PaleYellow_Glyph_1_1.002",
+        "Blade_PaleYellow_Glyph_1_1.004",
+        "Blade_PaleYellow_Glyph_1_1.006",
+        "Blade_PaleYellow_Glyph_1_1.007",
+        "Blade_PaleYellow_Glyph_1_1.009"
+      ]
+    },
+    {
+      "name": "Lantern_PaleYellow_Fixture_Marker",
+      "xyz_m": [
+        3.3,
+        0,
+        2.25
+      ],
+      "color": "pale yellow",
+      "mesh_emitters": [
+        "Lantern_PaleYellow_FrostedSleeve"
+      ]
+    }
+  ],
+  "glyph_atlas": {
+    "file": "textures/invented_glyph_atlas_rgba.png",
+    "width": 2048,
+    "height": 2048,
+    "rgba": true,
+    "alpha": "straight linear coverage",
+    "origin": "lower left UV, upper left pixels",
+    "sha256": "62b6659e042b00df594db621e68c05c9ccf79855ca3e64e949d6ee66fad1ea77",
+    "layout_manifest": "glyph_atlas_layout.json"
+  },
+  "inventory": [
+    "Blade_FullyDark",
+    "Blade_PaleYellow",
+    "Sign_Billboard_Dead",
+    "Lantern_FullyDark",
+    "Lantern_PaleYellow",
+    "Lantern_FullyDarkDamaged",
+    "Glyph_AtlasSampler"
+  ],
+  "preview_rig_not_exported": true
+}

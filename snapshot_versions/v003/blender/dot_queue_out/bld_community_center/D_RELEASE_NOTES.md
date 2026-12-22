@@ -1,0 +1,2 @@
+# Community Center D local release
+Exact staged payload copied without overwrite; SHA-256 verified against source. D_CLEAN_REIMPORT.json is the original standalone Blender receipt. 3,435 sampled passage/landing supports and 60 tread plus 54 doorway point checks passed 2.10 m head clearance. This is not swept-volume or runtime validation. The contained sump has a matte dark FBX fallback; no reflective water or Studio behavior claim. Nothing was published.

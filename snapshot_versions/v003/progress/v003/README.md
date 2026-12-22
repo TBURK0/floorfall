@@ -1,0 +1,4 @@
+# Floorfall progress increment v003
+Adds five canonical packages after the 76-job baseline. The unchanged local queue reported 81/129 complete. Package QA and renders are Blender evidence, not engine gameplay or Roblox runtime validation. No staged/held candidates are included.
+
+Nested FBX/material texture paths are retained. For a local byte-exact queue-directory restoration, each index.json restoreAliases row gives an existing copyFrom and omitted duplicate restoreTo. Before copying, verify SHA-256 and never overwrite a different file. Queue counters that inspect root-level aliases should be run after restoration.

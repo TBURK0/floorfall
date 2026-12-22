@@ -1,0 +1,61 @@
+{
+  "id": "kit_vegetation_overgrowth",
+  "metric_anchors": {
+    "Ledge_Ivy_Module_Origin": {
+      "xyz_m": [
+        0.0,
+        0.14000000059604645,
+        2.309999942779541
+      ],
+      "parts": 381,
+      "role": "A"
+    },
+    "Slab_RootIntrusion_Module_Origin": {
+      "xyz_m": [
+        2.5999999046325684,
+        -0.23000000417232513,
+        0.0
+      ],
+      "parts": 14,
+      "role": "B"
+    },
+    "Flooded_Planter_Module_Origin": {
+      "xyz_m": [
+        4.050000190734863,
+        0.0,
+        0.0
+      ],
+      "parts": 112,
+      "role": "C_Flooded"
+    },
+    "Hung_Planter_Module_Origin": {
+      "xyz_m": [
+        5.480000019073486,
+        0.2199999988079071,
+        2.1700000762939453
+      ],
+      "parts": 113,
+      "role": "C_Hanging"
+    }
+  },
+  "triangles_base": 15604,
+  "2k_textures": {
+    "corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "mossy_concrete_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "mossy_concrete_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "mossy_concrete_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "root_albedo.png": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+    "root_normal_gl.png": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+    "root_roughness.png": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+    "rubble_gravel_dirt_ground_albedo.png": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+    "rubble_gravel_dirt_ground_normal_gl.png": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+    "rubble_gravel_dirt_ground_roughness.png": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+    "vines_moss_atlas_albedo.png": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2",
+    "vines_moss_atlas_normal_gl.png": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8",
+    "vines_moss_atlas_opacity.png": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8",
+    "vines_moss_atlas_roughness.png": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f"
+  },
+  "atlas_opacity": "Non-color atlas opacity; runtime not tested"
+}

@@ -1,0 +1,797 @@
+{
+  "schema": "floorfall-private-increment-v003",
+  "queueDone": 81,
+  "queueTotal": 129,
+  "baselineDone": 76,
+  "jobIds": [
+    "kit_blade_signs_billboards_glyphs",
+    "kit_interior_modular_walls_floors_ceilings",
+    "kit_vegetation_overgrowth",
+    "bld_factory_polish",
+    "bld_community_center"
+  ],
+  "scope": "Verified canonical asset increment. Blender/package review only; not in-engine, Studio, publication, or runtime validation.",
+  "files": [
+    {
+      "path": "blender/dot_queue_out/bld_community_center/build_community_center_d.py",
+      "bytes": 20058,
+      "sha256": "05c436de0c95b77fbdfd448b070bbfb299306015949c98864d7b37db5f02c9e0"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/community_center_interior.fbx",
+      "bytes": 1209916,
+      "sha256": "615d546da1cdd6be309ca270733bf1c8a81f2c76fc50caccdf1a7919d8fdcf76"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/community_center_master.blend",
+      "bytes": 585942,
+      "sha256": "ed74e36b658cd9d4822a4309f6a612a3d1261a1ad963cfb9b4dd894863a140da"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/community_center_shell.fbx",
+      "bytes": 619500,
+      "sha256": "b88a091eed613c824aeb4ff141ef39da1a4a82d7ff28daa371e154a9fd6b0fe9"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/D_CLEAN_REIMPORT.json",
+      "bytes": 1007174,
+      "sha256": "8291670c2b1adcd6f6abde2dbf2ef5f18bf0a7ab3875b4bc14e3708a66ef4571"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/D_RELEASE_NOTES.md",
+      "bytes": 458,
+      "sha256": "da8eaf3fea4be59dcbd012d8f358d6aafafdefa1030136795a61a3d015ec37bc"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/manifest.json",
+      "bytes": 6489,
+      "sha256": "ae662dcb125102056480179e5ec294bab1a202d58f5ce11222c57c63e92b50a1"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/preview_catchment.png",
+      "bytes": 962401,
+      "sha256": "783cfcfaa42b673bb48cb2c0b6dc4fc6db6aba1e61788a49cd0051b2ba570a2e"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/preview_kitchen.png",
+      "bytes": 1260624,
+      "sha256": "4d87fba2e2305c80897e6148bc08669bc3376c91e1e07c8d120024496ff03338"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/preview_lightwell.png",
+      "bytes": 937778,
+      "sha256": "36576759be73cb5381a2fb34529673cfe4f9b381bd8511d6a0ebc5c65148379e"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/preview_shrine.png",
+      "bytes": 1247108,
+      "sha256": "ea38401e3cc4d1e9b7217c84b94a3ba7c3d7693600870a49dfe41f83eb13bd21"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/preview_street.png",
+      "bytes": 1106892,
+      "sha256": "a31a7a701926f46993c3a5217d29bfc37584162dab70cee6ea9a4c997861a8b8"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_community_center/SOURCE.md",
+      "bytes": 1468,
+      "sha256": "614523be7e1c57345d465485df37e050ccf21667516c71a6d3ed1c57dd30e0b3"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/factory_polish_interior.fbx",
+      "bytes": 3587452,
+      "sha256": "5b9a20ef80d85cc2ad63d41bdb0828e9dc066df8cf2079a241e5d4b89206ce3d"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/factory_polish_shell.fbx",
+      "bytes": 1540508,
+      "sha256": "68665b84c514ce1ef05fc4ed88a2e948476c02ee5cc628ae5e77d573a06bb0cb"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/manifest.json",
+      "bytes": 26659,
+      "sha256": "3d4551893b29b0a9fd90d763ac6347d7432cfea66e8ffb531bd08462eef14b4a"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/metal_albedo.png",
+      "bytes": 6615590,
+      "sha256": "bd9bd13a94eeda21571b684a66dfa162855bd0216c1f6fb3ab234ac31d10a3e9"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/metal_normal_gl.png",
+      "bytes": 3722521,
+      "sha256": "538c30c27d4c11070b6efc54a36091ae4b9b4dca46a4c4184dd9173c372b6f2c"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/metal_roughness.png",
+      "bytes": 1163855,
+      "sha256": "090add65eb807407f5d9c3207d9bfac84ff7c5a862d55438b8972260289f19b7"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/panel_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/panel_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/panel_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/plaster_albedo.png",
+      "bytes": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/plaster_normal_gl.png",
+      "bytes": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/plaster_roughness.png",
+      "bytes": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/polish.py",
+      "bytes": 7782,
+      "sha256": "dbfd7e6dc7b8812b0299b43804582cc82c3710573ab7b6f7fb7f5f6710486d08"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/preview_polish_dock.png",
+      "bytes": 821486,
+      "sha256": "213b378bfdc3c1d18b00512c4b23e264e8c8041fc6b8327b288f77dbe844ec02"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/preview_polish_drain_detail.png",
+      "bytes": 792704,
+      "sha256": "f5581f7ad9accb7814d65568a7ae057dc763194d275789c95c781f33f2326067"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/preview_polish_process.png",
+      "bytes": 718524,
+      "sha256": "183fb89fb5ab9886f6ae738d713dd23036552edac4a96e6f8bc7d3be3a41908a"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/QA_INDEPENDENT.json",
+      "bytes": 16950,
+      "sha256": "f05c90beffa16c0db0dcf414be90bc966fbef7de190bbad6e9b2c624a6ef912b"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/qa_independent.py",
+      "bytes": 3272,
+      "sha256": "0cd48201179eb14de790b9a104bf9f38b34bdfa03c9ef006c2596496f1d0fa2a"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/ribbed_albedo.png",
+      "bytes": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/ribbed_normal_gl.png",
+      "bytes": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/ribbed_roughness.png",
+      "bytes": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/road_albedo.png",
+      "bytes": 8986969,
+      "sha256": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/road_normal_gl.png",
+      "bytes": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/road_roughness.png",
+      "bytes": 3457072,
+      "sha256": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/SOURCE.md",
+      "bytes": 866,
+      "sha256": "59d13bd84267f78cd6b3feadddce4365e8f6763485cedabd635cfd11077bcb11"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/steel_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/steel_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/steel_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/worn_albedo.png",
+      "bytes": 4281131,
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/worn_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_factory_polish/worn_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/fresh_reimport_r4.json",
+      "bytes": 4515,
+      "sha256": "29569c89fffb3c681fcc1967a2701c9e3fd6353e4a7b2c20982d87480dc03b2e"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/glyph_atlas_layout.json",
+      "bytes": 4396,
+      "sha256": "4767a9e8e8af8b0020e2f41c58a4476efe81b680d449df4d7bb218c230a7600b"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/manifest.json",
+      "bytes": 3517,
+      "sha256": "4d7ae392105eacf918d41ecf955e88f7f078d0359aa0614758495fec45466310"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/preview_alley.png",
+      "bytes": 760249,
+      "sha256": "cb32bb5984c5482eac5d4c6d61f54b3d627b446906c2697bccaf96e63f89b5e7"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/preview_mounts_and_glyphs.png",
+      "bytes": 913513,
+      "sha256": "45432f2d4790643ba6a2c60dfed0d14fc344f2bba41cd3418959340037ef4da5"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/sign_kit_r4.blend",
+      "bytes": 235297,
+      "sha256": "fa30a8a1fbb10c3d02d91262a903f22b1b8eaad9ce13079811266478db1b3a2a"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/sign_kit_r4.fbx",
+      "bytes": 1009788,
+      "sha256": "6a261c6bc0222ef064bf1b9ee0e3555c6ab0bde168ea49632caf3cd91db45a85"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/SOURCE.md",
+      "bytes": 3374,
+      "sha256": "27f85c3ebcc75e5b5d39e35daf93a7b40cbe6956e1e605fc6fa7f4611cd815a5"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/invented_glyph_atlas_rgba.png",
+      "bytes": 56280,
+      "sha256": "62b6659e042b00df594db621e68c05c9ccf79855ca3e64e949d6ee66fad1ea77"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/unmarked_painted_albedo.png",
+      "bytes": 4267214,
+      "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/worn_painted_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/worn_painted_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/build.py",
+      "bytes": 11142,
+      "sha256": "7489ced09842e1af3ca8036abfb449ccc95b4359ba4d5b836af2e2478fc0a231"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/collapsed_floor.fbx",
+      "bytes": 59148,
+      "sha256": "1b9a505552d1ef18d7f13f9e5bc1d84ff98885513eb116464801e4c415a82a75"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/damage_wall.fbx",
+      "bytes": 75596,
+      "sha256": "ec55fd61200a79c8ad52d264c1bf7ed8efd619010d659ec984639d6ac85de8d4"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/door_wall.fbx",
+      "bytes": 107276,
+      "sha256": "690acfdb0a495806b71856a1592a68c9fb9b74d76020c0e0c20f46546ba4f366"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/floor_tile_stripped.fbx",
+      "bytes": 99084,
+      "sha256": "eecad0ac2e83995d6b0ad62605584b988e67d0cba3f6aafb2dbaba6e8d6fc226"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/floor_tile.fbx",
+      "bytes": 115820,
+      "sha256": "32e1ac309382095ee2388582c572b9cab35b206114ece40db5d825c946a272c2"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/full_wall.fbx",
+      "bytes": 60460,
+      "sha256": "92db706c2fda6141818da664abea95bba6e2f51b6778f3a014b05ac100ec0e4a"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/interior_gallery.blend",
+      "bytes": 211520,
+      "sha256": "590444dd7bca75b7990ce0cedaaeae4986c9981221b5d2c1da72cc078b040767"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/manifest.json",
+      "bytes": 3106,
+      "sha256": "579f2cfeac532cf82a5d63b982bbfae6d77f5966c8a243e771c3d537c29494c0"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/preview_close.png",
+      "bytes": 841901,
+      "sha256": "e94e94ce198a978be5fef4ea26d75e2e6e65337984cb86af6d866c3dca46caa8"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/preview_overview.png",
+      "bytes": 701168,
+      "sha256": "67deb0b6e4761549063a10c134c93697c2b9638bbb1b52ee57c794361196548f"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/QA_REIMPORT.json",
+      "bytes": 9018,
+      "sha256": "320c11658c79b64712768a07fb38e0c2bf6dc373bb1196a5b4f1231824e28886"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/qa.py",
+      "bytes": 4395,
+      "sha256": "63503671e996cdcf0465037ee0ef48939cd7ac604dacdc7464a732eafc1442a8"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/SOURCE.md",
+      "bytes": 2005,
+      "sha256": "90459ea914d6804242bf8a18ab3dc9eea4c16bfc83f5f715c125a5c0e44ec3c7"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/stained_ceramic_tile_albedo.png",
+      "bytes": 8046805,
+      "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/stained_ceramic_tile_normal_gl.png",
+      "bytes": 21448668,
+      "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/stained_ceramic_tile_roughness.png",
+      "bytes": 3054966,
+      "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/stair_with_rail.fbx",
+      "bytes": 382044,
+      "sha256": "9a2e290c5a536016ceb945c881026ec2fa8f4ebfb92054b6712872aaaa5b09df"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/supported_ceiling.fbx",
+      "bytes": 338604,
+      "sha256": "8a97e5d09ff6f93711a613bc19129b65e3c0e21e162a9aba1ac552523bfb8e5c"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/wall_seam_grouted_key.fbx",
+      "bytes": 21564,
+      "sha256": "30f2ba8bd21bba1bf3c5369ed55d7af87f0d6f2c921027a691d530634bea0fa4"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_interior_modular_walls_floors_ceilings/window_wall.fbx",
+      "bytes": 73116,
+      "sha256": "6bd4794feed311964205fb0573c773129af0f82d751b9ac3ffc88b47079f1931"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/build_vegetation_r4.py",
+      "bytes": 8376,
+      "sha256": "5af99aeb01879008e471c788b52d6510475b8b49ec557db688d4fc24b74a238a"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/fresh_reimport_r4.json",
+      "bytes": 7285,
+      "sha256": "6c67f444f6bd040fd88edefef63c9ad98f180ba811a0aecbc1503857a95e3d56"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/manifest.json",
+      "bytes": 2638,
+      "sha256": "647d4fea3b9d91b5de0d58d1a9ed9f6d2a1b6d96eb8b965604a1efc926771123"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/preview_module_group.png",
+      "bytes": 740518,
+      "sha256": "431d2f5d1aa60a10070a5b1f3a4bb616b6191112fb42bd327d4d7eb6b1cc0ea4"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/preview_seep_and_roots.png",
+      "bytes": 898347,
+      "sha256": "1a36e78b854a2bd101ce14e535e11ca5f12f731f7cb0164fef63fe5642e756bd"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/review_vegetation_r4.py",
+      "bytes": 3225,
+      "sha256": "8d53ec848aec0466025a2cbb99be0983603e506b8a89dbf9468c935419340832"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/SOURCE.md",
+      "bytes": 2339,
+      "sha256": "af3c6f7bdb2a5fa4d2b4e91a2549e9b0b164f0626c576d7a8a9591db85fc8582"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_albedo.png",
+      "bytes": 20141625,
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_normal_gl.png",
+      "bytes": 21153049,
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_roughness.png",
+      "bytes": 5934807,
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_albedo.png",
+      "bytes": 8219608,
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_normal_gl.png",
+      "bytes": 24034370,
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_roughness.png",
+      "bytes": 2277787,
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_albedo.png",
+      "bytes": 3784835,
+      "sha256": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_normal_gl.png",
+      "bytes": 1847036,
+      "sha256": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_opacity.png",
+      "bytes": 137362,
+      "sha256": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_roughness.png",
+      "bytes": 832234,
+      "sha256": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/validate_vegetation_r4.py",
+      "bytes": 1849,
+      "sha256": "1d1de10f16bd2efde0c43235b589ad8c9e70bbaa06a9469eb5b618261b02b53e"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/vegetation_r4.blend",
+      "bytes": 438896,
+      "sha256": "27801a25d49a5adcd3ba32c324221f23ecd102f8082009e61ff8e8b30df200c2"
+    },
+    {
+      "path": "blender/dot_queue_out/kit_vegetation_overgrowth/vegetation_r4.fbx",
+      "bytes": 1905260,
+      "sha256": "6e5f84a2316b5525dd3ddea2c6e085265db87ecb539e2b98d8c37ab58fa8738d"
+    }
+  ],
+  "restoreAliases": [
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/corroded_steel_plate_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/futuristic_composite_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/unmarked_painted_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/unmarked_painted_albedo.png",
+      "bytes": 4267214,
+      "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/worn_painted_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/worn_painted_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/textures/worn_painted_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/worn_painted_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/corroded_steel_plate_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/mossy_concrete_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/root_albedo.png",
+      "bytes": 20141625,
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/root_normal_gl.png",
+      "bytes": 21153049,
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/root_roughness.png",
+      "bytes": 5934807,
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/rubble_gravel_dirt_ground_albedo.png",
+      "bytes": 8219608,
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/rubble_gravel_dirt_ground_normal_gl.png",
+      "bytes": 24034370,
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/rubble_gravel_dirt_ground_roughness.png",
+      "bytes": 2277787,
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_albedo.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/vines_moss_atlas_albedo.png",
+      "bytes": 3784835,
+      "sha256": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_normal_gl.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/vines_moss_atlas_normal_gl.png",
+      "bytes": 1847036,
+      "sha256": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8"
+    },
+    {
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_roughness.png",
+      "restoreTo": "blender/dot_queue_out/kit_vegetation_overgrowth/vines_moss_atlas_roughness.png",
+      "bytes": 832234,
+      "sha256": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f"
+    }
+  ]
+}
