@@ -1,0 +1,539 @@
+{
+  "mesh": {
+    "shell": {
+      "sha256": "dd5aa4f85c29701036cc7fb84f82843a65345ad8cf3ff591a01831cee1f37b6c",
+      "meshes": 142,
+      "triangles": 112312,
+      "max_triangles": 12347,
+      "bounds": [
+        [
+          -5.455,
+          -9.415,
+          -0.22
+        ],
+        [
+          5.355,
+          7.055,
+          15.14
+        ]
+      ]
+    },
+    "interior": {
+      "sha256": "08c029a7701b2e58805a235056bf4bcc7718222c990a683e63c9bc45f0d07aa1",
+      "meshes": 51,
+      "triangles": 147581,
+      "max_triangles": 14115,
+      "bounds": [
+        [
+          -5.3,
+          -7.65,
+          -0.23
+        ],
+        [
+          5.2,
+          6.9,
+          10.74
+        ]
+      ]
+    }
+  },
+  "geo_degenerate_count": 0,
+  "geo_first": [],
+  "uv_degenerate_count": 0,
+  "uv_first": [],
+  "route_records": {
+    "flight_0_out": {
+      "support_head_probes": 138,
+      "sweep_rays": 207,
+      "min_head_m": 3.349999589920044,
+      "failures": []
+    },
+    "flight_0_back": {
+      "support_head_probes": 138,
+      "sweep_rays": 207,
+      "min_head_m": 3.349999589920044,
+      "failures": []
+    },
+    "return_0_out": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.3499993515014648,
+      "failures": []
+    },
+    "return_0_back": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.3499993515014648,
+      "failures": []
+    },
+    "room_0_0_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_0_0_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_0_1_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_0_1_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "flight_1_out": {
+      "support_head_probes": 138,
+      "sweep_rays": 207,
+      "min_head_m": 3.279999179840088,
+      "failures": []
+    },
+    "flight_1_back": {
+      "support_head_probes": 138,
+      "sweep_rays": 207,
+      "min_head_m": 3.279999179840088,
+      "failures": []
+    },
+    "return_1_out": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.1899997425079345,
+      "failures": []
+    },
+    "return_1_back": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.1899997425079345,
+      "failures": []
+    },
+    "room_1_0_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_1_0_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_1_1_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "room_1_1_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3099996280670165,
+      "failures": []
+    },
+    "return_2_out": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.1804999542236327,
+      "failures": []
+    },
+    "return_2_back": {
+      "support_head_probes": 309,
+      "sweep_rays": 36,
+      "min_head_m": 3.1804999542236327,
+      "failures": []
+    },
+    "room_2_0_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3100001049041747,
+      "failures": []
+    },
+    "room_2_0_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3100001049041747,
+      "failures": []
+    },
+    "room_2_1_out": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3100001049041747,
+      "failures": []
+    },
+    "room_2_1_back": {
+      "support_head_probes": 78,
+      "sweep_rays": 18,
+      "min_head_m": 2.3100001049041747,
+      "failures": []
+    },
+    "arrival_out": {
+      "support_head_probes": 186,
+      "sweep_rays": 45,
+      "min_head_m": 2.5699996185302734,
+      "failures": []
+    },
+    "arrival_back": {
+      "support_head_probes": 186,
+      "sweep_rays": 45,
+      "min_head_m": 2.5699996185302734,
+      "failures": []
+    }
+  },
+  "route_fails": [],
+  "tread_count": 44,
+  "tread_probes": 396,
+  "tread_fails": [],
+  "door_count": 7,
+  "door_fails": [],
+  "cache_count": 6,
+  "cache_fails": [],
+  "light_count": 5,
+  "light_fails": [],
+  "bound_maps": {
+    "Rusted corrugation": {
+      "rusted_corrugated_metal_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "rusted_corrugated_metal_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "rusted_corrugated_metal_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Muted leaves": {},
+    "Oxidized steel": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Ribbed precast cement": {
+      "ribbed_precast_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "ribbed_precast_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ribbed_precast_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Damp cast concrete": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Reclaimed painted panel": {
+      "worn_painted_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "worn_painted_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "worn_painted_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Dead glass": {},
+    "Depth and gaskets": {},
+    "Pale-yellow tube": {},
+    "Retrieved shutter boards": {
+      "rotted_wood_planks_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "rotted_wood_planks_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "rotted_wood_planks_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Wet roots": {},
+    "Faded ochre stencil": {},
+    "Oxidized steel.001": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Reclaimed painted panel.001": {
+      "worn_painted_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "worn_painted_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "worn_painted_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Water-stained plaster": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Damp cast concrete.001": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Pale-yellow tube.001": {},
+    "Depth and gaskets.001": {},
+    "Retrieved shutter boards.001": {
+      "rotted_wood_planks_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "rotted_wood_planks_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "rotted_wood_planks_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    }
+  },
+  "required_asset_maps": [
+    "mossy_concrete_albedo.png",
+    "mossy_concrete_normal_gl.png",
+    "mossy_concrete_roughness.png",
+    "ribbed_precast_albedo.png",
+    "ribbed_precast_normal_gl.png",
+    "ribbed_precast_roughness.png",
+    "corroded_steel_plate_albedo.png",
+    "corroded_steel_plate_normal_gl.png",
+    "corroded_steel_plate_roughness.png",
+    "rusted_corrugated_metal_albedo.png",
+    "rusted_corrugated_metal_normal_gl.png",
+    "rusted_corrugated_metal_roughness.png",
+    "worn_painted_albedo.png",
+    "worn_painted_normal_gl.png",
+    "worn_painted_roughness.png",
+    "rotted_wood_planks_albedo.png",
+    "rotted_wood_planks_normal_gl.png",
+    "rotted_wood_planks_roughness.png",
+    "water_stained_plaster_albedo.png",
+    "water_stained_plaster_normal_gl.png",
+    "water_stained_plaster_roughness.png"
+  ],
+  "missing_maps": [],
+  "donor_mesh_names": [
+    "CC0_Bedroll_Bunk_chunk00",
+    "CC0_Junk_Bags_1",
+    "CC0_Junk_Bags_2",
+    "CC0_Supply_Crates_1",
+    "CC0_Supply_Crates_1_chunk00",
+    "CC0_Supply_Crates_1_chunk01",
+    "CC0_Supply_Crates_1_chunk02",
+    "CC0_Supply_Crates_1_chunk03",
+    "CC0_Supply_Crates_2",
+    "CC0_Supply_Crates_2_chunk00",
+    "CC0_Supply_Crates_2_chunk01",
+    "CC0_Supply_Crates_2_chunk02",
+    "CC0_Supply_Crates_2_chunk03",
+    "CC0_Supply_Crates_3",
+    "CC0_Supply_Crates_3_chunk00",
+    "CC0_Supply_Crates_3_chunk01"
+  ],
+  "grade": "PASS"
+}

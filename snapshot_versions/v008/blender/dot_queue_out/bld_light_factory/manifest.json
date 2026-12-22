@@ -1,0 +1,1322 @@
+{
+  "state": "author candidate; fresh reimport, path probes and visual acceptance pending",
+  "units": "m",
+  "up": "Z",
+  "origin_m": [
+    0,
+    0,
+    0
+  ],
+  "plot_m": [
+    48,
+    48
+  ],
+  "floors": 2,
+  "floor_to_floor_m": 3.6,
+  "basement": {
+    "chance": 0.4,
+    "seed": 0,
+    "roll": 0.8444218515250481,
+    "authored": false
+  },
+  "markers": [
+    {
+      "name": "Lantern_receiving_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        -6.5,
+        -16.5,
+        3.49
+      ]
+    },
+    {
+      "name": "Lantern_line_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        -5.4,
+        -5.6,
+        3.96
+      ]
+    },
+    {
+      "name": "Lantern_sorter_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        -5.6,
+        2.05,
+        3.83
+      ]
+    },
+    {
+      "name": "Lantern_maintenance_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        0.9,
+        11.65,
+        3.0100000000000002
+      ]
+    },
+    {
+      "name": "Lantern_upper_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        3.4,
+        13.7,
+        6.87
+      ]
+    },
+    {
+      "name": "Arrival_personnel",
+      "kind": "door",
+      "position_m": [
+        -0.175,
+        -15,
+        0
+      ]
+    },
+    {
+      "name": "Freight_entrance",
+      "kind": "door",
+      "position_m": [
+        -6.4,
+        -15,
+        0
+      ]
+    },
+    {
+      "name": "Annex_join",
+      "kind": "door",
+      "position_m": [
+        -1.05,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "Annex_stair_grade",
+      "kind": "stair",
+      "position_m": [
+        -1.52,
+        10.35,
+        0
+      ]
+    },
+    {
+      "name": "Annex_stair_upper",
+      "kind": "stair",
+      "position_m": [
+        -1.52,
+        17.45,
+        3.6
+      ]
+    },
+    {
+      "name": "Upper_service_cache",
+      "kind": "chest-slot",
+      "position_m": [
+        3.4,
+        13.7,
+        4.605
+      ]
+    }
+  ],
+  "declared_routes": {
+    "arrival": [
+      [
+        -0.1,
+        -22.5,
+        0
+      ],
+      [
+        -0.1,
+        -16,
+        0
+      ],
+      [
+        -0.1,
+        -13,
+        0
+      ],
+      [
+        -0.1,
+        5.3,
+        0
+      ],
+      [
+        -0.1,
+        9.65,
+        0
+      ],
+      [
+        -1.52,
+        10.35,
+        0
+      ]
+    ],
+    "production_observe": [
+      [
+        -0.1,
+        -12.5,
+        0
+      ],
+      [
+        -2.3,
+        -10.8,
+        0
+      ],
+      [
+        -2.3,
+        3,
+        0
+      ],
+      [
+        -0.1,
+        5.3,
+        0
+      ]
+    ],
+    "east_inspection": [
+      [
+        -0.1,
+        -7.2,
+        0
+      ],
+      [
+        2.2,
+        -7.2,
+        0
+      ],
+      [
+        2.2,
+        5.3,
+        0
+      ],
+      [
+        -0.1,
+        5.3,
+        0
+      ]
+    ],
+    "maintenance_lower": [
+      [
+        -0.1,
+        9.65,
+        0
+      ],
+      [
+        2.2,
+        10,
+        0
+      ],
+      [
+        2.2,
+        17.7,
+        0
+      ],
+      [
+        5.4,
+        17.7,
+        0
+      ]
+    ],
+    "stair": [
+      [
+        -1.52,
+        10.35,
+        0
+      ],
+      [
+        -1.52,
+        10.85,
+        0.18
+      ],
+      [
+        -1.52,
+        11.15,
+        0.36
+      ],
+      [
+        -1.52,
+        11.45,
+        0.54
+      ],
+      [
+        -1.52,
+        11.75,
+        0.72
+      ],
+      [
+        -1.52,
+        12.049999999999999,
+        0.8999999999999999
+      ],
+      [
+        -1.52,
+        12.35,
+        1.08
+      ],
+      [
+        -1.52,
+        12.649999999999999,
+        1.26
+      ],
+      [
+        -1.52,
+        12.95,
+        1.44
+      ],
+      [
+        -1.52,
+        13.25,
+        1.6199999999999999
+      ],
+      [
+        -1.52,
+        13.549999999999999,
+        1.7999999999999998
+      ],
+      [
+        -1.52,
+        13.85,
+        1.98
+      ],
+      [
+        -1.52,
+        14.149999999999999,
+        2.16
+      ],
+      [
+        -1.52,
+        14.45,
+        2.34
+      ],
+      [
+        -1.52,
+        14.75,
+        2.52
+      ],
+      [
+        -1.52,
+        15.05,
+        2.6999999999999997
+      ],
+      [
+        -1.52,
+        15.35,
+        2.88
+      ],
+      [
+        -1.52,
+        15.649999999999999,
+        3.06
+      ],
+      [
+        -1.52,
+        15.95,
+        3.2399999999999998
+      ],
+      [
+        -1.52,
+        16.25,
+        3.42
+      ],
+      [
+        -1.52,
+        16.55,
+        3.5999999999999996
+      ],
+      [
+        -1.52,
+        17.45,
+        3.6
+      ]
+    ],
+    "upper_service": [
+      [
+        -1.52,
+        17.45,
+        3.6
+      ],
+      [
+        2.1,
+        17.55,
+        3.6
+      ],
+      [
+        6.3,
+        17.55,
+        3.6
+      ],
+      [
+        6.3,
+        15.15,
+        3.6
+      ]
+    ]
+  },
+  "triangle_audit": {
+    "Loading_apron_Wet asphalt_00": {
+      "role": "shell",
+      "triangles": 12,
+      "collapsed_uv": 0
+    },
+    "Curb_flanks_Damp precast_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Front_pier_Damp precast_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Portal_spandrel_Cement ribs_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Portal_jamb_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Portal_header_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Failed_east_shutter_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 616,
+      "collapsed_uv": 0
+    },
+    "Clerestory_pier_Cement ribs_00": {
+      "role": "shell",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Clerestory_plinth_Damp precast_00": {
+      "role": "shell",
+      "triangles": 308,
+      "collapsed_uv": 0
+    },
+    "Clerestory_upper_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 308,
+      "collapsed_uv": 0
+    },
+    "Clerestory_frame_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 1540,
+      "collapsed_uv": 0
+    },
+    "Drip_sill_Damp precast_00": {
+      "role": "shell",
+      "triangles": 308,
+      "collapsed_uv": 0
+    },
+    "Clerestory_infill_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 24,
+      "collapsed_uv": 0
+    },
+    "Clerestory_glass_remnant_Dead dark glazing_00": {
+      "role": "shell",
+      "triangles": 24,
+      "collapsed_uv": 0
+    },
+    "Clerestory_infill_Dead dark glazing_00": {
+      "role": "shell",
+      "triangles": 36,
+      "collapsed_uv": 0
+    },
+    "Front_roof_cap_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "West_party_wall_Damp precast_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "East_party_wall_Damp precast_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Rear_bearing_wall_Damp precast_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Rear_access_header_Damp precast_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Annex_join_jamb_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Portal_column_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 616,
+      "collapsed_uv": 0
+    },
+    "Column_foot_Damp precast_00": {
+      "role": "shell",
+      "triangles": 616,
+      "collapsed_uv": 0
+    },
+    "Portal_long_beam_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 308,
+      "collapsed_uv": 0
+    },
+    "Ridge_chord_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 616,
+      "collapsed_uv": 0
+    },
+    "Truss_web_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 1540,
+      "collapsed_uv": 0
+    },
+    "Roof_patch_panels_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 3520,
+      "collapsed_uv": 0
+    },
+    "Roof_patch_panels_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 4224,
+      "collapsed_uv": 0
+    },
+    "Roof_plant_deck_Damp precast_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Plant_deck_pier_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Roof_extract_body_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Roof_extract_louvers_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 704,
+      "collapsed_uv": 0
+    },
+    "Tall_stack_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 92,
+      "collapsed_uv": 0
+    },
+    "Stack_collar_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 92,
+      "collapsed_uv": 0
+    },
+    "Tall_secondary_duct_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 136,
+      "collapsed_uv": 0
+    },
+    "Plant_guard_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 924,
+      "collapsed_uv": 0
+    },
+    "Annex_side_Cement ribs_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Annex_rear_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Annex_front_upper_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Annex_roof_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "HVAC_plinth_Damp precast_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "HVAC_body_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "HVAC_vents_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 792,
+      "collapsed_uv": 0
+    },
+    "Antenna_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Antenna_cross_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Roof_longitudinal_bearing_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Roof_purlin_stool_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 2464,
+      "collapsed_uv": 0
+    },
+    "Canopy_foot_Damp precast_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Canopy_post_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Canopy_wall_brace_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Awning_patch_fold_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 792,
+      "collapsed_uv": 0
+    },
+    "Awning_edge_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Front_conduit_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 396,
+      "collapsed_uv": 0
+    },
+    "Conduit_anchor_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 1188,
+      "collapsed_uv": 0
+    },
+    "Damaged_cabinet_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Cabinet_slots_Tarred seams_00": {
+      "role": "shell",
+      "triangles": 144,
+      "collapsed_uv": 0
+    },
+    "Vent_balcony_deck_Damp precast_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Vent_deck_strut_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Vent_deck_guard_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 792,
+      "collapsed_uv": 0
+    },
+    "Wall_AC_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Wall_AC_louvers_Tarred seams_00": {
+      "role": "shell",
+      "triangles": 288,
+      "collapsed_uv": 0
+    },
+    "Blade_freight_frame_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Blade_freight_panel_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Blade_freight_glyph_Bone-yellow old stencil_00": {
+      "role": "shell",
+      "triangles": 672,
+      "collapsed_uv": 0
+    },
+    "Blade_freight_bracket_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Blade_service_frame_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Blade_service_panel_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Blade_service_glyph_Bone-yellow old stencil_00": {
+      "role": "shell",
+      "triangles": 672,
+      "collapsed_uv": 0
+    },
+    "Blade_service_bracket_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Sign_main_frame_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Sign_main_face_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Sign_main_original_glyph_Bone-yellow old stencil_00": {
+      "role": "shell",
+      "triangles": 560,
+      "collapsed_uv": 0
+    },
+    "Front_cable_bundle_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 4640,
+      "collapsed_uv": 0
+    },
+    "Cable_anchor_saddles_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 440,
+      "collapsed_uv": 0
+    },
+    "Lean_to_outer_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lean_to_floor_Damp precast_00": {
+      "role": "shell",
+      "triangles": 12,
+      "collapsed_uv": 0
+    },
+    "Lean_to_roof_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lean_to_column_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Lean_to_brace_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Lean_to_dead_pipe_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Lantern_receiving_housing_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_receiving_glow": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_receiving_hangers_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Vine_rooted_stem_Root stem_00": {
+      "role": "shell",
+      "triangles": 1584,
+      "collapsed_uv": 0
+    },
+    "Vine_petiole_Root stem_00": {
+      "role": "shell",
+      "triangles": 420,
+      "collapsed_uv": 0
+    },
+    "Rooted_leaf_planes_Rooted leaves_00": {
+      "role": "shell",
+      "triangles": 126,
+      "collapsed_uv": 0
+    },
+    "Wet_puddles_Shallow puddles_00": {
+      "role": "shell",
+      "triangles": 104,
+      "collapsed_uv": 0
+    },
+    "Curb_rubble_Damp precast_00": {
+      "role": "shell",
+      "triangles": 1936,
+      "collapsed_uv": 0
+    },
+    "Front_patch_pipe_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 180,
+      "collapsed_uv": 0
+    },
+    "Front_patch_pipe_return_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 180,
+      "collapsed_uv": 0
+    },
+    "Patch_pipe_wall_anchor_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 396,
+      "collapsed_uv": 0
+    },
+    "Wall_repair_sheet_patch_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Roof_repair_hut_base_Damp precast_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Roof_repair_hut_post_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Roof_repair_hut_brace_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Roof_hut_bearing_beam_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Roof_repair_hut_top_Old olive steel_00": {
+      "role": "shell",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Roof_hut_back_patch_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Roof_grounded_storage_foot_Damp precast_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Roof_grounded_storage_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Roof_repair_stack_base_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Roof_scavenged_sheet_stack_Composite cladding_00": {
+      "role": "shell",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Street_cable_pole_foot_Damp precast_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Street_grounded_utility_mast_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 68,
+      "collapsed_uv": 0
+    },
+    "Street_utility_crossarm_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Wall_cable_anchorage_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Cross_apron_supported_cable_Corroded steel_00": {
+      "role": "shell",
+      "triangles": 2496,
+      "collapsed_uv": 0
+    },
+    "Conveyor_00_Conveyor rounded rollers and worn failed belt": {
+      "role": "interior",
+      "triangles": 4587,
+      "collapsed_uv": 0
+    },
+    "Conveyor_00_Conveyor steelwork and grounded legs": {
+      "role": "interior",
+      "triangles": 15416,
+      "collapsed_uv": 0
+    },
+    "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt": {
+      "role": "interior",
+      "triangles": 4587,
+      "collapsed_uv": 0
+    },
+    "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs": {
+      "role": "interior",
+      "triangles": 15416,
+      "collapsed_uv": 0
+    },
+    "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt": {
+      "role": "interior",
+      "triangles": 4587,
+      "collapsed_uv": 0
+    },
+    "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs": {
+      "role": "interior",
+      "triangles": 15416,
+      "collapsed_uv": 0
+    },
+    "Sorter_00_Recessed chassis and wide abraded feed tray": {
+      "role": "interior",
+      "triangles": 1604,
+      "collapsed_uv": 0
+    },
+    "Sorter_00_Sorting cabinet power disconnected and grounded base": {
+      "role": "interior",
+      "triangles": 11028,
+      "collapsed_uv": 0
+    },
+    "Process_floor_Damp precast_00": {
+      "role": "interior",
+      "triangles": 12,
+      "collapsed_uv": 0
+    },
+    "Annex_floor_Damp precast_00": {
+      "role": "interior",
+      "triangles": 12,
+      "collapsed_uv": 0
+    },
+    "Personnel_threshold_bridge_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Annex_threshold_bridge_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Mezzanine_deck_Damp precast_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Mezzanine_column_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Treads_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 880,
+      "collapsed_uv": 0
+    },
+    "Tread_guard_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 440,
+      "collapsed_uv": 0
+    },
+    "Stair_stringer_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Stair_handrail_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Landing_bridge_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Mezz_opening_guard_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 880,
+      "collapsed_uv": 0
+    },
+    "Mezz_front_guard_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 220,
+      "collapsed_uv": 0
+    },
+    "Pallet_board_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 1056,
+      "collapsed_uv": 0
+    },
+    "Pallet_feet_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 528,
+      "collapsed_uv": 0
+    },
+    "Stock_crate_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 572,
+      "collapsed_uv": 0
+    },
+    "Crate_rail_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 1144,
+      "collapsed_uv": 0
+    },
+    "Crate_pull_Tarred seams_00": {
+      "role": "interior",
+      "triangles": 572,
+      "collapsed_uv": 0
+    },
+    "Inspection_worktop_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Bench_legs_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 704,
+      "collapsed_uv": 0
+    },
+    "Bench_undershelf_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Dead_inspection_casing_Composite cladding_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Dead_screen_Dead dark glazing_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Sorting_tray_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 528,
+      "collapsed_uv": 0
+    },
+    "Rack_post_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 880,
+      "collapsed_uv": 0
+    },
+    "Rack_shelf_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 880,
+      "collapsed_uv": 0
+    },
+    "Stock_bin_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 1716,
+      "collapsed_uv": 0
+    },
+    "Repair_cabinet_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Repair_cabinet_vent_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 180,
+      "collapsed_uv": 0
+    },
+    "Mezz_workbench_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Mezz_bench_legs_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 72,
+      "collapsed_uv": 0
+    },
+    "Mezz_crate_Composite cladding_00": {
+      "role": "interior",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Lantern_line_housing_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_line_glow": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_line_hangers_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Lantern_sorter_housing_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_sorter_glow": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_sorter_hangers_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Lantern_maintenance_housing_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_maintenance_glow": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_maintenance_hangers_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Lantern_upper_housing_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_upper_glow": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Lantern_upper_hangers_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Lamp_cross_support_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Transfer_bed_outerframe_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Transfer_leg_foot_Damp precast_00": {
+      "role": "interior",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Transfer_leg_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Transfer_leg_brace_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Transfer_lengthwise_frame_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Transfer_dead_roller_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 816,
+      "collapsed_uv": 0
+    },
+    "Transfer_side_guide_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Transfer_tray_floor_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Transfer_tray_sides_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Transfer_tray_ends_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Tray_machined_scrap_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Salvage_pallet_bearing_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Salvage_pallet_top_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 440,
+      "collapsed_uv": 0
+    },
+    "Salvage_bin_bottom_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Salvage_bin_side_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Salvage_bin_end_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 352,
+      "collapsed_uv": 0
+    },
+    "Salvage_scrap_Composite cladding_00": {
+      "role": "interior",
+      "triangles": 264,
+      "collapsed_uv": 0
+    },
+    "Scavenged_bench_surface_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Scavenged_bench_leg_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 176,
+      "collapsed_uv": 0
+    },
+    "Scavenged_bench_shelf_Old olive steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Dead_sort_fixture_base_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 44,
+      "collapsed_uv": 0
+    },
+    "Dead_sort_fixture_body_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 92,
+      "collapsed_uv": 0
+    },
+    "Scavenged_bench_parts_Composite cladding_00": {
+      "role": "interior",
+      "triangles": 132,
+      "collapsed_uv": 0
+    },
+    "Transfer_overhead_support_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    },
+    "Transfer_conduit_main_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 68,
+      "collapsed_uv": 0
+    },
+    "Transfer_conduit_bracket_Corroded steel_00": {
+      "role": "interior",
+      "triangles": 88,
+      "collapsed_uv": 0
+    }
+  },
+  "sources_sha256": {
+    "A_dead_roll_conveyor_and_peeled_belt": "f6acb7205cd5c8910c601e33f9af2d2a47e77b279d2d8abbb7b7ad385f3578aa",
+    "B_dead_sorting_machine_with_exposed_throat": "3b2692298bbc3a25a426a5e143c7f4d6e21e3327c2cefa92fd2a33451bd527a6",
+    "beltcloth_albedo.png": "ff1e46a8b0a30ee55bfd6e116bec0a6aa35ec072c301f3804c4ba5027635d1c3",
+    "castframe_albedo.png": "fe56a239ece258b96655a85d9c7a47224e7ee175aa56aadff4e26bb6682d9be8",
+    "corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "futuristic_composite_albedo.png": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+    "futuristic_composite_normal_gl.png": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+    "futuristic_composite_roughness.png": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+    "masonry_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "masonry_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "masonry_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "mossy_concrete_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "mossy_concrete_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "mossy_concrete_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "ribbed_precast_albedo.png": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+    "ribbed_precast_normal_gl.png": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+    "ribbed_precast_roughness.png": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+    "steel_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "steel_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "steel_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "wet_cracked_asphalt_albedo.png": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e",
+    "wet_cracked_asphalt_normal_gl.png": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+    "wet_cracked_asphalt_roughness.png": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc",
+    "worn_albedo.png": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "worn_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_albedo.png": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "worn_painted_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+    "worn_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+  }
+}

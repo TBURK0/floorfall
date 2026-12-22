@@ -1,0 +1,24 @@
+# Cistern Court R2 UV fix — bounded modular candidate, HERO RETURN
+
+Root previously independently viewed all six native 640 R2 previews and gave a bounded modular KEEP only, hero RETURN approximately 51/100. The isolated exact package corrected only six degenerate sink-stub UV faces (true cylindrical side UV, polar caps), with actual geometry/pivot/support and appearance otherwise unchanged. Raw initial exact failure retained under candidate_cistern_court_r2_exact. Seven final genuine 1920x1080 EEVEE native renders came from the SHA-pinned review-only scene saved immediately after exact asset master/export, not upscaled blockouts. No final canonical promotion until root independent visual approval of these full-size captures. Preview context is not the asset and roof/service balconies are scenic only.
+
+## Self-review against actual refs 10, 9, 13, 8 and theme
+- Street eye: believable compressed canyon compared to Sluice R2, structurally attached asymmetric cage balconies, deep real boarded/open window cavities, folded entry hood and source-local warm practical, attached non-branded blade glyphs, ivy roots and genuine curb refuse/crates. Neighbor geometry/cross-alley catenary is review-only. Road remains pale and unconvincing (raw original Asphalt02 has real cracks but too uniform/bright at play height; pools are flat dark patches, not wet reflective standing water). Need denser irregular grime, realistic wetness and urban street clutter.
+- Full curb-to-roof wide: whole actual three-storey building and scenic cistern/roof utility/antenna shown, context opposite/cross-span stage-only objects hidden to unblock documentation. No real hero skyline depth; context remains regular rows of the same bay style and horizon void. Main facade still predictable box rhythm and angular leaf geometry. Covered/shutter material is too uniform. Roof remains sparse despite actual grounded tank feet, shed, antenna and added duct/vent. Real ruin layering and high-quality overgrowth needed.
+- Entry/return/stairs: genuinely open direct threshold, visible practical and rusted handrails, full physical first flight and branching corridor. Near-black upper landing partly improved but long bare hall and walls tell no lived-in story. Actual independent route support/headroom checks pass; no collision/runtime certification.
+- Furnished-room front: actual donor vintage day bed/real crate geometry and new physically attached shelves/dresser, visible grounded salvage props. Material reassignment makes blanket look wood-like, empty shelves and hard primitive drawer are weak close-up details. Needs physically plausible textile, varied stored salvage, debris, and wayfinding without obstructing validated routes.
+- Technical load is too high for a small plot: 259,893 tris and 193 meshes. Per-chunk budget passes, but separate Studio/runtime LOD, visibility, material consolidation and collision testing needed; optimize repeated CC0 props without destroying route/source checks. No Studio or gameplay tests; never infer AAA/hero or performance acceptance.
+
+## Exact independent QA
+142 shell meshes /112,312 tris max12,347; 51 interior meshes /147,581 max14,115. All geometry and UV nondegenerate; bounds within 24x24 tile; 24 bidirectional route records, 3,714 support/head probes, 1,350 swept rays, min 2.31m clear; 44 actual treads /396 support-head probes; all 7 doors, 6 cache supports, 5 mounted pale-yellow lens/housing/physical support and 16 retained genuine CC0 donor chunks verified. 21 actual bound decoded 2K maps; 24 physical sidecars byte-identical to prior stage, including 3 original raw Asphalt02 review-only files. Independent exact PASS after sole sink UV correction.
+
+Pinned SHA256: shell DD5AA4F85C29701036CC7FB84F82843A65345AD8CF3FF591A01831CEE1F37B6C; interior 08C029A7701B2E58805A235056BF4BCC7718222C990A683E63C9BC45F0D07AA1; native C75010016460B01E5AF7B6C17B7D6A145D4A55416A2199F940DBF21836F4F80C; review-only stage master 75B022F2A9045FF0C4ACE484886E5D03AC35702B89435569A212F5472C274B1F; QA D6BCA03D559B67961F2A454502763BB17A506074F17531F9DB0E623C79F1CB7A. Source/build unaffected by preview render; stage-only master should not be shipped as the asset.
+
+## Genuine native 1920x1080 preview receipt (SHA256)
+- preview_r2_entry_through.png 963ACFAD2988F1C4911EBD35CBC1A4E33720D960BE10E938F40304D0F60B97F3
+- preview_r2_furnished_room_front.png B7498307E54CDABE597FE4920EBF6709B30EF42B3AAB1455C63FAA4FA1EDBC2D
+- preview_r2_interior_return.png F781CB2088ECB352B8F6273ECB7EA8095B3373C5F0B62314B07C419461804D78
+- preview_r2_roof_plant_aerial.png 695B76E84DA96973FC8A4DDAD00F36F55BC47C5CB795CD21A2D8AFF26A63027C
+- preview_r2_stair_route.png 509F74CC826F8A6B4812D0F84D1F83655C04853B7D8A7D7E8DA3A3F5A81E221A
+- preview_r2_street_eye.png 72ED3BBEAF5F0B648DC264AD944AECEFC64434B5E38CFCF84135D8BF3F8F4DE5
+- preview_r2_wide_complete.png 2AF738A609A097F7F75F89CDCC816185DA368DF07F9D1390DBD370AE165AA0BE

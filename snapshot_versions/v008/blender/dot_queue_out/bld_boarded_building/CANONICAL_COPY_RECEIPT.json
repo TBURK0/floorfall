@@ -1,0 +1,307 @@
+{
+  "status": "Root bounded modular baseline KEEP; HERO RETURN; no runtime or Studio acceptance",
+  "candidate": "candidate_cistern_court_r2_uvfix",
+  "verified_files": 42,
+  "technical_qa_sha256": "D6BCA03D559B67961F2A454502763BB17A506074F17531F9DB0E623C79F1CB7A",
+  "actual_asset_bound_2k": 21,
+  "review_only_2k_sidecars": 3,
+  "actual_1920_previews": 7,
+  "review_scene_not_in_canonical": true,
+  "files": [
+    {
+      "source": "candidate_cistern_court_r2_uvfix/cistern_court_shell.fbx",
+      "name": "cistern_court_shell.fbx",
+      "bytes": 3357772,
+      "sha256": "DD5AA4F85C29701036CC7FB84F82843A65345AD8CF3FF591A01831CEE1F37B6C",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/cistern_court_interior.fbx",
+      "name": "cistern_court_interior.fbx",
+      "bytes": 4776060,
+      "sha256": "08C029A7701B2E58805A235056BF4BCC7718222C990A683E63C9BC45F0D07AA1",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/cistern_court.blend",
+      "name": "cistern_court.blend",
+      "bytes": 5353925,
+      "sha256": "C75010016460B01E5AF7B6C17B7D6A145D4A55416A2199F940DBF21836F4F80C",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/manifest.json",
+      "name": "manifest.json",
+      "bytes": 26753,
+      "sha256": "FAB108A3C523538AE3B45126A99E487D988A6D7CDC5A0B46F3414B55C0A9C92D",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/SOURCE.md",
+      "name": "SOURCE.md",
+      "bytes": 2141,
+      "sha256": "B90A4DE320FFE1FBE039A4A8481070BB0A6E5E9EF11F82ED3519533A58B2AF52",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/ART_REVIEW.md",
+      "name": "ART_REVIEW.md",
+      "bytes": 4934,
+      "sha256": "CE87DD45C22DB21BD0239A63AD9BF6DEF7B3C4E59DD360F49D3552CBBBD1559C",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/QA_INDEPENDENT.json",
+      "name": "QA_INDEPENDENT.json",
+      "bytes": 12918,
+      "sha256": "D6BCA03D559B67961F2A454502763BB17A506074F17531F9DB0E623C79F1CB7A",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/build_cistern_court.py",
+      "name": "build_cistern_court.py",
+      "bytes": 31843,
+      "sha256": "1C667EB727A302AF81D2C7AD706EFAE9358D6986BCD064B60EE554C07E54CAD8",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/validate_exact_cistern.py",
+      "name": "validate_exact_cistern.py",
+      "bytes": 6984,
+      "sha256": "46BF879AE02554F2F7DE091DB6A8263CFDB71A34FA1749AB30ED1356B5260D3B",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/render_exact_cistern_1920.py",
+      "name": "render_exact_cistern_1920.py",
+      "bytes": 2335,
+      "sha256": "FD71BCB0BCA7B99B8C78E8A7B0C9FFAEF977CE3E2D8F2C289EB3C01CCAEFC509",
+      "role": "exact model/native/provenance"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/mossy_concrete_albedo.png",
+      "name": "mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768FBC2771B815615F13C3DF378AE8CAF6E6CCDEF09FDD9F246ECBA18D1D65C4",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/mossy_concrete_normal_gl.png",
+      "name": "mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2B307C8C53BA6CDC9140C1A9861FBF567919A13B39D1C8321BABD07BBCE6C377",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/mossy_concrete_roughness.png",
+      "name": "mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465ADD5D427903CF01DC46166AF281AB6A084C12218614DF4C83EC856D781",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/ribbed_precast_albedo.png",
+      "name": "ribbed_precast_albedo.png",
+      "bytes": 6321549,
+      "sha256": "CE9E033933072D8498B55C62B3FEF6B450A02BBF1C1DA9B484940C6FA992A826",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/ribbed_precast_normal_gl.png",
+      "name": "ribbed_precast_normal_gl.png",
+      "bytes": 10655546,
+      "sha256": "32B17B6D87129501FC6B832EAC6DE1CBE4A1629117D3A9524C19992696E5DA79",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/ribbed_precast_roughness.png",
+      "name": "ribbed_precast_roughness.png",
+      "bytes": 1913412,
+      "sha256": "54E70FF20578B180845C4357979612CE37375C09C7B7A76F6B5736651E02C2A2",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/corroded_steel_plate_albedo.png",
+      "name": "corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "C679BE5929D24FE66E0CE58C86575D613F41FAA9E1CD8666C014205C861D4570",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/corroded_steel_plate_normal_gl.png",
+      "name": "corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "E65ADCE5DDC611E4C91D9CB710C4BB4735A1629EDBBC49E834FD9B2B2A9E8907",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/corroded_steel_plate_roughness.png",
+      "name": "corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93E183EE5B666E1E8E87634FD415AC28B0702120F5882C2BB2FD6E1668F4F486",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rusted_corrugated_metal_albedo.png",
+      "name": "rusted_corrugated_metal_albedo.png",
+      "bytes": 7318517,
+      "sha256": "8DF3CFE296CAF887A0C526AEFF428260F0804A63BDAB35DC91BF5E3ECE9101B4",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rusted_corrugated_metal_normal_gl.png",
+      "name": "rusted_corrugated_metal_normal_gl.png",
+      "bytes": 21768278,
+      "sha256": "F8409D9E9649AF5966089D55B49EED89F51E011DE525960FA2EE70BF0DD883E4",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rusted_corrugated_metal_roughness.png",
+      "name": "rusted_corrugated_metal_roughness.png",
+      "bytes": 1611563,
+      "sha256": "2D81718846E83308640FD8ED2E342CF9D21963DCA5C6052CC657E05B7267754D",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/worn_painted_albedo.png",
+      "name": "worn_painted_albedo.png",
+      "bytes": 4281131,
+      "sha256": "6286BC1659DA60098008B2F0F5A2421F52B75F38323E3C74697E70D4938A4090",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/worn_painted_normal_gl.png",
+      "name": "worn_painted_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84F95CEB49FFC4CF737632255A96C4C0238F08327C5D27B46CCC970CD513E73F",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/worn_painted_roughness.png",
+      "name": "worn_painted_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703E2DC97C7F99F7799A765FEA4F980729C5513960E16B94FD21808D755BD9B0",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rotted_wood_planks_albedo.png",
+      "name": "rotted_wood_planks_albedo.png",
+      "bytes": 6346412,
+      "sha256": "F31C791748AE888252BFC21FC15A1AAD29F276830395A41FB8049DF2C85B844F",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rotted_wood_planks_normal_gl.png",
+      "name": "rotted_wood_planks_normal_gl.png",
+      "bytes": 7133779,
+      "sha256": "1A9B7351AC74F53B6520290311932A0F0A8F2C22CC2AB04CC1DE7263EAE46276",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/rotted_wood_planks_roughness.png",
+      "name": "rotted_wood_planks_roughness.png",
+      "bytes": 1527560,
+      "sha256": "4293CFF9965CA60321955A62216EF9F4886CAE02DCF390D5652A515CE74A94B7",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/water_stained_plaster_albedo.png",
+      "name": "water_stained_plaster_albedo.png",
+      "bytes": 5171144,
+      "sha256": "C78BF87138B55FBEF0E44347636245D76AFC1F426B8D933C4EAD7D7094F2138C",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/water_stained_plaster_normal_gl.png",
+      "name": "water_stained_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "sha256": "6ECF0D0D6AFB1ECD0CAEEB51625E9B4827A5D216AFAB07967B1B6C7B4C7ED4E5",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/water_stained_plaster_roughness.png",
+      "name": "water_stained_plaster_roughness.png",
+      "bytes": 1592170,
+      "sha256": "3341291972D29273FFF0F73D5E72767030508DA0CC016B7C7B16E348FB2915BF",
+      "role": "actual bound 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/asphalt02_original_albedo.png",
+      "name": "asphalt02_original_albedo.png",
+      "bytes": 9989224,
+      "sha256": "0F33CC1F8142BC1C19858B95F694DBF3A7BE99A3C385462B1729CF65804AF1D3",
+      "role": "review-only original Asphalt02 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/asphalt02_original_normal_gl.png",
+      "name": "asphalt02_original_normal_gl.png",
+      "bytes": 9122344,
+      "sha256": "F96C0A1664E556D233B3F76E8F70AB08AF5B1C342786EFB99B72B8854563440E",
+      "role": "review-only original Asphalt02 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/asphalt02_original_roughness.png",
+      "name": "asphalt02_original_roughness.png",
+      "bytes": 2987659,
+      "sha256": "778FC203E68DDEEE5FD42214F199A3D43498F46CDA75A60DC9286074D81C9FFF",
+      "role": "review-only original Asphalt02 2K sidecar"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_entry_through.png",
+      "name": "preview_r2_entry_through.png",
+      "bytes": 3340964,
+      "sha256": "963ACFAD2988F1C4911EBD35CBC1A4E33720D960BE10E938F40304D0F60B97F3",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_furnished_room_front.png",
+      "name": "preview_r2_furnished_room_front.png",
+      "bytes": 2944296,
+      "sha256": "B7498307E54CDABE597FE4920EBF6709B30EF42B3AAB1455C63FAA4FA1EDBC2D",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_interior_return.png",
+      "name": "preview_r2_interior_return.png",
+      "bytes": 2852817,
+      "sha256": "F781CB2088ECB352B8F6273ECB7EA8095B3373C5F0B62314B07C419461804D78",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_roof_plant_aerial.png",
+      "name": "preview_r2_roof_plant_aerial.png",
+      "bytes": 2876785,
+      "sha256": "695B76E84DA96973FC8A4DDAD00F36F55BC47C5CB795CD21A2D8AFF26A63027C",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_stair_route.png",
+      "name": "preview_r2_stair_route.png",
+      "bytes": 2961819,
+      "sha256": "509F74CC826F8A6B4812D0F84D1F83655C04853B7D8A7D7E8DA3A3F5A81E221A",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_street_eye.png",
+      "name": "preview_r2_street_eye.png",
+      "bytes": 3245264,
+      "sha256": "72ED3BBEAF5F0B648DC264AD944AECEFC64434B5E38CFCF84135D8BF3F8F4DE5",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/preview_r2_wide_complete.png",
+      "name": "preview_r2_wide_complete.png",
+      "bytes": 2980250,
+      "sha256": "2AF738A609A097F7F75F89CDCC816185DA368DF07F9D1390DBD370AE165AA0BE",
+      "role": "actual native 1920 proof image"
+    },
+    {
+      "source": "candidate_cistern_court_r2_uvfix/CHANGES_APPROVED_R2.md",
+      "name": "CHANGES.md",
+      "bytes": 2543,
+      "sha256": "FBDFA12FE03C57B61BC32276CFE5F68C38D603285B0988AC2F477FDE60E72690",
+      "role": "root verdict / changes"
+    }
+  ],
+  "payload_bytes": 217806612.0
+}

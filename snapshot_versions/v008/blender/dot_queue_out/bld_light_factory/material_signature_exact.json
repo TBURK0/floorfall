@@ -1,0 +1,1273 @@
+{
+  "state": "FAIL",
+  "scope": "Three object-name check flags isolated; all non-name checks in original exact report passed. Compare actual two mesh geometries/material faces and local bound textures per instance and native vs exact fresh FBX.",
+  "raw_qa_sha256": "4df3bbfe6d69adcfe2a6385f55713879145487727785ffc88b120d8c0beac8cf",
+  "shell_sha256": "86ef9babdedd0a7e91405dace60804f4ded5c085a012aa6f3c6b29cc1a1f2dff",
+  "interior_sha256": "5fb5145b676f4dcd1198d2fba97ae062047efc8813454b1010bae6e72a0be5a4",
+  "source_original": [
+    {
+      "triangles": 4592,
+      "material_triangles": {
+        "Fine eroded belting": 1724,
+        "Low contrast oxide green machinery": 132,
+        "Steel": 2736
+      },
+      "material_images": {
+        "Steel": [
+          "steel_albedo.png",
+          "steel_normal_gl.png",
+          "steel_roughness.png"
+        ],
+        "Fine eroded belting": [
+          "beltcloth_albedo.png",
+          "steel_normal_gl.png",
+          "steel_roughness.png"
+        ],
+        "Low contrast oxide green machinery": [
+          "castframe_albedo.png",
+          "steel_normal_gl.png",
+          "steel_roughness.png"
+        ]
+      }
+    },
+    {
+      "triangles": 15416,
+      "material_triangles": {
+        "Low contrast oxide green machinery": 176,
+        "Masonry": 352,
+        "MetalEdge": 8352,
+        "Steel": 5636,
+        "Wire": 900
+      },
+      "material_images": {
+        "Masonry": [
+          "masonry_albedo.png",
+          "masonry_normal_gl.png",
+          "masonry_roughness.png"
+        ],
+        "Steel": [
+          "steel_albedo.png",
+          "steel_normal_gl.png",
+          "steel_roughness.png"
+        ],
+        "MetalEdge": [],
+        "Low contrast oxide green machinery": [
+          "castframe_albedo.png",
+          "steel_normal_gl.png",
+          "steel_roughness.png"
+        ],
+        "Wire": []
+      }
+    }
+  ],
+  "triangles_removed": 5,
+  "material_triangle_delta": [
+    {
+      "Fine eroded belting": 5,
+      "Low contrast oxide green machinery": 0,
+      "Steel": 0
+    },
+    {
+      "Low contrast oxide green machinery": 0,
+      "Masonry": 0,
+      "MetalEdge": 0,
+      "Steel": 0,
+      "Wire": 0
+    }
+  ],
+  "native": {
+    "0": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [],
+          "Fine eroded belting": [],
+          "Low contrast oxide green machinery": []
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [],
+          "Steel": [],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [],
+          "Wire": []
+        }
+      }
+    ],
+    "1": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [],
+          "Fine eroded belting": [],
+          "Low contrast oxide green machinery": []
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [],
+          "Steel": [],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [],
+          "Wire": []
+        }
+      }
+    ],
+    "2": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [],
+          "Fine eroded belting": [],
+          "Low contrast oxide green machinery": []
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [],
+          "Steel": [],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [],
+          "Wire": []
+        }
+      }
+    ]
+  },
+  "fresh_fbx": {
+    "0": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Fine eroded belting": [
+            "beltcloth_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ]
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [
+            "masonry_albedo.png",
+            "masonry_normal_gl.png",
+            "masonry_roughness.png"
+          ],
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Wire": []
+        }
+      }
+    ],
+    "1": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Fine eroded belting": [
+            "beltcloth_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ]
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [
+            "masonry_albedo.png",
+            "masonry_normal_gl.png",
+            "masonry_roughness.png"
+          ],
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Wire": []
+        }
+      }
+    ],
+    "2": [
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Fine eroded belting": [
+            "beltcloth_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ]
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [
+            "masonry_albedo.png",
+            "masonry_normal_gl.png",
+            "masonry_roughness.png"
+          ],
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Wire": []
+        }
+      }
+    ]
+  },
+  "bound_local_files": [
+    "beltcloth_albedo.png",
+    "castframe_albedo.png",
+    "masonry_albedo.png",
+    "masonry_normal_gl.png",
+    "masonry_roughness.png",
+    "steel_albedo.png",
+    "steel_normal_gl.png",
+    "steel_roughness.png"
+  ],
+  "failures": [
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "beltcloth_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "beltcloth_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_01_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "beltcloth_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Fine eroded belting",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor rounded rollers and worn failed belt",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Masonry",
+      "masonry_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Steel",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "castframe_albedo.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_normal_gl.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "unbound_map",
+      "Conveyor_02_Conveyor_00_Conveyor steelwork and grounded legs",
+      "Low contrast oxide green machinery",
+      "steel_roughness.png",
+      [
+        2048,
+        2048
+      ]
+    ],
+    [
+      "original_native_material_maps",
+      {
+        "triangles": 4592,
+        "material_triangles": {
+          "Fine eroded belting": 1724,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Fine eroded belting": [
+            "beltcloth_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ]
+        }
+      },
+      {
+        "triangles": 4587,
+        "material_triangles": {
+          "Fine eroded belting": 1719,
+          "Low contrast oxide green machinery": 132,
+          "Steel": 2736
+        },
+        "material_images": {
+          "Steel": [],
+          "Fine eroded belting": [],
+          "Low contrast oxide green machinery": []
+        }
+      }
+    ],
+    [
+      "original_native_material_maps",
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [
+            "masonry_albedo.png",
+            "masonry_normal_gl.png",
+            "masonry_roughness.png"
+          ],
+          "Steel": [
+            "steel_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [
+            "castframe_albedo.png",
+            "steel_normal_gl.png",
+            "steel_roughness.png"
+          ],
+          "Wire": []
+        }
+      },
+      {
+        "triangles": 15416,
+        "material_triangles": {
+          "Low contrast oxide green machinery": 176,
+          "Masonry": 352,
+          "MetalEdge": 8352,
+          "Steel": 5636,
+          "Wire": 900
+        },
+        "material_images": {
+          "Masonry": [],
+          "Steel": [],
+          "MetalEdge": [],
+          "Low contrast oxide green machinery": [],
+          "Wire": []
+        }
+      }
+    ],
+    [
+      "native_fbx_signature_mismatch",
+      {
+        "0": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [],
+              "Fine eroded belting": [],
+              "Low contrast oxide green machinery": []
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [],
+              "Steel": [],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [],
+              "Wire": []
+            }
+          }
+        ],
+        "1": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [],
+              "Fine eroded belting": [],
+              "Low contrast oxide green machinery": []
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [],
+              "Steel": [],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [],
+              "Wire": []
+            }
+          }
+        ],
+        "2": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [],
+              "Fine eroded belting": [],
+              "Low contrast oxide green machinery": []
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [],
+              "Steel": [],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [],
+              "Wire": []
+            }
+          }
+        ]
+      },
+      {
+        "0": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Fine eroded belting": [
+                "beltcloth_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ]
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [
+                "masonry_albedo.png",
+                "masonry_normal_gl.png",
+                "masonry_roughness.png"
+              ],
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Wire": []
+            }
+          }
+        ],
+        "1": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Fine eroded belting": [
+                "beltcloth_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ]
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [
+                "masonry_albedo.png",
+                "masonry_normal_gl.png",
+                "masonry_roughness.png"
+              ],
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Wire": []
+            }
+          }
+        ],
+        "2": [
+          {
+            "triangles": 4587,
+            "material_triangles": {
+              "Fine eroded belting": 1719,
+              "Low contrast oxide green machinery": 132,
+              "Steel": 2736
+            },
+            "material_images": {
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Fine eroded belting": [
+                "beltcloth_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ]
+            }
+          },
+          {
+            "triangles": 15416,
+            "material_triangles": {
+              "Low contrast oxide green machinery": 176,
+              "Masonry": 352,
+              "MetalEdge": 8352,
+              "Steel": 5636,
+              "Wire": 900
+            },
+            "material_images": {
+              "Masonry": [
+                "masonry_albedo.png",
+                "masonry_normal_gl.png",
+                "masonry_roughness.png"
+              ],
+              "Steel": [
+                "steel_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "MetalEdge": [],
+              "Low contrast oxide green machinery": [
+                "castframe_albedo.png",
+                "steel_normal_gl.png",
+                "steel_roughness.png"
+              ],
+              "Wire": []
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "native_fbx_maps_mismatch",
+      [],
+      [
+        "beltcloth_albedo.png",
+        "castframe_albedo.png",
+        "masonry_albedo.png",
+        "masonry_normal_gl.png",
+        "masonry_roughness.png",
+        "steel_albedo.png",
+        "steel_normal_gl.png",
+        "steel_roughness.png"
+      ]
+    ]
+  ]
+}
