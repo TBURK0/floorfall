@@ -1,0 +1,27 @@
+{
+  "schema": "floorfall-parking-source-chain-v1",
+  "prior_frozen_candidate": "candidate_underpass_terrace_r2_exact",
+  "prior_original_pins": {
+    "QA_INDEPENDENT.json": "01cfc53ec43a37e07b851ea457d397edddcdfc6c91910c771520fc73c28b1af7",
+    "parking_structure_master.blend": "b60d3570a042194be6b9f178627bc53a4374fe446201f6f7aaad19667fe90ab1",
+    "parking_structure_shell.fbx": "e0237b15fb47622749e82a90e890c62c000f6bae5a147c626fc6b7de1f15ff1a",
+    "parking_structure_interior.fbx": "b1d80ea1e34bfe2922ffc0e51fbfcd7c60daa73f8606e0e3ec8822e75f51d761",
+    "manifest.json": "8aae3506d5e746ea2ce4f18a7cffc3339417b40cea955a26a48f5b3679aa9625",
+    "build_parking_exact.py": "01b14c98777ce60e0aa9371f5f54c2467776d04486a9b606ae7a0b6bf1e690b9",
+    "validate_parking_exact.py": "e500fa225181349b79a2ed92ed8f1007c85d3bc2c10c1d5de5fd3ca55c8257f7"
+  },
+  "corrected_candidate": "candidate_underpass_terrace_r3_source",
+  "corrected_actual_sources": {
+    "repair_parking_r3_source.py": "946bea1ab42563a7415b01eb3e9f612f39aa237cac8d6c12c5bf3c4ce7258382",
+    "validate_parking_r3.py": "6922486513cdb033d87a0c9f8dec177817e484d7eb26c1ee6a55e78dee06623f",
+    "repair_parking_r3_alpha.py": "9481f77e72b192e200f3e9d0775adf3a5c5b80f427233bf1e22df7cc5cd2d71d",
+    "validate_parking_r3_alpha.py": "17b2860be73de91f4b1e64c4b8c243fecd8d572fc48275476c0a66b487f4f2a7",
+    "render_parking_r3_exact_review.py": "8a8299ea52292eafc27649c5511e0c2d6b01f300687be27a2042ffb0d5d9b8f3",
+    "audit_parking_native_map_paths.py": "7edc7c5cdc8a31c02ab9f29e173f035888ac9b1e530c56a7ac16638da23daf6d"
+  },
+  "original_camera_source": {
+    "path": "candidate_underpass_terrace_r2_blockout_metric_fix/build_underpass_terrace_r2_metric_fix.py",
+    "sha256": "ac727927574b0a15d79b4296d534d867e183435667e531d3c2886c12ea2b7f05"
+  },
+  "note": "Canonical root source copies are evidence. Original candidate chain and exact failing files are retained. Rebuild only in isolated authorized successor, never overwrite canonical."
+}

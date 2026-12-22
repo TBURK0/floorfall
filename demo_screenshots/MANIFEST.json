@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 101,
+  "queue_done_cutoff": 102,
   "queue_total": 129,
-  "eligible_finished_jobs": 82,
-  "image_count": 152,
+  "eligible_finished_jobs": 83,
+  "image_count": 155,
   "jobs_by_kind": {
-    "building": 30,
+    "building": 31,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 5
   },
   "images_by_kind": {
-    "building": 90,
+    "building": 93,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -123,6 +123,11 @@
       "source": "v019",
       "physical_index_path": "snapshot_versions/v019/progress/v019/index.json",
       "sha256": "c6060dbb7bc8569285403a9f85c9c13b3cd939c8f514fbc5ad0d4502999e7cd6"
+    },
+    {
+      "source": "v020",
+      "physical_index_path": "snapshot_versions/v020/progress/v020/index.json",
+      "sha256": "88735d11f79f1ae0dd68eab9db0e656f165e14fad9292d153a42b2dbfdd3a0b8"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -146,7 +151,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 28,
+  "unfinished_at_cutoff": 27,
   "images": [
     {
       "version": "v007",
@@ -2365,9 +2370,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical Wardline Hospital modular baseline ONLY; HERO RETURN49/100. Strict actual fresh paired FBX reimport PASS, 456350 triangles/1817 mesh chunks/max13900, 31730 actual route probes, 63 treads, 175 supports; 136 actual primary/donor bound maps, 1 native auxiliary, correct scene-linear tint. Empty floors, generic context, weak foliage/road reflections and broad roof remain. 1059 surrounding review-only stage meshes not exported; no Studio/runtime/hero approval."
+    },
+    {
+      "version": "v020",
+      "source_path": "snapshot_versions/v020/blender/dot_queue_out/bld_parking_structure/preview_r3_exact_street_eye.png",
+      "source_index": "snapshot_versions/v020/progress/v020/index.json",
+      "sha256": "07892f1154c76ae3266f210ea377ad395b6f3596daffe4e591059325fbb231f1",
+      "bytes": 2893096,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_parking_structure/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "f68df1d0b56c4cc20f548103bcb8ed60af6cedbb483985ebc9cb1f2a4a76bfb6",
+      "job_id": "bld_parking_structure",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_parking_structure/preview_r3_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Underpass Terrace modular baseline KEEP only; HERO RETURN 42/100; actual imported 2195 meshes /405187 triangles max16746, 96 production-bound maps plus one stage-only map, actual repaired upper cabinet direct focal hit and all supports/routes passed. Exact native root path requires explicit verified no-save relink (actual 97 live maps successfully restored in memory, native SHA unchanged); staged background not exported. Significant LOD/batching/streaming/collider debt, no runtime/gameplay/Studio acceptance."
+    },
+    {
+      "version": "v020",
+      "source_path": "snapshot_versions/v020/blender/dot_queue_out/bld_parking_structure/preview_r3_exact_wide.png",
+      "source_index": "snapshot_versions/v020/progress/v020/index.json",
+      "sha256": "de8985d9002dbdcb6c73e7bf7e8ccfd626ad9bb1fbc3841ef048d98df49a81b9",
+      "bytes": 2335957,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_parking_structure/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "f68df1d0b56c4cc20f548103bcb8ed60af6cedbb483985ebc9cb1f2a4a76bfb6",
+      "job_id": "bld_parking_structure",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_parking_structure/preview_r3_exact_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Underpass Terrace modular baseline KEEP only; HERO RETURN 42/100; actual imported 2195 meshes /405187 triangles max16746, 96 production-bound maps plus one stage-only map, actual repaired upper cabinet direct focal hit and all supports/routes passed. Exact native root path requires explicit verified no-save relink (actual 97 live maps successfully restored in memory, native SHA unchanged); staged background not exported. Significant LOD/batching/streaming/collider debt, no runtime/gameplay/Studio acceptance."
+    },
+    {
+      "version": "v020",
+      "source_path": "snapshot_versions/v020/blender/dot_queue_out/bld_parking_structure/preview_r3_exact_top_deck.png",
+      "source_index": "snapshot_versions/v020/progress/v020/index.json",
+      "sha256": "13aaca46d1fedc2942d77dcc1895b62a24915ae2d90917fbfaf01aac8eff12d3",
+      "bytes": 2917633,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_parking_structure/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "f68df1d0b56c4cc20f548103bcb8ed60af6cedbb483985ebc9cb1f2a4a76bfb6",
+      "job_id": "bld_parking_structure",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_parking_structure/preview_r3_exact_top_deck.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Underpass Terrace modular baseline KEEP only; HERO RETURN 42/100; actual imported 2195 meshes /405187 triangles max16746, 96 production-bound maps plus one stage-only map, actual repaired upper cabinet direct focal hit and all supports/routes passed. Exact native root path requires explicit verified no-save relink (actual 97 live maps successfully restored in memory, native SHA unchanged); staged background not exported. Significant LOD/batching/streaming/collider debt, no runtime/gameplay/Studio acceptance."
     }
   ],
-  "readme_sha256": "f55ec94e6f3cdf3458ebabb0b977de2467a10f05b576036789923791ef846187",
+  "readme_sha256": "601f56c1660d03dcf68e4f8d4b6612d08f139f1802e1875b5ad5f44a3a2e8e8c",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

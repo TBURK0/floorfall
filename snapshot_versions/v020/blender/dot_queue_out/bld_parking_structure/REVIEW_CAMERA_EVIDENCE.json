@@ -1,0 +1,293 @@
+{
+  "source_original_camera_sha256": "ac727927574b0a15d79b4296d534d867e183435667e531d3c2886c12ea2b7f05",
+  "actual_views": [
+    [
+      "street_eye",
+      [
+        -18.4,
+        -27.0,
+        1.68
+      ],
+      [
+        5.4,
+        -23.0,
+        4.7
+      ],
+      31,
+      false
+    ],
+    [
+      "wide",
+      [
+        52,
+        -46,
+        26
+      ],
+      [
+        0,
+        0,
+        6.0
+      ],
+      32,
+      true
+    ],
+    [
+      "ramp_facade",
+      [
+        32,
+        10,
+        8
+      ],
+      [
+        15,
+        -4,
+        6.5
+      ],
+      30,
+      true
+    ],
+    [
+      "ground_aisle",
+      [
+        -0.25,
+        -17.8,
+        1.65
+      ],
+      [
+        6.4,
+        -8.6,
+        1.7
+      ],
+      28,
+      false
+    ],
+    [
+      "ramp_lower",
+      [
+        13.05,
+        -15.4,
+        1.7
+      ],
+      [
+        13.05,
+        5.5,
+        4.1
+      ],
+      29,
+      false
+    ],
+    [
+      "ramp_upper",
+      [
+        19.27,
+        15.4,
+        5.45
+      ],
+      [
+        19.27,
+        -4.5,
+        7.3
+      ],
+      27,
+      false
+    ],
+    [
+      "stairs",
+      [
+        -18.15,
+        -6.6,
+        1.65
+      ],
+      [
+        -17.23,
+        -2.5,
+        2.03
+      ],
+      28,
+      false
+    ],
+    [
+      "service_room",
+      [
+        -13.8,
+        -13.05,
+        1.66
+      ],
+      [
+        -14.27,
+        -16.85,
+        1.05
+      ],
+      28,
+      false
+    ],
+    [
+      "top_deck",
+      [
+        -12.65,
+        3,
+        9.25
+      ],
+      [
+        -14.799999237060547,
+        2.1800001859664917,
+        8.160166501998901
+      ],
+      28,
+      false
+    ],
+    [
+      "roof",
+      [
+        33,
+        -31,
+        27
+      ],
+      [
+        -4,
+        2,
+        10.0
+      ],
+      28,
+      true
+    ]
+  ],
+  "actual_focus": [
+    {
+      "name": "top_deck",
+      "actual_visible": true,
+      "selected": {
+        "location": [
+          -12.65,
+          3,
+          9.25
+        ],
+        "floor": [
+          -12.649999618530273,
+          3.0,
+          7.59999942779541
+        ],
+        "floor_owner": "Central parking reinforced deck.001",
+        "target": [
+          -14.799999237060547,
+          2.1800001859664917,
+          8.160166501998901
+        ],
+        "first_hit": [
+          -14.611665725708008,
+          2.2518298625946045,
+          8.255633354187012
+        ],
+        "hit_owner": "CC0_P016_00_utility_box_02"
+      },
+      "attempts": [
+        {
+          "location": [
+            -12.65,
+            3,
+            9.25
+          ],
+          "floor": [
+            -12.649999618530273,
+            3.0,
+            7.59999942779541
+          ],
+          "floor_owner": "Central parking reinforced deck.001",
+          "target": [
+            -14.799999237060547,
+            2.1800001859664917,
+            8.160166501998901
+          ],
+          "first_hit": [
+            -14.611665725708008,
+            2.2518298625946045,
+            8.255633354187012
+          ],
+          "hit_owner": "CC0_P016_00_utility_box_02"
+        }
+      ]
+    },
+    {
+      "name": "service_room",
+      "actual_visible": false,
+      "attempts": [
+        {
+          "location": [
+            -13.8,
+            -13.55,
+            1.66
+          ],
+          "floor": [
+            -13.800000190734863,
+            -13.550000190734863,
+            0.0
+          ],
+          "floor_owner": "Parking ground reinforced mat",
+          "target": [
+            -14.5,
+            -14.859999656677246,
+            0.7725000238418579
+          ],
+          "first_hit": [
+            -14.454580307006836,
+            -14.774999618530273,
+            0.8300859928131104
+          ],
+          "hit_owner": "Dead inspection ticket terminal facing exit"
+        },
+        {
+          "location": [
+            -12.75,
+            -13.55,
+            1.66
+          ],
+          "floor": [
+            -12.75,
+            -13.550000190734863,
+            0.0
+          ],
+          "floor_owner": "Parking ground reinforced mat",
+          "target": [
+            -14.5,
+            -14.859999656677246,
+            0.7725000238418579
+          ],
+          "first_hit": [
+            -14.386449813842773,
+            -14.774999618530273,
+            0.8300858736038208
+          ],
+          "hit_owner": "Dead inspection ticket terminal facing exit"
+        },
+        {
+          "location": [
+            -12.75,
+            -15.5,
+            1.66
+          ],
+          "floor": [
+            -12.75,
+            -15.5,
+            1.1920928955078125e-07
+          ],
+          "floor_owner": "Parking ground reinforced mat",
+          "target": [
+            -14.5,
+            -14.859999656677246,
+            0.7725000238418579
+          ],
+          "first_hit": [
+            -14.244999885559082,
+            -14.953256607055664,
+            0.9018215537071228
+          ],
+          "hit_owner": "Dead inspection ticket terminal facing exit"
+        }
+      ],
+      "note": "Original valid review camera retained because focal object not directly visible"
+    }
+  ],
+  "native_sha256": "2a859533dac93777e3c5bd3c1534d786e10c32e24f480955f7d5defe62465bc5",
+  "qa_sha256": "9026cda57fe95acbccbb02c0e97316d451a1ab42312fde04a41116ca7f03b51d",
+  "verified_native_live_texture_count": 97
+}
