@@ -1,0 +1,460 @@
+{
+  "schema": "floorfall-exact-canonical-copy-v1",
+  "job_id": "bld_neighborhood_block",
+  "source_candidate": "candidate_needle_court_r2_exact",
+  "classification": "Original Needle Court modular asset KEEP only; HERO RETURN 48/100; severe 785654 triangle runtime LOD debt; no playable/runtime acceptance",
+  "count": 75,
+  "bytes": 398411875,
+  "files": [
+    {
+      "relative_path": "ART_REVIEW.md",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/ART_REVIEW.md",
+      "bytes": 3817,
+      "sha256": "2d77c4e57afec03b6ae9928ee8655e1c0ca41176c1762a588dfda24ce8461221"
+    },
+    {
+      "relative_path": "CHANGES.md",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/CHANGES.md",
+      "bytes": 2924,
+      "sha256": "cf10b53238d33130b65d87be5e256f76ab83a5e5eed4be11f16a6f9fe438b435"
+    },
+    {
+      "relative_path": "PRE_EXPORT_ROUTE_CORRECTED.json",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/PRE_EXPORT_ROUTE_CORRECTED.json",
+      "bytes": 82747,
+      "sha256": "69b099f809b6147017ea6a15a4820baf3d152e9d3eb8d019c2bdd904d424242d"
+    },
+    {
+      "relative_path": "PRE_EXPORT_ROUTE_PREFLIGHT.json",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/PRE_EXPORT_ROUTE_PREFLIGHT.json",
+      "bytes": 87288,
+      "sha256": "cbd1ce2187a85492121c032c85deb9014c9bb8152d2c908436263ffd407e83e8"
+    },
+    {
+      "relative_path": "QA_INDEPENDENT.json",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/QA_INDEPENDENT.json",
+      "bytes": 184526,
+      "sha256": "80fb4be9e24fcac37c080e500ac7b31ee0cd1acea9908380afc300024bc3c359"
+    },
+    {
+      "relative_path": "SOURCE.md",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/SOURCE.md",
+      "bytes": 3582,
+      "sha256": "8c7a9bc947ebc955677a322f84c39626e6e770236a938502625ef665f10849b7"
+    },
+    {
+      "relative_path": "broken_terrazzo_floor_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/broken_terrazzo_floor_albedo.png",
+      "bytes": 9413697,
+      "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6"
+    },
+    {
+      "relative_path": "broken_terrazzo_floor_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/broken_terrazzo_floor_normal_gl.png",
+      "bytes": 9211841,
+      "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216"
+    },
+    {
+      "relative_path": "broken_terrazzo_floor_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/broken_terrazzo_floor_roughness.png",
+      "bytes": 1831237,
+      "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b"
+    },
+    {
+      "relative_path": "build_needle_court_exact.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/build_needle_court_exact.py",
+      "bytes": 52775,
+      "sha256": "6a5a29b13fd7433a4771dcf7910449b8be102331af5f36e797d0821752d7a725"
+    },
+    {
+      "relative_path": "corroded_steel_plate_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "relative_path": "corroded_steel_plate_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "relative_path": "corroded_steel_plate_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "relative_path": "diamond_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/diamond_albedo.png",
+      "bytes": 7208443,
+      "sha256": "495d2d0e01ed31a142bdde0c09bcc498b860a0e35ac832feaba43260869273e0"
+    },
+    {
+      "relative_path": "diamond_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/diamond_normal_gl.png",
+      "bytes": 7655632,
+      "sha256": "7be2645b99e43f77cfee4a4f8089910d4035df65be8c8c3e9ad03f409cb49eb4"
+    },
+    {
+      "relative_path": "diamond_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/diamond_roughness.png",
+      "bytes": 3176771,
+      "sha256": "a372ae82c614807d9b110fef0011f6026b4363b88a9b94816e22062c103d33dc"
+    },
+    {
+      "relative_path": "dirty_glass_cracked_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/dirty_glass_cracked_albedo.png",
+      "bytes": 1046842,
+      "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0"
+    },
+    {
+      "relative_path": "dirty_glass_cracked_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/dirty_glass_cracked_normal_gl.png",
+      "bytes": 347129,
+      "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178"
+    },
+    {
+      "relative_path": "dirty_glass_cracked_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/dirty_glass_cracked_roughness.png",
+      "bytes": 768644,
+      "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7"
+    },
+    {
+      "relative_path": "fabric_mold_carpet_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/fabric_mold_carpet_albedo.png",
+      "bytes": 8187479,
+      "sha256": "152cdc7276df01fb514338d456f3363026ac0f8aafcbdd0a078f522353fe8973"
+    },
+    {
+      "relative_path": "fabric_mold_carpet_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/fabric_mold_carpet_normal_gl.png",
+      "bytes": 18496212,
+      "sha256": "d8a5589659e189254304016f775053e6dad29b24fc727dc53054ce85f027c13f"
+    },
+    {
+      "relative_path": "fabric_mold_carpet_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/fabric_mold_carpet_roughness.png",
+      "bytes": 1873992,
+      "sha256": "5c066a7e56967b57436c6440254ba4dddb7e801ee384c97e03498448f8f36868"
+    },
+    {
+      "relative_path": "flathead_screwdriver_albedo.jpg",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/flathead_screwdriver_albedo.jpg",
+      "bytes": 2044442,
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f"
+    },
+    {
+      "relative_path": "flathead_screwdriver_normal_gl.exr",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/flathead_screwdriver_normal_gl.exr",
+      "bytes": 5963492,
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930"
+    },
+    {
+      "relative_path": "flathead_screwdriver_roughness.exr",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/flathead_screwdriver_roughness.exr",
+      "bytes": 2629418,
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367"
+    },
+    {
+      "relative_path": "futuristic_composite_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "relative_path": "futuristic_composite_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "relative_path": "futuristic_composite_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "relative_path": "input_nor_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/input_nor_gl.png",
+      "bytes": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e"
+    },
+    {
+      "relative_path": "input_rough.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/input_rough.png",
+      "bytes": 2987659,
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff"
+    },
+    {
+      "relative_path": "manifest.json",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/manifest.json",
+      "bytes": 85302,
+      "sha256": "a60a84991bee7ef6d2b872453c94df1bb3c0a78bb481670c80c9ca2c182393af"
+    },
+    {
+      "relative_path": "mossy_concrete_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "relative_path": "mossy_concrete_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "relative_path": "mossy_concrete_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "relative_path": "needle_asphalt02_damp_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/needle_asphalt02_damp_albedo.png",
+      "bytes": 7023337,
+      "sha256": "362da7c76c0b6c130c1cdd1255857ee0a32848d41def52f3bf48a22d67411e39"
+    },
+    {
+      "relative_path": "needle_concrete_damp_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/needle_concrete_damp_albedo.png",
+      "bytes": 5439572,
+      "sha256": "af632dda9cfbbf3ea28e6a85b493053e684d6ea7a717a962437fe23d5f6cd0a6"
+    },
+    {
+      "relative_path": "needle_court.blend",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/needle_court.blend",
+      "bytes": 22661682,
+      "sha256": "1f841e9774753bd7ea7d809337a213c4c9204dce3657ca45223aeb2637440977"
+    },
+    {
+      "relative_path": "needle_court_interior.fbx",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/needle_court_interior.fbx",
+      "bytes": 19083196,
+      "sha256": "68aaf61fdea8b6ad9a0d1e388c15cb0c1933f4bc3e450e3f9ea7e10a9df33134"
+    },
+    {
+      "relative_path": "needle_court_shell.fbx",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/needle_court_shell.fbx",
+      "bytes": 15929724,
+      "sha256": "0b870388328279b430145b58bcf92224a163d46c6bc5c0f9db6a72b656b287d7"
+    },
+    {
+      "relative_path": "preflight_needle_court.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preflight_needle_court.py",
+      "bytes": 48281,
+      "sha256": "4fdab89eff9599678738125f31d9f11d086a9cf135146555e6da2367d3e48b13"
+    },
+    {
+      "relative_path": "preflight_needle_court_landing_corrected.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preflight_needle_court_landing_corrected.py",
+      "bytes": 48314,
+      "sha256": "e390631393a31ece813e5912d1bea3c68230e0d672834a067cfea7eee7562c19"
+    },
+    {
+      "relative_path": "preview_r2_exact_bridge_route.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_bridge_route.png",
+      "bytes": 2934918,
+      "sha256": "e8b2c079abc2b9e7b29deb9e3da114fb4a62d9a7c82bf8e0cb85ba265d43e23f"
+    },
+    {
+      "relative_path": "preview_r2_exact_inner_court.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_inner_court.png",
+      "bytes": 3086666,
+      "sha256": "6871ac6e87a91141e215d424c49544d64191cda78a351cc919ccd43a66dce180"
+    },
+    {
+      "relative_path": "preview_r2_exact_kitchen.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_kitchen.png",
+      "bytes": 3173255,
+      "sha256": "497fd78f386dafc2b5cc3754c9ca2a1d80306e58cc6789413d65d6f7c7bda9c3"
+    },
+    {
+      "relative_path": "preview_r2_exact_private_flat.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_private_flat.png",
+      "bytes": 3240695,
+      "sha256": "3f00aa005a5a0e51debd44c730b394bf4093829dacb8a173795f4a726c8fe64b"
+    },
+    {
+      "relative_path": "preview_r2_exact_repair_room.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_repair_room.png",
+      "bytes": 3083366,
+      "sha256": "5788ea781b4324a7b4096140dbd4e13a6ff6a9177dafff40a3543a9361c53e6d"
+    },
+    {
+      "relative_path": "preview_r2_exact_stair_route.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_stair_route.png",
+      "bytes": 3200433,
+      "sha256": "c3f026665733543df7f851240c84f8daa05f14f043ccf9850970e67e134c1c77"
+    },
+    {
+      "relative_path": "preview_r2_exact_street_eye.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_street_eye.png",
+      "bytes": 3126234,
+      "sha256": "1f14e6c693dfe1d1788b4a9d7307557859ddcc02288d432b79aa54fe32f35c70"
+    },
+    {
+      "relative_path": "preview_r2_exact_wide_plot.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/preview_r2_exact_wide_plot.png",
+      "bytes": 2664293,
+      "sha256": "f4c2b3d2e31fb67f18ea7dc58752d3f03c48de97a8f43c19f5e6f731c044afea"
+    },
+    {
+      "relative_path": "render_needle_court_exact.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/render_needle_court_exact.py",
+      "bytes": 10727,
+      "sha256": "aaea865d57672a0c96c95c7dbfee0ec7cbe6b00e8bfb339bdc805f072e9ebf70"
+    },
+    {
+      "relative_path": "render_needle_court_exact_camera_constants.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/render_needle_court_exact_camera_constants.py",
+      "bytes": 10743,
+      "sha256": "e26707b7ab9493ff5c305ed3bf3ecd6179f14a967c3b680853223046fe25ec8b"
+    },
+    {
+      "relative_path": "render_needle_court_r2_preview.py",
+      "source_candidate_relative": "candidate_needle_court_r2_preview/render_needle_court_r2_preview.py",
+      "bytes": 50539,
+      "sha256": "f08babe1e96ecdded503c8a8c2b9ed34b7812e292e256c9a1f208931f12d0b38"
+    },
+    {
+      "relative_path": "render_needle_court_r2_retained_damp.py",
+      "source_candidate_relative": "candidate_needle_court_r2_preview/render_needle_court_r2_retained_damp.py",
+      "bytes": 50544,
+      "sha256": "b452aca793a4ddf8e294dfa2ccb233f3110bed463b3144d47e23a1d35da2da1d"
+    },
+    {
+      "relative_path": "ribbed_precast_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/ribbed_precast_albedo.png",
+      "bytes": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+    },
+    {
+      "relative_path": "ribbed_precast_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/ribbed_precast_normal_gl.png",
+      "bytes": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+    },
+    {
+      "relative_path": "ribbed_precast_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/ribbed_precast_roughness.png",
+      "bytes": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+    },
+    {
+      "relative_path": "rotted_wood_planks_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rotted_wood_planks_albedo.png",
+      "bytes": 6346412,
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f"
+    },
+    {
+      "relative_path": "rotted_wood_planks_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rotted_wood_planks_normal_gl.png",
+      "bytes": 7133779,
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276"
+    },
+    {
+      "relative_path": "rotted_wood_planks_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rotted_wood_planks_roughness.png",
+      "bytes": 1527560,
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7"
+    },
+    {
+      "relative_path": "rusted_corrugated_metal_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rusted_corrugated_metal_albedo.png",
+      "bytes": 7318517,
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4"
+    },
+    {
+      "relative_path": "rusted_corrugated_metal_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rusted_corrugated_metal_normal_gl.png",
+      "bytes": 21768278,
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4"
+    },
+    {
+      "relative_path": "rusted_corrugated_metal_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/rusted_corrugated_metal_roughness.png",
+      "bytes": 1611563,
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d"
+    },
+    {
+      "relative_path": "stained_ceramic_tile_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/stained_ceramic_tile_albedo.png",
+      "bytes": 8046805,
+      "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6"
+    },
+    {
+      "relative_path": "stained_ceramic_tile_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/stained_ceramic_tile_normal_gl.png",
+      "bytes": 21448668,
+      "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f"
+    },
+    {
+      "relative_path": "stained_ceramic_tile_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/stained_ceramic_tile_roughness.png",
+      "bytes": 3054966,
+      "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d"
+    },
+    {
+      "relative_path": "validate_needle_court_exact.py",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/validate_needle_court_exact.py",
+      "bytes": 11658,
+      "sha256": "a7b2b5f17ae44ae4a4987836d89d5d06233afede870985973929ae6d8c5340cf"
+    },
+    {
+      "relative_path": "water_stained_plaster_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/water_stained_plaster_albedo.png",
+      "bytes": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+    },
+    {
+      "relative_path": "water_stained_plaster_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/water_stained_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+    },
+    {
+      "relative_path": "water_stained_plaster_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/water_stained_plaster_roughness.png",
+      "bytes": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+    },
+    {
+      "relative_path": "wooden_hammer_01_albedo.jpg",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/wooden_hammer_01_albedo.jpg",
+      "bytes": 1775890,
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d"
+    },
+    {
+      "relative_path": "wooden_hammer_01_normal_gl.exr",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/wooden_hammer_01_normal_gl.exr",
+      "bytes": 5380519,
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f"
+    },
+    {
+      "relative_path": "wooden_hammer_01_roughness.exr",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/wooden_hammer_01_roughness.exr",
+      "bytes": 3929897,
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af"
+    },
+    {
+      "relative_path": "worn_painted_albedo.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/worn_painted_albedo.png",
+      "bytes": 4281131,
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+    },
+    {
+      "relative_path": "worn_painted_normal_gl.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/worn_painted_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "relative_path": "worn_painted_roughness.png",
+      "source_candidate_relative": "candidate_needle_court_r2_exact/worn_painted_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    }
+  ]
+}

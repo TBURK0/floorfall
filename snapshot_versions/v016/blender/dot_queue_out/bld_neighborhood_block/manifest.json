@@ -1,0 +1,3786 @@
+{
+  "title": "Needle Court",
+  "meters_per_unit": 1,
+  "Z_up": true,
+  "plot_m": [
+    48,
+    48
+  ],
+  "occupied_above_grade": 3,
+  "basement": false,
+  "floors_m": [
+    0,
+    3.52,
+    7.04
+  ],
+  "floor_height_m": 3.52,
+  "not_walkable": [
+    "scenic service cages",
+    "roof structures",
+    "review context"
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_L_Shared0",
+      "xyz": [
+        -6.75,
+        6.88,
+        3.03
+      ],
+      "aim": [
+        -6.75,
+        4.7,
+        1.32
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_R_Shared0",
+      "xyz": [
+        5.48,
+        6.88,
+        3.03
+      ],
+      "aim": [
+        5.48,
+        4.7,
+        1.32
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_L_Shared1",
+      "xyz": [
+        -6.75,
+        6.88,
+        6.55
+      ],
+      "aim": [
+        -6.75,
+        4.7,
+        4.84
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_R_Shared1",
+      "xyz": [
+        5.48,
+        6.88,
+        6.55
+      ],
+      "aim": [
+        5.48,
+        4.7,
+        4.84
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_L_Shared2",
+      "xyz": [
+        -6.75,
+        6.88,
+        10.07
+      ],
+      "aim": [
+        -6.75,
+        4.7,
+        8.36
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_R_Shared2",
+      "xyz": [
+        5.48,
+        6.88,
+        10.07
+      ],
+      "aim": [
+        5.48,
+        4.7,
+        8.36
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_WestAdmission",
+      "xyz": [
+        -2.25,
+        -11.32,
+        2.39
+      ],
+      "aim": [
+        -2.0,
+        -10.2,
+        0.84
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_CourtKitchen",
+      "xyz": [
+        -11.2,
+        -8.2,
+        3.03
+      ],
+      "aim": [
+        -11.2,
+        -10.1,
+        0.95
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_RepairRoom",
+      "xyz": [
+        10.8,
+        -8.0,
+        3.03
+      ],
+      "aim": [
+        10.8,
+        -10.0,
+        0.85
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_UpperFlat1",
+      "xyz": [
+        -11.25,
+        -0.72,
+        6.55
+      ],
+      "aim": [
+        -11.2,
+        -0.52,
+        4.2
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_UpperFlat2",
+      "xyz": [
+        -11.25,
+        -0.72,
+        10.07
+      ],
+      "aim": [
+        -11.2,
+        -0.52,
+        7.72
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_StairLanding0",
+      "xyz": [
+        -6.75,
+        6.14,
+        3.04
+      ],
+      "aim": [
+        -4.42,
+        5.88,
+        0.2
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    },
+    {
+      "mesh": "Lantern_StairLanding1",
+      "xyz": [
+        -6.75,
+        6.14,
+        6.5600000000000005
+      ],
+      "aim": [
+        -4.42,
+        5.88,
+        3.72
+      ],
+      "color_rgb": [
+        0.82,
+        0.7,
+        0.45
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "name": "L_AlleyEntry_-8.14",
+      "xyz": [
+        -3.2,
+        -8.14,
+        0.0
+      ],
+      "width": 2.2,
+      "height": 2.43,
+      "axis": "X"
+    },
+    {
+      "name": "L_AlleyEntry_8.65",
+      "xyz": [
+        -3.2,
+        8.65,
+        0.0
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_0_0",
+      "xyz": [
+        -8.15,
+        -8.15,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_0_1",
+      "xyz": [
+        -8.15,
+        -0.42,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_0_2",
+      "xyz": [
+        -8.15,
+        8.2,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_AlleyEntry_-8.14",
+      "xyz": [
+        3.2,
+        -8.14,
+        0.0
+      ],
+      "width": 2.2,
+      "height": 2.43,
+      "axis": "X"
+    },
+    {
+      "name": "R_AlleyEntry_8.65",
+      "xyz": [
+        3.2,
+        8.65,
+        0.0
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_0_0",
+      "xyz": [
+        7.45,
+        -8.15,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_0_1",
+      "xyz": [
+        7.45,
+        -0.42,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_0_2",
+      "xyz": [
+        7.45,
+        8.2,
+        0.0
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_BridgeDoor_1",
+      "xyz": [
+        -3.2,
+        8.65,
+        3.52
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_1_0",
+      "xyz": [
+        -8.15,
+        -8.15,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_1_1",
+      "xyz": [
+        -8.15,
+        -0.42,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_1_2",
+      "xyz": [
+        -8.15,
+        8.2,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_BridgeDoor_1",
+      "xyz": [
+        3.2,
+        8.65,
+        3.52
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_1_0",
+      "xyz": [
+        7.45,
+        -8.15,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_1_1",
+      "xyz": [
+        7.45,
+        -0.42,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_1_2",
+      "xyz": [
+        7.45,
+        8.2,
+        3.52
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_BridgeDoor_2",
+      "xyz": [
+        -3.2,
+        8.65,
+        7.04
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_2_0",
+      "xyz": [
+        -8.15,
+        -8.15,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_2_1",
+      "xyz": [
+        -8.15,
+        -0.42,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "L_Unit_2_2",
+      "xyz": [
+        -8.15,
+        8.2,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_BridgeDoor_2",
+      "xyz": [
+        3.2,
+        8.65,
+        7.04
+      ],
+      "width": 1.9,
+      "height": 2.5,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_2_0",
+      "xyz": [
+        7.45,
+        -8.15,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_2_1",
+      "xyz": [
+        7.45,
+        -0.42,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    },
+    {
+      "name": "R_Unit_2_2",
+      "xyz": [
+        7.45,
+        8.2,
+        7.04
+      ],
+      "width": 1.3,
+      "height": 2.31,
+      "axis": "X"
+    }
+  ],
+  "chest_slots": [
+    {
+      "name": "L_Cache_0_0",
+      "xyz": [
+        -13.5,
+        -6.1000000000000005,
+        0.086
+      ]
+    },
+    {
+      "name": "L_Cache_0_1",
+      "xyz": [
+        -13.5,
+        1.63,
+        0.086
+      ]
+    },
+    {
+      "name": "L_Cache_0_2",
+      "xyz": [
+        -13.5,
+        10.25,
+        0.086
+      ]
+    },
+    {
+      "name": "R_Cache_0_0",
+      "xyz": [
+        13.2,
+        -6.1000000000000005,
+        0.086
+      ]
+    },
+    {
+      "name": "R_Cache_0_1",
+      "xyz": [
+        13.2,
+        1.63,
+        0.086
+      ]
+    },
+    {
+      "name": "R_Cache_0_2",
+      "xyz": [
+        13.2,
+        10.25,
+        0.086
+      ]
+    },
+    {
+      "name": "L_Cache_1_0",
+      "xyz": [
+        -13.5,
+        -6.1000000000000005,
+        3.606
+      ]
+    },
+    {
+      "name": "L_Cache_1_1",
+      "xyz": [
+        -13.5,
+        1.63,
+        3.606
+      ]
+    },
+    {
+      "name": "L_Cache_1_2",
+      "xyz": [
+        -13.5,
+        10.25,
+        3.606
+      ]
+    },
+    {
+      "name": "R_Cache_1_0",
+      "xyz": [
+        13.2,
+        -6.1000000000000005,
+        3.606
+      ]
+    },
+    {
+      "name": "R_Cache_1_1",
+      "xyz": [
+        13.2,
+        1.63,
+        3.606
+      ]
+    },
+    {
+      "name": "R_Cache_1_2",
+      "xyz": [
+        13.2,
+        10.25,
+        3.606
+      ]
+    },
+    {
+      "name": "L_Cache_2_0",
+      "xyz": [
+        -13.5,
+        -6.1000000000000005,
+        7.126
+      ]
+    },
+    {
+      "name": "L_Cache_2_1",
+      "xyz": [
+        -13.5,
+        1.63,
+        7.126
+      ]
+    },
+    {
+      "name": "L_Cache_2_2",
+      "xyz": [
+        -13.5,
+        10.25,
+        7.126
+      ]
+    },
+    {
+      "name": "R_Cache_2_0",
+      "xyz": [
+        13.2,
+        -6.1000000000000005,
+        7.126
+      ]
+    },
+    {
+      "name": "R_Cache_2_1",
+      "xyz": [
+        13.2,
+        1.63,
+        7.126
+      ]
+    },
+    {
+      "name": "R_Cache_2_2",
+      "xyz": [
+        13.2,
+        10.25,
+        7.126
+      ]
+    }
+  ],
+  "walking_paths": {
+    "L_unit_0_0": [
+      [
+        -6.75,
+        -8.15,
+        0.0
+      ],
+      [
+        -8.15,
+        -8.15,
+        0.0
+      ],
+      [
+        -9.83,
+        -8.15,
+        0.0
+      ]
+    ],
+    "L_unit_0_1": [
+      [
+        -6.75,
+        -0.42,
+        0.0
+      ],
+      [
+        -8.15,
+        -0.42,
+        0.0
+      ],
+      [
+        -9.83,
+        -0.42,
+        0.0
+      ]
+    ],
+    "L_unit_0_2": [
+      [
+        -6.75,
+        8.2,
+        0.0
+      ],
+      [
+        -8.15,
+        8.2,
+        0.0
+      ],
+      [
+        -9.83,
+        8.2,
+        0.0
+      ]
+    ],
+    "L_corridor_0": [
+      [
+        -6.75,
+        -8.14,
+        0.0
+      ],
+      [
+        -6.75,
+        -0.42,
+        0.0
+      ],
+      [
+        -6.75,
+        8.65,
+        0.0
+      ]
+    ],
+    "L_rear_link_0": [
+      [
+        -6.75,
+        8.65,
+        0.0
+      ],
+      [
+        -3.2,
+        8.65,
+        0.0
+      ]
+    ],
+    "L_entry_ground": [
+      [
+        0,
+        -8.14,
+        0
+      ],
+      [
+        -3.2,
+        -8.14,
+        0
+      ],
+      [
+        -6.75,
+        -8.14,
+        0
+      ]
+    ],
+    "R_unit_0_0": [
+      [
+        5.48,
+        -8.15,
+        0.0
+      ],
+      [
+        7.45,
+        -8.15,
+        0.0
+      ],
+      [
+        9.13,
+        -8.15,
+        0.0
+      ]
+    ],
+    "R_unit_0_1": [
+      [
+        5.48,
+        -0.42,
+        0.0
+      ],
+      [
+        7.45,
+        -0.42,
+        0.0
+      ],
+      [
+        9.13,
+        -0.42,
+        0.0
+      ]
+    ],
+    "R_unit_0_2": [
+      [
+        5.48,
+        8.2,
+        0.0
+      ],
+      [
+        7.45,
+        8.2,
+        0.0
+      ],
+      [
+        9.13,
+        8.2,
+        0.0
+      ]
+    ],
+    "R_corridor_0": [
+      [
+        5.48,
+        -8.14,
+        0.0
+      ],
+      [
+        5.48,
+        -0.42,
+        0.0
+      ],
+      [
+        5.48,
+        8.65,
+        0.0
+      ]
+    ],
+    "R_rear_link_0": [
+      [
+        5.48,
+        8.65,
+        0.0
+      ],
+      [
+        3.2,
+        8.65,
+        0.0
+      ]
+    ],
+    "R_entry_ground": [
+      [
+        0,
+        -8.14,
+        0
+      ],
+      [
+        3.2,
+        -8.14,
+        0
+      ],
+      [
+        5.48,
+        -8.14,
+        0
+      ]
+    ],
+    "flight_0": [
+      [
+        -4.42,
+        -2.3499999999999996,
+        0.0
+      ],
+      [
+        -4.42,
+        -1.8784090909090907,
+        0.16
+      ],
+      [
+        -4.42,
+        -1.5352272727272727,
+        0.32
+      ],
+      [
+        -4.42,
+        -1.1920454545454544,
+        0.48000000000000004
+      ],
+      [
+        -4.42,
+        -0.8488636363636362,
+        0.64
+      ],
+      [
+        -4.42,
+        -0.5056818181818179,
+        0.8
+      ],
+      [
+        -4.42,
+        -0.16249999999999964,
+        0.9600000000000001
+      ],
+      [
+        -4.42,
+        0.1806818181818186,
+        1.12
+      ],
+      [
+        -4.42,
+        0.5238636363636369,
+        1.28
+      ],
+      [
+        -4.42,
+        0.8670454545454547,
+        1.44
+      ],
+      [
+        -4.42,
+        1.210227272727273,
+        1.6
+      ],
+      [
+        -4.42,
+        1.5534090909090912,
+        1.76
+      ],
+      [
+        -4.42,
+        1.8965909090909094,
+        1.9200000000000002
+      ],
+      [
+        -4.42,
+        2.2397727272727277,
+        2.08
+      ],
+      [
+        -4.42,
+        2.5829545454545455,
+        2.24
+      ],
+      [
+        -4.42,
+        2.926136363636364,
+        2.4
+      ],
+      [
+        -4.42,
+        3.269318181818182,
+        2.56
+      ],
+      [
+        -4.42,
+        3.6125000000000007,
+        2.72
+      ],
+      [
+        -4.42,
+        3.9556818181818185,
+        2.88
+      ],
+      [
+        -4.42,
+        4.298863636363637,
+        3.0399999999999996
+      ],
+      [
+        -4.42,
+        4.642045454545455,
+        3.2
+      ],
+      [
+        -4.42,
+        4.985227272727273,
+        3.36
+      ],
+      [
+        -4.42,
+        5.3284090909090915,
+        3.52
+      ],
+      [
+        -4.42,
+        5.88,
+        3.52
+      ]
+    ],
+    "left_return_0": [
+      [
+        -4.42,
+        5.88,
+        0.0
+      ],
+      [
+        -6.75,
+        5.88,
+        0.0
+      ],
+      [
+        -6.75,
+        -2.67,
+        0.0
+      ],
+      [
+        -4.42,
+        -2.67,
+        0.0
+      ],
+      [
+        -4.42,
+        -2.3499999999999996,
+        0.0
+      ]
+    ],
+    "L_unit_1_0": [
+      [
+        -6.75,
+        -8.15,
+        3.52
+      ],
+      [
+        -8.15,
+        -8.15,
+        3.52
+      ],
+      [
+        -9.83,
+        -8.15,
+        3.52
+      ]
+    ],
+    "L_unit_1_1": [
+      [
+        -6.75,
+        -0.42,
+        3.52
+      ],
+      [
+        -8.15,
+        -0.42,
+        3.52
+      ],
+      [
+        -9.83,
+        -0.42,
+        3.52
+      ]
+    ],
+    "L_unit_1_2": [
+      [
+        -6.75,
+        8.2,
+        3.52
+      ],
+      [
+        -8.15,
+        8.2,
+        3.52
+      ],
+      [
+        -9.83,
+        8.2,
+        3.52
+      ]
+    ],
+    "L_corridor_1": [
+      [
+        -6.75,
+        -8.14,
+        3.52
+      ],
+      [
+        -6.75,
+        -0.42,
+        3.52
+      ],
+      [
+        -6.75,
+        8.65,
+        3.52
+      ]
+    ],
+    "L_rear_link_1": [
+      [
+        -6.75,
+        8.65,
+        3.52
+      ],
+      [
+        -3.2,
+        8.65,
+        3.52
+      ]
+    ],
+    "R_unit_1_0": [
+      [
+        5.48,
+        -8.15,
+        3.52
+      ],
+      [
+        7.45,
+        -8.15,
+        3.52
+      ],
+      [
+        9.13,
+        -8.15,
+        3.52
+      ]
+    ],
+    "R_unit_1_1": [
+      [
+        5.48,
+        -0.42,
+        3.52
+      ],
+      [
+        7.45,
+        -0.42,
+        3.52
+      ],
+      [
+        9.13,
+        -0.42,
+        3.52
+      ]
+    ],
+    "R_unit_1_2": [
+      [
+        5.48,
+        8.2,
+        3.52
+      ],
+      [
+        7.45,
+        8.2,
+        3.52
+      ],
+      [
+        9.13,
+        8.2,
+        3.52
+      ]
+    ],
+    "R_corridor_1": [
+      [
+        5.48,
+        -8.14,
+        3.52
+      ],
+      [
+        5.48,
+        -0.42,
+        3.52
+      ],
+      [
+        5.48,
+        8.65,
+        3.52
+      ]
+    ],
+    "R_rear_link_1": [
+      [
+        5.48,
+        8.65,
+        3.52
+      ],
+      [
+        3.2,
+        8.65,
+        3.52
+      ]
+    ],
+    "flight_1": [
+      [
+        -4.42,
+        -2.3499999999999996,
+        3.52
+      ],
+      [
+        -4.42,
+        -1.8784090909090907,
+        3.68
+      ],
+      [
+        -4.42,
+        -1.5352272727272727,
+        3.84
+      ],
+      [
+        -4.42,
+        -1.1920454545454544,
+        4.0
+      ],
+      [
+        -4.42,
+        -0.8488636363636362,
+        4.16
+      ],
+      [
+        -4.42,
+        -0.5056818181818179,
+        4.32
+      ],
+      [
+        -4.42,
+        -0.16249999999999964,
+        4.48
+      ],
+      [
+        -4.42,
+        0.1806818181818186,
+        4.640000000000001
+      ],
+      [
+        -4.42,
+        0.5238636363636369,
+        4.8
+      ],
+      [
+        -4.42,
+        0.8670454545454547,
+        4.96
+      ],
+      [
+        -4.42,
+        1.210227272727273,
+        5.12
+      ],
+      [
+        -4.42,
+        1.5534090909090912,
+        5.28
+      ],
+      [
+        -4.42,
+        1.8965909090909094,
+        5.44
+      ],
+      [
+        -4.42,
+        2.2397727272727277,
+        5.6
+      ],
+      [
+        -4.42,
+        2.5829545454545455,
+        5.76
+      ],
+      [
+        -4.42,
+        2.926136363636364,
+        5.92
+      ],
+      [
+        -4.42,
+        3.269318181818182,
+        6.08
+      ],
+      [
+        -4.42,
+        3.6125000000000007,
+        6.24
+      ],
+      [
+        -4.42,
+        3.9556818181818185,
+        6.4
+      ],
+      [
+        -4.42,
+        4.298863636363637,
+        6.56
+      ],
+      [
+        -4.42,
+        4.642045454545455,
+        6.720000000000001
+      ],
+      [
+        -4.42,
+        4.985227272727273,
+        6.88
+      ],
+      [
+        -4.42,
+        5.3284090909090915,
+        7.04
+      ],
+      [
+        -4.42,
+        5.88,
+        7.04
+      ]
+    ],
+    "left_return_1": [
+      [
+        -4.42,
+        5.88,
+        3.52
+      ],
+      [
+        -6.75,
+        5.88,
+        3.52
+      ],
+      [
+        -6.75,
+        -2.67,
+        3.52
+      ],
+      [
+        -4.42,
+        -2.67,
+        3.52
+      ],
+      [
+        -4.42,
+        -2.3499999999999996,
+        3.52
+      ]
+    ],
+    "crossbridge_1": [
+      [
+        -6.75,
+        8.65,
+        3.52
+      ],
+      [
+        -3.2,
+        8.65,
+        3.52
+      ],
+      [
+        0,
+        8.65,
+        3.52
+      ],
+      [
+        3.2,
+        8.65,
+        3.52
+      ],
+      [
+        5.48,
+        8.65,
+        3.52
+      ]
+    ],
+    "L_unit_2_0": [
+      [
+        -6.75,
+        -8.15,
+        7.04
+      ],
+      [
+        -8.15,
+        -8.15,
+        7.04
+      ],
+      [
+        -9.83,
+        -8.15,
+        7.04
+      ]
+    ],
+    "L_unit_2_1": [
+      [
+        -6.75,
+        -0.42,
+        7.04
+      ],
+      [
+        -8.15,
+        -0.42,
+        7.04
+      ],
+      [
+        -9.83,
+        -0.42,
+        7.04
+      ]
+    ],
+    "L_unit_2_2": [
+      [
+        -6.75,
+        8.2,
+        7.04
+      ],
+      [
+        -8.15,
+        8.2,
+        7.04
+      ],
+      [
+        -9.83,
+        8.2,
+        7.04
+      ]
+    ],
+    "L_corridor_2": [
+      [
+        -6.75,
+        -8.14,
+        7.04
+      ],
+      [
+        -6.75,
+        -0.42,
+        7.04
+      ],
+      [
+        -6.75,
+        8.65,
+        7.04
+      ]
+    ],
+    "L_rear_link_2": [
+      [
+        -6.75,
+        8.65,
+        7.04
+      ],
+      [
+        -3.2,
+        8.65,
+        7.04
+      ]
+    ],
+    "R_unit_2_0": [
+      [
+        5.48,
+        -8.15,
+        7.04
+      ],
+      [
+        7.45,
+        -8.15,
+        7.04
+      ],
+      [
+        9.13,
+        -8.15,
+        7.04
+      ]
+    ],
+    "R_unit_2_1": [
+      [
+        5.48,
+        -0.42,
+        7.04
+      ],
+      [
+        7.45,
+        -0.42,
+        7.04
+      ],
+      [
+        9.13,
+        -0.42,
+        7.04
+      ]
+    ],
+    "R_unit_2_2": [
+      [
+        5.48,
+        8.2,
+        7.04
+      ],
+      [
+        7.45,
+        8.2,
+        7.04
+      ],
+      [
+        9.13,
+        8.2,
+        7.04
+      ]
+    ],
+    "R_corridor_2": [
+      [
+        5.48,
+        -8.14,
+        7.04
+      ],
+      [
+        5.48,
+        -0.42,
+        7.04
+      ],
+      [
+        5.48,
+        8.65,
+        7.04
+      ]
+    ],
+    "R_rear_link_2": [
+      [
+        5.48,
+        8.65,
+        7.04
+      ],
+      [
+        3.2,
+        8.65,
+        7.04
+      ]
+    ],
+    "left_return_2": [
+      [
+        -4.42,
+        5.88,
+        7.04
+      ],
+      [
+        -6.75,
+        5.88,
+        7.04
+      ],
+      [
+        -6.75,
+        -2.67,
+        7.04
+      ],
+      [
+        -4.42,
+        -2.67,
+        7.04
+      ],
+      [
+        -4.42,
+        -2.3499999999999996,
+        7.04
+      ]
+    ],
+    "crossbridge_2": [
+      [
+        -6.75,
+        8.65,
+        7.04
+      ],
+      [
+        -3.2,
+        8.65,
+        7.04
+      ],
+      [
+        0,
+        8.65,
+        7.04
+      ],
+      [
+        3.2,
+        8.65,
+        7.04
+      ],
+      [
+        5.48,
+        8.65,
+        7.04
+      ]
+    ],
+    "central_ground_alley": [
+      [
+        0,
+        -13.0,
+        0
+      ],
+      [
+        0,
+        -8.14,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8.65,
+        0
+      ],
+      [
+        0,
+        11.8,
+        0
+      ]
+    ],
+    "cross_ground": [
+      [
+        -6.75,
+        8.65,
+        0
+      ],
+      [
+        -3.2,
+        8.65,
+        0
+      ],
+      [
+        0,
+        8.65,
+        0
+      ],
+      [
+        3.2,
+        8.65,
+        0
+      ],
+      [
+        5.48,
+        8.65,
+        0
+      ]
+    ]
+  },
+  "tread_samples": [
+    [
+      -4.42,
+      -1.8784090909090907,
+      0.16
+    ],
+    [
+      -4.42,
+      -1.5352272727272727,
+      0.32
+    ],
+    [
+      -4.42,
+      -1.1920454545454544,
+      0.48000000000000004
+    ],
+    [
+      -4.42,
+      -0.8488636363636362,
+      0.64
+    ],
+    [
+      -4.42,
+      -0.5056818181818179,
+      0.8
+    ],
+    [
+      -4.42,
+      -0.16249999999999964,
+      0.9600000000000001
+    ],
+    [
+      -4.42,
+      0.1806818181818186,
+      1.12
+    ],
+    [
+      -4.42,
+      0.5238636363636369,
+      1.28
+    ],
+    [
+      -4.42,
+      0.8670454545454547,
+      1.44
+    ],
+    [
+      -4.42,
+      1.210227272727273,
+      1.6
+    ],
+    [
+      -4.42,
+      1.5534090909090912,
+      1.76
+    ],
+    [
+      -4.42,
+      1.8965909090909094,
+      1.9200000000000002
+    ],
+    [
+      -4.42,
+      2.2397727272727277,
+      2.08
+    ],
+    [
+      -4.42,
+      2.5829545454545455,
+      2.24
+    ],
+    [
+      -4.42,
+      2.926136363636364,
+      2.4
+    ],
+    [
+      -4.42,
+      3.269318181818182,
+      2.56
+    ],
+    [
+      -4.42,
+      3.6125000000000007,
+      2.72
+    ],
+    [
+      -4.42,
+      3.9556818181818185,
+      2.88
+    ],
+    [
+      -4.42,
+      4.298863636363637,
+      3.0399999999999996
+    ],
+    [
+      -4.42,
+      4.642045454545455,
+      3.2
+    ],
+    [
+      -4.42,
+      4.985227272727273,
+      3.36
+    ],
+    [
+      -4.42,
+      5.3284090909090915,
+      3.52
+    ],
+    [
+      -4.42,
+      -1.8784090909090907,
+      3.68
+    ],
+    [
+      -4.42,
+      -1.5352272727272727,
+      3.84
+    ],
+    [
+      -4.42,
+      -1.1920454545454544,
+      4.0
+    ],
+    [
+      -4.42,
+      -0.8488636363636362,
+      4.16
+    ],
+    [
+      -4.42,
+      -0.5056818181818179,
+      4.32
+    ],
+    [
+      -4.42,
+      -0.16249999999999964,
+      4.48
+    ],
+    [
+      -4.42,
+      0.1806818181818186,
+      4.640000000000001
+    ],
+    [
+      -4.42,
+      0.5238636363636369,
+      4.8
+    ],
+    [
+      -4.42,
+      0.8670454545454547,
+      4.96
+    ],
+    [
+      -4.42,
+      1.210227272727273,
+      5.12
+    ],
+    [
+      -4.42,
+      1.5534090909090912,
+      5.28
+    ],
+    [
+      -4.42,
+      1.8965909090909094,
+      5.44
+    ],
+    [
+      -4.42,
+      2.2397727272727277,
+      5.6
+    ],
+    [
+      -4.42,
+      2.5829545454545455,
+      5.76
+    ],
+    [
+      -4.42,
+      2.926136363636364,
+      5.92
+    ],
+    [
+      -4.42,
+      3.269318181818182,
+      6.08
+    ],
+    [
+      -4.42,
+      3.6125000000000007,
+      6.24
+    ],
+    [
+      -4.42,
+      3.9556818181818185,
+      6.4
+    ],
+    [
+      -4.42,
+      4.298863636363637,
+      6.56
+    ],
+    [
+      -4.42,
+      4.642045454545455,
+      6.720000000000001
+    ],
+    [
+      -4.42,
+      4.985227272727273,
+      6.88
+    ],
+    [
+      -4.42,
+      5.3284090909090915,
+      7.04
+    ]
+  ],
+  "triangle_chunks": {
+    "LeftGroundSlab_Chunk00": 108,
+    "RightFloorSlab_Chunk00": 324,
+    "LOuterFacade_Chunk00": 3240,
+    "LOuterFacade_0_DeepJamb_Chunk00": 648,
+    "LOuterFacade_0_Head_Chunk00": 324,
+    "LOuterFacade_0_Sill_Chunk00": 324,
+    "LOuterFacade_0_DarkBacking_Chunk00": 108,
+    "LOuterFacade_0_ScavengedPanel_Chunk00": 432,
+    "LOuterFacade_0_Bars_Chunk00": 216,
+    "LOuterFacade_1_DeepJamb_Chunk00": 648,
+    "LOuterFacade_1_Head_Chunk00": 324,
+    "LOuterFacade_1_Sill_Chunk00": 324,
+    "LOuterFacade_1_Pane_Chunk00": 432,
+    "LOuterFacade_1_Mullion_Chunk00": 216,
+    "LOuterFacade_2_DeepJamb_Chunk00": 648,
+    "LOuterFacade_2_Head_Chunk00": 324,
+    "LOuterFacade_2_Sill_Chunk00": 324,
+    "LOuterFacade_2_Pane_Chunk00": 432,
+    "LOuterFacade_2_Mullion_Chunk00": 216,
+    "LCourtFacade_Chunk00": 4752,
+    "LCourtFacade_0_DeepJamb_Chunk00": 648,
+    "LCourtFacade_0_Head_Chunk00": 324,
+    "LCourtFacade_1_DeepJamb_Chunk00": 648,
+    "LCourtFacade_1_Head_Chunk00": 324,
+    "LCourtFacade_1_Sill_Chunk00": 324,
+    "LCourtFacade_1_SealedRecess_Chunk00": 108,
+    "LCourtFacade_1_ShutterLath_Chunk00": 1296,
+    "LCourtFacade_1_RollHousing_Chunk00": 108,
+    "LCourtFacade_2_DeepJamb_Chunk00": 648,
+    "LCourtFacade_2_Head_Chunk00": 324,
+    "LCourtFacade_2_Sill_Chunk00": 324,
+    "LCourtFacade_2_Pane_Chunk00": 648,
+    "LCourtFacade_2_Mullion_Chunk00": 324,
+    "LCourtFacade_3_DeepJamb_Chunk00": 648,
+    "LCourtFacade_3_Head_Chunk00": 324,
+    "LCourtFacade_3_Sill_Chunk00": 324,
+    "LCourtFacade_3_DarkBacking_Chunk00": 108,
+    "LCourtFacade_3_ScavengedPanel_Chunk00": 432,
+    "LCourtFacade_3_Bars_Chunk00": 216,
+    "LCourtFacade_4_DeepJamb_Chunk00": 648,
+    "LCourtFacade_4_Head_Chunk00": 324,
+    "LEndFacade_Chunk00": 4536,
+    "LEndFacade_0_DeepJamb_Chunk00": 1296,
+    "LEndFacade_0_Head_Chunk00": 648,
+    "LEndFacade_0_Sill_Chunk00": 648,
+    "LEndFacade_0_Pane_Chunk00": 864,
+    "LEndFacade_0_Mullion_Chunk00": 432,
+    "LEndFacade_1_DeepJamb_Chunk00": 1296,
+    "LEndFacade_1_Head_Chunk00": 648,
+    "LEndFacade_1_Sill_Chunk00": 648,
+    "LEndFacade_1_SealedRecess_Chunk00": 108,
+    "LEndFacade_1_ShutterLath_Chunk00": 1404,
+    "LEndFacade_1_RollHousing_Chunk00": 108,
+    "LEndFacade_1_Pane_Chunk00": 1080,
+    "LEndFacade_1_Mullion_Chunk00": 540,
+    "LRoomSpine_Chunk00": 2916,
+    "DoorJamb_Chunk00": 3888,
+    "DoorHead_Chunk00": 1944,
+    "CacheSupport_Chunk00": 1944,
+    "LUnitDivider_Chunk00": 648,
+    "BearingPier_Chunk00": 2592,
+    "Housing_Lantern_L_Shared0_Chunk00": 108,
+    "LampMount_Chunk00": 24,
+    "Lantern_L_Shared0_Chunk00": 108,
+    "ROuterFacade_Chunk00": 3240,
+    "ROuterFacade_0_DeepJamb_Chunk00": 648,
+    "ROuterFacade_0_Head_Chunk00": 324,
+    "ROuterFacade_0_Sill_Chunk00": 324,
+    "ROuterFacade_0_Pane_Chunk00": 432,
+    "ROuterFacade_0_Mullion_Chunk00": 216,
+    "ROuterFacade_1_DeepJamb_Chunk00": 648,
+    "ROuterFacade_1_Head_Chunk00": 324,
+    "ROuterFacade_1_Sill_Chunk00": 324,
+    "ROuterFacade_1_Pane_Chunk00": 432,
+    "ROuterFacade_1_Mullion_Chunk00": 216,
+    "ROuterFacade_2_DeepJamb_Chunk00": 648,
+    "ROuterFacade_2_Head_Chunk00": 324,
+    "ROuterFacade_2_Sill_Chunk00": 324,
+    "ROuterFacade_2_DarkBacking_Chunk00": 108,
+    "ROuterFacade_2_ScavengedPanel_Chunk00": 432,
+    "ROuterFacade_2_Bars_Chunk00": 216,
+    "RCourtFacade_Chunk00": 4752,
+    "RCourtFacade_0_DeepJamb_Chunk00": 648,
+    "RCourtFacade_0_Head_Chunk00": 324,
+    "RCourtFacade_1_DeepJamb_Chunk00": 648,
+    "RCourtFacade_1_Head_Chunk00": 324,
+    "RCourtFacade_1_Sill_Chunk00": 324,
+    "RCourtFacade_1_DarkBacking_Chunk00": 216,
+    "RCourtFacade_1_ScavengedPanel_Chunk00": 864,
+    "RCourtFacade_1_Bars_Chunk00": 432,
+    "RCourtFacade_2_DeepJamb_Chunk00": 648,
+    "RCourtFacade_2_Head_Chunk00": 324,
+    "RCourtFacade_2_Sill_Chunk00": 324,
+    "RCourtFacade_2_Pane_Chunk00": 648,
+    "RCourtFacade_2_Mullion_Chunk00": 324,
+    "RCourtFacade_3_DeepJamb_Chunk00": 648,
+    "RCourtFacade_3_Head_Chunk00": 324,
+    "RCourtFacade_3_Sill_Chunk00": 324,
+    "RCourtFacade_3_DarkBacking_Chunk00": 108,
+    "RCourtFacade_3_ScavengedPanel_Chunk00": 432,
+    "RCourtFacade_3_Bars_Chunk00": 216,
+    "RCourtFacade_4_DeepJamb_Chunk00": 648,
+    "RCourtFacade_4_Head_Chunk00": 324,
+    "REndFacade_Chunk00": 4536,
+    "REndFacade_0_DeepJamb_Chunk00": 1296,
+    "REndFacade_0_Head_Chunk00": 648,
+    "REndFacade_0_Sill_Chunk00": 648,
+    "REndFacade_0_DarkBacking_Chunk00": 432,
+    "REndFacade_0_ScavengedPanel_Chunk00": 1728,
+    "REndFacade_0_Bars_Chunk00": 864,
+    "REndFacade_1_DeepJamb_Chunk00": 1296,
+    "REndFacade_1_Head_Chunk00": 648,
+    "REndFacade_1_Sill_Chunk00": 648,
+    "REndFacade_1_SealedRecess_Chunk00": 108,
+    "REndFacade_1_ShutterLath_Chunk00": 1404,
+    "REndFacade_1_RollHousing_Chunk00": 108,
+    "REndFacade_1_Pane_Chunk00": 1080,
+    "REndFacade_1_Mullion_Chunk00": 540,
+    "RRoomSpine_Chunk00": 2916,
+    "RUnitDivider_Chunk00": 648,
+    "Housing_Lantern_R_Shared0_Chunk00": 108,
+    "Lantern_R_Shared0_Chunk00": 108,
+    "StairTread_Chunk00": 4752,
+    "StairGuardPost_Chunk00": 2160,
+    "BearingStringer_Chunk00": 432,
+    "StairHandrail_Chunk00": 432,
+    "LeftSouthSlab_Chunk00": 216,
+    "LeftNorthSlab_Chunk00": 216,
+    "LeftWestSlab_Chunk00": 216,
+    "LeftEastSlab_Chunk00": 216,
+    "StairWellSidePost_Chunk00": 4752,
+    "StairWellSideRail_Chunk00": 1296,
+    "LOuterFacade_0_Pane_Chunk00": 432,
+    "LOuterFacade_0_Mullion_Chunk00": 216,
+    "LOuterFacade_2_DarkBacking_Chunk00": 108,
+    "LOuterFacade_2_ScavengedPanel_Chunk00": 432,
+    "LOuterFacade_2_Bars_Chunk00": 216,
+    "LCourtFacade_0_Sill_Chunk00": 216,
+    "LCourtFacade_0_Pane_Chunk00": 432,
+    "LCourtFacade_0_Mullion_Chunk00": 216,
+    "LCourtFacade_1_DarkBacking_Chunk00": 108,
+    "LCourtFacade_1_ScavengedPanel_Chunk00": 432,
+    "LCourtFacade_1_Bars_Chunk00": 216,
+    "LCourtFacade_3_SealedRecess_Chunk00": 216,
+    "LCourtFacade_3_ShutterLath_Chunk00": 2592,
+    "LCourtFacade_3_RollHousing_Chunk00": 216,
+    "LEndFacade_0_DarkBacking_Chunk00": 216,
+    "LEndFacade_0_ScavengedPanel_Chunk00": 864,
+    "LEndFacade_0_Bars_Chunk00": 432,
+    "Housing_Lantern_L_Shared1_Chunk00": 108,
+    "Lantern_L_Shared1_Chunk00": 108,
+    "ROuterFacade_1_DarkBacking_Chunk00": 108,
+    "ROuterFacade_1_ScavengedPanel_Chunk00": 432,
+    "ROuterFacade_1_Bars_Chunk00": 216,
+    "ROuterFacade_2_Pane_Chunk00": 432,
+    "ROuterFacade_2_Mullion_Chunk00": 216,
+    "RCourtFacade_0_Sill_Chunk00": 216,
+    "RCourtFacade_0_Pane_Chunk00": 432,
+    "RCourtFacade_0_Mullion_Chunk00": 216,
+    "RCourtFacade_1_Pane_Chunk00": 216,
+    "RCourtFacade_1_Mullion_Chunk00": 108,
+    "RCourtFacade_3_Pane_Chunk00": 432,
+    "RCourtFacade_3_Mullion_Chunk00": 216,
+    "REndFacade_0_Pane_Chunk00": 432,
+    "REndFacade_0_Mullion_Chunk00": 216,
+    "Housing_Lantern_R_Shared1_Chunk00": 108,
+    "Lantern_R_Shared1_Chunk00": 108,
+    "PlayableBridgeDeck_Chunk00": 216,
+    "BridgeSafeRailPost_Chunk00": 4320,
+    "BridgeSafeRailRail_Chunk00": 1296,
+    "BridgeBearingGirder_Chunk00": 432,
+    "BridgeWallLedger_Chunk00": 864,
+    "BridgeCompressionKnee_Chunk00": 864,
+    "WellTopGuardPost_Chunk00": 540,
+    "WellTopGuardRail_Chunk00": 324,
+    "LOuterFacade_1_DarkBacking_Chunk00": 108,
+    "LOuterFacade_1_ScavengedPanel_Chunk00": 432,
+    "LOuterFacade_1_Bars_Chunk00": 216,
+    "LCourtFacade_1_Pane_Chunk00": 216,
+    "LCourtFacade_1_Mullion_Chunk00": 108,
+    "Housing_Lantern_L_Shared2_Chunk00": 108,
+    "Lantern_L_Shared2_Chunk00": 108,
+    "ROuterFacade_0_DarkBacking_Chunk00": 108,
+    "ROuterFacade_0_ScavengedPanel_Chunk00": 432,
+    "ROuterFacade_0_Bars_Chunk00": 216,
+    "Housing_Lantern_R_Shared2_Chunk00": 108,
+    "Lantern_R_Shared2_Chunk00": 108,
+    "CourtPavedAsphalt_Chunk00": 11200,
+    "CourtSubgrade_Chunk00": 108,
+    "ActualShallowPool_Chunk00": 93,
+    "BrokenGutterCurb_Chunk00": 4536,
+    "DrainFrame_Chunk00": 864,
+    "DrainSlot_Chunk00": 384,
+    "StreetSidewalk_Chunk00": 216,
+    "ScenicCageBalcony_Chunk00": 432,
+    "CageBearingLedger_Chunk00": 432,
+    "CageWallSeat_Chunk00": 1296,
+    "CageTie_Chunk00": 1296,
+    "CageFrontGuardPost_Chunk00": 2160,
+    "CageFrontGuardRail_Chunk00": 1296,
+    "CageReturnPost_Chunk00": 1728,
+    "CageReturnRail_Chunk00": 2592,
+    "CagePatchedMetal_Chunk00": 1296,
+    "CourtServiceRiser_Chunk00": 736,
+    "PipeWallClamp_Chunk00": 5184,
+    "SalvagedAC_Chunk00": 972,
+    "ACFanRecess_Chunk00": 972,
+    "ACVentBars_Chunk00": 5832,
+    "ACLoadMount_Chunk00": 1944,
+    "CourtTransferBand_Chunk00": 1944,
+    "ShelterHalfCanopy_Chunk00": 216,
+    "CanopyWallBrace_Chunk00": 432,
+    "Blade_CourtDirectory_Chunk00": 216,
+    "BladeWallSocket_Chunk00": 432,
+    "Blade_CourtGlyph_Chunk00": 1944,
+    "Housing_Lantern_WestAdmission_Chunk00": 108,
+    "Lantern_WestAdmission_Chunk00": 108,
+    "DeadLampHousing_Chunk00": 108,
+    "DeadLampMount_Chunk00": 24,
+    "CrossCourtServiceWire_Chunk00": 6972,
+    "WireSocket_Chunk00": 4536,
+    "LaundryLine_Chunk00": 332,
+    "TornLaundryCloth_Chunk00": 12,
+    "LaundryClip_Chunk00": 864,
+    "StructuralRoof_Chunk00": 216,
+    "RaggedParapet_Chunk00": 432,
+    "BrokenSideParapet_Chunk00": 1296,
+    "RoofExtensionPost_Chunk00": 864,
+    "RoofPatchWall_Chunk00": 432,
+    "RoofMismatchedPanel_Chunk00": 3024,
+    "SlopingRoofSheet_Chunk00": 4212,
+    "RoofSheetBearing_Chunk00": 432,
+    "WaterTankBearing_Chunk00": 864,
+    "TankLeg_Chunk00": 864,
+    "TankKnee_Chunk00": 864,
+    "SteelWaterTank_Chunk00": 280,
+    "TankCap_Chunk00": 280,
+    "TankSteelBand_Chunk00": 840,
+    "TankDownpipe_Chunk00": 152,
+    "RoofUtilityFoot_Chunk00": 324,
+    "RoofHVACCase_Chunk00": 324,
+    "RoofHVACLouver_Chunk00": 1620,
+    "AntennaPad_Chunk00": 216,
+    "DeadAntenna_Chunk00": 72,
+    "AntennaReceiver_Chunk00": 648,
+    "AntennaGuy_Chunk00": 1328,
+    "RootedTrough_Chunk00": 432,
+    "TroughSoil_Chunk00": 432,
+    "IvyRootStem_Chunk00": 5340,
+    "IvyLeaf_Chunk00": 1068,
+    "GalleyBase_Chunk00": 108,
+    "GalleyDrawer_Chunk00": 324,
+    "GalleyPull_Chunk00": 324,
+    "KitchenWorktop_Chunk00": 432,
+    "SinkBottom_Chunk00": 108,
+    "SinkWall_Chunk00": 432,
+    "SinkTap_Chunk00": 76,
+    "ColdHotplateRing_Chunk00": 184,
+    "ColdPotSupport_Chunk00": 864,
+    "AbandonedCookingPot_Chunk00": 108,
+    "PotLid_Chunk00": 108,
+    "PotLidHandle_Chunk00": 108,
+    "StorageRackLeg_Chunk00": 7776,
+    "StainedShelf_Chunk00": 7776,
+    "Parcel_Chunk00": 15000,
+    "Parcel_Chunk01": 552,
+    "ParcelBand_Chunk00": 15000,
+    "ParcelBand_Chunk01": 552,
+    "FoodTin_Chunk00": 3744,
+    "TinCap_Chunk00": 3744,
+    "UtensilRail_Chunk00": 108,
+    "UtensilSupportPost_Chunk00": 216,
+    "UtensilSupportReach_Chunk00": 216,
+    "UtensilRailAnchor_Chunk00": 324,
+    "HookedUtensil_Chunk00": 132,
+    "UtensilHead_Chunk00": 132,
+    "StackedCeramicPlate_Chunk00": 276,
+    "TableTop_Chunk00": 1944,
+    "TableLeg_Chunk00": 7776,
+    "ThinPaperStack_Chunk00": 5832,
+    "TableCup_Chunk00": 2160,
+    "StoolSeat_Chunk00": 644,
+    "StoolLeg_Chunk00": 2268,
+    "Housing_Lantern_CourtKitchen_Chunk00": 108,
+    "Lantern_CourtKitchen_Chunk00": 108,
+    "Housing_Lantern_RepairRoom_Chunk00": 108,
+    "Lantern_RepairRoom_Chunk00": 108,
+    "Housing_Lantern_UpperFlat1_Chunk00": 108,
+    "Lantern_UpperFlat1_Chunk00": 108,
+    "FlatNightstand_Chunk00": 216,
+    "NightstandTop_Chunk00": 216,
+    "NightstandCup_Chunk00": 120,
+    "Housing_Lantern_UpperFlat2_Chunk00": 108,
+    "Lantern_UpperFlat2_Chunk00": 108,
+    "Housing_Lantern_StairLanding0_Chunk00": 108,
+    "Lantern_StairLanding0_Chunk00": 108,
+    "Housing_Lantern_StairLanding1_Chunk00": 108,
+    "Lantern_StairLanding1_Chunk00": 108,
+    "Donor_Bedroll_Bunk_000_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Bedroll_Bunk_001_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Bedroll_Bunk_002_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Supply_Crates_003_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_003_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_003_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_004_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_004_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_004_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_005_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_005_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_005_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Bedroll_Bunk_006_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Bedroll_Bunk_007_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Bedroll_Bunk_008_Bedroll_Bunk_Chunk00": 3331,
+    "Donor_Supply_Crates_009_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_009_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_009_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_010_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_010_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_010_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_011_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_011_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_011_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_012_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_012_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_012_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_013_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_013_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_013_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_014_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_014_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_014_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_015_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_015_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_015_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Junk_Bags_016_Junk_Bags_1_Chunk00": 9216,
+    "Donor_Junk_Bags_016_Junk_Bags_2_Chunk00": 9492,
+    "Donor_Junk_Bags_017_Junk_Bags_1_Chunk00": 9216,
+    "Donor_Junk_Bags_017_Junk_Bags_2_Chunk00": 9492,
+    "Donor_Junk_Bags_018_Junk_Bags_1_Chunk00": 9216,
+    "Donor_Junk_Bags_018_Junk_Bags_2_Chunk00": 9492,
+    "Donor_Junk_Bags_019_Junk_Bags_1_Chunk00": 9216,
+    "Donor_Junk_Bags_019_Junk_Bags_2_Chunk00": 9492,
+    "Donor_Bench_020_B_ajar_catch_tray_pile_and_stained_cloth_Chunk00": 1636,
+    "Donor_Bench_020_B_low_flat_repair_table_and_plate_backstop_Chunk00": 2928,
+    "Donor_Bench_020_flathead_screwdriver grounded retained source tool_Chunk00": 1932,
+    "Donor_Bench_020_wooden_hammer_01 grounded retained source tool_Chunk00": 2964,
+    "Donor_Bench_021_B_ajar_catch_tray_pile_and_stained_cloth_Chunk00": 1636,
+    "Donor_Bench_021_B_low_flat_repair_table_and_plate_backstop_Chunk00": 2928,
+    "Donor_Bench_021_flathead_screwdriver grounded retained source tool_Chunk00": 1932,
+    "Donor_Bench_021_wooden_hammer_01 grounded retained source tool_Chunk00": 2964,
+    "RisingDampPlinth_Chunk00": 27,
+    "SalvageCabinet_Chunk00": 108,
+    "SalvageCabinetTop_Chunk00": 108,
+    "CabinetInsetDoor_Chunk00": 216,
+    "CabinetReclaimedPull_Chunk00": 216,
+    "DentedCommunalWaterCan_Chunk00": 152,
+    "CommunalCanLid_Chunk00": 152,
+    "ReclaimedPlanterShell_Chunk00": 324,
+    "WetPlanterSoil_Chunk00": 324,
+    "RootedPlantStem_Chunk00": 3200,
+    "PlanterLeaf_Chunk00": 640,
+    "Donor_Supply_Crates_022_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_022_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_022_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_023_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_023_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_023_Supply_Crates_3_Chunk00": 4705,
+    "Donor_Supply_Crates_024_Supply_Crates_1_Chunk00": 12347,
+    "Donor_Supply_Crates_024_Supply_Crates_2_Chunk00": 10476,
+    "Donor_Supply_Crates_024_Supply_Crates_3_Chunk00": 4705,
+    "PatchEaveSheet_Chunk00": 648,
+    "PatchEaveBracket_Chunk00": 216,
+    "PlenumSocket_Chunk00": 216,
+    "SalvagedVentPlenum_Chunk00": 108,
+    "PlenumLouver_Chunk00": 756,
+    "DuctBearingPad_Chunk00": 324,
+    "DuctFoot_Chunk00": 324,
+    "RoofServiceDuct_Chunk00": 108,
+    "RoofServiceDuctElbow_Chunk00": 108,
+    "DuctJointFlange_Chunk00": 324,
+    "RoofPatchSupport_Chunk00": 648,
+    "AsymmetricRoofWindbreak_Chunk00": 324
+  },
+  "maps": [
+    {
+      "file": "ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_ribbed_precast_cement_cladding/ribbed_precast_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "dirty_glass_cracked_albedo.png",
+      "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "dirty_glass_cracked_normal_gl.png",
+      "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "dirty_glass_cracked_roughness.png",
+      "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_dirty_glass_cracked/dirty_glass_cracked_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "needle_concrete_damp_albedo.png",
+      "sha256": "af632dda9cfbbf3ea28e6a85b493053e684d6ea7a717a962437fe23d5f6cd0a6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_albedo.png",
+      "source_sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "colorspace": "sRGB",
+      "linear_gain": 0.47
+    },
+    {
+      "file": "mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_mossy_concrete_wall/mossy_concrete_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_corroded_steel_plate/corroded_steel_plate_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_albedo.png",
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rusted_corrugated_metal_normal_gl.png",
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_roughness.png",
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rusted_corrugated_metal/rusted_corrugated_metal_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_futuristic_composite_wall_panels/futuristic_composite_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "fabric_mold_carpet_albedo.png",
+      "sha256": "152cdc7276df01fb514338d456f3363026ac0f8aafcbdd0a078f522353fe8973",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_fabric_mold_carpet/fabric_mold_carpet_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "fabric_mold_carpet_normal_gl.png",
+      "sha256": "d8a5589659e189254304016f775053e6dad29b24fc727dc53054ce85f027c13f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_fabric_mold_carpet/fabric_mold_carpet_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "fabric_mold_carpet_roughness.png",
+      "sha256": "5c066a7e56967b57436c6440254ba4dddb7e801ee384c97e03498448f8f36868",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_fabric_mold_carpet/fabric_mold_carpet_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_painted_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "worn_painted_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_painted_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_painted_metal_panel_worn/worn_painted_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "needle_asphalt02_damp_albedo.png",
+      "sha256": "362da7c76c0b6c130c1cdd1255857ee0a32848d41def52f3bf48a22d67411e39",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "bld_rail_siding/candidate_dead_rail_canyon_r2/asphalt02_calibrated_albedo.png",
+      "source_sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "colorspace": "sRGB",
+      "linear_gain": 0.52
+    },
+    {
+      "file": "input_nor_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_wet_cracked_asphalt/input_nor_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "input_rough.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_wet_cracked_asphalt/input_rough.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "diamond_albedo.png",
+      "sha256": "495d2d0e01ed31a142bdde0c09bcc498b860a0e35ac832feaba43260869273e0",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/diamond_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "diamond_normal_gl.png",
+      "sha256": "7be2645b99e43f77cfee4a4f8089910d4035df65be8c8c3e9ad03f409cb49eb4",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/diamond_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "diamond_roughness.png",
+      "sha256": "a372ae82c614807d9b110fef0011f6026b4363b88a9b94816e22062c103d33dc",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/diamond_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rotted_wood_planks_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rotted_wood_planks_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rotted_wood_planks_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_rotted_wood_planks/rotted_wood_planks_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "stained_ceramic_tile_albedo.png",
+      "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_stained_ceramic_tile/stained_ceramic_tile_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "stained_ceramic_tile_normal_gl.png",
+      "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_stained_ceramic_tile/stained_ceramic_tile_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "stained_ceramic_tile_roughness.png",
+      "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_stained_ceramic_tile/stained_ceramic_tile_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "wooden_hammer_01_albedo.jpg",
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/wooden_hammer_01_albedo.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "wooden_hammer_01_normal_gl.exr",
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/wooden_hammer_01_normal_gl.exr",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "wooden_hammer_01_roughness.exr",
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/wooden_hammer_01_roughness.exr",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "flathead_screwdriver_albedo.jpg",
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/flathead_screwdriver_albedo.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "flathead_screwdriver_normal_gl.exr",
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/flathead_screwdriver_normal_gl.exr",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "flathead_screwdriver_roughness.exr",
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "prop_workshop_bench_and_tools/flathead_screwdriver_roughness.exr",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "broken_terrazzo_floor_albedo.png",
+      "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "broken_terrazzo_floor_normal_gl.png",
+      "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "broken_terrazzo_floor_roughness.png",
+      "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_broken_terrazzo_floor/broken_terrazzo_floor_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_albedo.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_normal_gl.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "size": [
+        2048,
+        2048
+      ],
+      "source_relative": "mat_water_stained_plaster/water_stained_plaster_roughness.png",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "native_bindings": {
+    "Ribbed precast cement": [
+      {
+        "file": "ribbed_precast_albedo.png",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_normal_gl.png",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_roughness.png",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Opaque damaged service window backed pane": [
+      {
+        "file": "dirty_glass_cracked_albedo.png",
+        "sha256": "33b11e841236c94641b97692d220609ad67adfeb851aed10b135184c25dcc5b0",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "dirty_glass_cracked_normal_gl.png",
+        "sha256": "4cc875b5d0c5526756da72da9465d5240c8d8767c67b979d9bc4a38b6792e178",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "dirty_glass_cracked_roughness.png",
+        "sha256": "5bf7ec8162ada2ae865980337eaebb59e099c6b46fa7c7715903e855ade9a2e7",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Lower saturated cast concrete": [
+      {
+        "file": "needle_concrete_damp_albedo.png",
+        "sha256": "af632dda9cfbbf3ea28e6a85b493053e684d6ea7a717a962437fe23d5f6cd0a6",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Damp cast concrete": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Oxidized steel": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Rusted corrugation": [
+      {
+        "file": "rusted_corrugated_metal_albedo.png",
+        "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_normal_gl.png",
+        "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_roughness.png",
+        "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Institutional charcoal service composite": [
+      {
+        "file": "futuristic_composite_albedo.png",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "futuristic_composite_normal_gl.png",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "futuristic_composite_roughness.png",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Damp reclaimed textile": [
+      {
+        "file": "fabric_mold_carpet_albedo.png",
+        "sha256": "152cdc7276df01fb514338d456f3363026ac0f8aafcbdd0a078f522353fe8973",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "fabric_mold_carpet_normal_gl.png",
+        "sha256": "d8a5589659e189254304016f775053e6dad29b24fc727dc53054ce85f027c13f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "fabric_mold_carpet_roughness.png",
+        "sha256": "5c066a7e56967b57436c6440254ba4dddb7e801ee384c97e03498448f8f36868",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Reclaimed painted panel": [
+      {
+        "file": "worn_painted_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Court Asphalt02 dark damp aggregate": [
+      {
+        "file": "needle_asphalt02_damp_albedo.png",
+        "sha256": "362da7c76c0b6c130c1cdd1255857ee0a32848d41def52f3bf48a22d67411e39",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "input_nor_gl.png",
+        "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "input_rough.png",
+        "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Steel.001": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Diamond": [
+      {
+        "file": "diamond_albedo.png",
+        "sha256": "495d2d0e01ed31a142bdde0c09bcc498b860a0e35ac832feaba43260869273e0",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "diamond_normal_gl.png",
+        "sha256": "7be2645b99e43f77cfee4a4f8089910d4035df65be8c8c3e9ad03f409cb49eb4",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "diamond_roughness.png",
+        "sha256": "a372ae82c614807d9b110fef0011f6026b4363b88a9b94816e22062c103d33dc",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Retrieved shutter boards": [
+      {
+        "file": "rotted_wood_planks_albedo.png",
+        "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_normal_gl.png",
+        "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_roughness.png",
+        "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Stained sanitary ceramic": [
+      {
+        "file": "stained_ceramic_tile_albedo.png",
+        "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "stained_ceramic_tile_normal_gl.png",
+        "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "stained_ceramic_tile_roughness.png",
+        "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "wooden_hammer_01": [
+      {
+        "file": "wooden_hammer_01_albedo.jpg",
+        "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "wooden_hammer_01_normal_gl.exr",
+        "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "wooden_hammer_01_roughness.exr",
+        "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "flathead_screwdriver": [
+      {
+        "file": "flathead_screwdriver_albedo.jpg",
+        "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "flathead_screwdriver_normal_gl.exr",
+        "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "flathead_screwdriver_roughness.exr",
+        "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Worn.001": [
+      {
+        "file": "worn_painted_albedo.png",
+        "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Masonry": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Broken civic aggregate terrazzo": [
+      {
+        "file": "broken_terrazzo_floor_albedo.png",
+        "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "broken_terrazzo_floor_normal_gl.png",
+        "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "broken_terrazzo_floor_roughness.png",
+        "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Wood": [
+      {
+        "file": "rotted_wood_planks_albedo.png",
+        "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_normal_gl.png",
+        "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rotted_wood_planks_roughness.png",
+        "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Water-stained plaster": [
+      {
+        "file": "water_stained_plaster_albedo.png",
+        "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "water_stained_plaster_normal_gl.png",
+        "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "water_stained_plaster_roughness.png",
+        "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ]
+  },
+  "donor_mesh_placements": [
+    {
+      "tag": "Donor_Bedroll_Bunk_000",
+      "role": "interior",
+      "at": [
+        -12.25,
+        -8.0,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.694999694824219,
+          -9.024999618530273,
+          3.5199999809265137
+        ],
+        [
+          -11.66400146484375,
+          -6.974999904632568,
+          4.179999828338623
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bedroll_Bunk_001",
+      "role": "interior",
+      "at": [
+        -12.12,
+        -0.42,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.5649995803833,
+          -1.4450000524520874,
+          3.5199999809265137
+        ],
+        [
+          -11.534000396728516,
+          0.6050000190734863,
+          4.179999828338623
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bedroll_Bunk_002",
+      "role": "interior",
+      "at": [
+        12.78,
+        8.1,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.194000244140625,
+          7.075000286102295,
+          3.5199999809265137
+        ],
+        [
+          13.22499942779541,
+          9.125,
+          4.179999828338623
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_003",
+      "role": "interior",
+      "at": [
+        -12.25,
+        9.65,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.59689998626709,
+          9.410170555114746,
+          3.5199999809265137
+        ],
+        [
+          -10.918537139892578,
+          10.04564094543457,
+          4.019999980926514
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_004",
+      "role": "interior",
+      "at": [
+        12.65,
+        -9.8,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.364999771118164,
+          -10.140000343322754,
+          3.5199999809265137
+        ],
+        [
+          12.894999504089355,
+          -8.475000381469727,
+          4.019999980926514
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_005",
+      "role": "interior",
+      "at": [
+        11.8,
+        1.85,
+        3.52
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          11.460000038146973,
+          1.6050000190734863,
+          3.5199999809265137
+        ],
+        [
+          13.125,
+          2.135000228881836,
+          4.019999980926514
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bedroll_Bunk_006",
+      "role": "interior",
+      "at": [
+        -12.25,
+        -8.0,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.694999694824219,
+          -9.024999618530273,
+          7.039999961853027
+        ],
+        [
+          -11.66400146484375,
+          -6.974999904632568,
+          7.699999809265137
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bedroll_Bunk_007",
+      "role": "interior",
+      "at": [
+        -12.12,
+        -0.42,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.5649995803833,
+          -1.4450000524520874,
+          7.039999961853027
+        ],
+        [
+          -11.534000396728516,
+          0.6050000190734863,
+          7.699999809265137
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bedroll_Bunk_008",
+      "role": "interior",
+      "at": [
+        12.78,
+        8.1,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.194000244140625,
+          7.075000286102295,
+          7.039999961853027
+        ],
+        [
+          13.22499942779541,
+          9.125,
+          7.699999809265137
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_009",
+      "role": "interior",
+      "at": [
+        -12.25,
+        9.65,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.59689998626709,
+          9.410170555114746,
+          7.039999961853027
+        ],
+        [
+          -10.918537139892578,
+          10.04564094543457,
+          7.539999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_010",
+      "role": "interior",
+      "at": [
+        12.65,
+        -9.8,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.364999771118164,
+          -10.140000343322754,
+          7.039999961853027
+        ],
+        [
+          12.894999504089355,
+          -8.475000381469727,
+          7.539999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_011",
+      "role": "interior",
+      "at": [
+        11.8,
+        1.85,
+        7.04
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          11.460000038146973,
+          1.6050000190734863,
+          7.039999961853027
+        ],
+        [
+          13.125,
+          2.135000228881836,
+          7.539999961853027
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_012",
+      "role": "interior",
+      "at": [
+        -12.45,
+        8.95,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.789999961853027,
+          8.704999923706055,
+          0.0
+        ],
+        [
+          -11.125,
+          9.234999656677246,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_013",
+      "role": "interior",
+      "at": [
+        12.6,
+        7.23,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.253705024719238,
+          6.834958076477051,
+          0.0
+        ],
+        [
+          13.944225311279297,
+          7.504199028015137,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_014",
+      "role": "interior",
+      "at": [
+        12.4,
+        -1.91,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          12.114999771118164,
+          -2.25,
+          0.0
+        ],
+        [
+          12.644999504089355,
+          -0.5850000381469727,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_015",
+      "role": "interior",
+      "at": [
+        -12.3,
+        1.76,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -12.640000343322754,
+          1.5149999856948853,
+          0.0
+        ],
+        [
+          -10.975000381469727,
+          2.0450000762939453,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Junk_Bags_016",
+      "role": "shell",
+      "at": [
+        -2.26,
+        -10.3,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -2.6825668811798096,
+          -10.63839340209961,
+          0.0
+        ],
+        [
+          -1.8972222805023193,
+          -10.028884887695312,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Junk_Bags_017",
+      "role": "shell",
+      "at": [
+        2.25,
+        -5.84,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          1.8036236763000488,
+          -6.225043773651123,
+          0.0
+        ],
+        [
+          2.6400279998779297,
+          -5.420975685119629,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Junk_Bags_018",
+      "role": "shell",
+      "at": [
+        2.3,
+        6.18,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          1.8817938566207886,
+          5.847747325897217,
+          0.0
+        ],
+        [
+          2.6656699180603027,
+          6.454451084136963,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Junk_Bags_019",
+      "role": "shell",
+      "at": [
+        -2.35,
+        9.82,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -2.734999895095825,
+          9.505000114440918,
+          0.0
+        ],
+        [
+          -1.9649999141693115,
+          10.135000228881836,
+          0.6399999856948853
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bench_020",
+      "role": "interior",
+      "at": [
+        12.88,
+        -10.2,
+        0.003
+      ],
+      "from": "B_corner_salvage_table_with_ajar_catch_tray.fbx",
+      "expected_world_bounds": [
+        [
+          12.48799991607666,
+          -11.029999732971191,
+          -2.3283064365386963e-09
+        ],
+        [
+          13.272000312805176,
+          -9.369999885559082,
+          1.1725000143051147
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Bench_021",
+      "role": "interior",
+      "at": [
+        12.86,
+        8.95,
+        3.523
+      ],
+      "from": "B_corner_salvage_table_with_ajar_catch_tray.fbx",
+      "expected_world_bounds": [
+        [
+          12.467999458312988,
+          8.119999885559082,
+          3.5199999809265137
+        ],
+        [
+          13.251999855041504,
+          9.779999732971191,
+          4.692500114440918
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_022",
+      "role": "shell",
+      "at": [
+        2.25,
+        1.95,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          1.9658621549606323,
+          1.610073447227478,
+          0.0
+        ],
+        [
+          2.495798110961914,
+          3.274970769882202,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_023",
+      "role": "shell",
+      "at": [
+        -2.3,
+        -5.95,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          -2.5841379165649414,
+          -6.289926528930664,
+          0.0
+        ],
+        [
+          -2.05420184135437,
+          -4.62502908706665,
+          0.5
+        ]
+      ]
+    },
+    {
+      "tag": "Donor_Supply_Crates_024",
+      "role": "shell",
+      "at": [
+        2.31,
+        5.9,
+        0
+      ],
+      "from": "caretaker_camp_kit.fbx",
+      "expected_world_bounds": [
+        [
+          1.957862377166748,
+          5.6002655029296875,
+          0.0
+        ],
+        [
+          3.6154918670654297,
+          6.610459804534912,
+          0.5
+        ]
+      ]
+    }
+  ],
+  "direct_packing_repairs": {
+    "zero_area_bevel_triangles_removed": 0,
+    "degenerate_uv_triangles_reprojected": 0
+  },
+  "preflight_sha": "69b099f809b6147017ea6a15a4820baf3d152e9d3eb8d019c2bdd904d424242d",
+  "review_context_excluded": true
+}
