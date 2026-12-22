@@ -1,22 +1,22 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 92,
+  "queue_done_cutoff": 93,
   "queue_total": 129,
-  "eligible_finished_jobs": 73,
-  "image_count": 125,
+  "eligible_finished_jobs": 74,
+  "image_count": 128,
   "jobs_by_kind": {
     "building": 24,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 2
+    "outdoor": 3
   },
   "images_by_kind": {
     "building": 72,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 6
+    "outdoor": 9
   },
   "source_dependencies": [
     {
@@ -83,6 +83,11 @@
       "source": "v011",
       "physical_index_path": "snapshot_versions/v011/progress/v011/index.json",
       "sha256": "2768feea99bb4e1a84f39569a6afde9140ba9ef097b5bd69332e3eaadc3731d9"
+    },
+    {
+      "source": "v012",
+      "physical_index_path": "snapshot_versions/v012/progress/v012/index.json",
+      "sha256": "b86c45a25ddd4cf1ec56b7c4ad8629c2c8b3d41909c8d6f9a96c789b9c24c602"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -106,7 +111,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 37,
+  "unfinished_at_cutoff": 36,
   "images": [
     {
       "version": "v007",
@@ -1893,9 +1898,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical modular building baseline; HERO RETURN ~49/100; substantial runtime fragmentation (1877 mesh chunks, 213964 tris) and 16 actual 1K donor maps; consolidation/LOD/collision/performance needed; no Studio runtime acceptance"
+    },
+    {
+      "version": "v012",
+      "source_path": "snapshot_versions/v012/blender/dot_queue_out/bld_vacant_lot/preview_r2_gate_eye.png",
+      "source_index": "snapshot_versions/v012/progress/v012/index.json",
+      "sha256": "207db1e4ecc8c6e398a018aead98153c495432704a6db1d8e8e6ab9769b3af26",
+      "bytes": 2966053,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "canonical_receipt_sha256": "c25428ff78189ac9bd02ba7a054f8766c09757681fd2c7ff7bd94db9e110eae5",
+      "job_id": "bld_vacant_lot",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_vacant_lot/preview_r2_gate_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular static outdoor baseline; HERO RETURN 44/100; 180 mesh chunks, 252840 tris, 67 actual 2K maps; playable integration requires runtime collider and performance/LOD verification; no Studio runtime acceptance"
+    },
+    {
+      "version": "v012",
+      "source_path": "snapshot_versions/v012/blender/dot_queue_out/bld_vacant_lot/preview_r2_wide_lot.png",
+      "source_index": "snapshot_versions/v012/progress/v012/index.json",
+      "sha256": "127dd669b337c7e7b5858642832d58583d9dd3d40aefea0cb91c3915d2a58c95",
+      "bytes": 3109574,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "canonical_receipt_sha256": "c25428ff78189ac9bd02ba7a054f8766c09757681fd2c7ff7bd94db9e110eae5",
+      "job_id": "bld_vacant_lot",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_vacant_lot/preview_r2_wide_lot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular static outdoor baseline; HERO RETURN 44/100; 180 mesh chunks, 252840 tris, 67 actual 2K maps; playable integration requires runtime collider and performance/LOD verification; no Studio runtime acceptance"
+    },
+    {
+      "version": "v012",
+      "source_path": "snapshot_versions/v012/blender/dot_queue_out/bld_vacant_lot/preview_r2_collapse_detail.png",
+      "source_index": "snapshot_versions/v012/progress/v012/index.json",
+      "sha256": "8dbabc37dd170f8e8c35e741fef12fea322a83805a66e5d0b5001823df62a296",
+      "bytes": 3125429,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "canonical_receipt_sha256": "c25428ff78189ac9bd02ba7a054f8766c09757681fd2c7ff7bd94db9e110eae5",
+      "job_id": "bld_vacant_lot",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_vacant_lot/preview_r2_collapse_detail.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular static outdoor baseline; HERO RETURN 44/100; 180 mesh chunks, 252840 tris, 67 actual 2K maps; playable integration requires runtime collider and performance/LOD verification; no Studio runtime acceptance"
     }
   ],
-  "readme_sha256": "9c0a4b1dd83dcf3c1a4602a6f62a1f0014a6bd69a10ce25b819ded9278cddc3a",
+  "readme_sha256": "303e1047deb206460882ab91c106625da65424e2976c56e52fd3bc9c02e5e5e6",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

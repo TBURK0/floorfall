@@ -1,0 +1,1372 @@
+{
+  "asset": "Ashgate Scrap Cut",
+  "kind": "outdoor",
+  "units": "m",
+  "up": "Z",
+  "origin_m": [
+    0,
+    0,
+    0
+  ],
+  "lot_m": [
+    48,
+    24
+  ],
+  "state": "one targeted physical support repair; fresh reimport pending",
+  "markers": [
+    {
+      "name": "Lantern_west_gate_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        -22.55,
+        0.3,
+        2.67
+      ]
+    },
+    {
+      "name": "Lantern_salvage_nook_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        0.2,
+        9.0,
+        3.05
+      ]
+    },
+    {
+      "name": "Lantern_collapse_glow",
+      "kind": "pale-yellow practical",
+      "position_m": [
+        -13.85,
+        -10.12,
+        2.77
+      ]
+    },
+    {
+      "name": "West_entry",
+      "kind": "outdoor_access",
+      "position_m": [
+        -23.0,
+        -3.15,
+        0
+      ]
+    },
+    {
+      "name": "East_exit",
+      "kind": "outdoor_access",
+      "position_m": [
+        23.0,
+        -3.04,
+        0
+      ]
+    },
+    {
+      "name": "Salvage_spur",
+      "kind": "outdoor_access",
+      "position_m": [
+        -4.5,
+        -0.4,
+        0
+      ]
+    }
+  ],
+  "declared_routes": {
+    "west_to_east": [
+      [
+        -23.7,
+        -3.15,
+        0
+      ],
+      [
+        -21.8,
+        -3.15,
+        0
+      ],
+      [
+        -16,
+        -3.15,
+        0
+      ],
+      [
+        -8.2,
+        -3.35,
+        0
+      ],
+      [
+        -1,
+        -3.8,
+        0
+      ],
+      [
+        8,
+        -3.35,
+        0
+      ],
+      [
+        16,
+        -3.04,
+        0
+      ],
+      [
+        23.7,
+        -3.04,
+        0
+      ]
+    ],
+    "salvage_spur": [
+      [
+        -4.5,
+        -3.6,
+        0
+      ],
+      [
+        -4.5,
+        -0.4,
+        0
+      ],
+      [
+        -4.5,
+        3.5,
+        0.036
+      ],
+      [
+        -4.5,
+        5.5,
+        0.036
+      ],
+      [
+        0.0,
+        5.5,
+        0.036
+      ]
+    ]
+  },
+  "donor_receipts": [
+    {
+      "file": "B_half_open_damaged_freight_container.fbx",
+      "anchor": null,
+      "label": "West_cargo_shell",
+      "location_m": [
+        -10.9,
+        5.35,
+        -0.008
+      ],
+      "rotation_rad": -1.2107963267948967,
+      "source_meshes": 2,
+      "kept_triangles": 12676,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "B_half_open_damaged_freight_container.fbx",
+      "anchor": null,
+      "label": "East_cargo_shell",
+      "location_m": [
+        9.2,
+        5.95,
+        -0.008
+      ],
+      "rotation_rad": -1.4607963267948965,
+      "source_meshes": 2,
+      "kept_triangles": 12676,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "A_ceiling_debris_low_spill.fbx",
+      "anchor": null,
+      "label": "West_entry_scanned_rubble",
+      "location_m": [
+        -20,
+        -6.8,
+        0.026
+      ],
+      "rotation_rad": 0.23,
+      "source_meshes": 3,
+      "kept_triangles": 12802,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "A_ceiling_debris_low_spill.fbx",
+      "anchor": null,
+      "label": "South_debris_cluster",
+      "location_m": [
+        -7,
+        -7.3,
+        0.026
+      ],
+      "rotation_rad": 1.31,
+      "source_meshes": 3,
+      "kept_triangles": 12802,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "B_ceiling_debris_grid_and_stack.fbx",
+      "anchor": null,
+      "label": "South_mid_failure_debris",
+      "location_m": [
+        3.4,
+        -8.05,
+        0.025
+      ],
+      "rotation_rad": -0.36,
+      "source_meshes": 3,
+      "kept_triangles": 13515,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "B_ceiling_debris_grid_and_stack.fbx",
+      "anchor": null,
+      "label": "East_failure_debris",
+      "location_m": [
+        14.8,
+        -6.9,
+        0.025
+      ],
+      "rotation_rad": 0.65,
+      "source_meshes": 3,
+      "kept_triangles": 13515,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "A_half_open_sector_dumpster.fbx",
+      "anchor": null,
+      "label": "West_open_waste_hopper",
+      "location_m": [
+        -19.2,
+        0.48,
+        0.014
+      ],
+      "rotation_rad": 0.12,
+      "source_meshes": 3,
+      "kept_triangles": 12526,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "A_half_open_sector_dumpster.fbx",
+      "anchor": null,
+      "label": "East_open_waste_hopper",
+      "location_m": [
+        15.0,
+        0.65,
+        0.014
+      ],
+      "rotation_rad": -0.6,
+      "source_meshes": 3,
+      "kept_triangles": 12526,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "B_fluted_bin_pair.fbx",
+      "anchor": null,
+      "label": "Dead_metal_bins",
+      "location_m": [
+        18.6,
+        0.32,
+        0.012
+      ],
+      "rotation_rad": 0.8,
+      "source_meshes": 3,
+      "kept_triangles": 16448,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "vegetation_r4.fbx",
+      "anchor": "Slab_RootIntrusion_Module_Origin",
+      "label": "Intrusive_dead_tree",
+      "location_m": [
+        21.0,
+        4.45,
+        0.025
+      ],
+      "rotation_rad": 0.45,
+      "source_meshes": 14,
+      "kept_triangles": 1244,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "vegetation_r4.fbx",
+      "anchor": "Flooded_Planter_Module_Origin",
+      "label": "North_fern_from_salvage",
+      "location_m": [
+        5.3,
+        8.65,
+        0.036
+      ],
+      "rotation_rad": -0.28,
+      "source_meshes": 112,
+      "kept_triangles": 2716,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "vegetation_r4.fbx",
+      "anchor": "Ledge_Ivy_Module_Origin",
+      "label": "North_service_ivy",
+      "location_m": [
+        -20.1,
+        10.72,
+        3.6
+      ],
+      "rotation_rad": 0,
+      "source_meshes": 381,
+      "kept_triangles": 16204,
+      "discarded_near_zero_triangles": 0
+    },
+    {
+      "file": "A_corner_repair_bench_vice_and_hand_tools.fbx",
+      "anchor": null,
+      "label": "Foreground_authentic_vice_bench",
+      "location_m": [
+        -15.1,
+        0.36,
+        0.037
+      ],
+      "rotation_rad": 0.08,
+      "source_meshes": 5,
+      "kept_triangles": 12556,
+      "discarded_near_zero_triangles": 0
+    }
+  ],
+  "mesh_audit": {
+    "West_cargo_shell_Steel_00": {
+      "triangles": 2568,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_cargo_shell_Cargo_00": {
+      "triangles": 7392,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_cargo_shell_Wood_00": {
+      "triangles": 572,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_cargo_shell_Trim_00": {
+      "triangles": 2000,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_cargo_shell_Unlit dingy bone paint_00": {
+      "triangles": 144,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_cargo_shell_Steel_00": {
+      "triangles": 2568,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_cargo_shell_Cargo_00": {
+      "triangles": 7392,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_cargo_shell_Wood_00": {
+      "triangles": 572,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_cargo_shell_Trim_00": {
+      "triangles": 2000,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_cargo_shell_Unlit dingy bone paint_00": {
+      "triangles": 144,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_entry_scanned_rubble_Localized oxidized suspension track_00": {
+      "triangles": 924,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_entry_scanned_rubble_Unpainted dark foil and wet substrate_00": {
+      "triangles": 33,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_entry_scanned_rubble_Crushed exposed acoustic core_00": {
+      "triangles": 270,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_entry_scanned_rubble_Damp gypsum face and mineral bloom_00": {
+      "triangles": 1163,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_entry_scanned_rubble_Ground chipped irregular rubble aggregate_00": {
+      "triangles": 10412,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_debris_cluster_Localized oxidized suspension track_00": {
+      "triangles": 924,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_debris_cluster_Unpainted dark foil and wet substrate_00": {
+      "triangles": 33,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_debris_cluster_Crushed exposed acoustic core_00": {
+      "triangles": 270,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_debris_cluster_Damp gypsum face and mineral bloom_00": {
+      "triangles": 1163,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_debris_cluster_Ground chipped irregular rubble aggregate_00": {
+      "triangles": 10412,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_mid_failure_debris_Localized oxidized suspension track.001_00": {
+      "triangles": 924,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_mid_failure_debris_Unpainted dark foil and wet substrate.001_00": {
+      "triangles": 38,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_mid_failure_debris_Crushed exposed acoustic core.001_00": {
+      "triangles": 312,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_mid_failure_debris_Damp gypsum face and mineral bloom.001_00": {
+      "triangles": 1360,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "South_mid_failure_debris_Ground chipped irregular rubble aggregate.001_00": {
+      "triangles": 10881,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_failure_debris_Localized oxidized suspension track.001_00": {
+      "triangles": 924,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_failure_debris_Unpainted dark foil and wet substrate.001_00": {
+      "triangles": 38,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_failure_debris_Crushed exposed acoustic core.001_00": {
+      "triangles": 312,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_failure_debris_Damp gypsum face and mineral bloom.001_00": {
+      "triangles": 1360,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_failure_debris_Ground chipped irregular rubble aggregate.001_00": {
+      "triangles": 10881,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Dull torn PET and rubber_00": {
+      "triangles": 2000,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Dented weathered dark fleet steel_00": {
+      "triangles": 6400,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Unpowered sooted insert and base backing_00": {
+      "triangles": 590,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Dark stained unmarked utility enamel_00": {
+      "triangles": 1292,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Wrinkled damp waste plastic_00": {
+      "triangles": 1812,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "West_open_waste_hopper_Wet frayed web strip_00": {
+      "triangles": 432,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Dull torn PET and rubber_00": {
+      "triangles": 2000,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Dented weathered dark fleet steel_00": {
+      "triangles": 6400,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Unpowered sooted insert and base backing_00": {
+      "triangles": 590,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Dark stained unmarked utility enamel_00": {
+      "triangles": 1292,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Wrinkled damp waste plastic_00": {
+      "triangles": 1812,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "East_open_waste_hopper_Wet frayed web strip_00": {
+      "triangles": 432,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_metal_bins_Retained original fluted galvanized steel_00": {
+      "triangles": 6428,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_metal_bins_Retained original oxidized can_00": {
+      "triangles": 7532,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_metal_bins_Wrinkled damp waste plastic.001_00": {
+      "triangles": 1812,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_metal_bins_Wet frayed web strip.001_00": {
+      "triangles": 500,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_metal_bins_Unpowered sooted insert and base backing.001_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Intrusive_dead_tree_Fibrous weathered bark_00": {
+      "triangles": 680,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Intrusive_dead_tree_Bank dirt and aggregate_00": {
+      "triangles": 188,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Intrusive_dead_tree_Old moss cement_00": {
+      "triangles": 376,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_fern_from_salvage_Old moss cement_00": {
+      "triangles": 752,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_fern_from_salvage_Dark olive fern frond_00": {
+      "triangles": 1400,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_fern_from_salvage_Bank dirt and aggregate_00": {
+      "triangles": 188,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_fern_from_salvage_Oxidized planter_00": {
+      "triangles": 188,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_fern_from_salvage_Shallow stagnant water_00": {
+      "triangles": 188,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Ivy damp senescent_00": {
+      "triangles": 624,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Ivy muted mature_00": {
+      "triangles": 3552,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Ivy shadow olive_00": {
+      "triangles": 1392,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Old moss cement_00": {
+      "triangles": 188,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Ivy understated midrib_00": {
+      "triangles": 4640,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Ivy/Moss wet cutout_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_ivy_Fibrous weathered bark_00": {
+      "triangles": 5720,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_Worn_00": {
+      "triangles": 132,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_Steel.001_00": {
+      "triangles": 4072,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_Cloth_00": {
+      "triangles": 284,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_Masonry_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_Wood.001_00": {
+      "triangles": 788,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_bench_vice_01_00": {
+      "triangles": 1944,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_flathead_screwdriver_00": {
+      "triangles": 1978,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_authentic_vice_bench_wooden_hammer_01_00": {
+      "triangles": 3182,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lot_continuous_grade_Ashgate dark Asphalt02_00": {
+      "triangles": 12,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Contaminated_edge_apron_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "True_angular_concrete_spalls_Compacted dirty aggregate_00": {
+      "triangles": 1846,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "True_angular_concrete_spalls_Damp precast_00": {
+      "triangles": 5382,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Broken_south_party_wall_Cement ribs_00": {
+      "triangles": 220,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Residual_wall_capping_Damp precast_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Exposed_wall_rebar_Corroded steel_00": {
+      "triangles": 704,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Broken_south_party_wall_Damp precast_00": {
+      "triangles": 132,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Collapsed_precast_panel_Damp precast_00": {
+      "triangles": 336,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Embedded_panel_rebar_Corroded steel_00": {
+      "triangles": 864,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Exposed_surface_aggregate_Compacted dirty aggregate_00": {
+      "triangles": 384,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Panel_ground_bearing_shoe_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Remaining_structural_column_Damp precast_00": {
+      "triangles": 220,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Column_base_shoe_Damp precast_00": {
+      "triangles": 220,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Remaining_frame_beam_Damp precast_00": {
+      "triangles": 132,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Broken_cantilever_floor_remnant_Damp precast_00": {
+      "triangles": 220,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Cantilever_snapped_steel_Corroded steel_00": {
+      "triangles": 540,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Scrap_rack_concrete_foot_Damp precast_00": {
+      "triangles": 440,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Scrap_rack_upright_Corroded steel_00": {
+      "triangles": 440,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Salvage_carrier_horizontal_Corroded steel_00": {
+      "triangles": 660,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Stacked_dented_plate_Old olive steel_00": {
+      "triangles": 1320,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Pipe_stack_concrete_sleepers_Damp precast_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Dead_scavenged_pipe_stack_Corroded steel_00": {
+      "triangles": 2576,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_battered_service_wall_Cement ribs_00": {
+      "triangles": 220,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_cap_and_patch_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_utility_buttress_Damp precast_00": {
+      "triangles": 704,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_wall_runoff_conduit_Corroded steel_00": {
+      "triangles": 1088,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_service_documented_panel_Composite cladding_00": {
+      "triangles": 704,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_panel_frame_Corroded steel_00": {
+      "triangles": 1408,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_real_louvers_Corroded steel_00": {
+      "triangles": 2112,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_battered_service_wall_Damp precast_00": {
+      "triangles": 132,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_repair_column_foot_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_repair_column_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_repair_brace_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_awning_repaired_panels_Old olive steel_00": {
+      "triangles": 440,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Salvaged_sorting_bench_Corroded steel_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Bench_leg_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Bench_low_storage_shelf_Old olive steel_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Real_sorting_tray_Corroded steel_00": {
+      "triangles": 264,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Drain_trough_bottom_Compacted dirty aggregate_00": {
+      "triangles": 132,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Drain_trough_long_lip_Damp precast_00": {
+      "triangles": 264,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Drain_trough_end_lip_Damp precast_00": {
+      "triangles": 264,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Drain_contained_water_surface_Contained stagnant runoff_00": {
+      "triangles": 36,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Salvage_gate_pier_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Gate_structural_foot_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Gate_supported_header_Corroded steel_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Gate_fence_rail_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Bent_fence_vertical_Corroded steel_00": {
+      "triangles": 2368,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Fence_end_post_foot_Damp precast_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Fence_end_post_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Blade_service_frame_Corroded steel_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Blade_service_panel_Old olive steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Blade_service_glyph_Bone-yellow old stencil_00": {
+      "triangles": 1008,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Blade_service_bracket_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Utility_mast_foot_Damp precast_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Utility_mast_Corroded steel_00": {
+      "triangles": 480,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Utility_crossarm_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Supported_utility_sag_cable_Corroded steel_00": {
+      "triangles": 11776,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Supported_utility_sag_cable_Corroded steel_01": {
+      "triangles": 1024,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Cable_mast_saddle_Corroded steel_00": {
+      "triangles": 1408,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_wall_cable_bundle_Corroded steel_00": {
+      "triangles": 10080,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Wall_cable_anchor_Corroded steel_00": {
+      "triangles": 1344,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Rooted_plant_stems_Root stem_00": {
+      "triangles": 11784,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Rooted_plant_stems_Root stem_01": {
+      "triangles": 2496,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Attached_petiole_Root stem_00": {
+      "triangles": 4200,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Rooted_curved_leaf_Rooted leaves_00": {
+      "triangles": 1260,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Gate_lamp_attached_arm_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_west_gate_housing_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_west_gate_glow": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Repair_lamp_overhead_beam_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Repair_lamp_drop_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_salvage_nook_housing_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_salvage_nook_glow": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Raised_salvage_island_Compacted dirty aggregate_00": {
+      "triangles": 330,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Ragged_aggregate_cluster_Compacted dirty aggregate_00": {
+      "triangles": 1300,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Ragged_aggregate_cluster_Damp precast_00": {
+      "triangles": 2340,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Repair_bench_bearing_apron_Damp precast_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_repair_foot_Damp precast_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_repair_portal_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_repair_brace_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_repair_beam_Corroded steel_00": {
+      "triangles": 88,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_patch_awning_Old olive steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Foreground_patch_awning_Composite cladding_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Recovered_stand_foot_Damp precast_00": {
+      "triangles": 704,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Recovered_stand_leg_Corroded steel_00": {
+      "triangles": 704,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Recovered_work_surface_Corroded steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Recovered_under_shelf_Old olive steel_00": {
+      "triangles": 176,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Actual_open_tray_bottom_Corroded steel_00": {
+      "triangles": 528,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Actual_open_tray_end_Old olive steel_00": {
+      "triangles": 1056,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Actual_open_tray_side_Old olive steel_00": {
+      "triangles": 1056,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Pallet_contact_feet_Corroded steel_00": {
+      "triangles": 616,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Pallet_slats_Corroded steel_00": {
+      "triangles": 1540,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Stock_bin_floor_Corroded steel_00": {
+      "triangles": 616,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Stock_bin_side_Old olive steel_00": {
+      "triangles": 1232,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Stock_bin_end_Old olive steel_00": {
+      "triangles": 1232,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Oxidized_stock_parts_Corroded steel_00": {
+      "triangles": 1848,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Grounded_scavenged_plate_stack_Composite cladding_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Grounded_scavenged_plate_stack_Corroded steel_00": {
+      "triangles": 352,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Plate_stack_resting_pipe_Corroded steel_00": {
+      "triangles": 544,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Broken_route_edge_strip_Damp precast_00": {
+      "triangles": 2068,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Collapse_lamp_arm_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Collapse_lamp_anchor_plate_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_collapse_housing_Corroded steel_00": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Lantern_collapse_glow": {
+      "triangles": 44,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Visible_broken_panel_aggregate_Damp precast_00": {
+      "triangles": 156,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Embedded_fragment_rebar_Corroded steel_00": {
+      "triangles": 576,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Beam_end_exposed_rebar_Corroded steel_00": {
+      "triangles": 576,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_canopy_side_bearings": {
+      "triangles": 104,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "North_canopy_cross_bearings": {
+      "triangles": 104,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    },
+    "Ivy_ledge_true_wall_braces": {
+      "triangles": 104,
+      "degenerate_geometry": 0,
+      "degenerate_uv": 0
+    }
+  },
+  "source_sha256": {
+    "raw_asphalt02_diff_input_sha256": "0f33cc1f8142bc1c19858b95f694dbf3a7be99a3c385462b1729cf65804af1d3",
+    "B_half_open_damaged_freight_container.fbx": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+    "texture_steel_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "texture_steel_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "texture_steel_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "texture_cargo_albedo.png": "a9d07822e105ef93fc7db0c03e0ecaa4062804bef562377bebe7419d4a307d41",
+    "texture_cargo_normal_gl.png": "cd477d8966ec903285e570a4eace066deabf4a603da93d57077562f72ae40173",
+    "texture_cargo_roughness.png": "ee5161b07be0a3eb6053f8d3c0066586ab8692de5403c2228251be661b428f16",
+    "texture_wood_albedo.png": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+    "texture_wood_normal_gl.png": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+    "texture_wood_roughness.png": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+    "texture_trim_albedo.png": "cce7c8ec3eaa2340cb48c4dabaf991974d835fa653757b05d8a5bf5ed71d293c",
+    "texture_trim_normal_gl.png": "a0a4ce46921e2b00b46783ab90415fd54c3d2b4739c97df5441007ff537d9ab1",
+    "texture_trim_roughness.png": "5b0689b2d1f7a636b39b076225b7101717eb13966d7c5d2a78b7a137e6596198",
+    "A_ceiling_debris_low_spill.fbx": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+    "texture_rubble_albedo.png": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c",
+    "texture_rubble_normal_gl.png": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7",
+    "texture_rubble_roughness.png": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d",
+    "texture_ceiling_plaster_albedo.png": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+    "texture_ceiling_plaster_normal_gl.png": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+    "texture_ceiling_plaster_roughness.png": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+    "B_ceiling_debris_grid_and_stack.fbx": "2b65db0a321a775370abebe75d46c7d3886598116c0d9c028cfe31a771c4794b",
+    "A_half_open_sector_dumpster.fbx": "5dd7470f76bdc406d41d1a445a59a01b8ea73aa09e41931f66e52769949969ac",
+    "texture_masonry_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "texture_masonry_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "texture_masonry_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "B_fluted_bin_pair.fbx": "1054b2e71a27d54133799946ece914c1fb99b33a350155b3d0871a7decbff173",
+    "texture_bin_albedo.png": "a80cdbf77b3d890bcec2f1c537dbb6afa84be0081827ced368f76eb935006a9f",
+    "texture_bin_normal_gl.png": "011a2bc83755608e3d4f669f53c2f0d50bfa32ffcf45d57996b045dcce3968cb",
+    "texture_bin_roughness.png": "2f2585d94475a2b9e2fd516a66a793fe42661769884bc2ed39c638e90a602b32",
+    "texture_bin_rust_albedo.png": "86d295f97c7908fe3629dbc7aa3c327643b38421eed4bce815796c6d40cfb407",
+    "texture_bin_rust_normal_gl.png": "e8ed6167e4c1255ea6bf0e551fd45471d84970313b3764d0c108d24713b9c202",
+    "texture_bin_rust_roughness.png": "74a835e516e7a6d9caf0f991951fd5d5e6a0e443b5e70af58347b2ce5ad10385",
+    "vegetation_r4.fbx": "6e5f84a2316b5525dd3ddea2c6e085265db87ecb539e2b98d8c37ab58fa8738d",
+    "texture_root_albedo.png": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+    "texture_root_normal_gl.png": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+    "texture_root_roughness.png": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+    "texture_rubble_gravel_dirt_ground_albedo.png": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+    "texture_rubble_gravel_dirt_ground_normal_gl.png": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+    "texture_rubble_gravel_dirt_ground_roughness.png": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+    "texture_mossy_concrete_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "texture_mossy_concrete_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "texture_mossy_concrete_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "texture_corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "texture_corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "texture_corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "texture_vines_moss_atlas_albedo.png": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2",
+    "texture_vines_moss_atlas_opacity.png": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8",
+    "texture_vines_moss_atlas_normal_gl.png": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8",
+    "texture_vines_moss_atlas_roughness.png": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f",
+    "A_corner_repair_bench_vice_and_hand_tools.fbx": "c13ae129c33390c15f7f5d734eefa05eadd42b5b898bcaba327e26e4b5c55148",
+    "texture_worn_albedo.png": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "texture_worn_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "texture_worn_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+    "texture_bench_vice_01_albedo.jpg": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+    "texture_bench_vice_01_normal_gl.exr": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+    "texture_bench_vice_01_roughness.exr": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+    "texture_flathead_screwdriver_albedo.jpg": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+    "texture_flathead_screwdriver_normal_gl.exr": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+    "texture_flathead_screwdriver_roughness.exr": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+    "texture_wooden_hammer_01_albedo.jpg": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+    "texture_wooden_hammer_01_normal_gl.exr": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+    "texture_wooden_hammer_01_roughness.exr": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+    "ashgate_asphalt02_dark_albedo.png": "9e5f4b1c0282bb44290e3b18b7253bc9719bbac380c95de5f1e666a4a272856b",
+    "bench_vice_01_albedo.jpg": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+    "bench_vice_01_normal_gl.exr": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+    "bench_vice_01_roughness.exr": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+    "bin_albedo.png": "a80cdbf77b3d890bcec2f1c537dbb6afa84be0081827ced368f76eb935006a9f",
+    "bin_normal_gl.png": "011a2bc83755608e3d4f669f53c2f0d50bfa32ffcf45d57996b045dcce3968cb",
+    "bin_roughness.png": "2f2585d94475a2b9e2fd516a66a793fe42661769884bc2ed39c638e90a602b32",
+    "bin_rust_albedo.png": "86d295f97c7908fe3629dbc7aa3c327643b38421eed4bce815796c6d40cfb407",
+    "bin_rust_normal_gl.png": "e8ed6167e4c1255ea6bf0e551fd45471d84970313b3764d0c108d24713b9c202",
+    "bin_rust_roughness.png": "74a835e516e7a6d9caf0f991951fd5d5e6a0e443b5e70af58347b2ce5ad10385",
+    "cargo_albedo.png": "a9d07822e105ef93fc7db0c03e0ecaa4062804bef562377bebe7419d4a307d41",
+    "cargo_normal_gl.png": "cd477d8966ec903285e570a4eace066deabf4a603da93d57077562f72ae40173",
+    "cargo_roughness.png": "ee5161b07be0a3eb6053f8d3c0066586ab8692de5403c2228251be661b428f16",
+    "ceiling_plaster_albedo.png": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+    "ceiling_plaster_normal_gl.png": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+    "ceiling_plaster_roughness.png": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+    "corroded_steel_plate_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "corroded_steel_plate_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "corroded_steel_plate_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "flathead_screwdriver_albedo.jpg": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+    "flathead_screwdriver_normal_gl.exr": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+    "flathead_screwdriver_roughness.exr": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+    "futuristic_composite_albedo.png": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+    "futuristic_composite_normal_gl.png": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+    "futuristic_composite_roughness.png": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+    "input_nor_gl.png": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+    "input_rough.png": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+    "masonry_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "masonry_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "masonry_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "mossy_concrete_albedo.png": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+    "mossy_concrete_normal_gl.png": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+    "mossy_concrete_roughness.png": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+    "ribbed_precast_albedo.png": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+    "ribbed_precast_normal_gl.png": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+    "ribbed_precast_roughness.png": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+    "root_albedo.png": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+    "root_normal_gl.png": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+    "root_roughness.png": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+    "rubble_albedo.png": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c",
+    "rubble_gravel_dirt_ground_albedo.png": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+    "rubble_gravel_dirt_ground_normal_gl.png": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+    "rubble_gravel_dirt_ground_roughness.png": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+    "rubble_normal_gl.png": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7",
+    "rubble_roughness.png": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d",
+    "steel_albedo.png": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+    "steel_normal_gl.png": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+    "steel_roughness.png": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+    "trim_albedo.png": "cce7c8ec3eaa2340cb48c4dabaf991974d835fa653757b05d8a5bf5ed71d293c",
+    "trim_normal_gl.png": "a0a4ce46921e2b00b46783ab90415fd54c3d2b4739c97df5441007ff537d9ab1",
+    "trim_roughness.png": "5b0689b2d1f7a636b39b076225b7101717eb13966d7c5d2a78b7a137e6596198",
+    "vines_moss_atlas_albedo.png": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2",
+    "vines_moss_atlas_normal_gl.png": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8",
+    "vines_moss_atlas_opacity.png": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8",
+    "vines_moss_atlas_roughness.png": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f",
+    "wet_cracked_asphalt_albedo.png": "08f25b233ed81f2535d829c7a2f76a585e4206a20d08363b2a234679ffd2d33e",
+    "wet_cracked_asphalt_normal_gl.png": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+    "wet_cracked_asphalt_roughness.png": "37f76c35f1560f52c404ec2e4b804e2fffdfdb2e43182f0bbbf3ba448525fafc",
+    "wood_albedo.png": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+    "wood_normal_gl.png": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+    "wood_roughness.png": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+    "wooden_hammer_01_albedo.jpg": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+    "wooden_hammer_01_normal_gl.exr": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+    "wooden_hammer_01_roughness.exr": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+    "worn_albedo.png": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "worn_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_albedo.png": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+    "worn_painted_normal_gl.png": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+    "worn_painted_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+    "worn_roughness.png": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+  },
+  "prior_failed_fbx_sha256": "72185018f06056cc5b9079719f8e18623dfcd041fefe026abe5cc88ea10fa1c4",
+  "prior_failed_qa_sha256": "230c58a2e29dd35d630a50182f9ce1b2ba0785e94c4dd8544ef4a3f27bd9cd4d",
+  "technical_repair_changes": [
+    "rebar starts extended into existing beam, visible terminal ends preserved",
+    "canopy side and cross bearing beams connect all roof/lamp endpoints to real standing columns",
+    "two true ivy ledge wall braces",
+    "all 67 already-existing texture sidecars unchanged"
+  ]
+}

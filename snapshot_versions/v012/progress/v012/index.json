@@ -1,0 +1,773 @@
+{
+  "schema": "floorfall-private-increment-v012",
+  "queueDone": 93,
+  "queueTotal": 129,
+  "baselineDone": 92,
+  "jobIds": [
+    "bld_vacant_lot"
+  ],
+  "scope": "Original Vacant Lot Ashgate Scrap Cut exact static modular outdoor baseline KEEP, HERO RETURN 44/100. Five genuine 1920 previews, 67 exact actually bound 2K textures, preserved raw FAIL + run error + repaired fresh PASS. No Studio/runtime or AAA claim; runtime validation/LOD required.",
+  "dependencies": [
+    {
+      "dependency": "snapshot",
+      "folder": "Floorfall-private-snapshot",
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde",
+      "archiveIndex": "SNAPSHOT_INCLUDED.jsonl"
+    },
+    {
+      "dependency": "v003",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v003",
+      "index": "progress/v003/index.json",
+      "sha256": "ba290795cab6460bf96dacab7290296ea67bd78af7eca7d165907c6dd1427ab6",
+      "archiveIndex": "snapshot_versions/v003/progress/v003/index.json"
+    },
+    {
+      "dependency": "v004",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v004",
+      "index": "progress/v004/index.json",
+      "sha256": "c48fc622d791971734cc9635c4322fc0334ad8d0b2d4557558d56e137e6f14ac",
+      "archiveIndex": "snapshot_versions/v004/progress/v004/index.json"
+    },
+    {
+      "dependency": "v005",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v005",
+      "index": "progress/v005/index.json",
+      "sha256": "969ef6e77438bef833068847ec29aff7b61966dbde7a4ac655e35a2d9e3dffac",
+      "archiveIndex": "snapshot_versions/v005/progress/v005/index.json"
+    },
+    {
+      "dependency": "v008",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v008",
+      "index": "progress/v008/index.json",
+      "sha256": "2f2c00a94a95ff233cc9725f887350824e094665db536f04a24b32b9742caac6",
+      "archiveIndex": "snapshot_versions/v008/progress/v008/index.json"
+    },
+    {
+      "dependency": "v011",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v011",
+      "index": "progress/v011/index.json",
+      "sha256": "2768feea99bb4e1a84f39569a6afde9140ba9ef097b5bd69332e3eaadc3731d9",
+      "archiveIndex": "snapshot_versions/v011/progress/v011/index.json"
+    }
+  ],
+  "sourceReceipts": [
+    {
+      "jobId": "bld_vacant_lot",
+      "candidate": "candidate_ashgate_scrap_r2_exact",
+      "rootReceipt": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "receiptSha256": "c25428ff78189ac9bd02ba7a054f8766c09757681fd2c7ff7bd94db9e110eae5",
+      "technicalSha256": "724c8986795a5edea21b1e17d0aa8ffb7ba70ea8184a35e309f6fefedf0075eb",
+      "historicalFailedQaSha256": "230c58a2e29dd35d630a50182f9ce1b2ba0785e94c4dd8544ef4a3f27bd9cd4d",
+      "qaRunErrorSha256": "d82e9e14466edc39c93a65a41de8bbc8cae6134edc9aac85fe06dbb2f79fd5d2",
+      "technicalState": "PASS fresh actual FBX geometry, supports and route validation",
+      "exactOutdoorSha256": "f36f0a675330908827e00f18bdb76d8931c29511b971731e5ee97af96c0bfefd",
+      "exactNativeSha256": "6d67ff616be9f4870c7dba43c3d1e6d472f9cbf4d8bd949aaad289ffd97484a8",
+      "canonicalLogicalFiles": 90,
+      "actual1920Previews": 5,
+      "actualBound2kSidecars": 67,
+      "hero": "RETURN 44/100; modular static baseline KEEP only",
+      "totalTris": 252840,
+      "maxTrisPerChunk": 11784,
+      "meshCount": 180,
+      "playableIntegration": "requires runtime collider and performance/LOD validation"
+    }
+  ],
+  "canonicalLogicalFiles": 90,
+  "actualBound2kSidecars": 67,
+  "files": [
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/ART_REVIEW.md",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/ART_REVIEW.md",
+      "channel": "canonical_baseline",
+      "sha256": "76d063ca19274ddab80a60ee08d5e341f222e965bbb213a537463148ee79d92e",
+      "bytes": 3061
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/CHANGES.md",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/CHANGES.md",
+      "channel": "canonical_baseline",
+      "sha256": "4bbfdba85c00a7542725db60d5fa88b510a1a3cd411a9f75d89739bd482ca203",
+      "bytes": 815
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/PROMOTED_INDEX.json",
+      "channel": "canonical_baseline",
+      "sha256": "c25428ff78189ac9bd02ba7a054f8766c09757681fd2c7ff7bd94db9e110eae5",
+      "bytes": 21670
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/QA_RUN_ERROR.txt",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/QA_RUN_ERROR.txt",
+      "channel": "canonical_baseline",
+      "sha256": "d82e9e14466edc39c93a65a41de8bbc8cae6134edc9aac85fe06dbb2f79fd5d2",
+      "bytes": 428
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/SOURCE.md",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/SOURCE.md",
+      "channel": "canonical_baseline",
+      "sha256": "bb78c730105d22388a0bf52bedde2c4adbc7880ee00238f14fc238ac4031b8ec",
+      "bytes": 4021
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/ashgate_asphalt02_dark_albedo.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/ashgate_asphalt02_dark_albedo.png",
+      "channel": "canonical_baseline",
+      "sha256": "9e5f4b1c0282bb44290e3b18b7253bc9719bbac380c95de5f1e666a4a272856b",
+      "bytes": 7647575
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/ashgate_scrap_repair_master.blend",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/ashgate_scrap_repair_master.blend",
+      "channel": "canonical_baseline",
+      "sha256": "6d67ff616be9f4870c7dba43c3d1e6d472f9cbf4d8bd949aaad289ffd97484a8",
+      "bytes": 6841075
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/ashgate_scrap_repair_site.fbx",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/ashgate_scrap_repair_site.fbx",
+      "channel": "canonical_baseline",
+      "sha256": "f36f0a675330908827e00f18bdb76d8931c29511b971731e5ee97af96c0bfefd",
+      "bytes": 7135084
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_albedo.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_albedo.png",
+      "channel": "canonical_baseline",
+      "sha256": "a80cdbf77b3d890bcec2f1c537dbb6afa84be0081827ced368f76eb935006a9f",
+      "bytes": 18170749
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_normal_gl.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_normal_gl.png",
+      "channel": "canonical_baseline",
+      "sha256": "011a2bc83755608e3d4f669f53c2f0d50bfa32ffcf45d57996b045dcce3968cb",
+      "bytes": 19613896
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "2f2585d94475a2b9e2fd516a66a793fe42661769884bc2ed39c638e90a602b32",
+      "bytes": 6946127
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_rust_albedo.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_rust_albedo.png",
+      "channel": "canonical_baseline",
+      "sha256": "86d295f97c7908fe3629dbc7aa3c327643b38421eed4bce815796c6d40cfb407",
+      "bytes": 18486848
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_rust_normal_gl.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_rust_normal_gl.png",
+      "channel": "canonical_baseline",
+      "sha256": "e8ed6167e4c1255ea6bf0e551fd45471d84970313b3764d0c108d24713b9c202",
+      "bytes": 21149372
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/bin_rust_roughness.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/bin_rust_roughness.png",
+      "channel": "canonical_baseline",
+      "sha256": "74a835e516e7a6d9caf0f991951fd5d5e6a0e443b5e70af58347b2ce5ad10385",
+      "bytes": 5394566
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/build_ashgate_scrap_r2.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/build_ashgate_scrap_r2.py",
+      "channel": "canonical_baseline",
+      "sha256": "874b010457363a96737964f087d3d244fd66c5e37ba986b1b673a48eb7626cc7",
+      "bytes": 43283
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/export_exact_ashgate.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/export_exact_ashgate.py",
+      "channel": "canonical_baseline",
+      "sha256": "ae592c7f03a98466173cef57540819a59ccfae4f3d9f04d362c66c1cb26389da",
+      "bytes": 40884
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate.json",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate.json",
+      "channel": "canonical_baseline",
+      "sha256": "230c58a2e29dd35d630a50182f9ce1b2ba0785e94c4dd8544ef4a3f27bd9cd4d",
+      "bytes": 174124
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate.py",
+      "channel": "canonical_baseline",
+      "sha256": "c0b11887ac212aee73cdbf4610347919254eee61017aa66941cd9c6cf3a118a7",
+      "bytes": 13189
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_actual.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_actual.py",
+      "channel": "canonical_baseline",
+      "sha256": "e4f86a58c7989201d7095eae5f63487be7c3fcc1488ff5ac1de6501d0ba445ed",
+      "bytes": 13470
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_repair.json",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_repair.json",
+      "channel": "canonical_baseline",
+      "sha256": "724c8986795a5edea21b1e17d0aa8ffb7ba70ea8184a35e309f6fefedf0075eb",
+      "bytes": 174448
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_repair.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_ashgate_repair.py",
+      "channel": "canonical_baseline",
+      "sha256": "ddee37ddb6ebdb0c92190ea770c25b46d3be0c512873e9a1a697302355960f79",
+      "bytes": 14534
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_receipt.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/fresh_reimport_receipt.py",
+      "channel": "canonical_baseline",
+      "sha256": "f324207a9fff16a4cf673d8929a3bdefd62631de22249774dccd9c76ec76e60e",
+      "bytes": 13495
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/manifest.json",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/manifest.json",
+      "channel": "canonical_baseline",
+      "sha256": "c4b5d5df837e3d1d96ba70cb536e8c30196c03d05371f56873bb85107ca641f3",
+      "bytes": 47476
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/preview_r2_alley_walk.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/preview_r2_alley_walk.png",
+      "channel": "canonical_baseline",
+      "sha256": "ee549f557be36be42bdacabc8ea1e3fbf2b831c4129a03670703d5b12dd66a58",
+      "bytes": 2867539
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/preview_r2_cargo_detail.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/preview_r2_cargo_detail.png",
+      "channel": "canonical_baseline",
+      "sha256": "8d792877727ab3574b630b77cf784fb30a1cda8d95b374b6cdfccc951baa9a02",
+      "bytes": 2801718
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/preview_r2_collapse_detail.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/preview_r2_collapse_detail.png",
+      "channel": "canonical_baseline",
+      "sha256": "8dbabc37dd170f8e8c35e741fef12fea322a83805a66e5d0b5001823df62a296",
+      "bytes": 3125429
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/preview_r2_gate_eye.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/preview_r2_gate_eye.png",
+      "channel": "canonical_baseline",
+      "sha256": "207db1e4ecc8c6e398a018aead98153c495432704a6db1d8e8e6ab9769b3af26",
+      "bytes": 2966053
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/preview_r2_wide_lot.png",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/preview_r2_wide_lot.png",
+      "channel": "canonical_baseline",
+      "sha256": "127dd669b337c7e7b5858642832d58583d9dd3d40aefea0cb91c3915d2a58c95",
+      "bytes": 3109574
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/render_ashgate_repair_exact.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/render_ashgate_repair_exact.py",
+      "channel": "canonical_baseline",
+      "sha256": "1fb329f6166d21082486746d3f0eb642d9f260af11359e38b1671473ca83c8e1",
+      "bytes": 4249
+    },
+    {
+      "path": "blender/dot_queue_out/bld_vacant_lot/repair_ashgate_supports.py",
+      "repoSource": "blender/dot_queue_out/bld_vacant_lot/repair_ashgate_supports.py",
+      "channel": "canonical_baseline",
+      "sha256": "97062a19a730348f0a0a61348c0f771e3c584847fb70411c3995ad867c320c3f",
+      "bytes": 5652
+    }
+  ],
+  "restoreAliases": [
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/bench_vice_01_albedo.jpg",
+      "sha256": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+      "bytes": 2680037,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/bench_vice_01_albedo.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/bench_vice_01_normal_gl.exr",
+      "sha256": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+      "bytes": 8327750,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/bench_vice_01_normal_gl.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/bench_vice_01_roughness.exr",
+      "sha256": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+      "bytes": 3875847,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/bench_vice_01_roughness.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/cargo_albedo.png",
+      "sha256": "a9d07822e105ef93fc7db0c03e0ecaa4062804bef562377bebe7419d4a307d41",
+      "bytes": 19470780,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__cargo_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/cargo_normal_gl.png",
+      "sha256": "cd477d8966ec903285e570a4eace066deabf4a603da93d57077562f72ae40173",
+      "bytes": 21548975,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/cargo_roughness.png",
+      "sha256": "ee5161b07be0a3eb6053f8d3c0066586ab8692de5403c2228251be661b428f16",
+      "bytes": 8766821,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__cargo_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ceiling_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "bytes": 5171144,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ceiling_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "bytes": 26447974,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ceiling_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "bytes": 1592170,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/flathead_screwdriver_albedo.jpg",
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+      "bytes": 2044442,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_albedo.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/flathead_screwdriver_normal_gl.exr",
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+      "bytes": 5963492,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_normal_gl.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/flathead_screwdriver_roughness.exr",
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+      "bytes": 2629418,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/flathead_screwdriver_roughness.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "bytes": 3810980,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "bytes": 1199035,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "bytes": 1491721,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/input_nor_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "bytes": 9122344,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/input_rough.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "bytes": 2987659,
+      "dependency": "v008",
+      "copyFrom": "blender/dot_queue_out/bld_boarded_building/asphalt02_original_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/masonry_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/masonry_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/masonry_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "bytes": 6645845,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "bytes": 22181922,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "bytes": 1599992,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "bytes": 6321549,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "bytes": 10655546,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "bytes": 1913412,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/root_albedo.png",
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+      "bytes": 20141625,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/root_normal_gl.png",
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+      "bytes": 21153049,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/root_roughness.png",
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+      "bytes": 5934807,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/root_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_albedo.png",
+      "sha256": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c",
+      "bytes": 25715770,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_gravel_dirt_ground_albedo.png",
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+      "bytes": 8219608,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_gravel_dirt_ground_normal_gl.png",
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+      "bytes": 24034370,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_gravel_dirt_ground_roughness.png",
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+      "bytes": 2277787,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/rubble_gravel_dirt_ground_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_normal_gl.png",
+      "sha256": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7",
+      "bytes": 26212923,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/rubble_roughness.png",
+      "sha256": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d",
+      "bytes": 6713752,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/steel_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "bytes": 6743430,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/steel_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "bytes": 10634220,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/steel_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "bytes": 3256092,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/trim_albedo.png",
+      "sha256": "cce7c8ec3eaa2340cb48c4dabaf991974d835fa653757b05d8a5bf5ed71d293c",
+      "bytes": 16951466,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__trim_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/trim_normal_gl.png",
+      "sha256": "a0a4ce46921e2b00b46783ab90415fd54c3d2b4739c97df5441007ff537d9ab1",
+      "bytes": 20353598,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/trim_roughness.png",
+      "sha256": "5b0689b2d1f7a636b39b076225b7101717eb13966d7c5d2a78b7a137e6596198",
+      "bytes": 6071857,
+      "dependency": "v011",
+      "copyFrom": "blender/dot_queue_out/bld_storage_yard/prop_crane_hook_and_cargo_container__trim_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/vines_moss_atlas_albedo.png",
+      "sha256": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2",
+      "bytes": 3784835,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/vines_moss_atlas_normal_gl.png",
+      "sha256": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8",
+      "bytes": 1847036,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/vines_moss_atlas_opacity.png",
+      "sha256": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8",
+      "bytes": 137362,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_opacity.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/vines_moss_atlas_roughness.png",
+      "sha256": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f",
+      "bytes": 832234,
+      "dependency": "v003",
+      "copyFrom": "blender/dot_queue_out/kit_vegetation_overgrowth/textures/vines_moss_atlas_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wood_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "bytes": 6346412,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wood_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "bytes": 7133779,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wood_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "bytes": 1527560,
+      "dependency": "v004",
+      "copyFrom": "blender/dot_queue_out/mat_rotted_wood_planks/rotted_wood_planks_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wooden_hammer_01_albedo.jpg",
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+      "bytes": 1775890,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_albedo.jpg",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wooden_hammer_01_normal_gl.exr",
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+      "bytes": 5380519,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_normal_gl.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/wooden_hammer_01_roughness.exr",
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+      "bytes": 3929897,
+      "dependency": "v005",
+      "copyFrom": "blender/dot_queue_out/bld_workshop/wooden_hammer_01_roughness.exr",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "bytes": 4281131,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "bytes": 5727689,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_painted_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "bytes": 4281131,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_albedo.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_painted_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "bytes": 5727689,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_painted_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "bytes": 2048757,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "channel": "canonical_baseline"
+    },
+    {
+      "restoreTo": "blender/dot_queue_out/bld_vacant_lot/worn_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "bytes": 2048757,
+      "dependency": "snapshot",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "channel": "canonical_baseline"
+    }
+  ],
+  "notes": "All 90 canonical logical payloads incl promoted index verified against exact authored source lineage and raw final QA. Root authored art review retained. All five actual 1920 proof images physical, historical actual FAIL and tool-run-error physical, final PASS physical. Original geometry and verified local CC0 Poly Haven/ambientCG sources only, no operational machinery or unapproved mixed-source meshes. Aliases strictly prior indexed physically present exact maps, no alias donor chain or duplicate restore target; no copied duplicate physical sidecar bytes. Preserved technical/art/runtime caveats. Reserve check >=8GiB after estimated stage+snapshot duplication. No Git/live/snapshot/network changes. Index written last."
+}

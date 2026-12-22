@@ -1,0 +1,546 @@
+{
+  "state": "root modular KEEP / hero RETURN 44/100; no Studio signoff",
+  "source_candidate": "candidate_ashgate_scrap_r2_exact",
+  "texture_count": 67,
+  "gallery": [
+    "preview_r2_gate_eye.png",
+    "preview_r2_wide_lot.png",
+    "preview_r2_collapse_detail.png"
+  ],
+  "files": [
+    {
+      "path": "ART_REVIEW.md",
+      "source": "root approved modular gate and actual audited candidate lineage",
+      "length": 3061,
+      "sha256": "76d063ca19274ddab80a60ee08d5e341f222e965bbb213a537463148ee79d92e"
+    },
+    {
+      "path": "CHANGES.md",
+      "source": "candidate_ashgate_scrap_r2_exact/CHANGES.md",
+      "length": 815,
+      "sha256": "4bbfdba85c00a7542725db60d5fa88b510a1a3cd411a9f75d89739bd482ca203"
+    },
+    {
+      "path": "QA_RUN_ERROR.txt",
+      "source": "candidate_ashgate_scrap_r2_exact/QA_RUN_ERROR.txt",
+      "length": 428,
+      "sha256": "d82e9e14466edc39c93a65a41de8bbc8cae6134edc9aac85fe06dbb2f79fd5d2"
+    },
+    {
+      "path": "SOURCE.md",
+      "source": "candidate_ashgate_scrap_r2_exact/SOURCE.md",
+      "length": 4021,
+      "sha256": "bb78c730105d22388a0bf52bedde2c4adbc7880ee00238f14fc238ac4031b8ec"
+    },
+    {
+      "path": "ashgate_asphalt02_dark_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ashgate_asphalt02_dark_albedo.png",
+      "length": 7647575,
+      "sha256": "9e5f4b1c0282bb44290e3b18b7253bc9719bbac380c95de5f1e666a4a272856b"
+    },
+    {
+      "path": "ashgate_scrap_repair_master.blend",
+      "source": "candidate_ashgate_scrap_r2_exact/ashgate_scrap_repair_master.blend",
+      "length": 6841075,
+      "sha256": "6d67ff616be9f4870c7dba43c3d1e6d472f9cbf4d8bd949aaad289ffd97484a8"
+    },
+    {
+      "path": "ashgate_scrap_repair_site.fbx",
+      "source": "candidate_ashgate_scrap_r2_exact/ashgate_scrap_repair_site.fbx",
+      "length": 7135084,
+      "sha256": "f36f0a675330908827e00f18bdb76d8931c29511b971731e5ee97af96c0bfefd"
+    },
+    {
+      "path": "bench_vice_01_albedo.jpg",
+      "source": "candidate_ashgate_scrap_r2_exact/bench_vice_01_albedo.jpg",
+      "length": 2680037,
+      "sha256": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483"
+    },
+    {
+      "path": "bench_vice_01_normal_gl.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/bench_vice_01_normal_gl.exr",
+      "length": 8327750,
+      "sha256": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf"
+    },
+    {
+      "path": "bench_vice_01_roughness.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/bench_vice_01_roughness.exr",
+      "length": 3875847,
+      "sha256": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b"
+    },
+    {
+      "path": "bin_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_albedo.png",
+      "length": 18170749,
+      "sha256": "a80cdbf77b3d890bcec2f1c537dbb6afa84be0081827ced368f76eb935006a9f"
+    },
+    {
+      "path": "bin_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_normal_gl.png",
+      "length": 19613896,
+      "sha256": "011a2bc83755608e3d4f669f53c2f0d50bfa32ffcf45d57996b045dcce3968cb"
+    },
+    {
+      "path": "bin_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_roughness.png",
+      "length": 6946127,
+      "sha256": "2f2585d94475a2b9e2fd516a66a793fe42661769884bc2ed39c638e90a602b32"
+    },
+    {
+      "path": "bin_rust_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_rust_albedo.png",
+      "length": 18486848,
+      "sha256": "86d295f97c7908fe3629dbc7aa3c327643b38421eed4bce815796c6d40cfb407"
+    },
+    {
+      "path": "bin_rust_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_rust_normal_gl.png",
+      "length": 21149372,
+      "sha256": "e8ed6167e4c1255ea6bf0e551fd45471d84970313b3764d0c108d24713b9c202"
+    },
+    {
+      "path": "bin_rust_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/bin_rust_roughness.png",
+      "length": 5394566,
+      "sha256": "74a835e516e7a6d9caf0f991951fd5d5e6a0e443b5e70af58347b2ce5ad10385"
+    },
+    {
+      "path": "build_ashgate_scrap_r2.py",
+      "source": "candidate_ashgate_scrap_r2/build_ashgate_scrap_r2.py",
+      "length": 43283,
+      "sha256": "874b010457363a96737964f087d3d244fd66c5e37ba986b1b673a48eb7626cc7"
+    },
+    {
+      "path": "cargo_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/cargo_albedo.png",
+      "length": 19470780,
+      "sha256": "a9d07822e105ef93fc7db0c03e0ecaa4062804bef562377bebe7419d4a307d41"
+    },
+    {
+      "path": "cargo_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/cargo_normal_gl.png",
+      "length": 21548975,
+      "sha256": "cd477d8966ec903285e570a4eace066deabf4a603da93d57077562f72ae40173"
+    },
+    {
+      "path": "cargo_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/cargo_roughness.png",
+      "length": 8766821,
+      "sha256": "ee5161b07be0a3eb6053f8d3c0066586ab8692de5403c2228251be661b428f16"
+    },
+    {
+      "path": "ceiling_plaster_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ceiling_plaster_albedo.png",
+      "length": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+    },
+    {
+      "path": "ceiling_plaster_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ceiling_plaster_normal_gl.png",
+      "length": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+    },
+    {
+      "path": "ceiling_plaster_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ceiling_plaster_roughness.png",
+      "length": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+    },
+    {
+      "path": "corroded_steel_plate_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/corroded_steel_plate_albedo.png",
+      "length": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "corroded_steel_plate_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/corroded_steel_plate_normal_gl.png",
+      "length": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "corroded_steel_plate_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/corroded_steel_plate_roughness.png",
+      "length": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "export_exact_ashgate.py",
+      "source": "candidate_ashgate_scrap_r2_exact/export_exact_ashgate.py",
+      "length": 40884,
+      "sha256": "ae592c7f03a98466173cef57540819a59ccfae4f3d9f04d362c66c1cb26389da"
+    },
+    {
+      "path": "flathead_screwdriver_albedo.jpg",
+      "source": "candidate_ashgate_scrap_r2_exact/flathead_screwdriver_albedo.jpg",
+      "length": 2044442,
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f"
+    },
+    {
+      "path": "flathead_screwdriver_normal_gl.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/flathead_screwdriver_normal_gl.exr",
+      "length": 5963492,
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930"
+    },
+    {
+      "path": "flathead_screwdriver_roughness.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/flathead_screwdriver_roughness.exr",
+      "length": 2629418,
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367"
+    },
+    {
+      "path": "fresh_reimport_ashgate.json",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_ashgate.json",
+      "length": 174124,
+      "sha256": "230c58a2e29dd35d630a50182f9ce1b2ba0785e94c4dd8544ef4a3f27bd9cd4d"
+    },
+    {
+      "path": "fresh_reimport_ashgate.py",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_ashgate.py",
+      "length": 13189,
+      "sha256": "c0b11887ac212aee73cdbf4610347919254eee61017aa66941cd9c6cf3a118a7"
+    },
+    {
+      "path": "fresh_reimport_ashgate_actual.py",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_ashgate_actual.py",
+      "length": 13470,
+      "sha256": "e4f86a58c7989201d7095eae5f63487be7c3fcc1488ff5ac1de6501d0ba445ed"
+    },
+    {
+      "path": "fresh_reimport_ashgate_repair.json",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_ashgate_repair.json",
+      "length": 174448,
+      "sha256": "724c8986795a5edea21b1e17d0aa8ffb7ba70ea8184a35e309f6fefedf0075eb"
+    },
+    {
+      "path": "fresh_reimport_ashgate_repair.py",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_ashgate_repair.py",
+      "length": 14534,
+      "sha256": "ddee37ddb6ebdb0c92190ea770c25b46d3be0c512873e9a1a697302355960f79"
+    },
+    {
+      "path": "fresh_reimport_receipt.py",
+      "source": "candidate_ashgate_scrap_r2_exact/fresh_reimport_receipt.py",
+      "length": 13495,
+      "sha256": "f324207a9fff16a4cf673d8929a3bdefd62631de22249774dccd9c76ec76e60e"
+    },
+    {
+      "path": "futuristic_composite_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/futuristic_composite_albedo.png",
+      "length": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+    },
+    {
+      "path": "futuristic_composite_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/futuristic_composite_normal_gl.png",
+      "length": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+    },
+    {
+      "path": "futuristic_composite_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/futuristic_composite_roughness.png",
+      "length": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+    },
+    {
+      "path": "input_nor_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/input_nor_gl.png",
+      "length": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e"
+    },
+    {
+      "path": "input_rough.png",
+      "source": "candidate_ashgate_scrap_r2_exact/input_rough.png",
+      "length": 2987659,
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff"
+    },
+    {
+      "path": "manifest.json",
+      "source": "candidate_ashgate_scrap_r2_exact/manifest_repair.json",
+      "length": 47476,
+      "sha256": "c4b5d5df837e3d1d96ba70cb536e8c30196c03d05371f56873bb85107ca641f3"
+    },
+    {
+      "path": "masonry_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/masonry_albedo.png",
+      "length": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "masonry_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/masonry_normal_gl.png",
+      "length": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "masonry_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/masonry_roughness.png",
+      "length": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "mossy_concrete_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/mossy_concrete_albedo.png",
+      "length": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+    },
+    {
+      "path": "mossy_concrete_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/mossy_concrete_normal_gl.png",
+      "length": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+    },
+    {
+      "path": "mossy_concrete_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/mossy_concrete_roughness.png",
+      "length": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+    },
+    {
+      "path": "preview_r2_alley_walk.png",
+      "source": "candidate_ashgate_scrap_r2_exact/preview_r2_alley_walk.png",
+      "length": 2867539,
+      "sha256": "ee549f557be36be42bdacabc8ea1e3fbf2b831c4129a03670703d5b12dd66a58"
+    },
+    {
+      "path": "preview_r2_cargo_detail.png",
+      "source": "candidate_ashgate_scrap_r2_exact/preview_r2_cargo_detail.png",
+      "length": 2801718,
+      "sha256": "8d792877727ab3574b630b77cf784fb30a1cda8d95b374b6cdfccc951baa9a02"
+    },
+    {
+      "path": "preview_r2_collapse_detail.png",
+      "source": "candidate_ashgate_scrap_r2_exact/preview_r2_collapse_detail.png",
+      "length": 3125429,
+      "sha256": "8dbabc37dd170f8e8c35e741fef12fea322a83805a66e5d0b5001823df62a296"
+    },
+    {
+      "path": "preview_r2_gate_eye.png",
+      "source": "candidate_ashgate_scrap_r2_exact/preview_r2_gate_eye.png",
+      "length": 2966053,
+      "sha256": "207db1e4ecc8c6e398a018aead98153c495432704a6db1d8e8e6ab9769b3af26"
+    },
+    {
+      "path": "preview_r2_wide_lot.png",
+      "source": "candidate_ashgate_scrap_r2_exact/preview_r2_wide_lot.png",
+      "length": 3109574,
+      "sha256": "127dd669b337c7e7b5858642832d58583d9dd3d40aefea0cb91c3915d2a58c95"
+    },
+    {
+      "path": "render_ashgate_repair_exact.py",
+      "source": "candidate_ashgate_scrap_r2_exact/render_ashgate_repair_exact.py",
+      "length": 4249,
+      "sha256": "1fb329f6166d21082486746d3f0eb642d9f260af11359e38b1671473ca83c8e1"
+    },
+    {
+      "path": "repair_ashgate_supports.py",
+      "source": "candidate_ashgate_scrap_r2_exact/repair_ashgate_supports.py",
+      "length": 5652,
+      "sha256": "97062a19a730348f0a0a61348c0f771e3c584847fb70411c3995ad867c320c3f"
+    },
+    {
+      "path": "ribbed_precast_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ribbed_precast_albedo.png",
+      "length": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+    },
+    {
+      "path": "ribbed_precast_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ribbed_precast_normal_gl.png",
+      "length": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+    },
+    {
+      "path": "ribbed_precast_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/ribbed_precast_roughness.png",
+      "length": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+    },
+    {
+      "path": "root_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/root_albedo.png",
+      "length": 20141625,
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc"
+    },
+    {
+      "path": "root_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/root_normal_gl.png",
+      "length": 21153049,
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d"
+    },
+    {
+      "path": "root_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/root_roughness.png",
+      "length": 5934807,
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999"
+    },
+    {
+      "path": "rubble_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_albedo.png",
+      "length": 25715770,
+      "sha256": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c"
+    },
+    {
+      "path": "rubble_gravel_dirt_ground_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_gravel_dirt_ground_albedo.png",
+      "length": 8219608,
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9"
+    },
+    {
+      "path": "rubble_gravel_dirt_ground_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_gravel_dirt_ground_normal_gl.png",
+      "length": 24034370,
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135"
+    },
+    {
+      "path": "rubble_gravel_dirt_ground_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_gravel_dirt_ground_roughness.png",
+      "length": 2277787,
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f"
+    },
+    {
+      "path": "rubble_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_normal_gl.png",
+      "length": 26212923,
+      "sha256": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7"
+    },
+    {
+      "path": "rubble_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/rubble_roughness.png",
+      "length": 6713752,
+      "sha256": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d"
+    },
+    {
+      "path": "steel_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/steel_albedo.png",
+      "length": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+    },
+    {
+      "path": "steel_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/steel_normal_gl.png",
+      "length": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+    },
+    {
+      "path": "steel_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/steel_roughness.png",
+      "length": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+    },
+    {
+      "path": "trim_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/trim_albedo.png",
+      "length": 16951466,
+      "sha256": "cce7c8ec3eaa2340cb48c4dabaf991974d835fa653757b05d8a5bf5ed71d293c"
+    },
+    {
+      "path": "trim_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/trim_normal_gl.png",
+      "length": 20353598,
+      "sha256": "a0a4ce46921e2b00b46783ab90415fd54c3d2b4739c97df5441007ff537d9ab1"
+    },
+    {
+      "path": "trim_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/trim_roughness.png",
+      "length": 6071857,
+      "sha256": "5b0689b2d1f7a636b39b076225b7101717eb13966d7c5d2a78b7a137e6596198"
+    },
+    {
+      "path": "vines_moss_atlas_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/vines_moss_atlas_albedo.png",
+      "length": 3784835,
+      "sha256": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2"
+    },
+    {
+      "path": "vines_moss_atlas_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/vines_moss_atlas_normal_gl.png",
+      "length": 1847036,
+      "sha256": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8"
+    },
+    {
+      "path": "vines_moss_atlas_opacity.png",
+      "source": "candidate_ashgate_scrap_r2_exact/vines_moss_atlas_opacity.png",
+      "length": 137362,
+      "sha256": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8"
+    },
+    {
+      "path": "vines_moss_atlas_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/vines_moss_atlas_roughness.png",
+      "length": 832234,
+      "sha256": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f"
+    },
+    {
+      "path": "wood_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/wood_albedo.png",
+      "length": 6346412,
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f"
+    },
+    {
+      "path": "wood_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/wood_normal_gl.png",
+      "length": 7133779,
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276"
+    },
+    {
+      "path": "wood_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/wood_roughness.png",
+      "length": 1527560,
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7"
+    },
+    {
+      "path": "wooden_hammer_01_albedo.jpg",
+      "source": "candidate_ashgate_scrap_r2_exact/wooden_hammer_01_albedo.jpg",
+      "length": 1775890,
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d"
+    },
+    {
+      "path": "wooden_hammer_01_normal_gl.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/wooden_hammer_01_normal_gl.exr",
+      "length": 5380519,
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f"
+    },
+    {
+      "path": "wooden_hammer_01_roughness.exr",
+      "source": "candidate_ashgate_scrap_r2_exact/wooden_hammer_01_roughness.exr",
+      "length": 3929897,
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af"
+    },
+    {
+      "path": "worn_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_albedo.png",
+      "length": 4281131,
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+    },
+    {
+      "path": "worn_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_normal_gl.png",
+      "length": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "path": "worn_painted_albedo.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_painted_albedo.png",
+      "length": 4281131,
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090"
+    },
+    {
+      "path": "worn_painted_normal_gl.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_painted_normal_gl.png",
+      "length": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+    },
+    {
+      "path": "worn_painted_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_painted_roughness.png",
+      "length": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    },
+    {
+      "path": "worn_roughness.png",
+      "source": "candidate_ashgate_scrap_r2_exact/worn_roughness.png",
+      "length": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+    }
+  ]
+}
