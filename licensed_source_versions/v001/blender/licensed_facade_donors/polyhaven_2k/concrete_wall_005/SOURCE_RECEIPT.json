@@ -1,0 +1,146 @@
+{
+  "asset_id": "concrete_wall_005",
+  "provider": "Poly Haven",
+  "source_page": "https://polyhaven.com/a/concrete_wall_005",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://polyhaven.com/license",
+  "provider_metadata_url": "https://api.polyhaven.com/files/concrete_wall_005",
+  "exact_2k_gltf_metadata": {
+    "include": {
+      "textures/concrete_wall_005_diff_2k.jpg": {
+        "size": 2129710,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_diff_2k.jpg",
+        "md5": "aacfde5d53dec1618f4e1401c587709a"
+      },
+      "textures/concrete_wall_005_nor_gl_2k.jpg": {
+        "size": 3081537,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_nor_gl_2k.jpg",
+        "md5": "6420e53a5e13933c60d0b677312682b5"
+      },
+      "concrete_wall_005.bin": {
+        "size": 2369492,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/concrete_wall_005/concrete_wall_005.bin",
+        "md5": "58af6ca99dc9cc5f93764d7a10218042"
+      },
+      "textures/concrete_wall_005_rough_2k.jpg": {
+        "size": 1016713,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_rough_2k.jpg",
+        "md5": "16c7192d8fd822841b3e3263c5421f5d"
+      }
+    },
+    "size": 2741,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/2k/concrete_wall_005/concrete_wall_005_2k.gltf",
+    "md5": "c1fab53e43efda9ca755f1a120e17414"
+  },
+  "provider_bytes": 8600193,
+  "provider_files": 5,
+  "files": [
+    {
+      "file": "concrete_wall_005_2k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/2k/concrete_wall_005/concrete_wall_005_2k.gltf",
+      "bytes": 2741,
+      "provider_md5": "c1fab53e43efda9ca755f1a120e17414",
+      "sha256": "1623da549df671d8ad8de5f29f8407a450b0ed5713abed3ecdd3f18ca914d1fc",
+      "decoded_dimensions": null,
+      "use_restriction": "inspect before admission"
+    },
+    {
+      "file": "textures/concrete_wall_005_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_diff_2k.jpg",
+      "bytes": 2129710,
+      "provider_md5": "aacfde5d53dec1618f4e1401c587709a",
+      "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+      "decoded_dimensions": [
+        2048,
+        2048
+      ],
+      "use_restriction": "inspect before admission"
+    },
+    {
+      "file": "textures/concrete_wall_005_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_nor_gl_2k.jpg",
+      "bytes": 3081537,
+      "provider_md5": "6420e53a5e13933c60d0b677312682b5",
+      "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7",
+      "decoded_dimensions": [
+        2048,
+        2048
+      ],
+      "use_restriction": "inspect before admission"
+    },
+    {
+      "file": "concrete_wall_005.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/concrete_wall_005/concrete_wall_005.bin",
+      "bytes": 2369492,
+      "provider_md5": "58af6ca99dc9cc5f93764d7a10218042",
+      "sha256": "a8d5e682a42a0b3d22481a5bdac512e3c90b89692dca34b6c6b659e78365d968",
+      "decoded_dimensions": null,
+      "use_restriction": "inspect before admission"
+    },
+    {
+      "file": "textures/concrete_wall_005_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_rough_2k.jpg",
+      "bytes": 1016713,
+      "provider_md5": "16c7192d8fd822841b3e3263c5421f5d",
+      "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+      "decoded_dimensions": [
+        2048,
+        2048
+      ],
+      "use_restriction": "inspect before admission"
+    }
+  ],
+  "decoded_texture_count": 3,
+  "gltf_json_inspection": {
+    "material_count": 1,
+    "materials": [
+      {
+        "index": 0,
+        "name": "concrete_wall_005",
+        "emissiveFactor": null,
+        "emissiveTexture": null,
+        "alphaMode": "OPAQUE",
+        "pbr": {
+          "baseColorTexture": {
+            "index": 1
+          },
+          "metallicFactor": 0,
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "extensions": []
+      }
+    ],
+    "mesh_count": 1,
+    "mesh_triangles_total": 107390,
+    "max_mesh_triangles": 107390,
+    "meshes": [
+      {
+        "name": "Sphere.001",
+        "triangles": 107390,
+        "material_indices": [
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "sphere_gltf",
+        "mesh": 0,
+        "translation": null,
+        "rotation": null,
+        "scale": null,
+        "children": []
+      }
+    ],
+    "image_uris": [
+      "textures/concrete_wall_005_nor_gl_2k.jpg",
+      "textures/concrete_wall_005_diff_2k.jpg",
+      "textures/concrete_wall_005_rough_2k.jpg"
+    ],
+    "extensions_used": []
+  },
+  "admission": "NOT ADMITTED. Must visually inspect actual module and texture materials in Blender, no brick/neon/stone/colored emissive, exclude graffiti, disable emissions, <=17000 tris per export chunk, verify pivots/UV/physical openings."
+}

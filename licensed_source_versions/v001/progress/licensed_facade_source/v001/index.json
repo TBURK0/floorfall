@@ -1,0 +1,590 @@
+{
+  "schema": "floorfall-licensed-facade-source-v001",
+  "scope": "Four official Poly Haven CC0 source assets, provider bytes and verified receipts only. Source provenance archive; NO game admission, Blender integration, runtime optimization or quality signoff.",
+  "providerAssets": 4,
+  "providerFiles": 30,
+  "providerBytes": 68689697,
+  "sourceReceipts": 4,
+  "receiptBytes": 92439,
+  "physicalPayloadFiles": 34,
+  "physicalPayloadBytes": 68782136,
+  "assets": [
+    {
+      "assetId": "concrete_wall_005",
+      "provider": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://polyhaven.com/license",
+      "assetURL": "https://polyhaven.com/a/concrete_wall_005",
+      "metadataURL": "https://api.polyhaven.com/files/concrete_wall_005",
+      "providerFileCount": 5,
+      "providerByteCount": 8600193,
+      "decoded2kTextureCount": 3,
+      "receiptPath": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/SOURCE_RECEIPT.json",
+      "receiptSHA256": "8b2bfc0d4d3fe2783a77f0565fd12630e6644941e44f39e7e758d079868005a0",
+      "gltfDependencies": [
+        "concrete_wall_005.bin",
+        "textures/concrete_wall_005_diff_2k.jpg",
+        "textures/concrete_wall_005_nor_gl_2k.jpg",
+        "textures/concrete_wall_005_rough_2k.jpg"
+      ],
+      "materialCount": 1,
+      "meshCount": 1,
+      "sourceTriangles": 107390,
+      "maxSourceMeshTriangles": 107390,
+      "state": "SOURCE VERIFIED ONLY \u2014 NOT ADMITTED",
+      "selectionRestriction": "Neutral concrete texture maps only after visual validation; provider preview sphere 107390 triangles is not a wall model or an approved runtime asset. Preserve source preview sphere only as original glTF dependency.",
+      "admissionRequired": "NOT ADMITTED. Must visually inspect actual module and texture materials in Blender, no brick/neon/stone/colored emissive, exclude graffiti, disable emissions, <=17000 tris per export chunk, verify pivots/UV/physical openings."
+    },
+    {
+      "assetId": "concrete_wall_007",
+      "provider": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://polyhaven.com/license",
+      "assetURL": "https://polyhaven.com/a/concrete_wall_007",
+      "metadataURL": "https://api.polyhaven.com/files/concrete_wall_007",
+      "providerFileCount": 5,
+      "providerByteCount": 10233588,
+      "decoded2kTextureCount": 3,
+      "receiptPath": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/SOURCE_RECEIPT.json",
+      "receiptSHA256": "14e5f7fbcf4d6553d7a6534c7e5c31c5a98b4a92354ca8fe471d3e59bff462e8",
+      "gltfDependencies": [
+        "concrete_wall_007.bin",
+        "textures/concrete_wall_007_diff_2k.jpg",
+        "textures/concrete_wall_007_nor_gl_2k.jpg",
+        "textures/concrete_wall_007_rough_2k.jpg"
+      ],
+      "materialCount": 1,
+      "meshCount": 1,
+      "sourceTriangles": 107390,
+      "maxSourceMeshTriangles": 107390,
+      "state": "SOURCE VERIFIED ONLY \u2014 NOT ADMITTED",
+      "selectionRestriction": "Neutral concrete texture maps only after visual validation; provider preview sphere 107390 triangles is not a wall model or an approved runtime asset. Preserve source preview sphere only as original glTF dependency.",
+      "admissionRequired": "NOT ADMITTED. Must visually inspect actual module and texture materials in Blender, no brick/neon/stone/colored emissive, exclude graffiti, disable emissions, <=17000 tris per export chunk, verify pivots/UV/physical openings."
+    },
+    {
+      "assetId": "modular_urban_apartments_facade",
+      "provider": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://polyhaven.com/license",
+      "assetURL": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "metadataURL": "https://api.polyhaven.com/files/modular_urban_apartments_facade",
+      "providerFileCount": 14,
+      "providerByteCount": 41427124,
+      "decoded2kTextureCount": 12,
+      "receiptPath": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/SOURCE_RECEIPT.json",
+      "receiptSHA256": "9324dbdaf99b880eac0c2e57e2a14bb22393a51eca4dd96cbaa22899145f89d1",
+      "gltfDependencies": [
+        "modular_urban_apartments_facade.bin",
+        "textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+        "textures/modular_urban_apartments_facade_objects_diff_2k.jpg",
+        "textures/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+        "textures/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+        "textures/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+        "textures/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+        "textures/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg"
+      ],
+      "materialCount": 5,
+      "meshCount": 147,
+      "sourceTriangles": 270045,
+      "maxSourceMeshTriangles": 9216,
+      "state": "SOURCE VERIFIED ONLY \u2014 NOT ADMITTED",
+      "selectionRestriction": "Only individually selected neutral cement/metal/glass/trim modules after visual/physical validation; no use of unreviewed whole compiled scene, no brick/stone or colored emissive, no source-preserving import that carries rejected module variants.",
+      "admissionRequired": "NOT ADMITTED. Must visually inspect actual module and texture materials in Blender, no brick/neon/stone/colored emissive, exclude graffiti, disable emissions, <=17000 tris per export chunk, verify pivots/UV/physical openings."
+    },
+    {
+      "assetId": "rollershutter_window_01",
+      "provider": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://polyhaven.com/license",
+      "assetURL": "https://polyhaven.com/a/rollershutter_window_01",
+      "metadataURL": "https://api.polyhaven.com/files/rollershutter_window_01",
+      "providerFileCount": 6,
+      "providerByteCount": 8428792,
+      "decoded2kTextureCount": 4,
+      "receiptPath": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/SOURCE_RECEIPT.json",
+      "receiptSHA256": "4151fcf26fea6d02b42175efd6f3dbe0168c47834145fed34d327e05bf67e505",
+      "gltfDependencies": [
+        "rollershutter_window_01.bin",
+        "textures/rollershutter_window_01_arm_2k.jpg",
+        "textures/rollershutter_window_01_diff_2k.jpg",
+        "textures/rollershutter_window_01_graffiti_diff_2k.jpg",
+        "textures/rollershutter_window_01_nor_gl_2k.jpg"
+      ],
+      "materialCount": 2,
+      "meshCount": 2,
+      "sourceTriangles": 1104,
+      "maxSourceMeshTriangles": 552,
+      "state": "SOURCE VERIFIED ONLY \u2014 NOT ADMITTED",
+      "selectionRestriction": "Only clean non-graffiti material index 0 and node rollershutter_window_01, 552 triangles, may be trialed after review. Graffiti mesh/material/texture (552 triangles) retained in raw archive solely for exact glTF dependency; explicitly never bind or admit.",
+      "admissionRequired": "NOT ADMITTED. Must visually inspect actual module and texture materials in Blender, no brick/neon/stone/colored emissive, exclude graffiti, disable emissions, <=17000 tris per export chunk, verify pivots/UV/physical openings."
+    }
+  ],
+  "files": [
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/SOURCE_RECEIPT.json",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/SOURCE_RECEIPT.json",
+      "assetId": "concrete_wall_005",
+      "channel": "source_provenance_receipt",
+      "bytes": 5415,
+      "sha256": "8b2bfc0d4d3fe2783a77f0565fd12630e6644941e44f39e7e758d079868005a0"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/concrete_wall_005.bin",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/concrete_wall_005.bin",
+      "assetId": "concrete_wall_005",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2369492,
+      "sha256": "a8d5e682a42a0b3d22481a5bdac512e3c90b89692dca34b6c6b659e78365d968",
+      "providerMD5": "58af6ca99dc9cc5f93764d7a10218042",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/concrete_wall_005/concrete_wall_005.bin",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/concrete_wall_005_2k.gltf",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/concrete_wall_005_2k.gltf",
+      "assetId": "concrete_wall_005",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2741,
+      "sha256": "1623da549df671d8ad8de5f29f8407a450b0ed5713abed3ecdd3f18ca914d1fc",
+      "providerMD5": "c1fab53e43efda9ca755f1a120e17414",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/2k/concrete_wall_005/concrete_wall_005_2k.gltf",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_diff_2k.jpg",
+      "assetId": "concrete_wall_005",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2129710,
+      "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+      "providerMD5": "aacfde5d53dec1618f4e1401c587709a",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_nor_gl_2k.jpg",
+      "assetId": "concrete_wall_005",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 3081537,
+      "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7",
+      "providerMD5": "6420e53a5e13933c60d0b677312682b5",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_rough_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_005/textures/concrete_wall_005_rough_2k.jpg",
+      "assetId": "concrete_wall_005",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 1016713,
+      "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+      "providerMD5": "16c7192d8fd822841b3e3263c5421f5d",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/SOURCE_RECEIPT.json",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/SOURCE_RECEIPT.json",
+      "assetId": "concrete_wall_007",
+      "channel": "source_provenance_receipt",
+      "bytes": 5416,
+      "sha256": "14e5f7fbcf4d6553d7a6534c7e5c31c5a98b4a92354ca8fe471d3e59bff462e8"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/concrete_wall_007.bin",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/concrete_wall_007.bin",
+      "assetId": "concrete_wall_007",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2370356,
+      "sha256": "8f1f80cb4be9890b969eafdb3ce139382d243f8508f5ca5ce1484c71f962cd33",
+      "providerMD5": "4610a1db20cfa2ffbeca94c1b30d95f1",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/concrete_wall_007/concrete_wall_007.bin",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/concrete_wall_007_2k.gltf",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/concrete_wall_007_2k.gltf",
+      "assetId": "concrete_wall_007",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2832,
+      "sha256": "2d1ff3578cff66ebefbc4dd94332cba9ab36a389c50f7dbdd3a972a30114baf0",
+      "providerMD5": "d3c03d98f90db4383c0a12399ba4e6da",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/2k/concrete_wall_007/concrete_wall_007_2k.gltf",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_diff_2k.jpg",
+      "assetId": "concrete_wall_007",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2926629,
+      "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+      "providerMD5": "0805d124f36cc6c8408b66e4c49b8c50",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_nor_gl_2k.jpg",
+      "assetId": "concrete_wall_007",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2572385,
+      "sha256": "5ac45b016bcb9bac58c82b5c81bd4b2d49e14cb704795e6cc6b0e82a2db42969",
+      "providerMD5": "6f85128b9b5704228f865b090561163f",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_rough_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/concrete_wall_007/textures/concrete_wall_007_rough_2k.jpg",
+      "assetId": "concrete_wall_007",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2361386,
+      "sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+      "providerMD5": "6579780dfb9a3ddf22bc883fb1af4cf4",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/SOURCE_RECEIPT.json",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/SOURCE_RECEIPT.json",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "source_provenance_receipt",
+      "bytes": 74361,
+      "sha256": "9324dbdaf99b880eac0c2e57e2a14bb22393a51eca4dd96cbaa22899145f89d1"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 8168772,
+      "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2",
+      "providerMD5": "e54b1de59041da0f44db64efb8bda8f6",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/modular_urban_apartments_facade_2k.gltf",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/modular_urban_apartments_facade_2k.gltf",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 270799,
+      "sha256": "ce1ef4af29b37ca558ca05c29f0b1cc65d5a51dd66627f9d979b5ffc948b5333",
+      "providerMD5": "1ce22fcd5537779fcfbf941f6375a8a7",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_2k.gltf",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2748860,
+      "sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+      "providerMD5": "35e430dbb5fba6ec02c463d1b384a80a",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2013153,
+      "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+      "providerMD5": "e52fdfcb5694cabffc38bc8de8af623d",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2064585,
+      "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd",
+      "providerMD5": "bcac084cb8270eea360a6ca596ea80ba",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2352206,
+      "sha256": "0658b150074321691cdd81e04d0c42966034f45f4c74b501ec497a29c4144375",
+      "providerMD5": "f01279c252016feebe255da56d03e459",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2238064,
+      "sha256": "56189b59a07675924e8c82d2aa963f861c60191fef337e29cca8f09b47767f72",
+      "providerMD5": "719453e638edda0c75a98b56f03b8d25",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 4895944,
+      "sha256": "582ac0de84d07e45d467ac898d2c14492db2258d06fbeba65644c25a346564ec",
+      "providerMD5": "7d45cd5c65ac1bfe04626f11a5ac2436",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2559719,
+      "sha256": "c34c3eb081a60a8d5daacc217bdca889c945225be79b272135abd08fb6b8aa85",
+      "providerMD5": "7a0024112f4038c16466e2c45c22e7db",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2198191,
+      "sha256": "6446a76c4b45a88101f2ba14723ca53f5f2269721249461fcff4c666914b626a",
+      "providerMD5": "609c1fc3cbccfb481ac700e2a678b9ae",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 3610799,
+      "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813",
+      "providerMD5": "8f6ca282e1c154b95468f59e99ada317",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2887047,
+      "sha256": "bab306cc2a40a9f699e5c33fd97e0f3a4ac1817e71afa47518861fb452011e86",
+      "providerMD5": "129bac48a9995c901103d3ce6159b630",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 1991640,
+      "sha256": "9fa34f2f5c1c421f700b16bd21e143d34c0b5e65423b8d7b5203d2b8761594e4",
+      "providerMD5": "9d0ab416e8b446f85181531805b6a3a7",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+      "assetId": "modular_urban_apartments_facade",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 3427345,
+      "sha256": "eef1cf6efafd3cb92a23d382d09db5817f51dd3f1c09b5785e192bf4561e70c5",
+      "providerMD5": "80031f2f13f19bf23f4953ecaa0ecdd6",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/SOURCE_RECEIPT.json",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/SOURCE_RECEIPT.json",
+      "assetId": "rollershutter_window_01",
+      "channel": "source_provenance_receipt",
+      "bytes": 7247,
+      "sha256": "4151fcf26fea6d02b42175efd6f3dbe0168c47834145fed34d327e05bf67e505"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/rollershutter_window_01.bin",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/rollershutter_window_01.bin",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 54432,
+      "sha256": "a866c874c77c0f7600cd79b0af502d5f6333257e6ee86a2f00c4752ef50e2fbb",
+      "providerMD5": "54837c166c34e1a1ca7f6495a82ab6d9",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rollershutter_window_01/rollershutter_window_01.bin",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/rollershutter_window_01_2k.gltf",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/rollershutter_window_01_2k.gltf",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 4991,
+      "sha256": "8a00239f2677a600d707a6002c04eb3ecb66a0b441287863d6eaabc4cf9525ef",
+      "providerMD5": "ec47abd5dad0cc59ebf00c661aee22cf",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rollershutter_window_01/rollershutter_window_01_2k.gltf",
+      "dimensions": null,
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_arm_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_arm_2k.jpg",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2247637,
+      "sha256": "6596dc7f190e8720bbc65a598da09128837261c28aba77daf965368e32c0c8a1",
+      "providerMD5": "802fef0837a9e1840a01d356d72f3938",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rollershutter_window_01/rollershutter_window_01_arm_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_diff_2k.jpg",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2217772,
+      "sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1",
+      "providerMD5": "cc40934b97b0322cd6b35e0defb75976",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rollershutter_window_01/rollershutter_window_01_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_graffiti_diff_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_graffiti_diff_2k.jpg",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 2490054,
+      "sha256": "9e04dc701a7ea76ed2a2c19f679373bf248e3ae53641e45b2c231444639d42e2",
+      "providerMD5": "eb8e61d91603b1fd5971e7ca82393ac6",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rollershutter_window_01/rollershutter_window_01_graffiti_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "do not bind graffiti variant"
+    },
+    {
+      "path": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_nor_gl_2k.jpg",
+      "repoSource": "blender/licensed_facade_donors/polyhaven_2k/rollershutter_window_01/textures/rollershutter_window_01_nor_gl_2k.jpg",
+      "assetId": "rollershutter_window_01",
+      "channel": "licensed_provider_source_pending_admission",
+      "bytes": 1413906,
+      "sha256": "9db824a282945e6367bd6e2669c5f46c0f07722d5eed9673cf81d23c8b7bd488",
+      "providerMD5": "2837ed909639524f0f6d17f7d5e84f99",
+      "providerURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rollershutter_window_01/rollershutter_window_01_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "restriction": "inspect before admission"
+    }
+  ],
+  "notes": [
+    "All original glTF dependencies physically preserved under the exact repository-relative folder and verified SHA256, official receipt MD5, byte counts and actual JPG dimensions. No network used during staging. Raw rejected graffiti alternative archived only as original source dependency; no bind or game selection. Concrete preview sphere is source visualization only, not approved geometry. Neutral apartment modules individually gate on reference theme, actual geometry/UV/scale/opening/mount, no brick/stone/neon/colored emissive and <=17000 tris per export chunk. No user/private reference imagery, credentials, live snapshot changes or runtime claim."
+  ]
+}
