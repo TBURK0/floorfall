@@ -1,6 +1,6 @@
 # Floorfall — canonical demo screenshots
 
-Private, source-faithful gallery at queue cutoff **102/129**. Includes all 83 eligible finished jobs, 155 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
+Private, source-faithful gallery at queue cutoff **103/129**. Includes all 84 eligible finished jobs, 158 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
 
 See [MANIFEST.json](MANIFEST.json) for each source path, version, exact SHA-256, dimensions and size. The gallery is an evidence index, not the game model export.
 
@@ -102,10 +102,11 @@ Add only independently approved canonical previews and their exact source/index 
 | bld_monument | outdoor - Modular/package baseline; HERO RETURN 43/100 | [street eye (1920x1080)](bld_monument/preview_r3_exact_street_eye.png) / [wide plot (1920x1080)](bld_monument/preview_r3_exact_wide_plot.png) / [toppled figure (1920x1080)](bld_monument/preview_r3_exact_toppled_figure.png) | v018 |
 
 | bld_parking_structure | building - Modular/package baseline; HERO RETURN 42/100 | [street eye (1920x1080)](bld_parking_structure/preview_r3_exact_street_eye.png) / [wide (1920x1080)](bld_parking_structure/preview_r3_exact_wide.png) / [top deck actual relocated cabinet (1920x1080)](bld_parking_structure/preview_r3_exact_top_deck.png) | v020 |
+| bld_warehouse_hub_polish | building - Modular/package baseline; HERO RETURN 46/100; exact technical QA PASS; corrected native paths, no magenta | [dock approach (1920x1080)](bld_warehouse_hub_polish/preview_pathfix_dock_approach.png) / [wide roof (1920x1080)](bld_warehouse_hub_polish/preview_pathfix_wide_roof.png) / [basement service (1920x1080)](bld_warehouse_hub_polish/preview_pathfix_basement_service.png) | v021 |
 
 ## Excluded source records (19 already file-counted)
 
-Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 31 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
+Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 26 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
 
 - mat_peeling_painted_brick
 - prop_bed_frame_mattress

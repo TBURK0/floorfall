@@ -1,0 +1,1 @@
+Retained predecessor candidate_ironleaf_dockworks_r2_lod_exact failed before export due to Blender Image handle invalidated by check_existing=True then remove. This successor uses check_existing=False only. Physical source, material derivative equations, route and QA scripts byte unchanged. No prior output edited.

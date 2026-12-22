@@ -1,0 +1,25 @@
+{
+  "role": "source-only verified not production maps",
+  "dependencies": [
+    {
+      "source": "interiors/raw/plastic_crate_02/textures/plastic_crate_02_arm_1k.jpg",
+      "sha256": "f0c667358c7afd46be37b40c30435b63ae3dba8432b45c507f3298fc6f163418",
+      "reason": "actual official original source dependency only, no production texture binding; ARM G used by derived roughness, B unused metallicFactor=0, no declared occlusion; crate base used by derived RGB; original JPEG implicit alpha proves scalar1"
+    },
+    {
+      "source": "interiors/raw/plastic_crate_02/textures/plastic_crate_02_diff_1k.jpg",
+      "sha256": "f153478d5f44f39ab27a967850caac27b35ee8f04185d0d4eaf7ad501742fb15",
+      "reason": "original raw crate base RGB is source for derived factor and authored neutralization; JPEG implicit scalar alpha preserved"
+    },
+    {
+      "source": "interiors/raw/trashbag/textures/trashbag_arm_1k.jpg",
+      "sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+      "reason": "actual official original source dependency only, no production texture binding; ARM G used by derived roughness, B unused metallicFactor=0, no declared occlusion; crate base used by derived RGB; original JPEG implicit alpha proves scalar1"
+    }
+  ],
+  "official_facade_receipts": {
+    "concrete_wall_005": "8b2bfc0d4d3fe2783a77f0565fd12630e6644941e44f39e7e758d079868005a0",
+    "concrete_wall_007": "14e5f7fbcf4d6553d7a6534c7e5c31c5a98b4a92354ca8fe471d3e59bff462e8",
+    "rollershutter_window_01": "4151fcf26fea6d02b42175efd6f3dbe0168c47834145fed34d327e05bf67e505"
+  }
+}

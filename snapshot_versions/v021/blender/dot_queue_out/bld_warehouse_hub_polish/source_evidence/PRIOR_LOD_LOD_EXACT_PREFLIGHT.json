@@ -1,0 +1,873 @@
+{
+  "pre_lod_total": 1241335,
+  "post_lod_total": 309402,
+  "post_lod_max_chunk": 12300,
+  "role_counts": {
+    "shell": {
+      "meshes": 259,
+      "triangles": 123547,
+      "max_chunk": 7584
+    },
+    "interior": {
+      "meshes": 136,
+      "triangles": 185855,
+      "max_chunk": 12300
+    },
+    "stage": {
+      "meshes": 0,
+      "triangles": 0,
+      "max_chunk": 0
+    }
+  },
+  "route_failures": "[]",
+  "optimizations": [
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_lid",
+      "before": 692,
+      "after": 103,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.005498646292835474,
+        0.00736388610675931
+      ],
+      "source_diag": 0.8103542156364532,
+      "material_slots": [
+        "wooden_crate_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01",
+      "before": 5508,
+      "after": 825,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0077766175381839275,
+        0.006742354016751051
+      ],
+      "source_diag": 0.9754064163744635,
+      "material_slots": [
+        "wooden_crate_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_latch",
+      "before": 376,
+      "after": 146,
+      "ratio_requested": 0.39,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0011772086145356297,
+        0.0011291023110970855
+      ],
+      "source_diag": 0.12556108332428334,
+      "material_slots": [
+        "wooden_crate_01"
+      ],
+      "rejected_trials": [
+        [
+          0.15,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.008288592100143433,
+          0.004674102179706097,
+          0.12556108332428334
+        ],
+        [
+          0.24749999999999997,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.0016394753474742174,
+          0.003494472475722432,
+          0.12556108332428334
+        ]
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "part": "trashbag",
+      "before": 4482,
+      "after": 1343,
+      "ratio_requested": 0.3,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.008418014273047447,
+        0.009942016564309597
+      ],
+      "source_diag": 0.9076080013144374,
+      "material_slots": [
+        "trashbag"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "utility_box_02",
+      "part": "utility_box_02",
+      "before": 6268,
+      "after": 1755,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.00263589178211987,
+        0.0029522504191845655
+      ],
+      "source_diag": 1.5126702717234721,
+      "material_slots": [
+        "utility_box_02"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_02",
+      "part": "wooden_crate_02_crate",
+      "before": 4492,
+      "after": 763,
+      "ratio_requested": 0.17,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.003897151444107294,
+        0.006112619768828154
+      ],
+      "source_diag": 1.3559273320573122,
+      "material_slots": [
+        "wooden_crate_02"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_02",
+      "part": "wooden_crate_02_lid",
+      "before": 684,
+      "after": 116,
+      "ratio_requested": 0.17,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0013375181006267667,
+        0.0015587747329846025
+      ],
+      "source_diag": 1.1468188820964276,
+      "material_slots": [
+        "wooden_crate_02"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "industrial_storage_cart",
+      "part": "industrial_storage_cart",
+      "before": 18902,
+      "after": 4914,
+      "ratio_requested": 0.26,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0059310030192136765,
+        0.005752574652433395
+      ],
+      "source_diag": 2.3841062691816317,
+      "material_slots": [
+        "industrial_storage_cart"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_lid",
+      "before": 692,
+      "after": 103,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.005498646292835474,
+        0.00736388610675931
+      ],
+      "source_diag": 0.8103542156364532,
+      "material_slots": [
+        "wooden_crate_01.001"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01",
+      "before": 5508,
+      "after": 825,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0077766175381839275,
+        0.006742354016751051
+      ],
+      "source_diag": 0.9754064163744635,
+      "material_slots": [
+        "wooden_crate_01.001"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_latch",
+      "before": 376,
+      "after": 146,
+      "ratio_requested": 0.39,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0011772086145356297,
+        0.0011291023110970855
+      ],
+      "source_diag": 0.12556108332428334,
+      "material_slots": [
+        "wooden_crate_01.001"
+      ],
+      "rejected_trials": [
+        [
+          0.15,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.008288592100143433,
+          0.004674102179706097,
+          0.12556108332428334
+        ],
+        [
+          0.24749999999999997,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.0016394753474742174,
+          0.003494472475722432,
+          0.12556108332428334
+        ]
+      ]
+    },
+    {
+      "asset": "plastic_crate_01",
+      "part": "plastic_crate_01",
+      "before": 18320,
+      "after": 1832,
+      "ratio_requested": 0.1,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.008519912138581276,
+        0.009466942399740219
+      ],
+      "source_diag": 0.5701379051508478,
+      "material_slots": [
+        "plastic_crate_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_lid_a",
+      "before": 2177,
+      "after": 185,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.012338459491729736,
+        0.011516198515892029
+      ],
+      "source_diag": 0.8998937350258255,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_loop_a",
+      "before": 660,
+      "after": 56,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.004843869712203741,
+        0.005736295599490404
+      ],
+      "source_diag": 0.4406136742975531,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_latch_a",
+      "before": 1128,
+      "after": 94,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0034384706523269415,
+        0.002913505770266056
+      ],
+      "source_diag": 0.43040110823646527,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_cloth_a",
+      "before": 1806,
+      "after": 153,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.011370482854545116,
+        0.008325815200805664
+      ],
+      "source_diag": 0.8978110907782898,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_a",
+      "before": 4705,
+      "after": 398,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.011388611048460007,
+        0.01411734614521265
+      ],
+      "source_diag": 0.9564426597354332,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_lid_b",
+      "before": 2177,
+      "after": 185,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.012338459491729736,
+        0.011516198515892029
+      ],
+      "source_diag": 0.8998937350258255,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_loop_b",
+      "before": 660,
+      "after": 56,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.004843869712203741,
+        0.005736295599490404
+      ],
+      "source_diag": 0.4406136742975531,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_latch_b",
+      "before": 1128,
+      "after": 94,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0034384706523269415,
+        0.002913505770266056
+      ],
+      "source_diag": 0.43040110823646527,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_cloth_b",
+      "before": 1806,
+      "after": 153,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.011370482854545116,
+        0.008325815200805664
+      ],
+      "source_diag": 0.8978110907782898,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "old_military_crate",
+      "part": "old_military_crate_b",
+      "before": 4705,
+      "after": 398,
+      "ratio_requested": 0.085,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.011388611048460007,
+        0.01411734614521265
+      ],
+      "source_diag": 0.9564426597354332,
+      "material_slots": [
+        "military_crate_m_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "industrial_storage_cart",
+      "part": "industrial_storage_cart",
+      "before": 18902,
+      "after": 4914,
+      "ratio_requested": 0.26,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0059310030192136765,
+        0.005752574652433395
+      ],
+      "source_diag": 2.3841062691816317,
+      "material_slots": [
+        "industrial_storage_cart.001"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "hand_truck",
+      "part": "hand_truck",
+      "before": 13220,
+      "after": 4362,
+      "ratio_requested": 0.33,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.004042297601699829,
+        0.004394581075757742
+      ],
+      "source_diag": 1.6728971600929312,
+      "material_slots": [
+        "hand_truck"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_chest",
+      "before": 5910,
+      "after": 1653,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0009264313848689198,
+        0.0011203185422345996
+      ],
+      "source_diag": 0.8309278424976099,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_hinge_chest",
+      "before": 1218,
+      "after": 340,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0013270974159240723,
+        0.001575210364535451
+      ],
+      "source_diag": 0.6778278870339792,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_lid",
+      "before": 2476,
+      "after": 693,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0005597654962912202,
+        0.0010186731815338135
+      ],
+      "source_diag": 0.7347096786412791,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_handle_left",
+      "before": 576,
+      "after": 160,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0007682418799959123,
+        0.0011416951892897487
+      ],
+      "source_diag": 0.14691521127016205,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_lock",
+      "before": 1016,
+      "after": 284,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0014802846126258373,
+        0.0013423376949504018
+      ],
+      "source_diag": 0.08269940859135558,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_hinge_lid",
+      "before": 1588,
+      "after": 444,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0006481974851340055,
+        0.0009966744109988213
+      ],
+      "source_diag": 0.6815902211755668,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "metal_tool_chest",
+      "part": "metal_tool_chest_handle_right",
+      "before": 576,
+      "after": 160,
+      "ratio_requested": 0.28,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0007682458381168544,
+        0.0011416953057050705
+      ],
+      "source_diag": 0.14691520644148656,
+      "material_slots": [
+        "metal_tool_chest"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "trashbag",
+      "part": "trashbag",
+      "before": 4482,
+      "after": 1343,
+      "ratio_requested": 0.3,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.008418014273047447,
+        0.009942016564309597
+      ],
+      "source_diag": 0.9076080013144374,
+      "material_slots": [
+        "trashbag.001"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_lid",
+      "before": 692,
+      "after": 103,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.005498646292835474,
+        0.00736388610675931
+      ],
+      "source_diag": 0.8103542156364532,
+      "material_slots": [
+        "wooden_crate_01.002"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01",
+      "before": 5508,
+      "after": 825,
+      "ratio_requested": 0.15,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0077766175381839275,
+        0.006742354016751051
+      ],
+      "source_diag": 0.9754064163744635,
+      "material_slots": [
+        "wooden_crate_01.002"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "wooden_crate_01",
+      "part": "wooden_crate_01_latch",
+      "before": 376,
+      "after": 146,
+      "ratio_requested": 0.39,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0011772086145356297,
+        0.0011291023110970855
+      ],
+      "source_diag": 0.12556108332428334,
+      "material_slots": [
+        "wooden_crate_01.002"
+      ],
+      "rejected_trials": [
+        [
+          0.15,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.008288592100143433,
+          0.004674102179706097,
+          0.12556108332428334
+        ],
+        [
+          0.24749999999999997,
+          "surface_uv_or_bound",
+          0.0,
+          0,
+          0,
+          0.0016394753474742174,
+          0.003494472475722432,
+          0.12556108332428334
+        ]
+      ]
+    },
+    {
+      "asset": "ActualServiceWorkbench",
+      "part": "A_lost_hardware_and_grounded_accessory_trays",
+      "before": 1420,
+      "after": 568,
+      "ratio_requested": 0.4,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.002828009193763137,
+        0.004003600217401981
+      ],
+      "source_diag": 1.5537635655244435,
+      "material_slots": [
+        "Worn.002",
+        "Steel.002",
+        "Cloth"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "ActualServiceWorkbench",
+      "part": "A_workbench_frame_slats_and_real_seams",
+      "before": 4032,
+      "after": 1612,
+      "ratio_requested": 0.4,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0035009593702852726,
+        0.00517371715977788
+      ],
+      "source_diag": 2.4213243658395833,
+      "material_slots": [
+        "Masonry",
+        "Steel.002",
+        "Wood",
+        "Worn.002"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "ActualServiceWorkbench",
+      "part": "bench_vice_01 grounded retained source tool",
+      "before": 1944,
+      "after": 776,
+      "ratio_requested": 0.4,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0017066862201318145,
+        0.002985017839819193
+      ],
+      "source_diag": 0.5277000212764609,
+      "material_slots": [
+        "bench_vice_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "ActualServiceWorkbench",
+      "part": "flathead_screwdriver grounded retained source tool",
+      "before": 1978,
+      "after": 791,
+      "ratio_requested": 0.4,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0004928597481921315,
+        0.0007204117719084024
+      ],
+      "source_diag": 0.27071390452191124,
+      "material_slots": [
+        "flathead_screwdriver"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "ActualServiceWorkbench",
+      "part": "wooden_hammer_01 grounded retained source tool",
+      "before": 3182,
+      "after": 1272,
+      "ratio_requested": 0.4,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.00012863875599578023,
+        0.00019215059000998735
+      ],
+      "source_diag": 0.3169456449528221,
+      "material_slots": [
+        "wooden_hammer_01"
+      ],
+      "rejected_trials": []
+    },
+    {
+      "asset": "plastic_crate_02",
+      "part": "plastic_crate_02",
+      "before": 5840,
+      "after": 1400,
+      "ratio_requested": 0.24,
+      "original_uv_degenerate": 0,
+      "final_uv_degenerate": 0,
+      "bound_error": 0.0,
+      "surface_distance_both_directions": [
+        0.0030141761526465416,
+        0.005110287107527256
+      ],
+      "source_diag": 0.6960778364081462,
+      "material_slots": [
+        "plastic_crate_02"
+      ],
+      "rejected_trials": []
+    }
+  ],
+  "state": "PASS"
+}

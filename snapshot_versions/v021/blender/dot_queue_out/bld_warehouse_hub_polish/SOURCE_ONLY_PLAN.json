@@ -1,0 +1,29 @@
+{
+  "status": "SOURCE ONLY; no Blender execution, no asset output; strict QA pending",
+  "old_source": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_warehouse_hub_polish\\candidate_ironleaf_dockworks_r2_shader_channels\\export_shader_corrected_dockworks.py",
+  "old_source_sha256": "8123cbf3361953fef5812cd9d1dd14a65a4d148cea46df054035ac8bc5b37915",
+  "change": "graded Base Color only: raw official JPEG sRGB EOTF, actual factor and prior grade, explicit RGB16 sRGB PNG encoding+strict independently decoded physical codepoints, actual Blender storage representation check, source opaque alpha=1. Geometry unchanged. Preserve prior failure EXRs.",
+  "offline_exr_evidence": {
+    "warehouse": {
+      "physical_linear_error_after_eotf": 4.6491623e-06,
+      "raw_error": 0.2871337,
+      "colorInteropID": "srgb_rec709_display"
+    },
+    "detached": {
+      "physical_linear_error_after_eotf": 4.6789646e-06,
+      "raw_error": 0.28713372,
+      "colorInteropID": "srgb_rec709_display"
+    }
+  },
+  "offline_rgb16_full_source_quantization_max_error": {
+    "crate": 9.892766212937776e-06,
+    "trim": 8.357783165213739e-06,
+    "shutter": 1.008765368232245e-05
+  },
+  "qa_required": "fresh FBX reimport; all old strict geometry UV routes doors support contacts material channel actual links and source hashes; actual PNG sRGB physical proof and Blender storage readback; no alpha image. Warehouse geometry fingerprint remains 311290. Detached original 138806 source geometry, cap150000; old partial data EXRs copied with exact hash and math revalidation. No render or promotion without PASS and independent visual review.",
+  "scripts": {
+    "export_shader_rgb16_dockworks.py": "b3e2b821dc0463e8dfeedf77858d8f3e2b54e0a0d956d878e2d84eab5aa7a9a5",
+    "qa_independent_rgb16_dockworks.py": "4e6ee7199916d6db513d20d70cb1b84b94913bcd82df884e62cbfebbe051fe4a",
+    "render_exact_dockworks.py": "d38ea718ed1e64f72dd43d37ac4efeb2c74f49b4f6e84f122b49d8793fc69dc8"
+  }
+}
