@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 103,
+  "queue_done_cutoff": 104,
   "queue_total": 129,
-  "eligible_finished_jobs": 84,
-  "image_count": 158,
+  "eligible_finished_jobs": 85,
+  "image_count": 161,
   "jobs_by_kind": {
-    "building": 32,
+    "building": 33,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 5
   },
   "images_by_kind": {
-    "building": 96,
+    "building": 99,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -133,6 +133,11 @@
       "source": "v021",
       "physical_index_path": "snapshot_versions/v021/progress/v021/index.json",
       "sha256": "61b27e14ef83c92d8e878471ea71536afc347197329fc503906e610e5cfee400"
+    },
+    {
+      "source": "v022",
+      "physical_index_path": "snapshot_versions/v022/progress/v022/index.json",
+      "sha256": "a6126bd252f34ff0f4cfa9a587ec7dbd73a277e1ac2d08946827d08969d62434"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -156,7 +161,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 26,
+  "unfinished_at_cutoff": 25,
   "images": [
     {
       "version": "v007",
@@ -2471,9 +2476,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical Ironleaf Dockworks Warehouse Hub modular baseline KEEP only; HERO RETURN 46/100; actual exact native pathfix and QA PASS, 395 meshes /311290 triangles max12300, 114 production-bound maps. Corrected crate material and all eight corrected previews inspected without visible magenta; older magenta renders intentionally excluded. Rusted corrugated metal/concrete fragments, no brick. Review context not exported; no Studio/runtime/performance approval."
+    },
+    {
+      "version": "v022",
+      "source_path": "snapshot_versions/v022/blender/dot_queue_out/bld_residential_compound/preview_r6_street.png",
+      "source_index": "snapshot_versions/v022/progress/v022/index.json",
+      "sha256": "9d64cd5417d435525b798eb818e16b505da69505a13d9b965800487fd029684e",
+      "bytes": 2932765,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_residential_compound/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "268617c26595dd2f8f0b6b00d5d1afbc114b4618a97b743100632368979d9209",
+      "job_id": "bld_residential_compound",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_residential_compound/preview_r6_street.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Meridian Lightwell Residential Compound modular baseline KEEP only; HERO RETURN 44/100; exact QA PASS, 1404 meshes / 234441 triangles max12347, six protected volumes clear and three actual clothesline attachments, all nine exact previews inspected, no visible brick/neon/magenta. Review context not exported; no Studio/runtime/performance approval."
+    },
+    {
+      "version": "v022",
+      "source_path": "snapshot_versions/v022/blender/dot_queue_out/bld_residential_compound/preview_r6_wide.png",
+      "source_index": "snapshot_versions/v022/progress/v022/index.json",
+      "sha256": "cbdc1199cd55e08a5c8e8183f543e0b30b30b6e18dcad77d31d2b01adce87ed7",
+      "bytes": 2852481,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_residential_compound/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "268617c26595dd2f8f0b6b00d5d1afbc114b4618a97b743100632368979d9209",
+      "job_id": "bld_residential_compound",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_residential_compound/preview_r6_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Meridian Lightwell Residential Compound modular baseline KEEP only; HERO RETURN 44/100; exact QA PASS, 1404 meshes / 234441 triangles max12347, six protected volumes clear and three actual clothesline attachments, all nine exact previews inspected, no visible brick/neon/magenta. Review context not exported; no Studio/runtime/performance approval."
+    },
+    {
+      "version": "v022",
+      "source_path": "snapshot_versions/v022/blender/dot_queue_out/bld_residential_compound/preview_r6_lightwell.png",
+      "source_index": "snapshot_versions/v022/progress/v022/index.json",
+      "sha256": "7860836ef4c9b85c88b4a9cd8ec7015e5d70f878dd12d6b07e6abd34787a53f2",
+      "bytes": 2812047,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_residential_compound/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "268617c26595dd2f8f0b6b00d5d1afbc114b4618a97b743100632368979d9209",
+      "job_id": "bld_residential_compound",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_residential_compound/preview_r6_lightwell.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Meridian Lightwell Residential Compound modular baseline KEEP only; HERO RETURN 44/100; exact QA PASS, 1404 meshes / 234441 triangles max12347, six protected volumes clear and three actual clothesline attachments, all nine exact previews inspected, no visible brick/neon/magenta. Review context not exported; no Studio/runtime/performance approval."
     }
   ],
-  "readme_sha256": "9d72b31d6b819ea4ebdf859a07d81a23d8a1f30d363b417084b9083235258b02",
+  "readme_sha256": "f59f03aa983dd3bd3799718e2b134d5dafb70f7bec4e9aa1b73af2cc74e388b0",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }

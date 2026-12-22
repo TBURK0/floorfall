@@ -1,0 +1,240 @@
+{
+  "previous_exact_failures_preserved_in_place": [
+    {
+      "folder": "candidate_meridian_lightwell_r2_exact",
+      "raw_qa": "QA_INDEPENDENT.json",
+      "qa_sha256": "5ce09f0ba13f56e3a43e544bc14daefe38af70fcbb4acc327f81f3ff5ed5107e",
+      "pass": false,
+      "route_failure_summary": {
+        "Cross gallery link 0 out": 1,
+        "Cross gallery link 0 back": 1,
+        "flight transfer level1 out": 69,
+        "flight transfer level1 back": 69
+      },
+      "continuous_volume_failures": [],
+      "mesh": {
+        "shell": {
+          "sha256": "7c44cc8bbfdc0cc87de706031ac9f5a0963ae9be2dc5711b2fc36c4a9b41ece6",
+          "objects": 863,
+          "triangles": 57072,
+          "max_triangles": 9492,
+          "world_bounds": [
+            [
+              -13.375001,
+              -12.520001,
+              -0.28
+            ],
+            [
+              13.375001,
+              10.96,
+              13.26
+            ]
+          ]
+        },
+        "interior": {
+          "sha256": "5ed4acb7e76dee5acf1448198d84eac5e0ac46e53faf707183e9d73c8299399b",
+          "objects": 508,
+          "triangles": 175917,
+          "max_triangles": 12347,
+          "world_bounds": [
+            [
+              -13.200001,
+              -10.800001,
+              -0.26
+            ],
+            [
+              13.325,
+              10.800001,
+              10.285
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "folder": "candidate_meridian_lightwell_r3_protected_transfer",
+      "raw_qa": "QA_INDEPENDENT.json",
+      "qa_sha256": "59d4bc4a5f8719a8d3d9ebbf2b3b42fdafe0d2d59f7fa89d25f6666ccc25b85b",
+      "pass": false,
+      "route_failure_summary": {
+        "flight transfer level1 out": 1,
+        "flight transfer level1 back": 1
+      },
+      "continuous_volume_failures": [],
+      "mesh": {
+        "shell": {
+          "sha256": "36507c22a1503c420c8e654c88c1dc7a5de75e40b3e80815ccfddfcc6f609150",
+          "objects": 864,
+          "triangles": 57116,
+          "max_triangles": 9492,
+          "world_bounds": [
+            [
+              -13.375001,
+              -12.520001,
+              -0.28
+            ],
+            [
+              13.375001,
+              10.96,
+              13.26
+            ]
+          ]
+        },
+        "interior": {
+          "sha256": "e3561ab1fe128fd02f64fd3505761e0ef543717f7f6c757dbfdbe32045b23373",
+          "objects": 529,
+          "triangles": 176841,
+          "max_triangles": 12347,
+          "world_bounds": [
+            [
+              -13.200001,
+              -10.800001,
+              -0.26
+            ],
+            [
+              13.325,
+              10.800001,
+              10.285
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "folder": "candidate_meridian_lightwell_r4_ivy_clearance_source",
+      "raw_qa": "QA_INDEPENDENT.json",
+      "qa_sha256": "63ab92dc242a482fb95b74b6f32096c81b03f8e4864ffd65231ae8dfa5fa4566",
+      "pass": false,
+      "route_failure_summary": {},
+      "continuous_volume_failures": [],
+      "mesh": {
+        "shell": {
+          "sha256": "2f07bcc5a14f05a6911daf9c1415b916a0f30eb6da9f4c8cc3cd17ad25796072",
+          "objects": 865,
+          "triangles": 57160,
+          "max_triangles": 9492,
+          "world_bounds": [
+            [
+              -13.375001,
+              -12.520001,
+              -0.28
+            ],
+            [
+              13.375001,
+              10.96,
+              13.26
+            ]
+          ]
+        },
+        "interior": {
+          "sha256": "3668a832d75470706a20d039d1abfcf371819d2de4e738f75a67c80a3321c86d",
+          "objects": 529,
+          "triangles": 176841,
+          "max_triangles": 12347,
+          "world_bounds": [
+            [
+              -13.200001,
+              -10.800001,
+              -0.26
+            ],
+            [
+              13.325,
+              10.800001,
+              10.285
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "folder": "candidate_meridian_lightwell_r5_vine_clearance_source",
+      "raw_qa": "QA_INDEPENDENT.json",
+      "qa_sha256": "5fddda790ea85ffbc4e567a962bb637813e18e3f51d859e89f7ef0cdcd2dc183",
+      "pass": false,
+      "route_failure_summary": {},
+      "continuous_volume_failures": [
+        {
+          "volume": {
+            "name": "continuous transfer segment 2",
+            "low": [
+              3.5,
+              -5.64,
+              3.54
+            ],
+            "high": [
+              4.1,
+              1.78,
+              5.52
+            ]
+          },
+          "actual_intersecting_faces_by_object": {
+            "Anchored communal clothesline mesh": 12,
+            "Anchored communal clothesline mesh.001": 11,
+            "Anchored communal clothesline mesh.002": 12
+          },
+          "pass": false
+        },
+        {
+          "volume": {
+            "name": "continuous full protected straight gallery",
+            "low": [
+              3.44,
+              -4.95,
+              3.54
+            ],
+            "high": [
+              4.16,
+              0.67,
+              5.52
+            ]
+          },
+          "actual_intersecting_faces_by_object": {
+            "Anchored communal clothesline mesh": 16,
+            "Anchored communal clothesline mesh.001": 16
+          },
+          "pass": false
+        }
+      ],
+      "mesh": {
+        "shell": {
+          "sha256": "7c5161b295e468491f23676568febe20898e41d2976a5816ae89c6f0126c702e",
+          "objects": 863,
+          "triangles": 57072,
+          "max_triangles": 9492,
+          "world_bounds": [
+            [
+              -13.375001,
+              -12.520001,
+              -0.28
+            ],
+            [
+              13.375001,
+              10.96,
+              13.26
+            ]
+          ]
+        },
+        "interior": {
+          "sha256": "8e6f7131651fdeec7c68e3ac31ce554b7650263286241af90b4de2ef0f32f2ef",
+          "objects": 529,
+          "triangles": 176841,
+          "max_triangles": 12347,
+          "world_bounds": [
+            [
+              -13.200001,
+              -10.800001,
+              -0.26
+            ],
+            [
+              13.325,
+              10.800001,
+              10.285
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "pins": "PREDECESSOR_PINS.json",
+  "no_duplicate_failed_binaries_or_maps": true
+}

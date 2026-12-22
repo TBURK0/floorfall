@@ -1,0 +1,430 @@
+{
+  "policy": "actual bound unique pinned sources copied independently, no hardlinks",
+  "map_references": [
+    {
+      "image": "asphalt02_calibrated_albedo.png",
+      "source": "bld_detached_house/asphalt02_calibrated_albedo.png",
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "file": "9c8fe4b643_asphalt02_calibrated_albedo.png",
+      "bytes": 7457641,
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "asphalt02_raw_normal_gl.png",
+      "source": "bld_detached_house/asphalt02_raw_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "file": "f96c0a1664_asphalt02_raw_normal_gl.png",
+      "bytes": 9122344,
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "asphalt02_raw_roughness.png",
+      "source": "bld_detached_house/asphalt02_raw_roughness.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "file": "778fc203e6_asphalt02_raw_roughness.png",
+      "bytes": 2987659,
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_concrete_albedo.png",
+      "source": "bld_detached_house/camp_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "file": "768fbc2771_camp_concrete_albedo.png",
+      "bytes": 6645845,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_concrete_normal_gl.png",
+      "source": "bld_detached_house/camp_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "file": "2b307c8c53_camp_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_concrete_roughness.png",
+      "source": "bld_detached_house/camp_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "file": "762465add5_camp_concrete_roughness.png",
+      "bytes": 1599992,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_plaster_albedo.png",
+      "source": "bld_detached_house/camp_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "file": "c78bf87138_camp_plaster_albedo.png",
+      "bytes": 5171144,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "camp_plaster_normal_gl.png",
+      "source": "bld_detached_house/camp_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "file": "6ecf0d0d6a_camp_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "camp_plaster_roughness.png",
+      "source": "bld_detached_house/camp_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "file": "3341291972_camp_plaster_roughness.png",
+      "bytes": 1592170,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "camp_steel_albedo.png",
+      "source": "bld_detached_house/camp_steel_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "file": "c679be5929_camp_steel_albedo.png",
+      "bytes": 6743430,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_steel_normal_gl.png",
+      "source": "bld_detached_house/camp_steel_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "file": "e65adce5dd_camp_steel_normal_gl.png",
+      "bytes": 10634220,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_steel_roughness.png",
+      "source": "bld_detached_house/camp_steel_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "file": "93e183ee5b_camp_steel_roughness.png",
+      "bytes": 3256092,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "camp_worn_albedo.png",
+      "source": "bld_detached_house/camp_worn_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "file": "6286bc1659_camp_worn_albedo.png",
+      "bytes": 4281131,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "camp_worn_normal_gl.png",
+      "source": "bld_detached_house/camp_worn_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "file": "84f95ceb49_camp_worn_normal_gl.png",
+      "bytes": 5727689,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "camp_worn_roughness.png",
+      "source": "bld_detached_house/camp_worn_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "file": "703e2dc97c_camp_worn_roughness.png",
+      "bytes": 2048757,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "concrete_albedo.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "file": "768fbc2771_camp_concrete_albedo.png",
+      "bytes": 6645845,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "concrete_normal_gl.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "file": "2b307c8c53_camp_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "concrete_roughness.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "file": "762465add5_camp_concrete_roughness.png",
+      "bytes": 1599992,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "hallbench_wood_albedo.png",
+      "source": "bld_detached_house/hallbench_wood_albedo.png",
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "file": "f31c791748_hallbench_wood_albedo.png",
+      "bytes": 6346412,
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "hallbench_wood_normal_gl.png",
+      "source": "bld_detached_house/hallbench_wood_normal_gl.png",
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "file": "1a9b7351ac_hallbench_wood_normal_gl.png",
+      "bytes": 7133779,
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "hallbench_wood_roughness.png",
+      "source": "bld_detached_house/hallbench_wood_roughness.png",
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "file": "4293cff996_hallbench_wood_roughness.png",
+      "bytes": 1527560,
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "plaster_albedo.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "file": "c78bf87138_camp_plaster_albedo.png",
+      "bytes": 5171144,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "plaster_normal_gl.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "file": "6ecf0d0d6a_camp_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "plaster_roughness.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "file": "3341291972_camp_plaster_roughness.png",
+      "bytes": 1592170,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "ribbed_precast_albedo.png",
+      "source": "bld_detached_house/ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "file": "ce9e033933_ribbed_precast_albedo.png",
+      "bytes": 6321549,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ribbed_precast_normal_gl.png",
+      "source": "bld_detached_house/ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "file": "32b17b6d87_ribbed_precast_normal_gl.png",
+      "bytes": 10655546,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ribbed_precast_roughness.png",
+      "source": "bld_detached_house/ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "file": "54e70ff205_ribbed_precast_roughness.png",
+      "bytes": 1913412,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "rusted_corrugated_metal_albedo.png",
+      "source": "bld_detached_house/rusted_corrugated_metal_albedo.png",
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "file": "8df3cfe296_rusted_corrugated_metal_albedo.png",
+      "bytes": 7318517,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "rusted_corrugated_metal_normal_gl.png",
+      "source": "bld_detached_house/rusted_corrugated_metal_normal_gl.png",
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "file": "f8409d9e96_rusted_corrugated_metal_normal_gl.png",
+      "bytes": 21768278,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "rusted_corrugated_metal_roughness.png",
+      "source": "bld_detached_house/rusted_corrugated_metal_roughness.png",
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "file": "2d81718846_rusted_corrugated_metal_roughness.png",
+      "bytes": 1611563,
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "stained_ceramic_tile_albedo.png",
+      "source": "bld_detached_house/stained_ceramic_tile_albedo.png",
+      "sha256": "4aa0679700abe4dfc4c1cc65187f6cc0e1d5a19ac2a6c50ce5f4113a3f52c9d6",
+      "file": "4aa0679700_stained_ceramic_tile_albedo.png",
+      "bytes": 8046805,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "stained_ceramic_tile_normal_gl.png",
+      "source": "bld_detached_house/stained_ceramic_tile_normal_gl.png",
+      "sha256": "e40421cfff1768ef2a70ed173f7dac1b0b7419fab5d8db104ccd1b0a270e451f",
+      "file": "e40421cfff_stained_ceramic_tile_normal_gl.png",
+      "bytes": 21448668,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "stained_ceramic_tile_roughness.png",
+      "source": "bld_detached_house/stained_ceramic_tile_roughness.png",
+      "sha256": "9421f7b42e3c8d154e462acaefe203f98d61ec8f06640c6c5848b875a802ae8d",
+      "file": "9421f7b42e_stained_ceramic_tile_roughness.png",
+      "bytes": 3054966,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "steel_albedo.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/steel_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "file": "c679be5929_camp_steel_albedo.png",
+      "bytes": 6743430,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "steel_normal_gl.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/steel_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "file": "e65adce5dd_camp_steel_normal_gl.png",
+      "bytes": 10634220,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "steel_roughness.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/steel_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "file": "93e183ee5b_camp_steel_roughness.png",
+      "bytes": 3256092,
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "worn_albedo.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/worn_albedo.png",
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "file": "6286bc1659_camp_worn_albedo.png",
+      "bytes": 4281131,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "worn_normal_gl.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/worn_normal_gl.png",
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "file": "84f95ceb49_camp_worn_normal_gl.png",
+      "bytes": 5727689,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "worn_roughness.png",
+      "source": "kit_interior_dressing_junk_and_scavenger_camp/worn_roughness.png",
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "file": "703e2dc97c_camp_worn_roughness.png",
+      "bytes": 2048757,
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    }
+  ],
+  "unique_copied_files": 27,
+  "unique_bytes": 213045065
+}
