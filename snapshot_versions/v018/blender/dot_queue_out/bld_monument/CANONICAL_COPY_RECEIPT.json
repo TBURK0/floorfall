@@ -1,0 +1,502 @@
+{
+  "status": "modular KEEP only, HERO RETURN 43/100; no runtime claim",
+  "job_id": "bld_monument",
+  "source_stage": "candidate_broken_annular_memorial_r3_socket_seated",
+  "payload_file_count": 80,
+  "payload_bytes": 427305928,
+  "exact_pins": {
+    "annular_memorial_site.fbx": "1b0515e10b16a4182e01cedbbb8cee3ee5d42b18dbb9148d49ca63f3730c1d69",
+    "annular_memorial_master.blend": "91f66a0f0cc2c579f936c22bbb4609faff37f20ccf90198efed96c670537d5c4",
+    "QA_INDEPENDENT.json": "15e173f4c3ff92dc0ce2e017dbc51b6b492e388a879f7e84225cfec9d03c9550",
+    "manifest.json": "f0fc3348c06baadef411114f0ce9896d29d9385b760a427511b1e71690ed3c48",
+    "QA_R2_FROZEN_SUPPORT_FAIL.json": "6a2a7230ec533515108a41fb8b9b3ae6bf454c6fabb72c9ce73f741b608dc53c",
+    "QA_R3_RAW_NORMAL_CHAIN_FAIL.json": "94c8a0c306efbdf6fb6c73cab222b6562e5815e8bb177a94bc7b7c5512c072be"
+  },
+  "actual_bound_maps": 56,
+  "actual_2k_bound": 56,
+  "native_extra_maps": [],
+  "exact_review_count": 6,
+  "no_brick_source_proof": "Actual salvage material source and exact QA roles verify corroded metal and moss concrete; donor Masonry is same concrete moss. See ART_REVIEW and SOURCE.",
+  "files": [
+    {
+      "path": "070090aafb_rusted_corrugated_metal_metalness.png",
+      "size": 67703,
+      "sha256": "070090aafbc05c7ac0413eada73176277cd0455625ac397f42315275a099bee4",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/070090aafb_rusted_corrugated_metal_metalness.png"
+    },
+    {
+      "path": "1a2922fa64_wooden_hammer_01_albedo.jpg",
+      "size": 1775890,
+      "sha256": "1a2922fa64ff014dbfb91264c806aa4744bec9f04dfb429694164986565c366d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/1a2922fa64_wooden_hammer_01_albedo.jpg"
+    },
+    {
+      "path": "1a9b7351ac_wood_normal_gl.png",
+      "size": 7133779,
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/1a9b7351ac_wood_normal_gl.png"
+    },
+    {
+      "path": "1aa1de7a60_flathead_screwdriver_normal_gl.exr",
+      "size": 5963492,
+      "sha256": "1aa1de7a6006734711d29b2f8b3e2751be905e93c88a5ec4d287cfdaf91cf930",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/1aa1de7a60_flathead_screwdriver_normal_gl.exr"
+    },
+    {
+      "path": "2b307c8c53_mossy_concrete_normal_gl.png",
+      "size": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/2b307c8c53_mossy_concrete_normal_gl.png"
+    },
+    {
+      "path": "2d81718846_rusted_corrugated_metal_roughness.png",
+      "size": 1611563,
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/2d81718846_rusted_corrugated_metal_roughness.png"
+    },
+    {
+      "path": "3107a4d38e_rubble_albedo.png",
+      "size": 25715770,
+      "sha256": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/3107a4d38e_rubble_albedo.png"
+    },
+    {
+      "path": "32b17b6d87_ribbed_precast_normal_gl.png",
+      "size": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/32b17b6d87_ribbed_precast_normal_gl.png"
+    },
+    {
+      "path": "3341291972_ceiling_plaster_roughness.png",
+      "size": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/3341291972_ceiling_plaster_roughness.png"
+    },
+    {
+      "path": "34747d27f9_horse_statue_01_roughness.png",
+      "size": 1454720,
+      "sha256": "34747d27f96732c8e94b2e580919a341de17e90fced63ed9c7588ff0136ebf24",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/34747d27f9_horse_statue_01_roughness.png"
+    },
+    {
+      "path": "3791910837_rubble_normal_gl.png",
+      "size": 26212923,
+      "sha256": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/3791910837_rubble_normal_gl.png"
+    },
+    {
+      "path": "4293cff996_wood_roughness.png",
+      "size": 1527560,
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/4293cff996_wood_roughness.png"
+    },
+    {
+      "path": "488b1a114a_bench_vice_01_roughness.exr",
+      "size": 3875847,
+      "sha256": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/488b1a114a_bench_vice_01_roughness.exr"
+    },
+    {
+      "path": "489a07c500_vines_moss_atlas_normal_gl.png",
+      "size": 1847036,
+      "sha256": "489a07c500974dcbc18ac36f7ecc1688cba13710045a40e01f1291f7c55a90e8",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/489a07c500_vines_moss_atlas_normal_gl.png"
+    },
+    {
+      "path": "543227c390_bench_vice_01_albedo.jpg",
+      "size": 2680037,
+      "sha256": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/543227c390_bench_vice_01_albedo.jpg"
+    },
+    {
+      "path": "54e70ff205_ribbed_precast_roughness.png",
+      "size": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/54e70ff205_ribbed_precast_roughness.png"
+    },
+    {
+      "path": "6286bc1659_worn_painted_albedo.png",
+      "size": 4281131,
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/6286bc1659_worn_painted_albedo.png"
+    },
+    {
+      "path": "644cb13b9a_root_roughness.png",
+      "size": 5934807,
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/644cb13b9a_root_roughness.png"
+    },
+    {
+      "path": "64c646e7b2_bench_vice_01_normal_gl.exr",
+      "size": 8327750,
+      "sha256": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/64c646e7b2_bench_vice_01_normal_gl.exr"
+    },
+    {
+      "path": "6aaa3c43e8_rubble_roughness.png",
+      "size": 6713752,
+      "sha256": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/6aaa3c43e8_rubble_roughness.png"
+    },
+    {
+      "path": "6b607a9294_horse_statue_01_albedo.png",
+      "size": 3633940,
+      "sha256": "6b607a9294cd547a069e96f202c5ed85d3567e733ccbc08093ba73373e359b7b",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/6b607a9294_horse_statue_01_albedo.png"
+    },
+    {
+      "path": "6c96bbfcfd_flathead_screwdriver_albedo.jpg",
+      "size": 2044442,
+      "sha256": "6c96bbfcfd30830ba1027e588dfea08a200d809d68f3cfa8c3011fb434d05e0f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/6c96bbfcfd_flathead_screwdriver_albedo.jpg"
+    },
+    {
+      "path": "6ecf0d0d6a_ceiling_plaster_normal_gl.png",
+      "size": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/6ecf0d0d6a_ceiling_plaster_normal_gl.png"
+    },
+    {
+      "path": "703e2dc97c_worn_painted_roughness.png",
+      "size": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/703e2dc97c_worn_painted_roughness.png"
+    },
+    {
+      "path": "762465add5_mossy_concrete_roughness.png",
+      "size": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/762465add5_mossy_concrete_roughness.png"
+    },
+    {
+      "path": "768fbc2771_mossy_concrete_albedo.png",
+      "size": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/768fbc2771_mossy_concrete_albedo.png"
+    },
+    {
+      "path": "778fc203e6_asphalt02_raw_roughness.png",
+      "size": 2987659,
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/778fc203e6_asphalt02_raw_roughness.png"
+    },
+    {
+      "path": "7f2fd8f68f_horse_statue_01_normal_gl.exr",
+      "size": 4492213,
+      "sha256": "7f2fd8f68fbd7f0bbe41cebe9ff8fef6053eb7d4db295c2b4fc5221965e13d30",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/7f2fd8f68f_horse_statue_01_normal_gl.exr"
+    },
+    {
+      "path": "84f95ceb49_worn_painted_normal_gl.png",
+      "size": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/84f95ceb49_worn_painted_normal_gl.png"
+    },
+    {
+      "path": "88874fdf2c_corroded_steel_plate_metalness.png",
+      "size": 2764815,
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/88874fdf2c_corroded_steel_plate_metalness.png"
+    },
+    {
+      "path": "8df3cfe296_rusted_corrugated_metal_albedo.png",
+      "size": 7318517,
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/8df3cfe296_rusted_corrugated_metal_albedo.png"
+    },
+    {
+      "path": "93e183ee5b_corroded_steel_plate_roughness.png",
+      "size": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/93e183ee5b_corroded_steel_plate_roughness.png"
+    },
+    {
+      "path": "94b51898aa_futuristic_composite_normal_gl.png",
+      "size": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/94b51898aa_futuristic_composite_normal_gl.png"
+    },
+    {
+      "path": "978c243fb8_worn_painted_metalness.png",
+      "size": 1436026,
+      "sha256": "978c243fb80312efa49128581d6b9c1d58e565acc0c68f1cb4d7d2b379602a6a",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/978c243fb8_worn_painted_metalness.png"
+    },
+    {
+      "path": "9c8fe4b643_asphalt02_calibrated_albedo.png",
+      "size": 7457641,
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/9c8fe4b643_asphalt02_calibrated_albedo.png"
+    },
+    {
+      "path": "ART_REVIEW.md",
+      "size": 2690,
+      "sha256": "4b7ec766fba368083af55882fc2c5e8db592034e7fbe803136a318614eba85e1",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/ART_REVIEW.md"
+    },
+    {
+      "path": "CHANGES.md",
+      "size": 3151,
+      "sha256": "07189c947c39cffa0cbddac92d7cf42639bd39a659b5ad01b45334aa92b59a41",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/CHANGES_FINAL.md"
+    },
+    {
+      "path": "QA_INDEPENDENT.json",
+      "size": 134573,
+      "sha256": "15e173f4c3ff92dc0ce2e017dbc51b6b492e388a879f7e84225cfec9d03c9550",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/QA_INDEPENDENT_NEUTRAL_SEMANTICS.json"
+    },
+    {
+      "path": "QA_R2_FROZEN_SUPPORT_FAIL.json",
+      "size": 89674,
+      "sha256": "6a2a7230ec533515108a41fb8b9b3ae6bf454c6fabb72c9ce73f741b608dc53c",
+      "source": "candidate_broken_annular_memorial_r2_exact/QA_INDEPENDENT.json"
+    },
+    {
+      "path": "QA_R3_RAW_NORMAL_CHAIN_FAIL.json",
+      "size": 116968,
+      "sha256": "94c8a0c306efbdf6fb6c73cab222b6562e5815e8bb177a94bc7b7c5512c072be",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/QA_INDEPENDENT.json"
+    },
+    {
+      "path": "SOURCE.md",
+      "size": 3793,
+      "sha256": "cf1e2ac72c7358ef442771ac9a9f1707da039ff9d94d5408c6c0fa151dd7ac6e",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/SOURCE_FINAL.md"
+    },
+    {
+      "path": "SOURCE_ONLY_PLAN.json",
+      "size": 2257,
+      "sha256": "1b75fca50a96ce1ba96cfebcd2b04bc1a4bc224cf8e03021a48e7e13b88864a0",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/SOURCE_ONLY_PLAN.json"
+    },
+    {
+      "path": "aff239da66_rubble_gravel_dirt_ground_roughness.png",
+      "size": 2277787,
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/aff239da66_rubble_gravel_dirt_ground_roughness.png"
+    },
+    {
+      "path": "annular_memorial_master.blend",
+      "size": 8071658,
+      "sha256": "91f66a0f0cc2c579f936c22bbb4609faff37f20ccf90198efed96c670537d5c4",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/annular_memorial_master.blend"
+    },
+    {
+      "path": "annular_memorial_site.fbx",
+      "size": 14928828,
+      "sha256": "1b0515e10b16a4182e01cedbbb8cee3ee5d42b18dbb9148d49ca63f3730c1d69",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/annular_memorial_site.fbx"
+    },
+    {
+      "path": "b097e9557a_root_normal_gl.png",
+      "size": 21153049,
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/b097e9557a_root_normal_gl.png"
+    },
+    {
+      "path": "bc96ecea84_rubble_gravel_dirt_ground_albedo.png",
+      "size": 8219608,
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/bc96ecea84_rubble_gravel_dirt_ground_albedo.png"
+    },
+    {
+      "path": "build_annular_memorial_exact.py",
+      "size": 24661,
+      "sha256": "c4397916f908f6f070e119ef9635b644fe40088a0e5613defc37952a7042bfed",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/build_annular_memorial_exact.py"
+    },
+    {
+      "path": "c13204c933_flathead_screwdriver_roughness.exr",
+      "size": 2629418,
+      "sha256": "c13204c933f29f25c451b710ffd3f9ec705f3a125c5cb8eddc83734bd0fce367",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/c13204c933_flathead_screwdriver_roughness.exr"
+    },
+    {
+      "path": "c679be5929_corroded_steel_plate_albedo.png",
+      "size": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/c679be5929_corroded_steel_plate_albedo.png"
+    },
+    {
+      "path": "c78bf87138_ceiling_plaster_albedo.png",
+      "size": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/c78bf87138_ceiling_plaster_albedo.png"
+    },
+    {
+      "path": "c820ba2220_futuristic_composite_albedo.png",
+      "size": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/c820ba2220_futuristic_composite_albedo.png"
+    },
+    {
+      "path": "c898068d2c_futuristic_composite_roughness.png",
+      "size": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/c898068d2c_futuristic_composite_roughness.png"
+    },
+    {
+      "path": "cbe75719e0_vines_moss_atlas_roughness.png",
+      "size": 832234,
+      "sha256": "cbe75719e0197ac8484509f0b846c3ed8e8592c7aa5fa2a453654b9380ed986f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/cbe75719e0_vines_moss_atlas_roughness.png"
+    },
+    {
+      "path": "ce9e033933_ribbed_precast_albedo.png",
+      "size": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/ce9e033933_ribbed_precast_albedo.png"
+    },
+    {
+      "path": "d5bcb4a579_rubble_gravel_dirt_ground_normal_gl.png",
+      "size": 24034370,
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/d5bcb4a579_rubble_gravel_dirt_ground_normal_gl.png"
+    },
+    {
+      "path": "dc69923d08_vines_moss_atlas_opacity.png",
+      "size": 137362,
+      "sha256": "dc69923d0884f44bc33a0529f120992ee3dc0c7eafac2cb03f42d6aafb7b47f8",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/dc69923d08_vines_moss_atlas_opacity.png"
+    },
+    {
+      "path": "deccb0d8ca_futuristic_composite_metalness.png",
+      "size": 163548,
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/deccb0d8ca_futuristic_composite_metalness.png"
+    },
+    {
+      "path": "e0596bfaa4_wooden_hammer_01_roughness.exr",
+      "size": 3929897,
+      "sha256": "e0596bfaa4c0e932ecdec5704736d7d6b44e39cd002102cfcb7b229b8f6276af",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/e0596bfaa4_wooden_hammer_01_roughness.exr"
+    },
+    {
+      "path": "e1a0f266e0_vines_moss_atlas_albedo.png",
+      "size": 3784835,
+      "sha256": "e1a0f266e0348563e26fbf6024d3a57f130dad86795c7a8c44ad24d594da8dd2",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/e1a0f266e0_vines_moss_atlas_albedo.png"
+    },
+    {
+      "path": "e65adce5dd_corroded_steel_plate_normal_gl.png",
+      "size": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/e65adce5dd_corroded_steel_plate_normal_gl.png"
+    },
+    {
+      "path": "eba467cdeb_wooden_hammer_01_normal_gl.exr",
+      "size": 5380519,
+      "sha256": "eba467cdebcc0dc4f062cd26581b6f4d5d14935fd6e100761614cb4b7127074f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/eba467cdeb_wooden_hammer_01_normal_gl.exr"
+    },
+    {
+      "path": "export_exact_memorial.py",
+      "size": 9119,
+      "sha256": "ccc620c8b5ebd194abcac421e0438d5998a9a1456b763e41d4367c891a5a9652",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/export_exact_memorial.py"
+    },
+    {
+      "path": "f274d89881_root_albedo.png",
+      "size": 20141625,
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/f274d89881_root_albedo.png"
+    },
+    {
+      "path": "f31c791748_wood_albedo.png",
+      "size": 6346412,
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/f31c791748_wood_albedo.png"
+    },
+    {
+      "path": "f8409d9e96_rusted_corrugated_metal_normal_gl.png",
+      "size": 21768278,
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/f8409d9e96_rusted_corrugated_metal_normal_gl.png"
+    },
+    {
+      "path": "f96c0a1664_asphalt02_raw_normal_gl.png",
+      "size": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/f96c0a1664_asphalt02_raw_normal_gl.png"
+    },
+    {
+      "path": "manifest.json",
+      "size": 95589,
+      "sha256": "f0fc3348c06baadef411114f0ce9896d29d9385b760a427511b1e71690ed3c48",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/manifest.json"
+    },
+    {
+      "path": "preview_r3_exact_kiosk.png",
+      "size": 3297013,
+      "sha256": "fb04f440afe2e97973282955b012426b0b34769eee9f5a4722ee81cc70258205",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_kiosk.png"
+    },
+    {
+      "path": "preview_r3_exact_memorial_low.png",
+      "size": 3232907,
+      "sha256": "3939184bc45c5e4b461ba7b7a7d2e55ef8aa0b223ae551062c47c8a4dd1dc62d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_memorial_low.png"
+    },
+    {
+      "path": "preview_r3_exact_north_return.png",
+      "size": 2981747,
+      "sha256": "b6cc8234694e452ec896a1b20c03624b0fcdfc4e2a6457b5b00b61770b98f4cb",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_north_return.png"
+    },
+    {
+      "path": "preview_r3_exact_street_eye.png",
+      "size": 3057415,
+      "sha256": "4a8a9af0ebd277edf70961fe6906d887fa03c8b1d3be98762bb990def4ba15ba",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_street_eye.png"
+    },
+    {
+      "path": "preview_r3_exact_toppled_figure.png",
+      "size": 3324386,
+      "sha256": "734e6c8a213c2bfc85bcceb7ef8385942c9d4c4d3082f27d7131c0550df1ca79",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_toppled_figure.png"
+    },
+    {
+      "path": "preview_r3_exact_wide_plot.png",
+      "size": 3256441,
+      "sha256": "13d7fd1090473c910c156129b549bb3372cd3a936292dce33c8aaa0da2809d48",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/preview_r3_exact_wide_plot.png"
+    },
+    {
+      "path": "qa_independent_memorial.py",
+      "size": 9264,
+      "sha256": "05a9120001c13c11bb83af959e96b0733ee7fb075be80016e72c058bab7e5965",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/qa_independent_memorial.py"
+    },
+    {
+      "path": "qa_independent_memorial_channels.py",
+      "size": 14742,
+      "sha256": "23ae6c68024715e45631eb077fe4315786c3d5a3a11ea5c11ddb99ac60459a5b",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/qa_independent_memorial_channels.py"
+    },
+    {
+      "path": "qa_independent_memorial_channels_neutral_semantics.py",
+      "size": 19472,
+      "sha256": "1a9b0b7ca3fff3b1c2ed3cf2315a1995ac5c0a2cb2f59cb52823845a69c92457",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/qa_independent_memorial_channels_neutral_semantics.py"
+    },
+    {
+      "path": "render_exact_memorial.py",
+      "size": 1586,
+      "sha256": "1baafb250a28794cfa24385ac2d32e788a7d29458134e82a6dc597db9d1bdc1c",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/render_exact_memorial.py"
+    },
+    {
+      "path": "render_exact_memorial_neutral_semantics.py",
+      "size": 1833,
+      "sha256": "0ad9b77337ae55620e7e50249d8bbb369f96ff94f972601608d1aa569790d14d",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/render_exact_memorial_neutral_semantics.py"
+    },
+    {
+      "path": "stage_memorial_context.py",
+      "size": 4384,
+      "sha256": "da7a550dd7b8f6e0b0fee87a7d9835e26f4396120de68cbe4f8c9d64daeb210f",
+      "source": "candidate_broken_annular_memorial_r3_socket_seated/stage_memorial_context.py"
+    }
+  ]
+}

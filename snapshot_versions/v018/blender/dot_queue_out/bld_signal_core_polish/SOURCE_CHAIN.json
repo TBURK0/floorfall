@@ -1,0 +1,17 @@
+{
+  "schema": "floorfall-signal-source-chain-v1",
+  "source_paths_retained_in_original_candidate_folders": {
+    "candidate_broken_lens_signal_direct_r1/build_signal_core_direct_polish_r1.py": "18211bb97ed2735bc0866bda421f5bfbea6edf877215fc44cf25cb3b16a720ef",
+    "candidate_broken_lens_signal_direct_r2/build_signal_core_direct_polish_r2.py": "b1ace71fd029997652531d2b861be232775778544b8ebbb1e2d25490eba225d9",
+    "candidate_broken_lens_signal_direct_r2_lod/build_signal_core_r2_lod.py": "13a24865aceef69541e62d16f99326811305f0b1c54c683cbb1857de90ebb2fc",
+    "candidate_broken_lens_signal_exact_preflight/audit_signal_core_exact_preflight.py": "c144cecab3ea9d1f3ef22c63dcca5e323de61cfcbb0f33e8c0318d1d8761f4d0",
+    "candidate_broken_lens_signal_exact_preflight/QA_NATIVE_PREFLIGHT.json": "92b1065cbdd722d0b9deb492b8f7d415d270906720bd47bc664732ccc99a08b8",
+    "candidate_broken_lens_signal_exact_camera_proof/audit_signal_core_camera_proof.py": "4b2f0c3a514e7f0f916c4aef6fa883876e42d7cd6b4480a73394d6a579665263",
+    "candidate_broken_lens_signal_exact_camera_proof/QA_NATIVE_PREFLIGHT.json": "209a2568080fbf015ed9ed7639d9a24691b2f390d11508ff3ecedfb1a18e8f29"
+  },
+  "canonical_exact_source_entry": "build_signal_modular_exact_neutral_fix.py",
+  "canonical_exact_entry_sha256": "935f7bec7c6541ff746f6edac2ddf0734fda0b9a09ae69ce12a79c18ece25bbd",
+  "original_pinned_source_count": 131,
+  "original_canonical_signal_core_unchanged": true,
+  "note": "Exact source originals retained at these pinned candidate paths. The canonical copy is evidence, not a rerun target. Use original isolated source chain for future work; never overwrite approved files."
+}

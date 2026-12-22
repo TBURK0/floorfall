@@ -1,22 +1,22 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 98,
+  "queue_done_cutoff": 100,
   "queue_total": 129,
-  "eligible_finished_jobs": 79,
-  "image_count": 143,
+  "eligible_finished_jobs": 81,
+  "image_count": 149,
   "jobs_by_kind": {
-    "building": 28,
+    "building": 29,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 4
+    "outdoor": 5
   },
   "images_by_kind": {
-    "building": 84,
+    "building": 87,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 12
+    "outdoor": 15
   },
   "source_dependencies": [
     {
@@ -113,6 +113,11 @@
       "source": "v017",
       "physical_index_path": "snapshot_versions/v017/progress/v017/index.json",
       "sha256": "482b0b47af2a4ff5ea07dd95ecd237110ce4a949e2b8ad5b595dc906f5def4ae"
+    },
+    {
+      "source": "v018",
+      "physical_index_path": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "95b9325e9645995067b8c3a26bf6b5242d486fae1374ca732472caa1c5625a1d"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -136,7 +141,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 31,
+  "unfinished_at_cutoff": 29,
   "images": [
     {
       "version": "v007",
@@ -2211,9 +2216,105 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical bounded modular transit hub polish; HERO RETURN 45/100; 426991 imported triangles and 214 meshes, significant runtime LOD/streaming/collider debt; actual paired FBX shader channel QA and 46 genuine 2K maps, 8 ARM channel extracts; no playable integration/Studio/runtime acceptance; EEVEE shadow buffer warning"
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_signal_core_polish/preview_r2_street_eye.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "744bab29ac17322c3daa9a2582ad398f44e233e2e210192419b530bf5350e94e",
+      "bytes": 2975717,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_signal_core_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "4e81e47e89ded7ee6ef41da1b894fd0f93a68319a29d0570b174daa7622977d7",
+      "job_id": "bld_signal_core_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_signal_core_polish/preview_r2_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded Signal Core polish modular KEEP only; HERO RETURN 50/100; 495681 imported triangles / 869 meshes, actual distinct upper rack and basement tank floor proofs, 82 production-bound texture channels plus two native stage-only maps, major LOD/streaming/collider and realism debt. Stage context not runtime, no Studio/playable/runtime approval. No brick/neon. Mixed genuine original 1K and higher-resolution maps, no upsampling."
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_signal_core_polish/preview_r2_wide_complete.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "b025c85cd286bf09a2362effcfbe2838f538370f99ac331d8f56d827be21abdd",
+      "bytes": 2952878,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_signal_core_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "4e81e47e89ded7ee6ef41da1b894fd0f93a68319a29d0570b174daa7622977d7",
+      "job_id": "bld_signal_core_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_signal_core_polish/preview_r2_wide_complete.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded Signal Core polish modular KEEP only; HERO RETURN 50/100; 495681 imported triangles / 869 meshes, actual distinct upper rack and basement tank floor proofs, 82 production-bound texture channels plus two native stage-only maps, major LOD/streaming/collider and realism debt. Stage context not runtime, no Studio/playable/runtime approval. No brick/neon. Mixed genuine original 1K and higher-resolution maps, no upsampling."
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_signal_core_polish/preview_r2_utility_basement.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "7ee8c41c20fb123be852c42347e553b1cb9fd8abbcd084d7aa6973f9e51fc567",
+      "bytes": 3203844,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_signal_core_polish/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "4e81e47e89ded7ee6ef41da1b894fd0f93a68319a29d0570b174daa7622977d7",
+      "job_id": "bld_signal_core_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_signal_core_polish/preview_r2_utility_basement.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical bounded Signal Core polish modular KEEP only; HERO RETURN 50/100; 495681 imported triangles / 869 meshes, actual distinct upper rack and basement tank floor proofs, 82 production-bound texture channels plus two native stage-only maps, major LOD/streaming/collider and realism debt. Stage context not runtime, no Studio/playable/runtime approval. No brick/neon. Mixed genuine original 1K and higher-resolution maps, no upsampling."
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_monument/preview_r3_exact_street_eye.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "4a8a9af0ebd277edf70961fe6906d887fa03c8b1d3be98762bb990def4ba15ba",
+      "bytes": 3057415,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_monument/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "443625f5d50f64095c838bf7b0180867c6ecc60bc519ac5b86ad76f14fa6f774",
+      "job_id": "bld_monument",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_monument/preview_r3_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical annular memorial modular site KEEP only; HERO RETURN 43/100; 280484 triangles / 327 meshes, 56 actual bound 2K maps, actual support/socket seating successor and strict semantic QA PASS; red scrap physically verified corroded metal, donor Masonry moss concrete, no brick. Generic background, artificial foliage, weak wetness remain, no runtime/playable/Studio approval."
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_monument/preview_r3_exact_wide_plot.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "13d7fd1090473c910c156129b549bb3372cd3a936292dce33c8aaa0da2809d48",
+      "bytes": 3256441,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_monument/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "443625f5d50f64095c838bf7b0180867c6ecc60bc519ac5b86ad76f14fa6f774",
+      "job_id": "bld_monument",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_monument/preview_r3_exact_wide_plot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical annular memorial modular site KEEP only; HERO RETURN 43/100; 280484 triangles / 327 meshes, 56 actual bound 2K maps, actual support/socket seating successor and strict semantic QA PASS; red scrap physically verified corroded metal, donor Masonry moss concrete, no brick. Generic background, artificial foliage, weak wetness remain, no runtime/playable/Studio approval."
+    },
+    {
+      "version": "v018",
+      "source_path": "snapshot_versions/v018/blender/dot_queue_out/bld_monument/preview_r3_exact_toppled_figure.png",
+      "source_index": "snapshot_versions/v018/progress/v018/index.json",
+      "sha256": "734e6c8a213c2bfc85bcceb7ef8385942c9d4c4d3082f27d7131c0550df1ca79",
+      "bytes": 3324386,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_monument/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "443625f5d50f64095c838bf7b0180867c6ecc60bc519ac5b86ad76f14fa6f774",
+      "job_id": "bld_monument",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_monument/preview_r3_exact_toppled_figure.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical annular memorial modular site KEEP only; HERO RETURN 43/100; 280484 triangles / 327 meshes, 56 actual bound 2K maps, actual support/socket seating successor and strict semantic QA PASS; red scrap physically verified corroded metal, donor Masonry moss concrete, no brick. Generic background, artificial foliage, weak wetness remain, no runtime/playable/Studio approval."
     }
   ],
-  "readme_sha256": "6bfd96335dd77fefe10401275cd38b9b1a072019be55961a60561f414f83964f",
+  "readme_sha256": "dd201481b7d52004963f47bd949bfbfe088f91858b4012cb6225f9846d59c0cc",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
