@@ -1,0 +1,3562 @@
+{
+  "mesh": {
+    "shell": {
+      "sha256": "7fae967209d9647b013b794075c041037e7fc1042b09aa954edeb5d5ec51f4ee",
+      "meshes": 877,
+      "max_triangles": 288,
+      "total_triangles": 18788,
+      "bounds": [
+        [
+          -18.26,
+          -10.13317,
+          -0.0
+        ],
+        [
+          18.26,
+          8.78,
+          13.8
+        ]
+      ],
+      "brick_materials": []
+    },
+    "interior": {
+      "sha256": "307a1533e3ada9c90688fa382dbc80cb37a123b5cc97f2ff79ac7a617dd79c1a",
+      "meshes": 999,
+      "max_triangles": 5508,
+      "total_triangles": 195164,
+      "bounds": [
+        [
+          -18.26,
+          -9.78,
+          -0.24
+        ],
+        [
+          18.26,
+          8.78,
+          10.8
+        ]
+      ],
+      "brick_materials": []
+    }
+  },
+  "geometry_degenerate_count": 0,
+  "geometry_first": [],
+  "uv_degenerate_count": 0,
+  "uv_first": [],
+  "routes": {
+    "street_entry_-13.4_out": {
+      "probes": 63,
+      "missing_floor": [
+        [
+          -13.23,
+          -9.12,
+          0.0
+        ],
+        [
+          -13.4,
+          -9.12,
+          0.0
+        ],
+        [
+          -13.57,
+          -9.12,
+          0.0
+        ],
+        [
+          -13.23,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.4,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.57,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.23,
+          -8.853,
+          0.0
+        ],
+        [
+          -13.4,
+          -8.853,
+          0.0
+        ],
+        [
+          -13.57,
+          -8.853,
+          0.0
+        ]
+      ],
+      "head_or_sweep": []
+    },
+    "street_entry_-13.4_back": {
+      "probes": 63,
+      "missing_floor": [
+        [
+          -13.57,
+          -8.853,
+          0.0
+        ],
+        [
+          -13.4,
+          -8.853,
+          0.0
+        ],
+        [
+          -13.23,
+          -8.853,
+          0.0
+        ],
+        [
+          -13.57,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.4,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.23,
+          -8.987,
+          0.0
+        ],
+        [
+          -13.57,
+          -9.12,
+          0.0
+        ],
+        [
+          -13.4,
+          -9.12,
+          0.0
+        ],
+        [
+          -13.23,
+          -9.12,
+          0.0
+        ]
+      ],
+      "head_or_sweep": []
+    },
+    "street_entry_-5.2_out": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "street_entry_-5.2_back": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "street_entry_13.3_out": {
+      "probes": 45,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "street_entry_13.3_back": {
+      "probes": 45,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "crosshall_0_out": {
+      "probes": 627,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "crosshall_0_back": {
+      "probes": 627,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_0_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_0_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_0_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_0_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_1_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_1_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_1_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_1_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_2_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_2_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_2_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_0_2_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_3_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_0_3_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_lower_0_out": {
+      "probes": 9,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_lower_0_back": {
+      "probes": 9,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_0_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          [
+            14.57,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.717,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.865,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.012,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.16,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ]
+      ]
+    },
+    "switchback_0_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          [
+            15.16,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.012,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.865,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.717,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.57,
+            -2.35,
+            1.8
+          ],
+          [
+            "Real return stair tread",
+            0.13
+          ]
+        ]
+      ]
+    },
+    "crosshall_1_out": {
+      "probes": 627,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "crosshall_1_back": {
+      "probes": 627,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_0_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_0_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_0_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_0_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_1_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_1_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_1_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_1_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_2_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_2_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_2_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_1_2_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_3_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_1_3_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_lower_1_out": {
+      "probes": 9,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_lower_1_back": {
+      "probes": 9,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_1_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          [
+            14.57,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.717,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.865,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.012,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.16,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ]
+      ]
+    },
+    "switchback_1_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          [
+            15.16,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            15.012,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.865,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.717,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ],
+        [
+          [
+            14.57,
+            -2.35,
+            5.4
+          ],
+          [
+            "Real return stair tread.010",
+            0.13
+          ]
+        ]
+      ]
+    },
+    "stair_link_upper_1_out": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_upper_1_back": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "crosshall_2_out": {
+      "probes": 495,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.010",
+          6.45
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.011",
+          3.06
+        ]
+      ]
+    },
+    "crosshall_2_back": {
+      "probes": 495,
+      "missing_floor": [],
+      "head_or_sweep": [
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.011",
+          9.89
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.011",
+          9.89
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.011",
+          9.89
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.014",
+          2.75
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.014",
+          2.75
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.014",
+          2.75
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ],
+        [
+          "sweep",
+          0.28,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ],
+        [
+          "sweep",
+          1.05,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ],
+        [
+          "sweep",
+          2.1,
+          "Upper staggered concrete load pier.010",
+          3.56
+        ]
+      ]
+    },
+    "sales_2_0_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_0_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_0_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_0_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_1_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_1_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_1_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_1_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_2_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_2_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_2_out": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stock_2_2_back": {
+      "probes": 105,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_3_out": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "sales_2_3_back": {
+      "probes": 183,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_upper_2_out": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_upper_2_back": {
+      "probes": 48,
+      "missing_floor": [],
+      "head_or_sweep": []
+    }
+  },
+  "route_fails": [
+    "street_entry_-13.4_out",
+    "street_entry_-13.4_back",
+    "switchback_0_out",
+    "switchback_0_back",
+    "switchback_1_out",
+    "switchback_1_back",
+    "crosshall_2_out",
+    "crosshall_2_back"
+  ],
+  "tread_probes": 360,
+  "tread_fail": [],
+  "door_count": 12,
+  "door_fail": [],
+  "cache_count": 9,
+  "cache_fail": [],
+  "light_count": 11,
+  "light_fail": [],
+  "donor_count": 27,
+  "donor_support_and_bounds": [
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01"
+      ],
+      "bounds_m": [
+        [
+          -16.511058807373047,
+          1.2012912034988403,
+          0.0
+        ],
+        [
+          -16.008941650390625,
+          2.2987060546875,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01",
+        "CC0_wooden_crate_01_wooden_crate_01_latch",
+        "CC0_wooden_crate_01_wooden_crate_01_lid"
+      ],
+      "bounds_m": [
+        [
+          -15.570131301879883,
+          6.960150718688965,
+          0.0
+        ],
+        [
+          -14.734392166137695,
+          7.456307411193848,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "names": [
+        "CC0_trashbag_trashbag"
+      ],
+      "bounds_m": [
+        [
+          -11.309446334838867,
+          5.4605278968811035,
+          0.0
+        ],
+        [
+          -10.802988052368164,
+          5.915836334228516,
+          0.5749993920326233
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.001"
+      ],
+      "bounds_m": [
+        [
+          -8.31105899810791,
+          1.2012919187545776,
+          0.0
+        ],
+        [
+          -7.80894136428833,
+          2.2987067699432373,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.001",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.001",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.001"
+      ],
+      "bounds_m": [
+        [
+          -7.370131015777588,
+          6.960151672363281,
+          0.0
+        ],
+        [
+          -6.5343918800354,
+          7.456308364868164,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "names": [
+        "CC0_trashbag_trashbag.001"
+      ],
+      "bounds_m": [
+        [
+          -3.109445333480835,
+          5.460528373718262,
+          0.0
+        ],
+        [
+          -2.60298752784729,
+          5.915836811065674,
+          0.5749993920326233
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.002"
+      ],
+      "bounds_m": [
+        [
+          0.3889409899711609,
+          1.201292634010315,
+          0.0
+        ],
+        [
+          0.8910586833953857,
+          2.2987074851989746,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.002",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.002",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.002"
+      ],
+      "bounds_m": [
+        [
+          1.329869031906128,
+          6.9601521492004395,
+          0.0
+        ],
+        [
+          2.1656079292297363,
+          7.456308841705322,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "names": [
+        "CC0_trashbag_trashbag.002"
+      ],
+      "bounds_m": [
+        [
+          5.590554237365723,
+          5.460529327392578,
+          0.0
+        ],
+        [
+          6.097012042999268,
+          5.91583776473999,
+          0.5749993920326233
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.003"
+      ],
+      "bounds_m": [
+        [
+          -16.511058807373047,
+          1.2012912034988403,
+          3.5999999046325684
+        ],
+        [
+          -16.008941650390625,
+          2.2987060546875,
+          5.7405009269714355
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.003",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.003",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.003"
+      ],
+      "bounds_m": [
+        [
+          -15.570131301879883,
+          6.960150718688965,
+          3.5999999046325684
+        ],
+        [
+          -14.734392166137695,
+          7.456307411193848,
+          3.949618339538574
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture"
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "names": [
+        "CC0_trashbag_trashbag.003"
+      ],
+      "bounds_m": [
+        [
+          -11.309446334838867,
+          5.4605278968811035,
+          3.5999999046325684
+        ],
+        [
+          -10.802988052368164,
+          5.915836334228516,
+          4.174999237060547
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture",
+        "Occupied floor west of stair aperture"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.004"
+      ],
+      "bounds_m": [
+        [
+          -10.711058616638184,
+          1.2012916803359985,
+          7.199999809265137
+        ],
+        [
+          -10.208941459655762,
+          2.298706531524658,
+          9.340500831604004
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.004",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.004",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.004"
+      ],
+      "bounds_m": [
+        [
+          -9.770132064819336,
+          6.960151195526123,
+          7.199999809265137
+        ],
+        [
+          -8.934392929077148,
+          7.456307888031006,
+          7.549617767333984
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001"
+      ]
+    },
+    {
+      "asset": "trashbag",
+      "names": [
+        "CC0_trashbag_trashbag.004"
+      ],
+      "bounds_m": [
+        [
+          -5.509445667266846,
+          5.460528373718262,
+          7.199999809265137
+        ],
+        [
+          -5.002987861633301,
+          5.915836811065674,
+          7.774999618530273
+        ]
+      ],
+      "support": [
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001",
+        "Occupied floor west of stair aperture.001"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.005"
+      ],
+      "bounds_m": [
+        [
+          -16.301057815551758,
+          5.761291027069092,
+          0.0
+        ],
+        [
+          -15.798941612243652,
+          6.858705997467041,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.005",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.005",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.005"
+      ],
+      "bounds_m": [
+        [
+          -12.064627647399902,
+          6.492799282073975,
+          0.0
+        ],
+        [
+          -11.23073959350586,
+          6.9637532234191895,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.006",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.006",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.006"
+      ],
+      "bounds_m": [
+        [
+          -15.870244026184082,
+          5.277048110961914,
+          0.0
+        ],
+        [
+          -15.034250259399414,
+          5.779382705688477,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.007",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.007",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.007"
+      ],
+      "bounds_m": [
+        [
+          -16.438573837280273,
+          -3.2807395458221436,
+          0.0
+        ],
+        [
+          -15.606111526489258,
+          -2.822672128677368,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.006"
+      ],
+      "bounds_m": [
+        [
+          -8.101059913635254,
+          5.761291980743408,
+          0.0
+        ],
+        [
+          -7.598941326141357,
+          6.858706951141357,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.008",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.008",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.008"
+      ],
+      "bounds_m": [
+        [
+          -3.8646278381347656,
+          6.492799758911133,
+          0.0
+        ],
+        [
+          -3.030740261077881,
+          6.963753700256348,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.009",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.009",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.009"
+      ],
+      "bounds_m": [
+        [
+          -7.670243263244629,
+          5.2770490646362305,
+          0.0
+        ],
+        [
+          -6.834250450134277,
+          5.779383659362793,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.010",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.010",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.010"
+      ],
+      "bounds_m": [
+        [
+          -8.238574028015137,
+          -3.2807388305664062,
+          0.0
+        ],
+        [
+          -7.406112194061279,
+          -2.822671413421631,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "steel_frame_shelves_01",
+      "names": [
+        "CC0_steel_frame_shelves_01_steel_frame_shelves_01.007"
+      ],
+      "bounds_m": [
+        [
+          0.5989406108856201,
+          5.761292457580566,
+          0.0
+        ],
+        [
+          1.1010583639144897,
+          6.858707427978516,
+          2.140501022338867
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.011",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.011",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.011"
+      ],
+      "bounds_m": [
+        [
+          4.835371971130371,
+          6.492800712585449,
+          0.0
+        ],
+        [
+          5.669259548187256,
+          6.963754653930664,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.012",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.012",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.012"
+      ],
+      "bounds_m": [
+        [
+          1.0297565460205078,
+          5.277049541473389,
+          0.0
+        ],
+        [
+          1.8657495975494385,
+          5.779384136199951,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    },
+    {
+      "asset": "wooden_crate_01",
+      "names": [
+        "CC0_wooden_crate_01_wooden_crate_01.013",
+        "CC0_wooden_crate_01_wooden_crate_01_latch.013",
+        "CC0_wooden_crate_01_wooden_crate_01_lid.013"
+      ],
+      "bounds_m": [
+        [
+          0.46142667531967163,
+          -3.280738115310669,
+          0.0
+        ],
+        [
+          1.2938880920410156,
+          -2.8226706981658936,
+          0.3496182858943939
+        ]
+      ],
+      "support": [
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab",
+        "Ground bearing retail slab"
+      ]
+    }
+  ],
+  "donor_fail": [
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.001",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.001",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.001",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.001"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.002",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.002",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.002",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.002"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.003",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.003",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.003",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.003"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.004",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.004",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.004",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.004"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.005",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.005",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.005",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.005"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.006",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.006",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.006",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.006"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.007",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.007",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.007",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.007"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.008",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.008",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.008",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.008"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.009",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.009",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.009",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.009"
+      ]
+    ],
+    [
+      "wooden_display_shelves_01",
+      "missing imported name",
+      [
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01.010",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_01.010",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_02.010",
+        "CC0_wooden_display_shelves_01_wooden_display_shelves_01_drawer_03.010"
+      ]
+    ]
+  ],
+  "bindings": {
+    "Rooted dull foliage": {},
+    "Weathered folded steel": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b"
+      }
+    },
+    "Water-stained plaster infill": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+      }
+    },
+    "Battered industrial painted panel": {
+      "unmarked_painted_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da"
+      },
+      "worn_painted_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+      },
+      "worn_painted_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+      },
+      "worn_painted_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "978c243fb80312efa49128581d6b9c1d58e565acc0c68f1cb4d7d2b379602a6a"
+      }
+    },
+    "Cement stained poured panels": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+      }
+    },
+    "Dusty dark window glass": {},
+    "Weathered dark olive leaves": {},
+    "Neutral cast ribbed cement": {
+      "ribbed_precast_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+      },
+      "ribbed_precast_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+      },
+      "ribbed_precast_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+      }
+    },
+    "Blackened angle iron": {},
+    "Service wing neutral composite": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201"
+      }
+    },
+    "Blackened angle iron.001": {},
+    "Dusty dark window glass.001": {},
+    "Water-stained plaster infill.001": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf"
+      }
+    },
+    "Battered industrial painted panel.001": {
+      "unmarked_painted_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da"
+      },
+      "worn_painted_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f"
+      },
+      "worn_painted_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0"
+      },
+      "worn_painted_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "978c243fb80312efa49128581d6b9c1d58e565acc0c68f1cb4d7d2b379602a6a"
+      }
+    },
+    "wooden_display_shelves_01.008": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "Weathered folded steel.001": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b"
+      }
+    },
+    "wooden_crate_01.007": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "Cement stained poured panels.001": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781"
+      }
+    },
+    "wooden_display_shelves_01.005": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "Service wing neutral composite.001": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201"
+      }
+    },
+    "wooden_crate_01.003": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.007": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "wooden_crate_01.006": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "Neutral cast ribbed cement.001": {
+      "ribbed_precast_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826"
+      },
+      "ribbed_precast_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79"
+      },
+      "ribbed_precast_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2"
+      }
+    },
+    "wooden_crate_01.013": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.001": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "wooden_display_shelves_01.004": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "Broken terrazzo retail floor": {
+      "broken_terrazzo_floor_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6"
+      },
+      "broken_terrazzo_floor_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216"
+      },
+      "broken_terrazzo_floor_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b"
+      }
+    },
+    "wooden_crate_01.004": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_crate_01.005": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "Pale lamp lens": {},
+    "trashbag": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92"
+      }
+    },
+    "wooden_crate_01.009": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "wooden_crate_01": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.009": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "steel_frame_shelves_01.004": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "wooden_crate_01.002": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "trashbag.003": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92"
+      }
+    },
+    "wooden_crate_01.012": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.006": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "wooden_display_shelves_01.003": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "steel_frame_shelves_01.007": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "wooden_crate_01.008": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.010": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "trashbag.004": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92"
+      }
+    },
+    "steel_frame_shelves_01.003": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "wooden_crate_01.001": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "steel_frame_shelves_01.001": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "trashbag.002": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92"
+      }
+    },
+    "steel_frame_shelves_01": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "wooden_crate_01.011": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "wooden_display_shelves_01.002": {
+      "wooden_display_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf"
+      },
+      "wooden_display_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c"
+      },
+      "wooden_display_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693"
+      },
+      "wooden_display_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd"
+      }
+    },
+    "steel_frame_shelves_01.006": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "wooden_crate_01.010": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      "wooden_crate_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb"
+      },
+      "wooden_crate_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2"
+      }
+    },
+    "steel_frame_shelves_01.002": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    },
+    "trashbag.001": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf"
+      },
+      "trashbag_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d"
+      },
+      "trashbag_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92"
+      }
+    },
+    "steel_frame_shelves_01.005": {
+      "steel_frame_shelves_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415"
+      },
+      "steel_frame_shelves_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed"
+      },
+      "steel_frame_shelves_01_1k_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c"
+      },
+      "steel_frame_shelves_01_1k_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6"
+      }
+    }
+  },
+  "missing_maps": [],
+  "grade": "FAIL"
+}

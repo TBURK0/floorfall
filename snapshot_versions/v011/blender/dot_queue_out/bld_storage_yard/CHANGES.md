@@ -1,0 +1,7 @@
+R2 isolated from R1. Original CC0 raw calibrated asphalt; actual grade depression and rainwater below grade, restrained haze and lowered daylight, staggered exact container assemblies with structural salvage panels, clustered real CC0 edge debris and roots, original fixed bench vise and tool rack, wider unoccluded staging/repair POV. Only 640 drafts are authorized; no export before art gate.
+
+Technical correction only: one missing hexadecimal e in the asserted exact original Asphalt02 roughness hash corrected to the independently measured 64-digit hash; no geometry, material or camera changes. R2 failed before scene construction, preserved.
+
+Exact release attempt: unchanged reviewed R2 geometry; practical material name explicitly glow_a; record donor placement labels and exact bound maps. Separate review-only native includes staging scene, not asset export. Independent reimport must pass before any final renders.
+
+Exact final: first physical QA FAILED only AnchoredIvy_3 and AnchoredIvy_4, raw receipt kept. One measured anchor correction moved those two mesh groups toward actual upper shells, both asset and review native. Fresh same unrelaxed QA PASS; five 1920 EEVEE final views saved. Root accepts modular static asset only, HERO RETURN ~46/100; severe 959,373-triangle runtime LOD debt, no playable integration acceptance. The native review-only staging file is not copied to canonical.

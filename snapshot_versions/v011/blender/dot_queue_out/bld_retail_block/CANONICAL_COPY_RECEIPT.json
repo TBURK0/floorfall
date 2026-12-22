@@ -1,0 +1,490 @@
+{
+  "status": "root bounded modular baseline KEEP; HERO RETURN ~49/100; no runtime or Studio acceptance",
+  "candidate": "candidate_silt_exchange_r2_technical_fix",
+  "verified_files": 68,
+  "technical_qa_sha256": "3d0bfb70442ac51ccf823a4349e1d2102690637412210ee156601ad9506029db",
+  "historical_failed_qa_sha256": "a0188ec46da009fa855f5fe4deba138272116e60bb3d8eda7b07bfcad82db6cf",
+  "actual_asset_bound_2k": 24,
+  "actual_original_donor_1k": 16,
+  "actual_1920_previews": 9,
+  "all_40_exact_bound_maps_copied": true,
+  "files": [
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/ART_REVIEW.md",
+      "name": "ART_REVIEW.md",
+      "bytes": 3754,
+      "sha256": "1df536ce1795e5d1a0cfd0d0d990db6fe161b16437ec168dec8f53d80afbd668",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/asphalt02_calibrated_albedo.png",
+      "name": "asphalt02_calibrated_albedo.png",
+      "bytes": 7457641,
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/asphalt02_raw_normal_gl.png",
+      "name": "asphalt02_raw_normal_gl.png",
+      "bytes": 9122344,
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/asphalt02_raw_roughness.png",
+      "name": "asphalt02_raw_roughness.png",
+      "bytes": 2987659,
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/broken_terrazzo_floor_albedo.png",
+      "name": "broken_terrazzo_floor_albedo.png",
+      "bytes": 9413697,
+      "sha256": "faefb98445e7b86e3d9ffa6363d9cb89e873b6cd774e1c61e58220c8834f13e6",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/broken_terrazzo_floor_normal_gl.png",
+      "name": "broken_terrazzo_floor_normal_gl.png",
+      "bytes": 9211841,
+      "sha256": "caf3df2c6a67b863a182df30d91212dc86bd7f6438bfac1dc08844771deb1216",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/broken_terrazzo_floor_roughness.png",
+      "name": "broken_terrazzo_floor_roughness.png",
+      "bytes": 1831237,
+      "sha256": "d54d3e9860253f6a1e5daf6dae650fd27483dd20dbd91ee5d6b66cbdb0f3fc4b",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/build_retail_exact.py",
+      "name": "build_retail_exact.py",
+      "bytes": 37917,
+      "sha256": "084131c8fbfae79a95e99e4587c893250d639d06de89a9ef0436ec0625d5df4a",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/CHANGES.md",
+      "name": "CHANGES.md",
+      "bytes": 3283,
+      "sha256": "972b6d44231def5e99fe70287328ea60cd091f3a92561959b6bd35a6a22429f1",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/corroded_steel_plate_albedo.png",
+      "name": "corroded_steel_plate_albedo.png",
+      "bytes": 6743430,
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/corroded_steel_plate_metalness.png",
+      "name": "corroded_steel_plate_metalness.png",
+      "bytes": 2764815,
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/corroded_steel_plate_normal_gl.png",
+      "name": "corroded_steel_plate_normal_gl.png",
+      "bytes": 10634220,
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/corroded_steel_plate_roughness.png",
+      "name": "corroded_steel_plate_roughness.png",
+      "bytes": 3256092,
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/futuristic_composite_albedo.png",
+      "name": "futuristic_composite_albedo.png",
+      "bytes": 3810980,
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/futuristic_composite_metalness.png",
+      "name": "futuristic_composite_metalness.png",
+      "bytes": 163548,
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/futuristic_composite_normal_gl.png",
+      "name": "futuristic_composite_normal_gl.png",
+      "bytes": 1199035,
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/futuristic_composite_roughness.png",
+      "name": "futuristic_composite_roughness.png",
+      "bytes": 1491721,
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/manifest.json",
+      "name": "manifest.json",
+      "bytes": 111764,
+      "sha256": "2eefabbe4cac1f5b4b38fced97a4b0ced01fb552d6a2a2331fa8e9f27e3ac765",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/mossy_concrete_albedo.png",
+      "name": "mossy_concrete_albedo.png",
+      "bytes": 6645845,
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/mossy_concrete_normal_gl.png",
+      "name": "mossy_concrete_normal_gl.png",
+      "bytes": 22181922,
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/mossy_concrete_roughness.png",
+      "name": "mossy_concrete_roughness.png",
+      "bytes": 1599992,
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_checkout.png",
+      "name": "preview_r2_exact_checkout.png",
+      "bytes": 3098565,
+      "sha256": "54c333e4104599eea41955967e0fc3fbe595de5274ebb3464e46023961659f04",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_roof.png",
+      "name": "preview_r2_exact_roof.png",
+      "bytes": 2821078,
+      "sha256": "f9c6f52bdd4646a8048ecccc76bc71f45537b4a8217674d6542b3e92d373b472",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_shop_threshold.png",
+      "name": "preview_r2_exact_shop_threshold.png",
+      "bytes": 2896469,
+      "sha256": "6edc41c07902f5777ffc263839d2dace086ea5b9b0c366aecd1c2b585d04efa6",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_stairs.png",
+      "name": "preview_r2_exact_stairs.png",
+      "bytes": 3390213,
+      "sha256": "55bf77d70fc35bb76a6bcad3e86e534c93af95a99d341ac895b37343395d4855",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_stock_east_row.png",
+      "name": "preview_r2_exact_stock_east_row.png",
+      "bytes": 3073086,
+      "sha256": "187a6f02592a4ed8e50a3b8a2b0ae2f7ff83fc30e5263b8676d9cf97b5a40129",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_stock_west_row.png",
+      "name": "preview_r2_exact_stock_west_row.png",
+      "bytes": 3116057,
+      "sha256": "c67d73b2db2c554e232ab22268bd2c2c677495ec4be4b83c224e0b47d6743dcf",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_street_eye.png",
+      "name": "preview_r2_exact_street_eye.png",
+      "bytes": 3084095,
+      "sha256": "8b1f18d35db653fba28f0b271eece6e9628b5d6aab7eb287c52c95e58b843df5",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_upper_crosshall.png",
+      "name": "preview_r2_exact_upper_crosshall.png",
+      "bytes": 2556709,
+      "sha256": "fd11bc5beada85af17912a7a5df4c6efdc3421af35458f65f407cdd07cd8db9a",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/preview_r2_exact_wide_complete.png",
+      "name": "preview_r2_exact_wide_complete.png",
+      "bytes": 2305212,
+      "sha256": "b2a2b4c126eb54d6f774bbc9f349961e95d9b34c268e4dc935ea483f46ec438f",
+      "role": "genuine exact-native 1920 review; wide and roof isolated context"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/QA_INDEPENDENT.json",
+      "name": "QA_INDEPENDENT.json",
+      "bytes": 89234,
+      "sha256": "3d0bfb70442ac51ccf823a4349e1d2102690637412210ee156601ad9506029db",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/QA_INITIAL_FAIL.json",
+      "name": "QA_INITIAL_FAIL.json",
+      "bytes": 95888,
+      "sha256": "a0188ec46da009fa855f5fe4deba138272116e60bb3d8eda7b07bfcad82db6cf",
+      "role": "byte-identical raw prior FAIL receipt, historical"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/render_retail_exact_1920.py",
+      "name": "render_retail_exact_1920.py",
+      "bytes": 3250,
+      "sha256": "0125f8e18d45b6ed75bb30d712d8b4b5b7b3503a2019ce4784982dfbd1039c5f",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/retail_block_interior.fbx",
+      "name": "retail_block_interior.fbx",
+      "bytes": 7766028,
+      "sha256": "e4e89db31042c35a957ff034fc489618ebd90a8186c58b0e81d9deace68f0912",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/retail_block_master.blend",
+      "name": "retail_block_master.blend",
+      "bytes": 32415664,
+      "sha256": "eeab76eaee970146e2633a72595f6273e8b264d97f6b5e04776e5454a4e826c4",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/retail_block_shell.fbx",
+      "name": "retail_block_shell.fbx",
+      "bytes": 3978860,
+      "sha256": "f8eb0f406084aa99612ce5ccaae4e32051b46e1b46f77b190c703458b6132b4e",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/ribbed_precast_albedo.png",
+      "name": "ribbed_precast_albedo.png",
+      "bytes": 6321549,
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/ribbed_precast_normal_gl.png",
+      "name": "ribbed_precast_normal_gl.png",
+      "bytes": 10655546,
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/ribbed_precast_roughness.png",
+      "name": "ribbed_precast_roughness.png",
+      "bytes": 1913412,
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/SOURCE.md",
+      "name": "SOURCE.md",
+      "bytes": 2633,
+      "sha256": "c7877f7385132c9ee188fc1e2d3af91649ec15bb80bca3677002bf39a16e0369",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/steel_frame_shelves_01_1k_metalness.png",
+      "name": "steel_frame_shelves_01_1k_metalness.png",
+      "bytes": 661722,
+      "sha256": "9b3316cd82b8b33f3f1f51bb35481ba759bb119fe483c4cf29f82973fb19f1a6",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/steel_frame_shelves_01_1k_roughness.png",
+      "name": "steel_frame_shelves_01_1k_roughness.png",
+      "bytes": 828076,
+      "sha256": "31f49bc4503ce121510577a1df93df587a15530304a88ee4bfb9aa3efb029b7c",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/steel_frame_shelves_01_arm_1k.jpg",
+      "name": "steel_frame_shelves_01_arm_1k.jpg",
+      "bytes": 655560,
+      "sha256": "858629eeaa8f68ddb4fc1a813afe6ed988ded3d6d49184ec45a14611760f0bb3",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/steel_frame_shelves_01_diff_1k.jpg",
+      "name": "steel_frame_shelves_01_diff_1k.jpg",
+      "bytes": 477882,
+      "sha256": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/steel_frame_shelves_01_nor_gl_1k.jpg",
+      "name": "steel_frame_shelves_01_nor_gl_1k.jpg",
+      "bytes": 318836,
+      "sha256": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/trashbag_1k_metalness.png",
+      "name": "trashbag_1k_metalness.png",
+      "bytes": 553556,
+      "sha256": "27b78cd881e75b295c32c338e91c25a2ffc8ae5ea2a0c8a8b1fb6ccab1577c92",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/trashbag_1k_roughness.png",
+      "name": "trashbag_1k_roughness.png",
+      "bytes": 829276,
+      "sha256": "2bd57cdcd6266435eefd312de90629a56afb6fd4439c2ce69999bd7aa3f0f25d",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/trashbag_arm_1k.jpg",
+      "name": "trashbag_arm_1k.jpg",
+      "bytes": 684660,
+      "sha256": "95e69ba47bc7b84f342cdbe4385cfab670295827740fb09407b967ea2114c0aa",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/trashbag_diff_1k.jpg",
+      "name": "trashbag_diff_1k.jpg",
+      "bytes": 332301,
+      "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/trashbag_nor_gl_1k.jpg",
+      "name": "trashbag_nor_gl_1k.jpg",
+      "bytes": 573449,
+      "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/unmarked_painted_albedo.png",
+      "name": "unmarked_painted_albedo.png",
+      "bytes": 4267214,
+      "sha256": "633dc40d95859ffa7bacac659a254dfcf11f646fcf7bc358d2d8b63ef27b73da",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/validate_retail_exact.py",
+      "name": "validate_retail_exact.py",
+      "bytes": 9052,
+      "sha256": "0cb66c70f3f52a800b8a4da51f5fcbe66b9d2b5f76aabb0b8f1f619d65152686",
+      "role": "exact technical native/FBX/source/receipt/review"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/water_stained_plaster_albedo.png",
+      "name": "water_stained_plaster_albedo.png",
+      "bytes": 5171144,
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/water_stained_plaster_normal_gl.png",
+      "name": "water_stained_plaster_normal_gl.png",
+      "bytes": 26447974,
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/water_stained_plaster_roughness.png",
+      "name": "water_stained_plaster_roughness.png",
+      "bytes": 1592170,
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_crate_01_1k_metalness.png",
+      "name": "wooden_crate_01_1k_metalness.png",
+      "bytes": 920755,
+      "sha256": "884d572cb2cdd706edd4ccb500c673a991f3fad251f40753e5cbbba2a6c71db2",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_crate_01_1k_roughness.png",
+      "name": "wooden_crate_01_1k_roughness.png",
+      "bytes": 975663,
+      "sha256": "ec248895c58830bd5bd077f82ae5c038f3a6a4abb46f5f188920c166652e31cb",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_crate_01_arm_1k.jpg",
+      "name": "wooden_crate_01_arm_1k.jpg",
+      "bytes": 776699,
+      "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_crate_01_diff_1k.jpg",
+      "name": "wooden_crate_01_diff_1k.jpg",
+      "bytes": 711292,
+      "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_crate_01_nor_gl_1k.jpg",
+      "name": "wooden_crate_01_nor_gl_1k.jpg",
+      "bytes": 594076,
+      "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_display_shelves_01_1k_metalness.png",
+      "name": "wooden_display_shelves_01_1k_metalness.png",
+      "bytes": 598895,
+      "sha256": "fa95c46dfe7d937456f2322be33d15cdb439ccd837f257ac8570fda85913d1cd",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_display_shelves_01_1k_roughness.png",
+      "name": "wooden_display_shelves_01_1k_roughness.png",
+      "bytes": 776040,
+      "sha256": "d6d37f356f4cb70e0f3baa331aa96442bfa81f585e0ffce2429fc733c82d0693",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_display_shelves_01_arm_1k.jpg",
+      "name": "wooden_display_shelves_01_arm_1k.jpg",
+      "bytes": 164353,
+      "sha256": "33d6b769eafab3b1d8605b202cd41b0994b8c43df02dca5bdd86e942e390ff6a",
+      "role": "licensed source or review-context map not bound in exported FBX"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_display_shelves_01_diff_1k.jpg",
+      "name": "wooden_display_shelves_01_diff_1k.jpg",
+      "bytes": 139254,
+      "sha256": "cb57e90d9588ce81e58ff7300e89956a6a3c45119165b858d921a5a2439cbeaf",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/wooden_display_shelves_01_nor_gl_1k.jpg",
+      "name": "wooden_display_shelves_01_nor_gl_1k.jpg",
+      "bytes": 54739,
+      "sha256": "04191c25bfb8e76314863b624233807792df64fa1a638c75d20788becb4cbb8c",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/worn_painted_metalness.png",
+      "name": "worn_painted_metalness.png",
+      "bytes": 1436026,
+      "sha256": "978c243fb80312efa49128581d6b9c1d58e565acc0c68f1cb4d7d2b379602a6a",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/worn_painted_normal_gl.png",
+      "name": "worn_painted_normal_gl.png",
+      "bytes": 5727689,
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    },
+    {
+      "source": "candidate_silt_exchange_r2_technical_fix/worn_painted_roughness.png",
+      "name": "worn_painted_roughness.png",
+      "bytes": 2048757,
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "role": "actually FBX-bound map (decoded and hash verified)"
+    }
+  ],
+  "payload_bytes": 248583395
+}

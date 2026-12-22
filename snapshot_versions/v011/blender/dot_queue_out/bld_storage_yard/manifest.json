@@ -1,0 +1,3012 @@
+{
+  "title": "Silt Exchange Storage Yard",
+  "kind": "outdoor",
+  "meters_per_unit": 1,
+  "axis_up": "Z",
+  "plot_m": [
+    48,
+    48
+  ],
+  "floor_datum_m": 0,
+  "walking_paths": {
+    "main_gate_to_exit": [
+      [
+        0,
+        -23,
+        0
+      ],
+      [
+        0,
+        -19,
+        0
+      ],
+      [
+        0,
+        -10,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        23.4,
+        0
+      ]
+    ],
+    "staging_cross": [
+      [
+        0,
+        13,
+        0
+      ],
+      [
+        -3.1,
+        13,
+        0
+      ],
+      [
+        -3.1,
+        16.8,
+        0
+      ],
+      [
+        0,
+        16.8,
+        0
+      ],
+      [
+        3.1,
+        16.8,
+        0
+      ],
+      [
+        3.1,
+        13,
+        0
+      ],
+      [
+        0,
+        13,
+        0
+      ]
+    ]
+  },
+  "nominal_route_width_m": 2.6,
+  "scenic_only": [
+    "suspended static hoist assemblies",
+    "stacked upper containers",
+    "container service interiors",
+    "perimeter wall coping",
+    "repair canopy roof"
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_RepairShed",
+      "xyz": [
+        -17.2,
+        17.8,
+        3.27
+      ],
+      "target": [
+        -17.2,
+        18.65,
+        0.98
+      ],
+      "color_rgb": [
+        0.84,
+        0.72,
+        0.44
+      ]
+    },
+    {
+      "mesh": "Lantern_MainGate",
+      "xyz": [
+        0,
+        -21.13,
+        4.45
+      ],
+      "target": [
+        0,
+        -19.3,
+        0.3
+      ],
+      "color_rgb": [
+        0.84,
+        0.72,
+        0.44
+      ]
+    },
+    {
+      "mesh": "Lantern_BackStaging",
+      "xyz": [
+        3.21,
+        12.5,
+        4.02
+      ],
+      "target": [
+        3.21,
+        11.3,
+        0.6
+      ],
+      "color_rgb": [
+        0.84,
+        0.72,
+        0.44
+      ]
+    }
+  ],
+  "donor_placements": [
+    {
+      "placement_name": "Container_0_base",
+      "donor": "container",
+      "translation": [
+        -9.8,
+        -15.0,
+        -0.01
+      ],
+      "rotation_z_rad": 1.6807963267948967,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_1_base",
+      "donor": "container",
+      "translation": [
+        -8.7,
+        -9.6,
+        -0.01
+      ],
+      "rotation_z_rad": 1.4907963267948965,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_1_upper",
+      "donor": "container",
+      "translation": [
+        -8.7,
+        -9.6,
+        2.77
+      ],
+      "rotation_z_rad": 1.4907963267948965,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_2_base",
+      "donor": "container",
+      "translation": [
+        -12.7,
+        -3.45,
+        -0.01
+      ],
+      "rotation_z_rad": 1.7807963267948965,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_3_base",
+      "donor": "container",
+      "translation": [
+        -8.8,
+        7.7,
+        -0.01
+      ],
+      "rotation_z_rad": 1.6707963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_3_upper",
+      "donor": "container",
+      "translation": [
+        -8.8,
+        7.7,
+        2.77
+      ],
+      "rotation_z_rad": 1.6707963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_4_base",
+      "donor": "container",
+      "translation": [
+        -10.7,
+        14.7,
+        -0.01
+      ],
+      "rotation_z_rad": 1.4107963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_5_base",
+      "donor": "container",
+      "translation": [
+        10.7,
+        -16.0,
+        -0.01
+      ],
+      "rotation_z_rad": -1.4007963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_5_upper",
+      "donor": "container",
+      "translation": [
+        10.7,
+        -16.0,
+        2.77
+      ],
+      "rotation_z_rad": -1.4007963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_6_base",
+      "donor": "container",
+      "translation": [
+        8.6,
+        -8.7,
+        -0.01
+      ],
+      "rotation_z_rad": -1.6907963267948967,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_7_base",
+      "donor": "container",
+      "translation": [
+        11.4,
+        0.3,
+        -0.01
+      ],
+      "rotation_z_rad": -1.4307963267948964,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_7_upper",
+      "donor": "container",
+      "translation": [
+        11.4,
+        0.3,
+        2.77
+      ],
+      "rotation_z_rad": -1.4307963267948964,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_8_base",
+      "donor": "container",
+      "translation": [
+        8.7,
+        7.9,
+        -0.01
+      ],
+      "rotation_z_rad": -1.6507963267948966,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_9_base",
+      "donor": "container",
+      "translation": [
+        18.6,
+        15.0,
+        -0.01
+      ],
+      "rotation_z_rad": 3.271592653589793,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "Container_10_base",
+      "donor": "container",
+      "translation": [
+        18.6,
+        6.75,
+        -0.01
+      ],
+      "rotation_z_rad": -0.19,
+      "scale": 1,
+      "source_sha256": "45fc62f652add4005c5710bd811fb2ebe7a4895e8500de93bb08ef315786169d",
+      "source_extent": [
+        [
+          -1.315,
+          -4.2365,
+          0.01
+        ],
+        [
+          1.315,
+          3.145,
+          2.635
+        ]
+      ]
+    },
+    {
+      "placement_name": "DeadSalvagePortal",
+      "donor": "winch",
+      "translation": [
+        -12.4,
+        1.63,
+        0.11
+      ],
+      "rotation_z_rad": 1.5707963267948966,
+      "scale": 1,
+      "source_sha256": "e14ced198d55c40cbe81661edbd281bcd8fd9c05d09574d40e5c0aee94adbf27",
+      "source_extent": [
+        [
+          -2.97,
+          -1.185,
+          0
+        ],
+        [
+          2.97,
+          1.185,
+          5.7776
+        ]
+      ]
+    },
+    {
+      "placement_name": "DeadSalvagePortal",
+      "donor": "winch",
+      "translation": [
+        12.3,
+        12.2,
+        0.11
+      ],
+      "rotation_z_rad": 0,
+      "scale": 1,
+      "source_sha256": "e14ced198d55c40cbe81661edbd281bcd8fd9c05d09574d40e5c0aee94adbf27",
+      "source_extent": [
+        [
+          -2.97,
+          -1.185,
+          0
+        ],
+        [
+          2.97,
+          1.185,
+          5.7776
+        ]
+      ]
+    },
+    {
+      "placement_name": "PedestrianSideGate",
+      "donor": "gate",
+      "translation": [
+        -8.1,
+        -22.35,
+        0.002
+      ],
+      "rotation_z_rad": 0,
+      "scale": 1,
+      "source_sha256": "6a053a95291a12211d590a11b586fcabdb7f95488184fe85f0141a6fa2e77262",
+      "source_extent": [
+        [
+          -0.0428,
+          -0.1598,
+          -0.002
+        ],
+        [
+          2.0458,
+          0.9637,
+          2.5229
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_0",
+      "donor": "rubble",
+      "translation": [
+        -5.7,
+        -17.5,
+        0.025
+      ],
+      "rotation_z_rad": 0.18,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_1",
+      "donor": "rubble",
+      "translation": [
+        5.9,
+        -19.4,
+        0.025
+      ],
+      "rotation_z_rad": -0.4,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_2",
+      "donor": "rubble",
+      "translation": [
+        -16.9,
+        -6.2,
+        0.025
+      ],
+      "rotation_z_rad": 1.0,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_3",
+      "donor": "rubble",
+      "translation": [
+        14.1,
+        -2.5,
+        0.025
+      ],
+      "rotation_z_rad": 1.8,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_4",
+      "donor": "rubble",
+      "translation": [
+        -4.9,
+        16.8,
+        0.025
+      ],
+      "rotation_z_rad": 0.8,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_5",
+      "donor": "rubble",
+      "translation": [
+        19.1,
+        18.4,
+        0.025
+      ],
+      "rotation_z_rad": -1.2,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Rubble_6",
+      "donor": "rubble",
+      "translation": [
+        -20.8,
+        7.2,
+        0.025
+      ],
+      "rotation_z_rad": 0.2,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_0",
+      "donor": "root",
+      "translation": [
+        -18,
+        -11.2,
+        0.0
+      ],
+      "rotation_z_rad": 1.4949200688031365,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_1",
+      "donor": "root",
+      "translation": [
+        17.5,
+        -14.5,
+        0.0
+      ],
+      "rotation_z_rad": -1.1580237443925232,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_2",
+      "donor": "root",
+      "translation": [
+        -21.2,
+        -0.8,
+        0.0
+      ],
+      "rotation_z_rad": 0.9544678131407736,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_3",
+      "donor": "root",
+      "translation": [
+        21.5,
+        -5.6,
+        0.0
+      ],
+      "rotation_z_rad": 0.1402711156327916,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_4",
+      "donor": "root",
+      "translation": [
+        -9.9,
+        21,
+        0.0
+      ],
+      "rotation_z_rad": 1.0933102858629482,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_5",
+      "donor": "root",
+      "translation": [
+        17.9,
+        21.1,
+        0.0
+      ],
+      "rotation_z_rad": 0.738978786387829,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "Root_6",
+      "donor": "root",
+      "translation": [
+        -22.1,
+        14.2,
+        0.0
+      ],
+      "rotation_z_rad": -0.95855728968488,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "AnchoredIvy_0",
+      "donor": "ivy",
+      "translation": [
+        -22.93,
+        -8.2,
+        0.64
+      ],
+      "rotation_z_rad": 1.5707963267948966,
+      "scale": 1,
+      "source_sha256": "2890e222853a83698cfa46070b768cdcd5cdaa74645ba052fbfb27627417d775",
+      "source_extent": [
+        [
+          -1.1592,
+          -0.5214,
+          0.1487
+        ],
+        [
+          1.2404,
+          -0.0086,
+          3.0601
+        ]
+      ]
+    },
+    {
+      "placement_name": "AnchoredIvy_1",
+      "donor": "ivy",
+      "translation": [
+        22.94,
+        4.6,
+        0.65
+      ],
+      "rotation_z_rad": -1.5707963267948966,
+      "scale": 1,
+      "source_sha256": "2890e222853a83698cfa46070b768cdcd5cdaa74645ba052fbfb27627417d775",
+      "source_extent": [
+        [
+          -1.1592,
+          -0.5214,
+          0.1487
+        ],
+        [
+          1.2404,
+          -0.0086,
+          3.0601
+        ]
+      ]
+    },
+    {
+      "placement_name": "AnchoredIvy_2",
+      "donor": "ivy",
+      "translation": [
+        -22.93,
+        12.6,
+        1.09
+      ],
+      "rotation_z_rad": 1.5707963267948966,
+      "scale": 1,
+      "source_sha256": "2890e222853a83698cfa46070b768cdcd5cdaa74645ba052fbfb27627417d775",
+      "source_extent": [
+        [
+          -1.1592,
+          -0.5214,
+          0.1487
+        ],
+        [
+          1.2404,
+          -0.0086,
+          3.0601
+        ]
+      ]
+    },
+    {
+      "placement_name": "AnchoredIvy_3",
+      "donor": "ivy",
+      "translation": [
+        -8.941665628552437,
+        -8.33971161365509,
+        2.5730789202451705
+      ],
+      "rotation_z_rad": 3.141592653589793,
+      "scale": 1,
+      "source_sha256": "2890e222853a83698cfa46070b768cdcd5cdaa74645ba052fbfb27627417d775",
+      "source_extent": [
+        [
+          -1.1592,
+          -0.5214,
+          0.1487
+        ],
+        [
+          1.2404,
+          -0.0086,
+          3.0601
+        ]
+      ]
+    },
+    {
+      "placement_name": "AnchoredIvy_4",
+      "donor": "ivy",
+      "translation": [
+        9.828458514809608,
+        1.5284429812431335,
+        2.5773156221210956
+      ],
+      "rotation_z_rad": 3.141592653589793,
+      "scale": 1,
+      "source_sha256": "2890e222853a83698cfa46070b768cdcd5cdaa74645ba052fbfb27627417d775",
+      "source_extent": [
+        [
+          -1.1592,
+          -0.5214,
+          0.1487
+        ],
+        [
+          1.2404,
+          -0.0086,
+          3.0601
+        ]
+      ]
+    },
+    {
+      "placement_name": "Dumpster_0",
+      "donor": "dumpster",
+      "translation": [
+        -6.5,
+        -19.0,
+        0.0067
+      ],
+      "rotation_z_rad": 0,
+      "scale": 1,
+      "source_sha256": "5dd7470f76bdc406d41d1a445a59a01b8ea73aa09e41931f66e52769949969ac",
+      "source_extent": [
+        [
+          -0.8575,
+          -0.5485,
+          -0.0067
+        ],
+        [
+          1.3365,
+          0.534,
+          1.7977
+        ]
+      ]
+    },
+    {
+      "placement_name": "Dumpster_1",
+      "donor": "dumpster",
+      "translation": [
+        17.5,
+        -18.3,
+        0.0067
+      ],
+      "rotation_z_rad": -1.1,
+      "scale": 1,
+      "source_sha256": "5dd7470f76bdc406d41d1a445a59a01b8ea73aa09e41931f66e52769949969ac",
+      "source_extent": [
+        [
+          -0.8575,
+          -0.5485,
+          -0.0067
+        ],
+        [
+          1.3365,
+          0.534,
+          1.7977
+        ]
+      ]
+    },
+    {
+      "placement_name": "Dumpster_2",
+      "donor": "dumpster",
+      "translation": [
+        -16.2,
+        15.1,
+        0.0067
+      ],
+      "rotation_z_rad": 0.37,
+      "scale": 1,
+      "source_sha256": "5dd7470f76bdc406d41d1a445a59a01b8ea73aa09e41931f66e52769949969ac",
+      "source_extent": [
+        [
+          -0.8575,
+          -0.5485,
+          -0.0067
+        ],
+        [
+          1.3365,
+          0.534,
+          1.7977
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_0",
+      "donor": "rubble",
+      "translation": [
+        -5.4,
+        -15.7,
+        0.049
+      ],
+      "rotation_z_rad": -1.4520018690324359,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_0",
+      "donor": "root",
+      "translation": [
+        -5.07,
+        -15.489999999999998,
+        0.0913
+      ],
+      "rotation_z_rad": 1.7818722471709445,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_1",
+      "donor": "rubble",
+      "translation": [
+        5.4,
+        -11.7,
+        0.049
+      ],
+      "rotation_z_rad": 1.0877557522129235,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_1",
+      "donor": "root",
+      "translation": [
+        5.73,
+        -11.489999999999998,
+        0.0913
+      ],
+      "rotation_z_rad": -1.3866942798685176,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_2",
+      "donor": "rubble",
+      "translation": [
+        -5.5,
+        -3.0,
+        0.049
+      ],
+      "rotation_z_rad": -0.2188483917573123,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_2",
+      "donor": "root",
+      "translation": [
+        -5.17,
+        -2.79,
+        0.0913
+      ],
+      "rotation_z_rad": -1.2649060733418422,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_3",
+      "donor": "rubble",
+      "translation": [
+        5.5,
+        2.7,
+        0.049
+      ],
+      "rotation_z_rad": 1.9538678575788362,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_3",
+      "donor": "root",
+      "translation": [
+        5.83,
+        2.91,
+        0.0913
+      ],
+      "rotation_z_rad": -1.537444231040889,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_4",
+      "donor": "rubble",
+      "translation": [
+        -5.8,
+        7.4,
+        0.049
+      ],
+      "rotation_z_rad": 0.5926726730019842,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_4",
+      "donor": "root",
+      "translation": [
+        -5.47,
+        7.61,
+        0.0913
+      ],
+      "rotation_z_rad": 1.3408591159589434,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_5",
+      "donor": "rubble",
+      "translation": [
+        6.2,
+        16.3,
+        0.049
+      ],
+      "rotation_z_rad": -0.47262898488185545,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_5",
+      "donor": "root",
+      "translation": [
+        6.53,
+        16.51,
+        0.0913
+      ],
+      "rotation_z_rad": -1.9737980996589846,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_6",
+      "donor": "rubble",
+      "translation": [
+        -10.2,
+        19.7,
+        0.049
+      ],
+      "rotation_z_rad": -0.3975511116613668,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_6",
+      "donor": "root",
+      "translation": [
+        -9.87,
+        19.91,
+        0.0913
+      ],
+      "rotation_z_rad": -0.22678049160097036,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_7",
+      "donor": "rubble",
+      "translation": [
+        14.8,
+        -20.4,
+        0.049
+      ],
+      "rotation_z_rad": 1.5255457910591463,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_7",
+      "donor": "root",
+      "translation": [
+        15.13,
+        -20.189999999999998,
+        0.0913
+      ],
+      "rotation_z_rad": -0.5202543026680213,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2EdgeDebris_8",
+      "donor": "rubble",
+      "translation": [
+        -20.2,
+        -16.7,
+        0.049
+      ],
+      "rotation_z_rad": 1.2964362889610288,
+      "scale": 1,
+      "source_sha256": "f51b9527283f252f5e22072b2aed99e8f0c45434eece7943dc3e5ffe7902e5d7",
+      "source_extent": [
+        [
+          -1.117,
+          -0.7107,
+          -0.0488
+        ],
+        [
+          1.1735,
+          0.6968,
+          0.225
+        ]
+      ]
+    },
+    {
+      "placement_name": "R2RootPatch_8",
+      "donor": "root",
+      "translation": [
+        -19.87,
+        -16.49,
+        0.0913
+      ],
+      "rotation_z_rad": 1.2316933968433963,
+      "scale": 1,
+      "source_sha256": "ddc62b4c8a6878557344db797d623bdcaa26ccf3d8eda59b820b3084837e06a6",
+      "source_extent": [
+        [
+          -1.1001,
+          -1.268,
+          -0.0913
+        ],
+        [
+          0.9164,
+          1.1902,
+          0.3838
+        ]
+      ]
+    }
+  ],
+  "triangle_chunks": {
+    "GradeBasinSegment_Chunk00": 13824,
+    "GradeBasinSegment_Chunk01": 13824,
+    "GradeBasinSegment_Chunk02": 13824,
+    "GradeFoundation.001": 108,
+    "RecoveredHardstanding_Chunk00": 432,
+    "InterruptedDrainSlot_Chunk00": 744,
+    "DrainGrateSeat_Chunk00": 1296,
+    "EmbeddedAggregate_Chunk00": 276,
+    "PhysicalRainPuddle_Chunk00": 315,
+    "Container_0_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_0_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "ContainerSalvageSkin_Chunk00": 2052,
+    "SalvagePlateRivetRail_Chunk00": 4104,
+    "Container_1_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_1_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "StackBearingShoe_Chunk00": 1728,
+    "Container_1_upper__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_1_upper__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_2_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_2_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_3_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_3_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_3_upper__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_3_upper__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_4_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_4_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_5_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_5_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_5_upper__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_5_upper__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_6_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_6_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_7_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_7_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_7_upper__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_7_upper__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_8_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_8_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_9_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_9_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "Container_10_base__B_Freight_Panel_Shell_and_Original_Interior_Floor.001": 9260,
+    "Container_10_base__B_Hinged_Leaves_and_Locking_Hardware.001": 3416,
+    "HoistGroundFooting_Chunk00": 864,
+    "DeadSalvagePortal__A_Grounded_Portal_and_Repair_Splices_Chunk00": 6472,
+    "DeadSalvagePortal__A_Original_CC0_Trolley_Winch_and_Hook_Chunk00": 15000,
+    "DeadSalvagePortal__A_Original_CC0_Trolley_Winch_and_Hook_Chunk01": 3127,
+    "DeadSalvagePortal__A_Original_CC0_Trolley_Winch_and_Hook_Chunk02": 15000,
+    "DeadSalvagePortal__A_Original_CC0_Trolley_Winch_and_Hook_Chunk03": 3127,
+    "PerimeterCastPanel_Chunk00": 1944,
+    "CastRib_Chunk00": 1944,
+    "OxidePatchPanel_Chunk00": 1944,
+    "Coping_Chunk00": 1944,
+    "WallCrackStub_Chunk00": 2592,
+    "RearCastBulkhead_Chunk00": 432,
+    "RearBulkheadPillar_Chunk00": 864,
+    "PanelPatch_Chunk00": 2700,
+    "PedestrianSideGate__Fixed cast posts and genuine wire strands.001": 15000,
+    "PedestrianSideGate__Fixed cast posts and genuine wire strands_Chunk01": 2822,
+    "PedestrianSideGate__Grounded post base patches.001": 2192,
+    "PedestrianSideGate__Open leaf and physically separate wire infill.001": 6436,
+    "GatePostBase_Chunk00": 2268,
+    "GatePost_Chunk00": 2268,
+    "GateRail_Chunk00": 648,
+    "ServiceFencePicket_Chunk00": 8208,
+    "ServiceFencePicket_Chunk01": 5292,
+    "RepairStandFoot_Chunk00": 432,
+    "RepairStandPier_Chunk00": 432,
+    "RepairKnee_Chunk00": 432,
+    "RepairLongSupport_Chunk00": 216,
+    "ShedCorrugatedRoof_Chunk00": 1944,
+    "ShedPartialBacking_Chunk00": 864,
+    "RepairBenchWorktop_Chunk00": 216,
+    "RepairBenchFoot_Chunk00": 864,
+    "BenchScrapPipe_Chunk00": 216,
+    "BenchViseBase_Chunk00": 216,
+    "BenchViseFixedJaw_Chunk00": 216,
+    "BenchViseMovingJaw_Chunk00": 216,
+    "BenchViseHandle_Chunk00": 56,
+    "UnderBenchSalvageBin_Chunk00": 648,
+    "ToolRackBar_Chunk00": 864,
+    "Housing_Lantern_RepairShed.001": 108,
+    "LampAnchor_Chunk00": 648,
+    "Lantern_RepairShed.001": 108,
+    "PortalFoundation_Chunk00": 216,
+    "PortalPost_Chunk00": 216,
+    "PortalTie_Chunk00": 216,
+    "PortalHead.001": 108,
+    "Sign_MergedSectorPlate.001": 108,
+    "Sign_SectorGlyph_Chunk00": 1944,
+    "Housing_Lantern_MainGate.001": 108,
+    "Lantern_MainGate.001": 108,
+    "UtilityPoleFoot_Chunk00": 432,
+    "UtilityPole_Chunk00": 240,
+    "UtilityCrossarm_Chunk00": 864,
+    "PoleJunctionPanel_Chunk00": 864,
+    "ServiceLampOutrigger.001": 108,
+    "Housing_Lantern_BackStaging.001": 108,
+    "Lantern_BackStaging.001": 108,
+    "SupportedSpanCable_Chunk00": 2184,
+    "LongitudinalServiceCable_Chunk00": 1456,
+    "Rubble_0__Bent steel suspension tracks.001": 924,
+    "Rubble_0__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_0__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_1__Bent steel suspension tracks.001": 924,
+    "Rubble_1__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_1__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_2__Bent steel suspension tracks.001": 924,
+    "Rubble_2__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_2__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_3__Bent steel suspension tracks.001": 924,
+    "Rubble_3__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_3__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_4__Bent steel suspension tracks.001": 924,
+    "Rubble_4__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_4__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_5__Bent steel suspension tracks.001": 924,
+    "Rubble_5__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_5__Grounded aggregate and physical micro-relief.001": 11542,
+    "Rubble_6__Bent steel suspension tracks.001": 924,
+    "Rubble_6__Fractured acoustical ceiling panels.001": 336,
+    "Rubble_6__Grounded aggregate and physical micro-relief.001": 11542,
+    "Root_0__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_0__Stump and ground engaging woody roots.001": 13626,
+    "Root_1__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_1__Stump and ground engaging woody roots.001": 13626,
+    "Root_2__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_2__Stump and ground engaging woody roots.001": 13626,
+    "Root_3__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_3__Stump and ground engaging woody roots.001": 13626,
+    "Root_4__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_4__Stump and ground engaging woody roots.001": 13626,
+    "Root_5__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_5__Stump and ground engaging woody roots.001": 13626,
+    "Root_6__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "Root_6__Stump and ground engaging woody roots.001": 13626,
+    "AnchoredIvy_0__Curved opaque silhouettes of ivy leaves.001": 10218,
+    "AnchoredIvy_0__Hanging anchored stems.001": 9546,
+    "AnchoredIvy_1__Curved opaque silhouettes of ivy leaves.001": 10218,
+    "AnchoredIvy_1__Hanging anchored stems.001": 9546,
+    "AnchoredIvy_2__Curved opaque silhouettes of ivy leaves.001": 10218,
+    "AnchoredIvy_2__Hanging anchored stems.001": 9546,
+    "AnchoredIvy_3__Curved opaque silhouettes of ivy leaves.001": 10218,
+    "AnchoredIvy_3__Hanging anchored stems.001": 9546,
+    "AnchoredIvy_4__Curved opaque silhouettes of ivy leaves.001": 10218,
+    "AnchoredIvy_4__Hanging anchored stems.001": 9546,
+    "Dumpster_0__Retained cover parts and wheels.001": 6922,
+    "Dumpster_0__Static grounded open steel dumpster shell.001": 3360,
+    "Dumpster_0__Static inert salvage bags and scraps.001": 2244,
+    "Dumpster_1__Retained cover parts and wheels.001": 6922,
+    "Dumpster_1__Static grounded open steel dumpster shell.001": 3360,
+    "Dumpster_1__Static inert salvage bags and scraps.001": 2244,
+    "Dumpster_2__Retained cover parts and wheels.001": 6922,
+    "Dumpster_2__Static grounded open steel dumpster shell.001": 3360,
+    "Dumpster_2__Static inert salvage bags and scraps.001": 2244,
+    "R2EdgeDebris_0__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_0__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_0__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_0__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_0__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_1__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_1__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_1__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_1__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_1__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_2__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_2__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_2__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_2__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_2__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_3__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_3__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_3__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_3__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_3__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_4__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_4__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_4__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_4__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_4__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_5__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_5__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_5__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_5__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_5__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_6__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_6__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_6__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_6__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_6__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_7__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_7__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_7__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_7__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_7__Stump and ground engaging woody roots.001": 13626,
+    "R2EdgeDebris_8__Bent steel suspension tracks.001": 924,
+    "R2EdgeDebris_8__Fractured acoustical ceiling panels.001": 336,
+    "R2EdgeDebris_8__Grounded aggregate and physical micro-relief.001": 11542,
+    "R2RootPatch_8__Curved opaque silhouettes of ivy leaves.001": 2106,
+    "R2RootPatch_8__Stump and ground engaging woody roots.001": 13626,
+    "BentSalvageAngle_Chunk00": 1728,
+    "StackedPanelOffcut_Chunk00": 864
+  },
+  "local_2k_sidecars": [
+    {
+      "file": "mossy_concrete_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "mossy_concrete_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "mossy_concrete_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_precast_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "ribbed_precast_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "ribbed_precast_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "corroded_steel_plate_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "corroded_steel_plate_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "corroded_steel_plate_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_painted_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "6286bc1659da60098008b2f0f5a2421f52b75f38323e3c74697e70d4938a4090",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "worn_painted_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "84f95ceb49ffc4cf737632255a96c4c0238f08327c5d27b46ccc970cd513e73f",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "worn_painted_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "703e2dc97c7f99f7799a765fea4f980729c5513960e16b94fd21808d755bd9b0",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "8df3cfe296caf887a0c526aeff428260f0804a63bdab35dc91bf5e3ece9101b4",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rusted_corrugated_metal_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "f8409d9e9649af5966089d55b49eed89f51e011de525960fa2ee70bf0dd883e4",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rusted_corrugated_metal_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2d81718846e83308640fd8ed2e342cf9d21963dca5c6052cc657e05b7267754d",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "asphalt02_calibrated_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "asphalt02_original_normal.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "asphalt02_original_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rubble_gravel_dirt_ground_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "bc96ecea8478c30c07fcf0e49354eadd8af3a8498321b7f9c4fec211d468dcc9",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "rubble_gravel_dirt_ground_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "d5bcb4a579dbc488b19a6f0c8d9b3d7bb467e5950dbadf8f8eafcce2abc1f135",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "rubble_gravel_dirt_ground_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "aff239da66cef51b29321aa5e5018a9d842b84f66250972c654cb59c7b1f4b6f",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__steel_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__steel_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__steel_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__cargo_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "a9d07822e105ef93fc7db0c03e0ecaa4062804bef562377bebe7419d4a307d41",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "cd477d8966ec903285e570a4eace066deabf4a603da93d57077562f72ae40173",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__cargo_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "ee5161b07be0a3eb6053f8d3c0066586ab8692de5403c2228251be661b428f16",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__wood_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "f31c791748ae888252bfc21fc15a1aad29f276830395a41fb8049df2c85b844f",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__wood_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "1a9b7351ac74f53b6520290311932a0f0a8f2c22cc2ab04cc1de7263eae46276",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__wood_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "4293cff9965ca60321955a62216ef9f4886cae02dcf390d5652a515ce74a94b7",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__trim_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "cce7c8ec3eaa2340cb48c4dabaf991974d835fa653757b05d8a5bf5ed71d293c",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "a0a4ce46921e2b00b46783ab90415fd54c3d2b4739c97df5441007ff537d9ab1",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__trim_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "5b0689b2d1f7a636b39b076225b7101717eb13966d7c5d2a78b7a137e6596198",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__masonry_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__masonry_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__masonry_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__hoist_albedo.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "796347fde192bf73317c88bd169e04c9d4c7b7e75d111b4ab63e835d603cc962",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__hoist_normal_gl.exr",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "a1040428ec3cda6b5dcf4092990504add2b0ed58eb14f5c89da6766485fd68fe",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_crane_hook_and_cargo_container__hoist_roughness.exr",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2bdd693823bb2fb4aa880dece361891fcc2ddee9f0b81d614fc523c272d69a8b",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__post_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "10a37a4bf8964daf4babd8982ff45a773189ce76d3ed21725f804fd508abc248",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__post_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "214f9f09204f4d741433f54e640585e5695b418b5cb5a2460c32a7b48b236d80",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__post_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c6c5345f1bf671343393061527b67299cf061c6ac265166c82be1d96b3e939b2",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__steel_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__steel_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__steel_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__masonry_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__masonry_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fence_gate_and_barrier_set__masonry_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "3107a4d38e897c2eaf6ca77e87d1bdf7b8c164c4b41095053a5bc598b314f72c",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "37919108373da79d2e7a2a9d2f495878f2f8ea2521373deb877d0e0a792911e7",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "6aaa3c43e8884cbb51572d70fa4af943db52aea173794a91ac8e62e65de4ec2d",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "d4a515ad9fb3c42bede68169879ee90b6f30ffd5512798c91ce1e875e3cf7647",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__ivy_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__ivy_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "f274d89881edbe823e09d279a343e0e79da06c9d93bad47339193d31fd17dfcc",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "b097e9557acb69cc6f5ec1fcf4928b25522a108cbf97b0ba55a82639179add6d",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "644cb13b9a26054177dab378c8aead9a40be7b86eaf0538466124b00d1729999",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_dumpster_and_bins__steel_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_dumpster_and_bins__steel_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_dumpster_and_bins__steel_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_dumpster_and_bins__masonry_albedo.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "prop_dumpster_and_bins__masonry_normal_gl.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "prop_dumpster_and_bins__masonry_roughness.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "validation_status": "requires fresh exact FBX reimport/route acceptance; no studio or equipment function",
+  "native_bindings": {
+    "Crushed wet sediment": [
+      {
+        "file": "rubble_gravel_dirt_ground_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_container_Cargo": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_rubble_Crushed exposed acoustic core": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_ivy_Wet fibrous stems.001": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Worn folded freight panels": [
+      {
+        "file": "rusted_corrugated_metal_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "rusted_corrugated_metal_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_dumpster_Dark stained unmarked utility enamel": [
+      {
+        "file": "prop_dumpster_and_bins__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_dumpster_and_bins__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_dumpster_and_bins__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Grounded oxidized steel": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_root_Photometric stump cortex and roots": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_winch_Hoist": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_albedo.jpg",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_normal_gl.exr",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_roughness.exr",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_gate_Silt and green moss around anchor": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_dumpster_Dented weathered dark fleet steel": [
+      {
+        "file": "prop_dumpster_and_bins__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_dumpster_and_bins__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_dumpster_and_bins__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Weathered cast concrete": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_container_Trim": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_winch_Steel.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_gate_Source atlas retained aged chainlink welded posts": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_rubble_Damp gypsum face and mineral bloom": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_root_Photometric ivy leaves with measured surface grain": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Alpha"
+        ]
+      }
+    ],
+    "Donor_container_Wood": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_winch_Cargo.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_root_Wet fibrous stems": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_rubble_Localized oxidized suspension track": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Original scan calibrated wet asphalt": [
+      {
+        "file": "asphalt02_calibrated_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "asphalt02_original_normal.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "asphalt02_original_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_ivy_Photometric ivy leaves with measured surface grain.001": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Alpha"
+        ]
+      }
+    ],
+    "Donor_rubble_Ground chipped irregular rubble aggregate": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_winch_Trim.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Patch painted metal": [
+      {
+        "file": "worn_painted_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Ribbed cement liner": [
+      {
+        "file": "ribbed_precast_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "ribbed_precast_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_gate_Wet oxidized refinished wire": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_container_Steel": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ],
+    "Donor_winch_Masonry": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ]
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ]
+      }
+    ]
+  },
+  "anchor_correction": [
+    {
+      "ivy": "AnchoredIvy_3",
+      "host": "Container_1_upper",
+      "original_nearest": 0.5424770712852478,
+      "delta": [
+        -0.04166562855243683,
+        -0.5197116136550903,
+        -0.05692107975482941
+      ],
+      "target_clearance_m": 0.018
+    },
+    {
+      "ivy": "AnchoredIvy_4",
+      "host": "Container_7_upper",
+      "original_nearest": 0.9400702118873596,
+      "delta": [
+        0.12845851480960846,
+        -0.9115570187568665,
+        -0.05268437787890434
+      ],
+      "target_clearance_m": 0.018
+    }
+  ],
+  "prior_exact_fbx_sha256": "fb23412e0c869176dc338e2163b5c3c4bf972345de9c653c2974973ff63a7927",
+  "prior_exact_native_sha256": "5bb8b166c0fc68f9374819719cb8042f78c96809ef6e4c46927872bfa8eaa624"
+}

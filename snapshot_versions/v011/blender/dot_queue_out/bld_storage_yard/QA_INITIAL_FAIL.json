@@ -1,0 +1,2341 @@
+{
+  "fbx_sha256": "fb23412e0c869176dc338e2163b5c3c4bf972345de9c653c2974973ff63a7927",
+  "native_sha256": "5bb8b166c0fc68f9374819719cb8042f78c96809ef6e4c46927872bfa8eaa624",
+  "mesh_count": 201,
+  "total_triangles": 959373,
+  "max_chunk": 15000,
+  "bounds": [
+    [
+      -24.000002,
+      -24.000002,
+      -0.315
+    ],
+    [
+      24.000002,
+      24.000002,
+      7.9
+    ]
+  ],
+  "geom_degenerate_count": 0,
+  "uv_degenerate_count": 0,
+  "uv_missing_count": 0,
+  "geo_samples": [],
+  "uv_samples": [],
+  "uv_missing": [],
+  "routes": [
+    {
+      "name": "main_gate_to_exit",
+      "direction": 1,
+      "offset": -1.25,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "main_gate_to_exit",
+      "direction": 1,
+      "offset": 0,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "main_gate_to_exit",
+      "direction": 1,
+      "offset": 1.25,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "main_gate_to_exit",
+      "direction": -1,
+      "offset": -1.25,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "main_gate_to_exit",
+      "direction": -1,
+      "offset": 0,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "main_gate_to_exit",
+      "direction": -1,
+      "offset": 1.25,
+      "floor_and_head_samples": 238,
+      "sweep_samples": 696,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": 1,
+      "offset": -1.25,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": 1,
+      "offset": 0,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": 1,
+      "offset": 1.25,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": -1,
+      "offset": -1.25,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": -1,
+      "offset": 0,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    },
+    {
+      "name": "staging_cross",
+      "direction": -1,
+      "offset": 1.25,
+      "floor_and_head_samples": 108,
+      "sweep_samples": 306,
+      "failures": []
+    }
+  ],
+  "donor_support": [
+    {
+      "tag": "Container_0_base",
+      "donor": "container",
+      "translation": [
+        -9.800000190734863,
+        -15.0,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750003576278687,
+      "ok": true
+    },
+    {
+      "tag": "Container_1_base",
+      "donor": "container",
+      "translation": [
+        -8.699999809265137,
+        -9.600000381469727,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -3.166496753692627e-08,
+      "max_gap": 0.08815810084342957,
+      "ok": true
+    },
+    {
+      "tag": "Container_1_upper",
+      "donor": "container",
+      "translation": [
+        -8.699999809265137,
+        -9.600000381469727,
+        2.7699999809265137
+      ],
+      "actual_min_z": 2.7799999713897705,
+      "sample_count": 64,
+      "contacts": 64,
+      "min_gap": 0.008999824523925781,
+      "max_gap": 0.09649991989135742,
+      "ok": true
+    },
+    {
+      "tag": "Container_2_base",
+      "donor": "container",
+      "translation": [
+        -12.699999809265137,
+        -3.450000047683716,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750000596046448,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_base",
+      "donor": "container",
+      "translation": [
+        -8.800000190734863,
+        7.699999809265137,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750000596046448,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_upper",
+      "donor": "container",
+      "translation": [
+        -8.800000190734863,
+        7.699999809265137,
+        2.7699999809265137
+      ],
+      "actual_min_z": 2.7799999713897705,
+      "sample_count": 64,
+      "contacts": 64,
+      "min_gap": 0.008999824523925781,
+      "max_gap": 0.09649991989135742,
+      "ok": true
+    },
+    {
+      "tag": "Container_4_base",
+      "donor": "container",
+      "translation": [
+        -10.699999809265137,
+        14.699999809265137,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750003576278687,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_base",
+      "donor": "container",
+      "translation": [
+        10.699999809265137,
+        -16.0,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750000596046448,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_upper",
+      "donor": "container",
+      "translation": [
+        10.699999809265137,
+        -16.0,
+        2.7699999809265137
+      ],
+      "actual_min_z": 2.7799999713897705,
+      "sample_count": 58,
+      "contacts": 58,
+      "min_gap": 0.008999824523925781,
+      "max_gap": 0.09649991989135742,
+      "ok": true
+    },
+    {
+      "tag": "Container_6_base",
+      "donor": "container",
+      "translation": [
+        8.600000381469727,
+        -8.699999809265137,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750000596046448,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_base",
+      "donor": "container",
+      "translation": [
+        11.399999618530273,
+        0.30000001192092896,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.08750003576278687,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_upper",
+      "donor": "container",
+      "translation": [
+        11.399999618530273,
+        0.30000001192092896,
+        2.7699999809265137
+      ],
+      "actual_min_z": 2.7799999713897705,
+      "sample_count": 62,
+      "contacts": 62,
+      "min_gap": 0.008999824523925781,
+      "max_gap": 0.09649991989135742,
+      "ok": true
+    },
+    {
+      "tag": "Container_8_base",
+      "donor": "container",
+      "translation": [
+        8.699999809265137,
+        7.900000095367432,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.09738814830780029,
+      "ok": true
+    },
+    {
+      "tag": "Container_9_base",
+      "donor": "container",
+      "translation": [
+        18.600000381469727,
+        15.0,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 80,
+      "min_gap": -0.025000007823109627,
+      "max_gap": 0.08750000596046448,
+      "ok": true
+    },
+    {
+      "tag": "Container_10_base",
+      "donor": "container",
+      "translation": [
+        18.600000381469727,
+        6.75,
+        -0.009999999776482582
+      ],
+      "actual_min_z": -1.862645149230957e-09,
+      "sample_count": 80,
+      "contacts": 78,
+      "min_gap": -1.6763806343078613e-08,
+      "max_gap": 0.13159513473510742,
+      "ok": true
+    },
+    {
+      "tag": "DeadSalvagePortal",
+      "donor": "winch",
+      "translation": [
+        -12.399999618530273,
+        1.6299999952316284,
+        0.10999999940395355
+      ],
+      "actual_min_z": 0.10999999940395355,
+      "sample_count": 96,
+      "contacts": 72,
+      "min_gap": -1.4901161193847656e-08,
+      "max_gap": 0.12800002098083496,
+      "ok": true
+    },
+    {
+      "tag": "DeadSalvagePortal",
+      "donor": "winch",
+      "translation": [
+        12.300000190734863,
+        12.199999809265137,
+        0.10999999940395355
+      ],
+      "actual_min_z": 0.10999999940395355,
+      "sample_count": 96,
+      "contacts": 96,
+      "min_gap": 0.0,
+      "max_gap": 0.07900014519691467,
+      "ok": true
+    },
+    {
+      "tag": "PedestrianSideGate",
+      "donor": "gate",
+      "translation": [
+        -8.100000381469727,
+        -22.350000381469727,
+        0.0020000000949949026
+      ],
+      "actual_min_z": -2.3283064365386963e-10,
+      "sample_count": 103,
+      "contacts": 103,
+      "min_gap": -0.025000021094456315,
+      "max_gap": 0.06990837305784225,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_0",
+      "donor": "rubble",
+      "translation": [
+        -5.699999809265137,
+        -17.5,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.01282842643558979,
+      "max_gap": 0.07050058990716934,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_1",
+      "donor": "rubble",
+      "translation": [
+        5.900000095367432,
+        -19.399999618530273,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.012171609327197075,
+      "max_gap": 0.045500583946704865,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_2",
+      "donor": "rubble",
+      "translation": [
+        -16.899999618530273,
+        -6.199999809265137,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.012828396633267403,
+      "max_gap": 0.07050058990716934,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_3",
+      "donor": "rubble",
+      "translation": [
+        14.100000381469727,
+        -2.5,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.012828411534428596,
+      "max_gap": 0.07050058990716934,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_4",
+      "donor": "rubble",
+      "translation": [
+        -4.900000095367432,
+        16.799999237060547,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.012000005692243576,
+      "max_gap": 0.07050058990716934,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_5",
+      "donor": "rubble",
+      "translation": [
+        19.100000381469727,
+        18.399999618530273,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.012171594426035881,
+      "max_gap": 0.045500583946704865,
+      "ok": true
+    },
+    {
+      "tag": "Rubble_6",
+      "donor": "rubble",
+      "translation": [
+        -20.799999237060547,
+        7.199999809265137,
+        0.02500000037252903
+      ],
+      "actual_min_z": -0.02379649318754673,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.012828396633267403,
+      "max_gap": 0.07050056010484695,
+      "ok": true
+    },
+    {
+      "tag": "Root_0",
+      "donor": "root",
+      "translation": [
+        -18.0,
+        -11.199999809265137,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.09085523337125778,
+      "max_gap": 0.0036581046879291534,
+      "ok": true
+    },
+    {
+      "tag": "Root_1",
+      "donor": "root",
+      "translation": [
+        17.5,
+        -14.5,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.09085521847009659,
+      "max_gap": 0.0036580748856067657,
+      "ok": true
+    },
+    {
+      "tag": "Root_2",
+      "donor": "root",
+      "translation": [
+        -21.200000762939453,
+        -0.800000011920929,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.09085521847009659,
+      "max_gap": 0.0036580897867679596,
+      "ok": true
+    },
+    {
+      "tag": "Root_3",
+      "donor": "root",
+      "translation": [
+        21.5,
+        -5.599999904632568,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.09085521847009659,
+      "max_gap": 0.0036581046879291534,
+      "ok": true
+    },
+    {
+      "tag": "Root_4",
+      "donor": "root",
+      "translation": [
+        -9.899999618530273,
+        21.0,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 89,
+      "min_gap": -0.11585521697998047,
+      "max_gap": -0.021341916173696518,
+      "ok": true
+    },
+    {
+      "tag": "Root_5",
+      "donor": "root",
+      "translation": [
+        17.899999618530273,
+        21.100000381469727,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 89,
+      "min_gap": -0.11585521697998047,
+      "max_gap": -0.021341916173696518,
+      "ok": true
+    },
+    {
+      "tag": "Root_6",
+      "donor": "root",
+      "translation": [
+        -22.100000381469727,
+        14.199999809265137,
+        0.0
+      ],
+      "actual_min_z": -0.09129173308610916,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.09085523337125778,
+      "max_gap": 0.0036580897867679596,
+      "ok": true
+    },
+    {
+      "tag": "AnchoredIvy_0",
+      "donor": "ivy",
+      "upper_anchor_distance": 0.0048046112060546875,
+      "ok": true
+    },
+    {
+      "tag": "AnchoredIvy_1",
+      "donor": "ivy",
+      "upper_anchor_distance": 0.03350830078125,
+      "ok": true
+    },
+    {
+      "tag": "AnchoredIvy_2",
+      "donor": "ivy",
+      "upper_anchor_distance": 0.029999732971191406,
+      "ok": true
+    },
+    {
+      "tag": "AnchoredIvy_3",
+      "donor": "ivy",
+      "upper_anchor_distance": 0.5532335638999939,
+      "ok": false
+    },
+    {
+      "tag": "AnchoredIvy_4",
+      "donor": "ivy",
+      "upper_anchor_distance": 0.9691694974899292,
+      "ok": false
+    },
+    {
+      "tag": "Dumpster_0",
+      "donor": "dumpster",
+      "translation": [
+        -6.5,
+        -19.0,
+        0.0066999997943639755
+      ],
+      "actual_min_z": -3.913417458534241e-06,
+      "sample_count": 108,
+      "contacts": 108,
+      "min_gap": -0.02486158348619938,
+      "max_gap": 0.06594999879598618,
+      "ok": true
+    },
+    {
+      "tag": "Dumpster_1",
+      "donor": "dumpster",
+      "translation": [
+        17.5,
+        -18.299999237060547,
+        0.0066999997943639755
+      ],
+      "actual_min_z": -3.913417458534241e-06,
+      "sample_count": 108,
+      "contacts": 108,
+      "min_gap": -0.024861598387360573,
+      "max_gap": 0.09094997495412827,
+      "ok": true
+    },
+    {
+      "tag": "Dumpster_2",
+      "donor": "dumpster",
+      "translation": [
+        -16.200000762939453,
+        15.100000381469727,
+        0.0066999997943639755
+      ],
+      "actual_min_z": -3.913417458534241e-06,
+      "sample_count": 108,
+      "contacts": 108,
+      "min_gap": 0.00013842247426509857,
+      "max_gap": 0.09095001220703125,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_0",
+      "donor": "rubble",
+      "translation": [
+        -5.400000095367432,
+        -15.699999809265137,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828380078077316,
+      "max_gap": 0.0945005863904953,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_0",
+      "donor": "root",
+      "translation": [
+        -5.070000171661377,
+        -15.489999771118164,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.0004448145627975464,
+      "max_gap": 0.09495809674263,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_1",
+      "donor": "rubble",
+      "translation": [
+        5.400000095367432,
+        -11.699999809265137,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828409880399704,
+      "max_gap": 0.0945005863904953,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_1",
+      "donor": "root",
+      "translation": [
+        5.730000019073486,
+        -11.489999771118164,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.00044476985931396484,
+      "max_gap": 0.09495806694030762,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_2",
+      "donor": "rubble",
+      "translation": [
+        -5.5,
+        -3.0,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828380078077316,
+      "max_gap": 0.0945005863904953,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_2",
+      "donor": "root",
+      "translation": [
+        -5.170000076293945,
+        -2.7899999618530273,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.000444754958152771,
+      "max_gap": 0.09495809674263,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_3",
+      "donor": "rubble",
+      "translation": [
+        5.5,
+        2.700000047683716,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828409880399704,
+      "max_gap": 0.09450055658817291,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_3",
+      "donor": "root",
+      "translation": [
+        5.829999923706055,
+        2.9100000858306885,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.0004447847604751587,
+      "max_gap": 0.09495812654495239,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_4",
+      "donor": "rubble",
+      "translation": [
+        -5.800000190734863,
+        7.400000095367432,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828409880399704,
+      "max_gap": 0.0945005863904953,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_4",
+      "donor": "root",
+      "translation": [
+        -5.46999979019165,
+        7.610000133514404,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.0004447847604751587,
+      "max_gap": 0.09495809674263,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_5",
+      "donor": "rubble",
+      "translation": [
+        6.199999809265137,
+        16.299999237060547,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.036828409880399704,
+      "max_gap": 0.09450055658817291,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_5",
+      "donor": "root",
+      "translation": [
+        6.53000020980835,
+        16.510000228881836,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.0004448145627975464,
+      "max_gap": 0.09495809674263,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_6",
+      "donor": "rubble",
+      "translation": [
+        -10.199999809265137,
+        19.700000762939453,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.011828389018774033,
+      "max_gap": 0.06950058043003082,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_6",
+      "donor": "root",
+      "translation": [
+        -9.869999885559082,
+        19.90999984741211,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.024555236101150513,
+      "max_gap": 0.06995806097984314,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_7",
+      "donor": "rubble",
+      "translation": [
+        14.800000190734863,
+        -20.399999618530273,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.011828389018774033,
+      "max_gap": 0.06950055062770844,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_7",
+      "donor": "root",
+      "translation": [
+        15.130000114440918,
+        -20.190000534057617,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": -0.024555236101150513,
+      "max_gap": 0.06995809078216553,
+      "ok": true
+    },
+    {
+      "tag": "R2EdgeDebris_8",
+      "donor": "rubble",
+      "translation": [
+        -20.200000762939453,
+        -16.700000762939453,
+        0.04899999871850014
+      ],
+      "actual_min_z": 0.00020350515842437744,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.03682843968272209,
+      "max_gap": 0.0945005863904953,
+      "ok": true
+    },
+    {
+      "tag": "R2RootPatch_8",
+      "donor": "root",
+      "translation": [
+        -19.8700008392334,
+        -16.489999771118164,
+        0.09130000323057175
+      ],
+      "actual_min_z": 8.27014446258545e-06,
+      "sample_count": 101,
+      "contacts": 101,
+      "min_gap": 0.00044476985931396484,
+      "max_gap": 0.09495806694030762,
+      "ok": true
+    }
+  ],
+  "stack_shoe_contacts": [
+    {
+      "tag": "Container_1_upper",
+      "xy": [
+        -5.827825546264648,
+        -11.064212799072266
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_1_upper",
+      "xy": [
+        -11.76876449584961,
+        -10.587921142578125
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_1_upper",
+      "xy": [
+        -5.631235599517822,
+        -8.612079620361328
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_1_upper",
+      "xy": [
+        -11.572174072265625,
+        -8.135787963867188
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_upper",
+      "xy": [
+        -5.712092876434326,
+        6.773647785186768
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_upper",
+      "xy": [
+        -11.642317771911621,
+        6.178641319274902
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_upper",
+      "xy": [
+        -5.9576826095581055,
+        9.221358299255371
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_3_upper",
+      "xy": [
+        -11.887907028198242,
+        8.626352310180664
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_upper",
+      "xy": [
+        7.554862976074219,
+        -15.29189395904541
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_upper",
+      "xy": [
+        13.428947448730469,
+        -14.283567428588867
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_upper",
+      "xy": [
+        7.9710516929626465,
+        -17.716432571411133
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_5_upper",
+      "xy": [
+        13.845136642456055,
+        -16.708105087280273
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_upper",
+      "xy": [
+        8.277517318725586,
+        1.1021274328231812
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_upper",
+      "xy": [
+        14.179204940795898,
+        1.9338040351867676
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_upper",
+      "xy": [
+        8.620794296264648,
+        -1.3338041305541992
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    },
+    {
+      "tag": "Container_7_upper",
+      "xy": [
+        14.522481918334961,
+        -0.5021274089813232
+      ],
+      "base_z": 2.625,
+      "shoe_z": 2.7710001468658447,
+      "upper_z": 2.7850000858306885,
+      "ok": true
+    }
+  ],
+  "lights": [
+    {
+      "mesh": "Lantern_RepairShed",
+      "actual_center": [
+        -17.20000171661377,
+        17.799997329711914,
+        3.2699999809265137
+      ],
+      "host_gap": 0.005000114440917969,
+      "materials": [
+        "glow_a_Pale-yellow survivor lens"
+      ],
+      "ok": true
+    },
+    {
+      "mesh": "Lantern_MainGate",
+      "actual_center": [
+        1.8477439880371094e-06,
+        -21.1299991607666,
+        4.450000047683716
+      ],
+      "host_gap": 0.005000114440917969,
+      "materials": [
+        "glow_a_Pale-yellow survivor lens"
+      ],
+      "ok": true
+    },
+    {
+      "mesh": "Lantern_BackStaging",
+      "actual_center": [
+        3.2099987268447876,
+        12.5,
+        4.019999980926514
+      ],
+      "host_gap": 0.005000114440917969,
+      "materials": [
+        "glow_a_Pale-yellow survivor lens"
+      ],
+      "ok": true
+    }
+  ],
+  "actual_bound_map_count": 69,
+  "image_bindings": {
+    "Crushed wet sediment": [
+      {
+        "file": "rubble_gravel_dirt_ground_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "rubble_gravel_dirt_ground_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_container_Cargo": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_container_Steel": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_container_Trim": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_container_Wood": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__wood_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_dumpster_Dark stained unmarked utility enamel": [
+      {
+        "file": "prop_dumpster_and_bins__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_dumpster_and_bins__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_dumpster_and_bins__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_dumpster_Dented weathered dark fleet steel": [
+      {
+        "file": "prop_dumpster_and_bins__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_dumpster_and_bins__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_dumpster_and_bins__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_gate_Silt and green moss around anchor": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_gate_Source atlas retained aged chainlink welded posts": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__post_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_gate_Wet oxidized refinished wire": [
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fence_gate_and_barrier_set__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_ivy_Photometric ivy leaves with measured surface _16a3dbd": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Alpha"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_ivy_Wet fibrous stems.001": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_root_Photometric ivy leaves with measured surface grain": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_albedo.png",
+        "targets": [
+          "Alpha"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__ivy_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_root_Photometric stump cortex and roots": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_root_Wet fibrous stems": [
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_overgrown_vines_hanging_and_roots__root_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_rubble_Crushed exposed acoustic core": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_rubble_Damp gypsum face and mineral bloom": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__ceiling_plaster_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_rubble_Ground chipped irregular rubble aggregate": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__rubble_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_rubble_Localized oxidized suspension track": [
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_fallen_ceiling_tiles_and_rubble_pile__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_winch_Cargo.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__cargo_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_winch_Hoist": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_albedo.jpg",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_normal_gl.exr",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__hoist_roughness.exr",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_winch_Masonry": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__masonry_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_winch_Steel.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__steel_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Donor_winch_Trim.001": [
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "prop_crane_hook_and_cargo_container__trim_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Grounded oxidized steel": [
+      {
+        "file": "corroded_steel_plate_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "corroded_steel_plate_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Original scan calibrated wet asphalt": [
+      {
+        "file": "asphalt02_calibrated_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "asphalt02_original_normal.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "asphalt02_original_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Patch painted metal": [
+      {
+        "file": "worn_painted_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "worn_painted_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "worn_painted_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Ribbed cement liner": [
+      {
+        "file": "ribbed_precast_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "ribbed_precast_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "ribbed_precast_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Weathered cast concrete": [
+      {
+        "file": "mossy_concrete_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "mossy_concrete_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ],
+    "Worn folded freight panels": [
+      {
+        "file": "rusted_corrugated_metal_albedo.png",
+        "targets": [
+          "Base Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "ok": true
+      },
+      {
+        "file": "rusted_corrugated_metal_normal_gl.png",
+        "targets": [
+          "Color"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      },
+      {
+        "file": "rusted_corrugated_metal_roughness.png",
+        "targets": [
+          "Roughness"
+        ],
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color",
+        "ok": true
+      }
+    ]
+  },
+  "missing_required_native_maps": [],
+  "bad_maps": [],
+  "brick_materials": [],
+  "nonmesh_lights": 0,
+  "pass": false
+}

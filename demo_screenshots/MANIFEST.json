@@ -1,22 +1,22 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 90,
+  "queue_done_cutoff": 92,
   "queue_total": 129,
-  "eligible_finished_jobs": 71,
-  "image_count": 119,
+  "eligible_finished_jobs": 73,
+  "image_count": 125,
   "jobs_by_kind": {
-    "building": 23,
+    "building": 24,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 1
+    "outdoor": 2
   },
   "images_by_kind": {
-    "building": 69,
+    "building": 72,
     "kit": 8,
     "material": 17,
     "prop": 22,
-    "outdoor": 3
+    "outdoor": 6
   },
   "source_dependencies": [
     {
@@ -78,6 +78,11 @@
       "source": "v010",
       "physical_index_path": "snapshot_versions/v010/progress/v010/index.json",
       "sha256": "acf269768995f8ebc2807a6e0dc01933bdc98bb9ff8720b7ac228a8cc32504ab"
+    },
+    {
+      "source": "v011",
+      "physical_index_path": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "2768feea99bb4e1a84f39569a6afde9140ba9ef097b5bd69332e3eaadc3731d9"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -101,7 +106,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 39,
+  "unfinished_at_cutoff": 37,
   "images": [
     {
       "version": "v007",
@@ -1792,9 +1797,105 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical modular outdoor baseline; HERO RETURN ~55/100; severe runtime fragment/LOD debt (6180 meshes, 393649 tris), playable integration blocked pending chunk consolidation and LOD review; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_storage_yard/preview_r2_street_eye.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "4b554e4515a1fd22c61cadd46ace52a76b30e4ec0aba2a772563ccd9d3ad21ed",
+      "bytes": 2822994,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_storage_yard/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "3afe40f48a685e9142f09914afac00a5e79ea819ce73c8597b7a3e71465da00b",
+      "job_id": "bld_storage_yard",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_storage_yard/preview_r2_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~46/100; severe geometry/LOD debt (201 mesh chunks, 959373 tris); playable integration blocked; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_storage_yard/preview_r2_wide_plot.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "bb161eeb8b9da4b6d865cef9c194b0db2f80ff1068a0c52d20282d1fc27f896d",
+      "bytes": 2793419,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_storage_yard/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "3afe40f48a685e9142f09914afac00a5e79ea819ce73c8597b7a3e71465da00b",
+      "job_id": "bld_storage_yard",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_storage_yard/preview_r2_wide_plot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~46/100; severe geometry/LOD debt (201 mesh chunks, 959373 tris); playable integration blocked; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_storage_yard/preview_r2_freight_detail.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "151b98c41b5280afca4d558b7c539851461e7dceb8a23383fd99fcee36353ebe",
+      "bytes": 2751537,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_storage_yard/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "3afe40f48a685e9142f09914afac00a5e79ea819ce73c8597b7a3e71465da00b",
+      "job_id": "bld_storage_yard",
+      "kind": "outdoor",
+      "gallery_path": "demo_screenshots/bld_storage_yard/preview_r2_freight_detail.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular outdoor baseline; HERO RETURN ~46/100; severe geometry/LOD debt (201 mesh chunks, 959373 tris); playable integration blocked; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_retail_block/preview_r2_exact_street_eye.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "8b1f18d35db653fba28f0b271eece6e9628b5d6aab7eb287c52c95e58b843df5",
+      "bytes": 3084095,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_retail_block/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "baf9b90ca5ae380330f2090fd538449540d12564b6cde5a393aca80b520f79c3",
+      "job_id": "bld_retail_block",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_retail_block/preview_r2_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN ~49/100; substantial runtime fragmentation (1877 mesh chunks, 213964 tris) and 16 actual 1K donor maps; consolidation/LOD/collision/performance needed; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_retail_block/preview_r2_exact_wide_complete.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "b2a2b4c126eb54d6f774bbc9f349961e95d9b34c268e4dc935ea483f46ec438f",
+      "bytes": 2305212,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_retail_block/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "baf9b90ca5ae380330f2090fd538449540d12564b6cde5a393aca80b520f79c3",
+      "job_id": "bld_retail_block",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_retail_block/preview_r2_exact_wide_complete.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN ~49/100; substantial runtime fragmentation (1877 mesh chunks, 213964 tris) and 16 actual 1K donor maps; consolidation/LOD/collision/performance needed; no Studio runtime acceptance"
+    },
+    {
+      "version": "v011",
+      "source_path": "snapshot_versions/v011/blender/dot_queue_out/bld_retail_block/preview_r2_exact_stock_east_row.png",
+      "source_index": "snapshot_versions/v011/progress/v011/index.json",
+      "sha256": "187a6f02592a4ed8e50a3b8a2b0ae2f7ff83fc30e5263b8676d9cf97b5a40129",
+      "bytes": 3073086,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_retail_block/CANONICAL_COPY_RECEIPT.json",
+      "canonical_receipt_sha256": "baf9b90ca5ae380330f2090fd538449540d12564b6cde5a393aca80b520f79c3",
+      "job_id": "bld_retail_block",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_retail_block/preview_r2_exact_stock_east_row.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN ~49/100; substantial runtime fragmentation (1877 mesh chunks, 213964 tris) and 16 actual 1K donor maps; consolidation/LOD/collision/performance needed; no Studio runtime acceptance"
     }
   ],
-  "readme_sha256": "fb9bc511bc9cd03c00430621e86c456de9e756e5f54f8980875301bfefd79a92",
+  "readme_sha256": "9c0a4b1dd83dcf3c1a4602a6f62a1f0014a6bd69a10ce25b819ded9278cddc3a",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
