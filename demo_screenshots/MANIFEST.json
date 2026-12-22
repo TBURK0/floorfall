@@ -1,17 +1,17 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 88,
+  "queue_done_cutoff": 89,
   "queue_total": 129,
-  "eligible_finished_jobs": 69,
-  "image_count": 113,
+  "eligible_finished_jobs": 70,
+  "image_count": 116,
   "jobs_by_kind": {
-    "building": 22,
+    "building": 23,
     "kit": 8,
     "material": 17,
     "prop": 22
   },
   "images_by_kind": {
-    "building": 66,
+    "building": 69,
     "kit": 8,
     "material": 17,
     "prop": 22
@@ -66,6 +66,11 @@
       "source": "local approved bld_boarded_building",
       "physical_index_path": "blender/dot_queue_out/bld_boarded_building/CANONICAL_COPY_RECEIPT.json",
       "sha256": "3c38ef23d119d76dacfb3aab5c6f93ba1249d9b92f4b89823a037bc3e8848fcc"
+    },
+    {
+      "source": "v009",
+      "physical_index_path": "snapshot_versions/v009/progress/v009/index.json",
+      "sha256": "1ddcfd6cabbc95a5b82f200727ea4b00d9b7f910017c53b46d47ac9e29b02904"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -89,7 +94,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 41,
+  "unfinished_at_cutoff": 40,
   "images": [
     {
       "version": "v007",
@@ -1684,9 +1689,57 @@
       "width": 790,
       "height": 653,
       "classification": "Vetted queue package; no hero or runtime signoff"
+    },
+    {
+      "version": "v009",
+      "source_path": "snapshot_versions/v009/blender/dot_queue_out/bld_garage/preview_r2_street.png",
+      "source_index": "snapshot_versions/v009/progress/v009/index.json",
+      "sha256": "d04b1c787260bc112ea306a051862098828f62b28d4daeeee2f1d36fc1b2926a",
+      "bytes": 3149097,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_garage/CANONICAL_INTEGRITY.json",
+      "canonical_receipt_sha256": "232f956bf6a90c46a7e7ac9295fb05e01d807708202f3a1c0e4d7bc7c68a5fa8",
+      "job_id": "bld_garage",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_garage/preview_r2_street.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN / further art rework; significant runtime LOD debt (497731 tris, 82 chunks); no Studio runtime acceptance"
+    },
+    {
+      "version": "v009",
+      "source_path": "snapshot_versions/v009/blender/dot_queue_out/bld_garage/preview_r2_wide.png",
+      "source_index": "snapshot_versions/v009/progress/v009/index.json",
+      "sha256": "2703cc89191e01d46ab4d47c6d371cb449554a9b2448e18553227020fddc50e3",
+      "bytes": 3213240,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_garage/CANONICAL_INTEGRITY.json",
+      "canonical_receipt_sha256": "232f956bf6a90c46a7e7ac9295fb05e01d807708202f3a1c0e4d7bc7c68a5fa8",
+      "job_id": "bld_garage",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_garage/preview_r2_wide.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN / further art rework; significant runtime LOD debt (497731 tris, 82 chunks); no Studio runtime acceptance"
+    },
+    {
+      "version": "v009",
+      "source_path": "snapshot_versions/v009/blender/dot_queue_out/bld_garage/preview_r2_repair_detail.png",
+      "source_index": "snapshot_versions/v009/progress/v009/index.json",
+      "sha256": "4a3e6bac0c378092eede6f966cc4328a0ca1323ac0f65d8cb5baa06a02973394",
+      "bytes": 3756465,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_garage/CANONICAL_INTEGRITY.json",
+      "canonical_receipt_sha256": "232f956bf6a90c46a7e7ac9295fb05e01d807708202f3a1c0e4d7bc7c68a5fa8",
+      "job_id": "bld_garage",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_garage/preview_r2_repair_detail.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical modular building baseline; HERO RETURN / further art rework; significant runtime LOD debt (497731 tris, 82 chunks); no Studio runtime acceptance"
     }
   ],
-  "readme_sha256": "fb14f41e7e127698006193d161b05922580eb86f7ec369856a133fd5d98e31c4",
+  "readme_sha256": "bac8cc7bde77192b240404b14a228b03373d03cc3e735e835f077cf3375318e8",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
 }
