@@ -1,0 +1,968 @@
+{
+  "baseRemoteCommit": "09f512dcc7360984ac9e6f9501f5fdfa41432ae8",
+  "baselineDone": 105,
+  "canonicalLogicalFiles": 95,
+  "dependencies": [
+    {
+      "archiveIndex": "SNAPSHOT_INCLUDED.jsonl",
+      "dependency": "snapshot",
+      "folder": "Floorfall-private-snapshot",
+      "index": "SNAPSHOT_INCLUDED.jsonl",
+      "sha256": "e3c0e08c1b0a3cd0357006804fd3e4d18b2cf37f219afab762822f494ebfebde"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v002/INCREMENT.jsonl",
+      "dependency": "v002",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v002",
+      "index": "INCREMENT.jsonl",
+      "sha256": "90a17075de5ed6bb789769958f9992135a251046ffc733d57866aecf67b9c323"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v007/progress/v007/index.json",
+      "dependency": "v007",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v007",
+      "index": "progress/v007/index.json",
+      "sha256": "60e16a991f062ea400419ae0c50198a4838bf3ae8e9526cec57c439b4aabe821"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v008/progress/v008/index.json",
+      "dependency": "v008",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v008",
+      "index": "progress/v008/index.json",
+      "sha256": "2f2c00a94a95ff233cc9725f887350824e094665db536f04a24b32b9742caac6"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v009/progress/v009/index.json",
+      "dependency": "v009",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v009",
+      "index": "progress/v009/index.json",
+      "sha256": "1ddcfd6cabbc95a5b82f200727ea4b00d9b7f910017c53b46d47ac9e29b02904"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v010/progress/v010/index.json",
+      "dependency": "v010",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v010",
+      "index": "progress/v010/index.json",
+      "sha256": "acf269768995f8ebc2807a6e0dc01933bdc98bb9ff8720b7ac228a8cc32504ab"
+    },
+    {
+      "archiveIndex": "snapshot_versions/v017/progress/v017/index.json",
+      "dependency": "v017",
+      "folder": "Floorfall-private-snapshot/snapshot_versions/v017",
+      "index": "progress/v017/index.json",
+      "sha256": "482b0b47af2a4ff5ea07dd95ecd237110ce4a949e2b8ad5b595dc906f5def4ae"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 1010211,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "sha256": "56177025ae2ab99fa7878b2886364d6fc20d160888d17b244b5e720ed702ce25"
+    },
+    {
+      "bytes": 6594072,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "sha256": "00e2ac628fa4150d5ca0d704022bd4b5f74919b6a44fc0fbd707fd5114b2974f"
+    },
+    {
+      "bytes": 1050121,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "sha256": "43922bd9aae87444f39771cbeb6a0a01776d370ce82733be39ca0aa98fc75f69"
+    },
+    {
+      "bytes": 628939,
+      "channel": "canonical_baseline",
+      "evidenceRole": "native_stage_only_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/2013ecab8a69_plastic_crate_01_arm_1k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/2013ecab8a69_plastic_crate_01_arm_1k_metalness_r5_oriented.png",
+      "sha256": "c2a9966fa86935483d6a4403296e4c761450f4e8c335edb21c64576e7cc40200"
+    },
+    {
+      "bytes": 933494,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "sha256": "2c87bfcfb3734c9eb6a90c419ffff279435f6259e254b4fe74c12f03312b4b71"
+    },
+    {
+      "bytes": 873235,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "sha256": "7d4013cb0ecc7c0b4bac969c725b63854a0af64196ff69c42ef5b5638ce318e8"
+    },
+    {
+      "bytes": 2250666,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "sha256": "215d95c321ed435578ab13e438b43f74e5c43ba930b26f3499350e30f2b1f46b"
+    },
+    {
+      "bytes": 1169926,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "sha256": "a2e5c4b9d8360471252b650cdcff36723fc9f37a1a2c12d79b698410ac3557b0"
+    },
+    {
+      "bytes": 815228,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "sha256": "732d52d81dbeee5f5ad6fe0aec6c188b547512c01d85d51009cde960eb04ac1d"
+    },
+    {
+      "bytes": 2893838,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "sha256": "c51a26ec6fe02f8b8258cb10921e6030757c5576f2157a76b68eb5a7d218ed85"
+    },
+    {
+      "bytes": 1053604,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "sha256": "3217c0743a8589d5a120ce35424ed64df590302017cab02bd8f566055be055b7"
+    },
+    {
+      "bytes": 1170931,
+      "channel": "canonical_baseline",
+      "evidenceRole": "native_stage_only_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/c29c51e34469_plastic_crate_01_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/c29c51e34469_plastic_crate_01_arm_1k_roughness_r5_oriented.png",
+      "sha256": "2c85df6e916459c4d3e0fd429b6b59e725264e38677bd7166351b25068980226"
+    },
+    {
+      "bytes": 589935,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "sha256": "b6fc9ed3c8775d196aed09a90fc65d6fbd9b2368bf19e145656ffc67be6acd0a"
+    },
+    {
+      "bytes": 5106726,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "sha256": "b15554259009315f9d93be3eb344132ea773c0af479ff74cf2c060ebca99c967"
+    },
+    {
+      "bytes": 3709168,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "sha256": "db9eec1799661a9d775692eb415dbbace758a9ff8bbc3aac74ec7a666ac12dfc"
+    },
+    {
+      "bytes": 4234483,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "sha256": "6d8399113804b6af175ea18a481d45275cdf9b97f277c40fffc9c3d38930cf5e"
+    },
+    {
+      "bytes": 952772,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "sha256": "d91e82c1441d51a769774b77810ecedd8c589ed998366fb09c29f2ea963f8a65"
+    },
+    {
+      "bytes": 1456720,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "sha256": "8e02873784844892f9f39dbc3b83b5b15067bf88544ec73781fe9e3a3e62f5e8"
+    },
+    {
+      "bytes": 436292,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_production_map",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "sha256": "ddfb267277e38988e96e79c82c2ac175e3aa2d065a69f47ef0881a11908642f5"
+    },
+    {
+      "bytes": 49183397,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_master.blend",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_master.blend",
+      "sha256": "49a6c546f63e85b3b2f890852d8cc986e96861c4cc9db3054364ddb14737dcd1"
+    },
+    {
+      "bytes": 11151068,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_shell.fbx",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_shell.fbx",
+      "sha256": "07fd4b4376a57e3ab08806868f8e46b843ba8c02700f84518c94d171f4ae8ef8"
+    },
+    {
+      "bytes": 3464636,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_interior.fbx",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/apartment_polish_interior.fbx",
+      "sha256": "32098c65c42c03ac888a72d26ba39e58b9465667bfe12b4f5b3a5e626059345d"
+    },
+    {
+      "bytes": 130399,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_raw_failure",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/QA_INDEPENDENT_R5_RAW_FAIL.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/QA_INDEPENDENT_R5_RAW_FAIL.json",
+      "sha256": "862d7fa72c75d763c04edf18d388b8156947e3c9a6789791beec3190194789ca"
+    },
+    {
+      "bytes": 3383417,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/SUBSTITUTED_TRIANGLES.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/SUBSTITUTED_TRIANGLES.json",
+      "sha256": "3fcfcd85fb4657fe10c74c5ecc4ded1ee0d230aa89a83e7bbcbdcde6aa962ed5"
+    },
+    {
+      "bytes": 196380,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/manifest.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/manifest.json",
+      "sha256": "231f7d5e22c561b6505e40a01bc4561accf04ff2179a6561910df42366278bbc"
+    },
+    {
+      "bytes": 51496,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/BOUND_TEXTURES.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/BOUND_TEXTURES.json",
+      "sha256": "2c0b87177eabc11e49036e4da179c664e7862dea3bfc56adfd2bd184bcac1e8f"
+    },
+    {
+      "bytes": 66745,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/export_apartment_r5.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/export_apartment_r5.py",
+      "sha256": "b5b7dc87ddd7aafb977a2bbd1fed47b7cf5c8e37617356fda424328d84e534ec"
+    },
+    {
+      "bytes": 21121,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5.py",
+      "sha256": "88e8658592def5bb191b7dce32d7e5985d5286843969ebf091d86194778b9069"
+    },
+    {
+      "bytes": 2013,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_model_or_pinned_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/SOURCE_ONLY_PLAN.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/SOURCE_ONLY_PLAN.json",
+      "sha256": "e40f2752d717dbee63a6aa9a5466466023890ed014a1f1e4bacca5e37001decb"
+    },
+    {
+      "bytes": 29110,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_validation_or_review_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5_measured_guard.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5_measured_guard.py",
+      "sha256": "9a0fcf3b6b02bb4e7b76b1e509b5c18696e51a0392da7766bc5985614cc88ed5"
+    },
+    {
+      "bytes": 29150,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_validation_or_review_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5_measured_guard_scopefix.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/qa_apartment_r5_measured_guard_scopefix.py",
+      "sha256": "2cf7ed2b644a163ec91590a1cbb50dc835d2a8e7b09b50f3793cd7ddb6d4ebfa"
+    },
+    {
+      "bytes": 162332,
+      "channel": "canonical_baseline",
+      "evidenceRole": "fresh_independent_strict_pass",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/QA_INDEPENDENT.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/QA_INDEPENDENT.json",
+      "sha256": "44db0730a11a88eee67cc9735e9590ef2dd9110afa933cdeb275d1fd3fcfc265"
+    },
+    {
+      "bytes": 6549,
+      "channel": "canonical_baseline",
+      "evidenceRole": "exact_validation_or_review_source",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/render_exact_native_r5_measured_guard.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/render_exact_native_r5_measured_guard.py",
+      "sha256": "ec8d0208a69e973452bac191080d5dfd844b8f2d148203774009cfb745c70f67"
+    },
+    {
+      "bytes": 27757,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_image_receipt",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/RENDER_RECEIPT.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/RENDER_RECEIPT.json",
+      "sha256": "37f7bb9a56d4ad24f3299d5e1425260e28ba74c5441fe0d3c551fc65850811ec"
+    },
+    {
+      "bytes": 3121015,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_street_eye.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_street_eye.png",
+      "sha256": "381112993f5a55128a62836da135f15ab0e2f6a0057fbd34781da0b8b6cca20e"
+    },
+    {
+      "bytes": 3006793,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_hero_close.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_hero_close.png",
+      "sha256": "60787d0f685e528c1538e540d2794a1c5ffcf30476c257110f6bee89078e6613"
+    },
+    {
+      "bytes": 2478363,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_wide_complete.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_wide_complete.png",
+      "sha256": "6e9dc40aae81a01f33c390fb229904207f0abb189900b06cd4b05b4dbd1c569d"
+    },
+    {
+      "bytes": 2823270,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_roof.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_roof.png",
+      "sha256": "7c15e31687b27cdce92e17245d8de49e6a0ecb5998d055457b59df7cf5272e97"
+    },
+    {
+      "bytes": 3258360,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_hall.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_hall.png",
+      "sha256": "a9522882061129c03b3be4e25696b607715a6bbaf4362c1156f4e2a42f4a7afd"
+    },
+    {
+      "bytes": 3105238,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_flat.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_flat.png",
+      "sha256": "8481f25e13e1372cf881298b3326a017349eea405166fa059131766f26444747"
+    },
+    {
+      "bytes": 2990677,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_kitchen.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_kitchen.png",
+      "sha256": "8b6b4960a77aa8772e3d1e2fd40a5b4f2a7915089789c890bf6b010736592a27"
+    },
+    {
+      "bytes": 3208328,
+      "channel": "canonical_baseline",
+      "evidenceRole": "actual_final_1920_png",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_stairs.png",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_stairs.png",
+      "sha256": "59ae815323ba7661c5ea2d6babc35bb0ad8b684217332e475fdfa6a5b4f7e2b5"
+    },
+    {
+      "bytes": 5944,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_source_proof",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/diagnose_apartment_r5_actual_import.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/diagnose_apartment_r5_actual_import.py",
+      "sha256": "2cb7a1475b19cfdce2e64e3f23a4688c66bf6ab4d05d1c68a91e2cc9f43904c7"
+    },
+    {
+      "bytes": 5945,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_source_proof",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/diagnose_apartment_r5_actual_import_pinfix.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/diagnose_apartment_r5_actual_import_pinfix.py",
+      "sha256": "02b5bac607a938ef28173b2d815557d08f74071a86f7dc6fbeebdeed8ffa29dc"
+    },
+    {
+      "bytes": 43694,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_source_proof",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/HISTORICAL_R2_CAMERA_SOURCE.py",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/HISTORICAL_R2_CAMERA_SOURCE.py",
+      "sha256": "d85903eed4665dd48a6bb09296d6cd011344f294216ad7eab672f9c8e9ee9f86"
+    },
+    {
+      "bytes": 2748,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_source_proof",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/HISTORICAL_R2_SOURCE.md",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/HISTORICAL_R2_SOURCE.md",
+      "sha256": "9028f550663cef1b5ecb939e71e004f4becef7c6ed2dd71535983245fe1b7066"
+    },
+    {
+      "bytes": 1650,
+      "channel": "canonical_baseline",
+      "evidenceRole": "historical_source_proof",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/BASELINE_SOURCE_PROVENANCE.md",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/BASELINE_SOURCE_PROVENANCE.md",
+      "sha256": "bc070198a64ce0c4cf054da2010a66253634aff74529c69f572d2f8fa2f5ed42"
+    },
+    {
+      "bytes": 3335,
+      "channel": "canonical_baseline",
+      "evidenceRole": "canonical_provenance_change_or_art",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/SOURCE.md",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/SOURCE.md",
+      "sha256": "1936fc8faedfeccf5f92b709306589ac71aac338babdcb8178227bb75f4dd242"
+    },
+    {
+      "bytes": 1788,
+      "channel": "canonical_baseline",
+      "evidenceRole": "canonical_provenance_change_or_art",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/CHANGES.md",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/CHANGES.md",
+      "sha256": "0f6450dfd04ec09919633879478d0a4a0ef95418abf9cc31204d4002a011d8af"
+    },
+    {
+      "bytes": 887,
+      "channel": "canonical_baseline",
+      "evidenceRole": "canonical_provenance_change_or_art",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/ART_REVIEW.md",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/ART_REVIEW.md",
+      "sha256": "08cb478147916ccf5bcf1c0407bd639025c99def877de74bde968f22f8f120cd"
+    },
+    {
+      "bytes": 51806,
+      "channel": "canonical_baseline",
+      "evidenceRole": "canonical_promotion_receipt",
+      "path": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+      "repoSource": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+      "sha256": "7f2d3f5c2d9631d4bac46d8a5c4090999652126fcb6d9e4913b5aaa965d364de"
+    }
+  ],
+  "jobIds": [
+    "bld_apartment_tower_polish"
+  ],
+  "notes": "Direct exact physically tracked map matches only; SHA, size, base-tree blob OID and indexed physical entry verified. No alias chains or hardlinks. All eight actual full-resolution PNGs physical; exact native and paired FBX, raw failed QA, measured scope-fixed QA, diagnostics and source scripts preserved.",
+  "queueDone": 106,
+  "queueTotal": 129,
+  "restoreAliases": [
+    {
+      "bytes": 7457641,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_rail_siding/asphalt02_calibrated_albedo.png",
+      "dependency": "v010",
+      "evidenceRole": "native_stage_only_map",
+      "gitBlobOID": "1f21773fa054329cebc6523dc0523beab1a27ee6",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/asphalt02_calibrated_albedo.png",
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "trackedBlobAtBase": "snapshot_versions/v010/blender/dot_queue_out/bld_rail_siding/asphalt02_calibrated_albedo.png"
+    },
+    {
+      "bytes": 9122344,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "native_stage_only_map",
+      "gitBlobOID": "78bd9add3033784ff90b03dad8f336798a9cdcee",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/asphalt02_raw_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_elevated_flyover_modules/wet_cracked_asphalt_normal_gl.png"
+    },
+    {
+      "bytes": 2987659,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_boarded_building/asphalt02_original_roughness.png",
+      "dependency": "v008",
+      "evidenceRole": "native_stage_only_map",
+      "gitBlobOID": "78c6200d952445f840d35104e0269e46edae3a47",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/asphalt02_raw_roughness.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "trackedBlobAtBase": "snapshot_versions/v008/blender/dot_queue_out/bld_boarded_building/asphalt02_original_roughness.png"
+    },
+    {
+      "bytes": 2129710,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_diff_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "cd0d5997b566946f2398deffbe9f16d224aa6c12",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_005_diff_2k.jpg",
+      "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_diff_2k.jpg"
+    },
+    {
+      "bytes": 3081537,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_nor_gl_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "882c98be66f062fde80b7cfbb32ac242ad471688",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_005_nor_gl_2k.jpg",
+      "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_nor_gl_2k.jpg"
+    },
+    {
+      "bytes": 1016713,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_rough_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "5f11547eba5f69ba7d749cbc2e60ec56fd02c79e",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_005_rough_2k.jpg",
+      "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_005_rough_2k.jpg"
+    },
+    {
+      "bytes": 2926629,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_diff_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "974831508919fb765460364cf97894a160cad33f",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_007_diff_2k.jpg",
+      "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_diff_2k.jpg"
+    },
+    {
+      "bytes": 2572385,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_nor_gl_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "7d9d79572779ebce4a20e10259dda11e3d5e55fb",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_007_nor_gl_2k.jpg",
+      "sha256": "5ac45b016bcb9bac58c82b5c81bd4b2d49e14cb704795e6cc6b0e82a2db42969",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_nor_gl_2k.jpg"
+    },
+    {
+      "bytes": 2361386,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_rough_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "736ab55f43bc3ecb7ee992a4314f54b602a1ca5b",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/concrete_wall_007_rough_2k.jpg",
+      "sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/concrete_wall_007_rough_2k.jpg"
+    },
+    {
+      "bytes": 6743430,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "db425b286b9ee764c6af0055b85e87028768e6eb",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_albedo.png"
+    },
+    {
+      "bytes": 2764815,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/mat_corroded_steel_plate/corroded_steel_plate_metalness.png",
+      "dependency": "v002",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "5a31c0dd1748e3d1e57700bdf413fea2d9d534cb",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/corroded_steel_plate_metalness.png",
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "trackedBlobAtBase": "snapshot_versions/v002/blender/dot_queue_out/mat_corroded_steel_plate/corroded_steel_plate_metalness.png"
+    },
+    {
+      "bytes": 10634220,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "61825c5324849745260ebea10b1e056c6c6bf78d",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_normal_gl.png"
+    },
+    {
+      "bytes": 3256092,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "01fea3a527f535fe1612913a1a3250ce22662d4e",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/corroded_steel_plate_roughness.png"
+    },
+    {
+      "bytes": 852259,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/dining_table_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "16d7cb0c4d0068006d88d406c362501176671f23",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/dining_table_diff_1k.jpg",
+      "sha256": "af239dc33b8444c5d9ca653d502ee1a1f0bac1845a7a522a00eae6c3a0d62b97",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/dining_table_diff_1k.jpg"
+    },
+    {
+      "bytes": 707020,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/dining_table_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "a6de44caf6c578904d2105f004dc9516af46ea87",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/dining_table_nor_gl_1k.jpg",
+      "sha256": "156d4bd665864b806973290c1c702dda3fc80736c91623311992f2ca2e773d84",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/dining_table_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 446916,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/electric_stove_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "fc2413f8bac67a3da81523e2f1ffb687a4dffc1b",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/electric_stove_diff_1k.jpg",
+      "sha256": "61bc269714bf37f2bf057c113c17664e224c998c78ea50f1ed85b5d2e6f2e938",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/electric_stove_diff_1k.jpg"
+    },
+    {
+      "bytes": 427043,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/electric_stove_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "ff7bc8db383e50932f6f1c53d688b00a9378abc8",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/electric_stove_nor_gl_1k.jpg",
+      "sha256": "66a2f47cd0f218dc4650927e11c169b438251521b4efc556f031aa3a3b57c4f6",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/electric_stove_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 3810980,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "f5da24d4f9ed145fcb09f312848ca7dd7448173c",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_albedo.png"
+    },
+    {
+      "bytes": 163548,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/mat_futuristic_composite_wall_panels/futuristic_composite_metalness.png",
+      "dependency": "v002",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "93760bed9105be8f32505c3ea884544790fb1c2e",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/futuristic_composite_metalness.png",
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "trackedBlobAtBase": "snapshot_versions/v002/blender/dot_queue_out/mat_futuristic_composite_wall_panels/futuristic_composite_metalness.png"
+    },
+    {
+      "bytes": 1199035,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "43c4c0f5cc14c523566a7957cf8aaf6a290ca046",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_normal_gl.png"
+    },
+    {
+      "bytes": 1491721,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "29a9395aadccdf70abc3d13b40f94dc6abda0bd7",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/panel_roughness.png"
+    },
+    {
+      "bytes": 2013153,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "c841e12c7f6aa350f3bf952793a4eb6681a48cc9",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_objects_diff_2k.jpg"
+    },
+    {
+      "bytes": 2064585,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "9f2321d049b6731b4012a5f199754f47335fb52b",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_objects_nor_gl_2k.jpg"
+    },
+    {
+      "bytes": 3610799,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "5ec7273b55cada45b94783f5ddb1fdd48e33a23f",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg"
+    },
+    {
+      "bytes": 6645845,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "6e8886022a010bbd4fb694b5ac538e2371c67245",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_albedo.png"
+    },
+    {
+      "bytes": 22181922,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "04644d04450128fef4ed9fffdbc3fd0a1ee09de1",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_normal_gl.png"
+    },
+    {
+      "bytes": 1599992,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "22c4bc26ddb8a84207644ecd1219253df9fb0bfa",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "trackedBlobAtBase": "blender/dot_queue_out/bld_grocery_v2_rework/mossy_concrete_roughness.png"
+    },
+    {
+      "bytes": 518288,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/plastic_crate_01_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "native_stage_only_map",
+      "gitBlobOID": "1236788ff41470755ece0afbcd9b0b0a530dc19d",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/plastic_crate_01_diff_1k.jpg",
+      "sha256": "d9109a42e397e39bbd7f42976d93122dbd5ccdef8ff64bce353571e1c1b994f6",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/plastic_crate_01_diff_1k.jpg"
+    },
+    {
+      "bytes": 884228,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/plastic_crate_01_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "native_stage_only_map",
+      "gitBlobOID": "eac01bf6a2f467f293a757a6017415a775c1aedc",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/plastic_crate_01_nor_gl_1k.jpg",
+      "sha256": "6f0c44778216d50672d6a23660b22dec8b96bb6e71518d699c24630c34cf9217",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/plastic_crate_01_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 6321549,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_albedo.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "f59165a146ea651bb9e531291662835490471de5",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_albedo.png"
+    },
+    {
+      "bytes": 10655546,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "20aa98b2cc69682a08c6f5bd854f50c6316d447b",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_normal_gl.png"
+    },
+    {
+      "bytes": 1913412,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_roughness.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "97ea9bbe61f215bc0709781aa65cc28a1376bf52",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/ribbed_roughness.png"
+    },
+    {
+      "bytes": 1413906,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_transit_hub_polish/rollershutter_window_01_nor_gl_2k.jpg",
+      "dependency": "v017",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "ef2fb399ee14d194dd5c6db000eed2ed1a6773d0",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/rollershutter_window_01_nor_gl_2k.jpg",
+      "sha256": "9db824a282945e6367bd6e2669c5f46c0f07722d5eed9673cf81d23c8b7bd488",
+      "trackedBlobAtBase": "snapshot_versions/v017/blender/dot_queue_out/bld_transit_hub_polish/rollershutter_window_01_nor_gl_2k.jpg"
+    },
+    {
+      "bytes": 86514,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/sofa_02_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "510132baf0945c842142f52f77b0b15f428b73f8",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/sofa_02_diff_1k.jpg",
+      "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/sofa_02_diff_1k.jpg"
+    },
+    {
+      "bytes": 139858,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/sofa_02_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "6589de90e69398fbdef1ba57df6f163060fdbdf1",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/sofa_02_nor_gl_1k.jpg",
+      "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/sofa_02_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 332301,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "677ce1a994052b6a9146c9a9e7b9c92cf39dbc09",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/trashbag_diff_1k.jpg",
+      "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/trashbag_diff_1k.jpg"
+    },
+    {
+      "bytes": 573449,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/trashbag_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "b4348222a2683cf24433d8e139c23213e5669c27",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/trashbag_nor_gl_1k.jpg",
+      "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/trashbag_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 5171144,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "521f3723b8251adaed3d7cf6e7daa50bfe37a691",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_albedo.png"
+    },
+    {
+      "bytes": 26447974,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "bedf91a65532e2d182cddab041e2a505b6114b51",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_normal_gl.png"
+    },
+    {
+      "bytes": 1592170,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png",
+      "dependency": "snapshot",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "c12d3459c8d674e471818482490d4acd0f771843",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "trackedBlobAtBase": "blender/dot_queue_out/kit_interior_dressing_junk_and_scavenger_camp/plaster_roughness.png"
+    },
+    {
+      "bytes": 799126,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/wooden_bookshelf_worn_diff_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "bb4d2cbc13d0138d24c85d78f1844c9bfd9ae0b6",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/wooden_bookshelf_worn_diff_1k.jpg",
+      "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/wooden_bookshelf_worn_diff_1k.jpg"
+    },
+    {
+      "bytes": 993276,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_apartment_tower/wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "dependency": "v007",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "5ca367df126df275d2cabc9c5626e3bfd2eaaec8",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "sha256": "90ffb1b3f7bb638d5a7e1a2b244a260d623e314a6010a6b8c23c57203e510ac9",
+      "trackedBlobAtBase": "snapshot_versions/v007/blender/dot_queue_out/bld_apartment_tower/wooden_bookshelf_worn_nor_gl_1k.jpg"
+    },
+    {
+      "bytes": 711292,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/16653f4abaf4_wooden_crate_01_diff_1k.jpg",
+      "dependency": "v009",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "ab109b70a60ea4280522ce48defd178dc4d7cbaf",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/wooden_crate_01_diff_1k.jpg",
+      "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "trackedBlobAtBase": "snapshot_versions/v009/blender/dot_queue_out/bld_garage/textures/16653f4abaf4_wooden_crate_01_diff_1k.jpg"
+    },
+    {
+      "bytes": 594076,
+      "channel": "canonical_baseline",
+      "copyFrom": "blender/dot_queue_out/bld_garage/textures/f4ea44c7dc16_wooden_crate_01_nor_gl_1k.jpg",
+      "dependency": "v009",
+      "evidenceRole": "actual_production_map",
+      "gitBlobOID": "274e1b83d32003b87303c224fe26535036a52366",
+      "restoreTo": "blender/dot_queue_out/bld_apartment_tower_polish/wooden_crate_01_nor_gl_1k.jpg",
+      "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "trackedBlobAtBase": "snapshot_versions/v009/blender/dot_queue_out/bld_garage/textures/f4ea44c7dc16_wooden_crate_01_nor_gl_1k.jpg"
+    }
+  ],
+  "schema": "floorfall-private-increment-v024",
+  "scope": "Apartment Tower Polish R5 exact modular approved HERO RETURN56. Eight actual full1920 native review views; exact strict paired reimport physical and geometry/material QA pass with measured narrow neutral chain and crate correspondence guard. Context stage only, no runtime/Studio claim. Prior raw failure and actual diagnostic evidence preserved.",
+  "sourceReceipts": {
+    "candidate": "candidate_authored_canyon_r5_orientation_exact_source",
+    "canonicalLogicalFiles": 95,
+    "jobId": "bld_apartment_tower_polish",
+    "receiptSha256": "7f2d3f5c2d9631d4bac46d8a5c4090999652126fcb6d9e4913b5aaa965d364de",
+    "rootReceipt": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+    "technicalSha256": "44db0730a11a88eee67cc9735e9590ef2dd9110afa933cdeb275d1fd3fcfc265"
+  }
+}

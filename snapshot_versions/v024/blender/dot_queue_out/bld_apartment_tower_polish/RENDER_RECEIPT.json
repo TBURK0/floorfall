@@ -1,0 +1,1049 @@
+{
+  "status": "EXACT_NATIVE_RENDERS_COMPLETE",
+  "qa_sha256": "44db0730a11a88eee67cc9735e9590ef2dd9110afa933cdeb275d1fd3fcfc265",
+  "native_sha256": "49a6c546f63e85b3b2f890852d8cc986e96861c4cc9db3054364ddb14737dcd1",
+  "source_camera_sha256": "d85903eed4665dd48a6bb09296d6cd011344f294216ad7eab672f9c8e9ee9f86",
+  "engine": "BLENDER_EEVEE",
+  "stage_context_meshes": 872,
+  "stage_only_preview_pad_and_haze": [
+    "REVIEW isolation pad",
+    "REVIEW terminal depth haze"
+  ],
+  "stage_not_exported": true,
+  "native_image_role_hash_verification": [
+    {
+      "image": "0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "file": "0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "sha256": "56177025ae2ab99fa7878b2886364d6fc20d160888d17b244b5e720ed702ce25",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "file": "0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "sha256": "00e2ac628fa4150d5ca0d704022bd4b5f74919b6a44fc0fbd707fd5114b2974f",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "file": "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "sha256": "43922bd9aae87444f39771cbeb6a0a01776d370ce82733be39ca0aa98fc75f69",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "2013ecab8a69_plastic_crate_01_arm_1k_metalness_r5_oriented.png",
+      "file": "2013ecab8a69_plastic_crate_01_arm_1k_metalness_r5_oriented.png",
+      "sha256": "c2a9966fa86935483d6a4403296e4c761450f4e8c335edb21c64576e7cc40200",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "file": "4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "sha256": "2c87bfcfb3734c9eb6a90c419ffff279435f6259e254b4fe74c12f03312b4b71",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "file": "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "sha256": "7d4013cb0ecc7c0b4bac969c725b63854a0af64196ff69c42ef5b5638ce318e8",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "file": "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "sha256": "215d95c321ed435578ab13e438b43f74e5c43ba930b26f3499350e30f2b1f46b",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "file": "83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "sha256": "a2e5c4b9d8360471252b650cdcff36723fc9f37a1a2c12d79b698410ac3557b0",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "asphalt02_calibrated_albedo.png",
+      "file": "asphalt02_calibrated_albedo.png",
+      "sha256": "9c8fe4b643f81dbbda8fb584a9eb8c76ce721dd812b0cfb1beb588b5fdd78b1a",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "asphalt02_raw_normal_gl.png",
+      "file": "asphalt02_raw_normal_gl.png",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "asphalt02_raw_roughness.png",
+      "file": "asphalt02_raw_roughness.png",
+      "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "file": "b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "sha256": "732d52d81dbeee5f5ad6fe0aec6c188b547512c01d85d51009cde960eb04ac1d",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "file": "b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "sha256": "c51a26ec6fe02f8b8258cb10921e6030757c5576f2157a76b68eb5a7d218ed85",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "file": "b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "sha256": "3217c0743a8589d5a120ce35424ed64df590302017cab02bd8f566055be055b7",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "c29c51e34469_plastic_crate_01_arm_1k_roughness_r5_oriented.png",
+      "file": "c29c51e34469_plastic_crate_01_arm_1k_roughness_r5_oriented.png",
+      "sha256": "2c85df6e916459c4d3e0fd429b6b59e725264e38677bd7166351b25068980226",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "file": "c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "sha256": "b6fc9ed3c8775d196aed09a90fc65d6fbd9b2368bf19e145656ffc67be6acd0a",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "file": "cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "sha256": "b15554259009315f9d93be3eb344132ea773c0af479ff74cf2c060ebca99c967",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_005_diff_2k.jpg",
+      "file": "concrete_wall_005_diff_2k.jpg",
+      "sha256": "5329e73ac835b448ddea3682c78122354ff9050d5726cc36fd312d282e3fe0d5",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_005_nor_gl_2k.jpg",
+      "file": "concrete_wall_005_nor_gl_2k.jpg",
+      "sha256": "298f9dab38c06bc7d2124db5996b43798baf19cf82055a10e49ad7b6b4363bb7",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_005_rough_2k.jpg",
+      "file": "concrete_wall_005_rough_2k.jpg",
+      "sha256": "a1c0f6bec0e592479c42af82896b69944445d200a1c29cb42fc2f34ea49943a9",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_007_diff_2k.jpg",
+      "file": "concrete_wall_007_diff_2k.jpg",
+      "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_007_nor_gl_2k.jpg",
+      "file": "concrete_wall_007_nor_gl_2k.jpg",
+      "sha256": "5ac45b016bcb9bac58c82b5c81bd4b2d49e14cb704795e6cc6b0e82a2db42969",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "concrete_wall_007_rough_2k.jpg",
+      "file": "concrete_wall_007_rough_2k.jpg",
+      "sha256": "be1f42159a6ee3bb061404580b568cf3ae1fb336ec045529eb181e14ae406379",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "corroded_steel_plate_albedo.png",
+      "file": "corroded_steel_plate_albedo.png",
+      "sha256": "c679be5929d24fe66e0ce58c86575d613f41faa9e1cd8666c014205c861d4570",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "corroded_steel_plate_metalness.png",
+      "file": "corroded_steel_plate_metalness.png",
+      "sha256": "88874fdf2c8fdedcd7d8914ca886f05ebe86e9e2b96d8c8176eba8adba60a37b",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "corroded_steel_plate_normal_gl.png",
+      "file": "corroded_steel_plate_normal_gl.png",
+      "sha256": "e65adce5ddc611e4c91d9cb710c4bb4735a1629edbbc49e834fd9b2b2a9e8907",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "corroded_steel_plate_roughness.png",
+      "file": "corroded_steel_plate_roughness.png",
+      "sha256": "93e183ee5b666e1e8e87634fd415ac28b0702120f5882c2bb2fd6e1668f4f486",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "file": "dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "sha256": "db9eec1799661a9d775692eb415dbbace758a9ff8bbc3aac74ec7a666ac12dfc",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "dining_table_diff_1k.jpg",
+      "file": "dining_table_diff_1k.jpg",
+      "sha256": "af239dc33b8444c5d9ca653d502ee1a1f0bac1845a7a522a00eae6c3a0d62b97",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "dining_table_nor_gl_1k.jpg",
+      "file": "dining_table_nor_gl_1k.jpg",
+      "sha256": "156d4bd665864b806973290c1c702dda3fc80736c91623311992f2ca2e773d84",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "file": "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "sha256": "6d8399113804b6af175ea18a481d45275cdf9b97f277c40fffc9c3d38930cf5e",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "file": "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "sha256": "d91e82c1441d51a769774b77810ecedd8c589ed998366fb09c29f2ea963f8a65",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "electric_stove_diff_1k.jpg",
+      "file": "electric_stove_diff_1k.jpg",
+      "sha256": "61bc269714bf37f2bf057c113c17664e224c998c78ea50f1ed85b5d2e6f2e938",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "electric_stove_nor_gl_1k.jpg",
+      "file": "electric_stove_nor_gl_1k.jpg",
+      "sha256": "66a2f47cd0f218dc4650927e11c169b438251521b4efc556f031aa3a3b57c4f6",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "file": "f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "sha256": "8e02873784844892f9f39dbc3b83b5b15067bf88544ec73781fe9e3a3e62f5e8",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "file": "ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "sha256": "ddfb267277e38988e96e79c82c2ac175e3aa2d065a69f47ef0881a11908642f5",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "futuristic_composite_albedo.png",
+      "file": "futuristic_composite_albedo.png",
+      "sha256": "c820ba22204c3bca1c2a12d961be183ad24ad3eb22a1d2efba7ff673d90c0312",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "futuristic_composite_metalness.png",
+      "file": "futuristic_composite_metalness.png",
+      "sha256": "deccb0d8ca4769a1dabd8a98dd9c188b7e96808e5a0dce3bbc9dee10ce882201",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "futuristic_composite_normal_gl.png",
+      "file": "futuristic_composite_normal_gl.png",
+      "sha256": "94b51898aabcd0ad44ed2bda4e6155797a7c670b80efa4488d0abfe74efec101",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "futuristic_composite_roughness.png",
+      "file": "futuristic_composite_roughness.png",
+      "sha256": "c898068d2cb91bc569792e63eb40a4fe29e392512bd4fa712801a8e76b8877f6",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "modular_urban_apartments_facade_objects_diff-modular_urban_apartments_facade_objects_alpha",
+      "file": "modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "modular_urban_apartments_facade_objects_nor_gl",
+      "file": "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "modular_urban_apartments_facade_trim_01_nor_gl",
+      "file": "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "mossy_concrete_albedo.png",
+      "file": "mossy_concrete_albedo.png",
+      "sha256": "768fbc2771b815615f13c3df378ae8caf6e6ccdef09fdd9f246ecba18d1d65c4",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "mossy_concrete_normal_gl.png",
+      "file": "mossy_concrete_normal_gl.png",
+      "sha256": "2b307c8c53ba6cdc9140c1a9861fbf567919a13b39d1c8321babd07bbce6c377",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "mossy_concrete_roughness.png",
+      "file": "mossy_concrete_roughness.png",
+      "sha256": "762465add5d427903cf01dc46166af281ab6a084c12218614df4c83ec856d781",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell"
+      ]
+    },
+    {
+      "image": "plastic_crate_01_diff_1k.jpg",
+      "file": "plastic_crate_01_diff_1k.jpg",
+      "sha256": "d9109a42e397e39bbd7f42976d93122dbd5ccdef8ff64bce353571e1c1b994f6",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "plastic_crate_01_nor_gl_1k.jpg",
+      "file": "plastic_crate_01_nor_gl_1k.jpg",
+      "sha256": "6f0c44778216d50672d6a23660b22dec8b96bb6e71518d699c24630c34cf9217",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "stage"
+      ]
+    },
+    {
+      "image": "ribbed_precast_albedo.png",
+      "file": "ribbed_precast_albedo.png",
+      "sha256": "ce9e033933072d8498b55c62b3fef6b450a02bbf1c1da9b484940c6fa992a826",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ribbed_precast_normal_gl.png",
+      "file": "ribbed_precast_normal_gl.png",
+      "sha256": "32b17b6d87129501fc6b832eac6de1cbe4a1629117d3a9524c19992696e5da79",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "ribbed_precast_roughness.png",
+      "file": "ribbed_precast_roughness.png",
+      "sha256": "54e70ff20578b180845c4357979612ce37375c09c7b7a76f6b5736651e02c2a2",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "rollershutter_window_01_nor_gl",
+      "file": "rollershutter_window_01_nor_gl_2k.jpg",
+      "sha256": "9db824a282945e6367bd6e2669c5f46c0f07722d5eed9673cf81d23c8b7bd488",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "sofa_02_diff_1k.jpg",
+      "file": "sofa_02_diff_1k.jpg",
+      "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "sofa_02_nor_gl_1k.jpg",
+      "file": "sofa_02_nor_gl_1k.jpg",
+      "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "trashbag_diff_1k.jpg",
+      "file": "trashbag_diff_1k.jpg",
+      "sha256": "676e01cbeef39b51c9ecd67315c952a605c8db9c11544fbe11e14dcbd00be27f",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "trashbag_nor_gl_1k.jpg",
+      "file": "trashbag_nor_gl_1k.jpg",
+      "sha256": "33ddb9711bb3ab2ff1ed19fa361a4251909643fada7e5579a28f6346a58b4daf",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "stage"
+      ]
+    },
+    {
+      "image": "water_stained_plaster_albedo.png",
+      "file": "water_stained_plaster_albedo.png",
+      "sha256": "c78bf87138b55fbef0e44347636245d76afc1f426b8d933c4ead7d7094f2138c",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "water_stained_plaster_normal_gl.png",
+      "file": "water_stained_plaster_normal_gl.png",
+      "sha256": "6ecf0d0d6afb1ecd0caeeb51625e9b4827a5d216afab07967b1b6c7b4c7ed4e5",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "water_stained_plaster_roughness.png",
+      "file": "water_stained_plaster_roughness.png",
+      "sha256": "3341291972d29273fff0f73d5e72767030508da0cc016b7c7b16e348fb2915bf",
+      "shape": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior",
+        "shell",
+        "stage"
+      ]
+    },
+    {
+      "image": "wooden_bookshelf_worn_diff_1k.jpg",
+      "file": "wooden_bookshelf_worn_diff_1k.jpg",
+      "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "file": "wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "sha256": "90ffb1b3f7bb638d5a7e1a2b244a260d623e314a6010a6b8c23c57203e510ac9",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "wooden_crate_01_diff",
+      "file": "wooden_crate_01_diff_1k.jpg",
+      "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "bound_roles": [
+        "interior"
+      ]
+    },
+    {
+      "image": "wooden_crate_01_nor_gl",
+      "file": "wooden_crate_01_nor_gl_1k.jpg",
+      "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+      "shape": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "bound_roles": [
+        "interior"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "preview_r5_exact_street_eye.png",
+      "sha256": "381112993f5a55128a62836da135f15ab0e2f6a0057fbd34781da0b8b6cca20e",
+      "bytes": 3121015,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        -1.72,
+        -36.5,
+        1.68
+      ],
+      "target_m": [
+        0.65,
+        -14.9,
+        6.2
+      ],
+      "lens_mm": 25,
+      "isolated": false
+    },
+    {
+      "file": "preview_r5_exact_hero_close.png",
+      "sha256": "60787d0f685e528c1538e540d2794a1c5ffcf30476c257110f6bee89078e6613",
+      "bytes": 3006793,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        2.2,
+        -23.3,
+        1.68
+      ],
+      "target_m": [
+        -3.3,
+        -15.42,
+        3.3
+      ],
+      "lens_mm": 31,
+      "isolated": false
+    },
+    {
+      "file": "preview_r5_exact_wide_complete.png",
+      "sha256": "6e9dc40aae81a01f33c390fb229904207f0abb189900b06cd4b05b4dbd1c569d",
+      "bytes": 2478363,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        32,
+        -49,
+        13.5
+      ],
+      "target_m": [
+        0,
+        -1.4,
+        12
+      ],
+      "lens_mm": 26,
+      "isolated": true
+    },
+    {
+      "file": "preview_r5_exact_roof.png",
+      "sha256": "7c15e31687b27cdce92e17245d8de49e6a0ecb5998d055457b59df7cf5272e97",
+      "bytes": 2823270,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        14,
+        -19,
+        34
+      ],
+      "target_m": [
+        0,
+        0.3,
+        20.6
+      ],
+      "lens_mm": 30,
+      "isolated": true
+    },
+    {
+      "file": "preview_r5_exact_hall.png",
+      "sha256": "a9522882061129c03b3be4e25696b607715a6bbaf4362c1156f4e2a42f4a7afd",
+      "bytes": 3258360,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        -0.55,
+        -14.8,
+        1.63
+      ],
+      "target_m": [
+        1.7,
+        -12.3,
+        1.46
+      ],
+      "lens_mm": 26,
+      "isolated": false
+    },
+    {
+      "file": "preview_r5_exact_flat.png",
+      "sha256": "8481f25e13e1372cf881298b3326a017349eea405166fa059131766f26444747",
+      "bytes": 3105238,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        -2.78,
+        -5.08,
+        1.67
+      ],
+      "target_m": [
+        -7.19,
+        -7.39,
+        1.05
+      ],
+      "lens_mm": 24,
+      "isolated": false
+    },
+    {
+      "file": "preview_r5_exact_kitchen.png",
+      "sha256": "8b6b4960a77aa8772e3d1e2fd40a5b4f2a7915089789c890bf6b010736592a27",
+      "bytes": 2990677,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        -3.25,
+        -4.0,
+        1.66
+      ],
+      "target_m": [
+        -7.15,
+        -1.3,
+        1.0
+      ],
+      "lens_mm": 24,
+      "isolated": false
+    },
+    {
+      "file": "preview_r5_exact_stairs.png",
+      "sha256": "59ae815323ba7661c5ea2d6babc35bb0ad8b684217332e475fdfa6a5b4f7e2b5",
+      "bytes": 3208328,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera_m": [
+        2.07,
+        -12.81,
+        1.67
+      ],
+      "target_m": [
+        3.82,
+        -8.0,
+        2.22
+      ],
+      "lens_mm": 25,
+      "isolated": false
+    }
+  ],
+  "no_native_save_or_export": true
+}

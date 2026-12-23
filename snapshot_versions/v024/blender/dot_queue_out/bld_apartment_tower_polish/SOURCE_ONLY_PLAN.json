@@ -1,0 +1,29 @@
+{
+  "status": "SOURCE ONLY, not executed, no asset or canonical outputs",
+  "old_export_sha256": "0c3f5fdf5655c024c684af47a09580ca0bcccb45592a6f201b2ffb3a4acb987b",
+  "old_qa_sha256": "d7c7a0b1e8fdf253b1bc6ece386df1a1341f2b7b567a3528e32242f52a65d6fb",
+  "old_failed_png_sha256": "92bc5cbff6b5f410796423b89bd0160d8252f8bfda23cf0aa5ef000fe6932740",
+  "old_failed_png": "C:\\Users\\thoma\\outside-the-wall\\blender\\dot_queue_out\\bld_apartment_tower_polish\\candidate_authored_canyon_r4_crate_substitution_source\\e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness.png",
+  "official_arm_jpeg_sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+  "official_gltf_sha256": "ce1ef4af29b37ca558ca05c29f0b1cc65d5a51dd66627f9d979b5ffc948b5333",
+  "official_roughnessFactor": 1,
+  "offline_proof": {
+    "same_orientation_max": 0.7333333333333334,
+    "same_orientation_exact_codes": 92684,
+    "total_pixels": 4194304,
+    "vertical_reflection_max": 0,
+    "vertical_reflection_exact_codes": 4194304,
+    "max_error_sample_pixel_yx": [
+      568,
+      734
+    ],
+    "raw_png_sample": 0.10588235294117647,
+    "source_same": 0.8392156862745098,
+    "source_reflected": 0.10588235294117647
+  },
+  "fix": "Blender raw bottom-first -> encode reversed physical top-first; exact full source-coordinate uint16 comparison physical top-first; only albedo PNG sRGB metadata, ARM Non-Color no sRGB chunk; actual Blender final color-space readback bottom-first against physical decoded math. Independent QA derives target anew from exact source pins and validates full uint16 and final actual decoded math. Preserve authentic wooden crate substitution and all original strict routes/geometry/UV/normal parity, no change to PINS/SELECTED or native save relative_remap=False.",
+  "scripts": {
+    "export_apartment_r5.py": "b5b7dc87ddd7aafb977a2bbd1fed47b7cf5c8e37617356fda424328d84e534ec",
+    "qa_apartment_r5.py": "88e8658592def5bb191b7dce32d7e5985d5286843969ebf091d86194778b9069"
+  }
+}

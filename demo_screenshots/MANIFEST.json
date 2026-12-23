@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 105,
+  "queue_done_cutoff": 106,
   "queue_total": 129,
-  "eligible_finished_jobs": 86,
-  "image_count": 164,
+  "eligible_finished_jobs": 87,
+  "image_count": 167,
   "jobs_by_kind": {
-    "building": 34,
+    "building": 35,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 5
   },
   "images_by_kind": {
-    "building": 102,
+    "building": 105,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -143,6 +143,11 @@
       "source": "v023",
       "physical_index_path": "snapshot_versions/v023/progress/v023/index.json",
       "sha256": "6eeeb53164248c941ca433c526b2a09b65407d76f39e9d16f8e1c059ba5da54a"
+    },
+    {
+      "source": "v024",
+      "physical_index_path": "snapshot_versions/v024/progress/v024/index.json",
+      "sha256": "a4248b19e551afca39a563dc4bc4ddaf92a9a9e5fbba1fecc249d150a064cf4b"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -166,7 +171,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 24,
+  "unfinished_at_cutoff": 23,
   "images": [
     {
       "version": "v007",
@@ -2577,9 +2582,57 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical Sump Lantern Market Corner Store modular baseline KEEP only; HERO RETURN 49/100; independent fresh exact paired FBX technical QA PASS, 3219 meshes / 476590 triangles max12347, zero geometry/UV defects and verified support/route/material evidence; all nine exact 1920 previews independently reviewed. 5292 review-only context meshes and three stage-only road maps not exported. No Studio/runtime/performance approval."
+    },
+    {
+      "version": "v024",
+      "source_path": "snapshot_versions/v024/blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_street_eye.png",
+      "source_index": "snapshot_versions/v024/progress/v024/index.json",
+      "sha256": "381112993f5a55128a62836da135f15ab0e2f6a0057fbd34781da0b8b6cca20e",
+      "bytes": 3121015,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "7f2d3f5c2d9631d4bac46d8a5c4090999652126fcb6d9e4913b5aaa965d364de",
+      "job_id": "bld_apartment_tower_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_apartment_tower_polish/preview_r5_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Apartment Tower Polish distinct modular baseline KEEP only; HERO RETURN 56/100; independent fresh exact paired FBX technical QA PASS, 2315 meshes / 447158 triangles max10106, zero geometry/UV defects and verified source channel/route/support evidence; all eight exact 1920 previews independently reviewed. 872 review-only context meshes and pad/haze not exported. Original Apartment Tower same-ID hero rework is not closed. No Studio/runtime/performance approval."
+    },
+    {
+      "version": "v024",
+      "source_path": "snapshot_versions/v024/blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_wide_complete.png",
+      "source_index": "snapshot_versions/v024/progress/v024/index.json",
+      "sha256": "6e9dc40aae81a01f33c390fb229904207f0abb189900b06cd4b05b4dbd1c569d",
+      "bytes": 2478363,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "7f2d3f5c2d9631d4bac46d8a5c4090999652126fcb6d9e4913b5aaa965d364de",
+      "job_id": "bld_apartment_tower_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_apartment_tower_polish/preview_r5_exact_wide_complete.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Apartment Tower Polish distinct modular baseline KEEP only; HERO RETURN 56/100; independent fresh exact paired FBX technical QA PASS, 2315 meshes / 447158 triangles max10106, zero geometry/UV defects and verified source channel/route/support evidence; all eight exact 1920 previews independently reviewed. 872 review-only context meshes and pad/haze not exported. Original Apartment Tower same-ID hero rework is not closed. No Studio/runtime/performance approval."
+    },
+    {
+      "version": "v024",
+      "source_path": "snapshot_versions/v024/blender/dot_queue_out/bld_apartment_tower_polish/preview_r5_exact_flat.png",
+      "source_index": "snapshot_versions/v024/progress/v024/index.json",
+      "sha256": "8481f25e13e1372cf881298b3326a017349eea405166fa059131766f26444747",
+      "bytes": 3105238,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_apartment_tower_polish/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "7f2d3f5c2d9631d4bac46d8a5c4090999652126fcb6d9e4913b5aaa965d364de",
+      "job_id": "bld_apartment_tower_polish",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_apartment_tower_polish/preview_r5_exact_flat.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Apartment Tower Polish distinct modular baseline KEEP only; HERO RETURN 56/100; independent fresh exact paired FBX technical QA PASS, 2315 meshes / 447158 triangles max10106, zero geometry/UV defects and verified source channel/route/support evidence; all eight exact 1920 previews independently reviewed. 872 review-only context meshes and pad/haze not exported. Original Apartment Tower same-ID hero rework is not closed. No Studio/runtime/performance approval."
     }
   ],
-  "readme_sha256": "1b4f9e88d686cd569e6432f5e3cbef640cf6ab2c67bae72f5a56ebdc4d164054",
+  "readme_sha256": "443f56ed95520c3882731a3154ca7e495989ede7b4ebe51a20f2337482c79f48",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
   "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification.",
   "rework_comparison": {

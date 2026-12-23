@@ -1,0 +1,4618 @@
+{
+  "mesh": {
+    "shell": {
+      "sha256": "07fd4b4376a57e3ab08806868f8e46b843ba8c02700f84518c94d171f4ae8ef8",
+      "meshes": 1578,
+      "max_triangles": 5504,
+      "total_triangles": 389686,
+      "bounds": [
+        [
+          -9.81,
+          -16.875,
+          0.0
+        ],
+        [
+          9.585,
+          13.365,
+          25.34
+        ]
+      ],
+      "brick_materials": []
+    },
+    "interior": {
+      "sha256": "32098c65c42c03ac888a72d26ba39e58b9465667bfe12b4f5b3a5e626059345d",
+      "meshes": 737,
+      "max_triangles": 10106,
+      "total_triangles": 57472,
+      "bounds": [
+        [
+          -8.22,
+          -15.9,
+          -0.24
+        ],
+        [
+          8.1,
+          13.0,
+          22.1704
+        ]
+      ],
+      "brick_materials": []
+    }
+  },
+  "uv_degenerate_count": 0,
+  "uv_first": [],
+  "geometry_degenerate_count": 0,
+  "geometry_first": [],
+  "routes": {
+    "arrival_out": {
+      "probes": 81,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "arrival_back": {
+      "probes": 81,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_0_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_0_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_0_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_0_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_0_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_0_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_0_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_1_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_1_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_1_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_1_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_1_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_1_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_2_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_2_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_2_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_2_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_2_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_2_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_3_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_3_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_3_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_3_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_3_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_3_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_4_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_4_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_4_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_4_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_4_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_4_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_5_out": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "corridor_5_back": {
+      "probes": 507,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_-1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_0_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_0_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_1_out": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "flat_5_1_1_back": {
+      "probes": 96,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_lower_out": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_lower_back": {
+      "probes": 78,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_upper_out": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "stair_link_5_upper_back": {
+      "probes": 111,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_5_out": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "switchback_5_back": {
+      "probes": 39,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "roof_egress_out": {
+      "probes": 117,
+      "missing_floor": [],
+      "head_or_sweep": []
+    },
+    "roof_egress_back": {
+      "probes": 117,
+      "missing_floor": [],
+      "head_or_sweep": []
+    }
+  },
+  "route_fails": [
+    "strict material/partition/aggregate verification failed"
+  ],
+  "tread_probes": 1080,
+  "tread_fail": [],
+  "door_count": 31,
+  "door_fail": [],
+  "cache_count": 24,
+  "cache_fail": [],
+  "light_count": 7,
+  "light_fail": [],
+  "bindings": {
+    "Weathered folded steel": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Rooted dull foliage": {},
+    "Blackened angle iron": {},
+    "Dusty dark window glass": {},
+    "modular_urban_apartments_facade_objects": {
+      "modular_urban_apartments_facade_objects_diff_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "modular_urban_apartments_facade_objects_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "modular_urban_apartments_facade_glass": {
+      "modular_urban_apartments_facade_objects_diff_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "modular_urban_apartments_facade_objects_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Neutral photographed concrete_wall_007": {
+      "concrete_wall_007_diff_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "concrete_wall_007_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "concrete_wall_007_rough_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Water-stained plaster infill": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "modular_urban_apartments_facade_trim_01": {
+      "0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Neutral photographed concrete_wall_005": {
+      "concrete_wall_005_diff_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "concrete_wall_005_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "concrete_wall_005_rough_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Service wing neutral composite": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Cement stained poured panels": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "rollershutter_window_01": {
+      "cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "rollershutter_window_01_nor_gl_2k.jpg": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Neutral cast ribbed cement": {
+      "ribbed_precast_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "ribbed_precast_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ribbed_precast_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Faded mended sage cotton": {},
+    "Worn buff fabric repair": {},
+    "Service wing neutral composite.001": {
+      "futuristic_composite_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "futuristic_composite_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "futuristic_composite_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Weathered folded steel.001": {
+      "corroded_steel_plate_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "corroded_steel_plate_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "corroded_steel_plate_metalness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Cement stained poured panels.001": {
+      "mossy_concrete_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "mossy_concrete_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "mossy_concrete_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Blackened angle iron.001": {},
+    "dining_table": {
+      "dining_table_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "dining_table_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "electric_stove": {
+      "electric_stove_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "electric_stove_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "electric_stove_glass": {
+      "electric_stove_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "electric_stove_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Old padded upholstery": {},
+    "Water-stained plaster infill.001": {
+      "water_stained_plaster_albedo.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB"
+      },
+      "water_stained_plaster_normal_gl.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      },
+      "water_stained_plaster_roughness.png": {
+        "exists": true,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Faded mended sage cotton.001": {},
+    "Worn buff fabric repair.001": {},
+    "wooden_bookshelf_worn": {
+      "wooden_bookshelf_worn_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "wooden_bookshelf_worn_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "Pale lamp lens": {},
+    "wooden_crate_01": {
+      "wooden_crate_01_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "wooden_crate_01_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "sofa_02": {
+      "sofa_02_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "sofa_02_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "trashbag": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    },
+    "trashbag.001": {
+      "trashbag_diff_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB"
+      },
+      "trashbag_nor_gl_1k.jpg": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      },
+      "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png": {
+        "exists": true,
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color"
+      }
+    }
+  },
+  "missing_core_or_donor_maps": [],
+  "authored_attachment_probes": [
+    {
+      "name": "BayAttachment_front_0_0_0",
+      "source": "CC0_ApartmentWall_front_0_0",
+      "actual_substrate": "Facade blocked return/header.002",
+      "actual_substrate_delta": 9.162088190350914e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_0_0_1",
+      "source": "CC0_ApartmentWall_front_0_0",
+      "actual_substrate": "Precast load jamb.001",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_0_2_0",
+      "source": "CC0_ApartmentWall_front_0_2",
+      "actual_substrate": "Precast load jamb.004",
+      "actual_substrate_delta": 0.05500030890107155,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_0_2_1",
+      "source": "CC0_ApartmentWall_front_0_2",
+      "actual_substrate": "Precast load jamb.005",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_0_0",
+      "source": "CC0_ApartmentWall_front_1_0",
+      "actual_substrate": "Facade blocked return/header.006",
+      "actual_substrate_delta": 9.162088190350914e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_0_1",
+      "source": "CC0_ApartmentWall_front_1_0",
+      "actual_substrate": "Precast load jamb.007",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_1_0",
+      "source": "CC0_ApartmentWall_front_1_1",
+      "actual_substrate": "Precast load jamb.008",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_1_1",
+      "source": "CC0_ApartmentWall_front_1_1",
+      "actual_substrate": "Precast load jamb.009",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_2_0",
+      "source": "CC0_ApartmentWall_front_1_2",
+      "actual_substrate": "Precast load jamb.010",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_1_2_1",
+      "source": "CC0_ApartmentWall_front_1_2",
+      "actual_substrate": "Precast load jamb.011",
+      "actual_substrate_delta": 0.05500030890107155,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_0_0",
+      "source": "CC0_ApartmentWall_front_2_0",
+      "actual_substrate": "Facade blocked return/header.010",
+      "actual_substrate_delta": 9.162087621916726e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_0_1",
+      "source": "CC0_ApartmentWall_front_2_0",
+      "actual_substrate": "Precast load jamb.013",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_1_0",
+      "source": "CC0_ApartmentWall_front_2_1",
+      "actual_substrate": "Precast load jamb.014",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_1_1",
+      "source": "CC0_ApartmentWall_front_2_1",
+      "actual_substrate": "Precast load jamb.015",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_2_0",
+      "source": "CC0_ApartmentWall_front_2_2",
+      "actual_substrate": "Precast load jamb.016",
+      "actual_substrate_delta": 0.05500029772520065,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_2_2_1",
+      "source": "CC0_ApartmentWall_front_2_2",
+      "actual_substrate": "Precast load jamb.017",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_0_0",
+      "source": "CC0_ApartmentWall_front_3_0",
+      "actual_substrate": "Facade blocked return/header.014",
+      "actual_substrate_delta": 9.162087621916726e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_0_1",
+      "source": "CC0_ApartmentWall_front_3_0",
+      "actual_substrate": "Precast load jamb.019",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_1_0",
+      "source": "CC0_ApartmentWall_front_3_1",
+      "actual_substrate": "Precast load jamb.020",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_1_1",
+      "source": "CC0_ApartmentWall_front_3_1",
+      "actual_substrate": "Precast load jamb.021",
+      "actual_substrate_delta": 0.05500030890107155,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_2_0",
+      "source": "CC0_ApartmentWall_front_3_2",
+      "actual_substrate": "Precast load jamb.022",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_3_2_1",
+      "source": "CC0_ApartmentWall_front_3_2",
+      "actual_substrate": "Precast load jamb.023",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_0_0",
+      "source": "CC0_ApartmentWall_front_4_0",
+      "actual_substrate": "Facade blocked return/header.018",
+      "actual_substrate_delta": 9.162088190350914e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_0_1",
+      "source": "CC0_ApartmentWall_front_4_0",
+      "actual_substrate": "Precast load jamb.025",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_1_0",
+      "source": "CC0_ApartmentWall_front_4_1",
+      "actual_substrate": "Precast load jamb.026",
+      "actual_substrate_delta": 0.05500030890107155,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_1_1",
+      "source": "CC0_ApartmentWall_front_4_1",
+      "actual_substrate": "Precast load jamb.027",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_2_0",
+      "source": "CC0_ApartmentWall_front_4_2",
+      "actual_substrate": "Precast load jamb.028",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_4_2_1",
+      "source": "CC0_ApartmentWall_front_4_2",
+      "actual_substrate": "Precast load jamb.029",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_0_0",
+      "source": "CC0_ApartmentWall_front_5_0",
+      "actual_substrate": "Facade blocked return/header.022",
+      "actual_substrate_delta": 9.162088190350914e-07,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_0_1",
+      "source": "CC0_ApartmentWall_front_5_0",
+      "actual_substrate": "Precast load jamb.031",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_1_0",
+      "source": "CC0_ApartmentWall_front_5_1",
+      "actual_substrate": "Precast load jamb.032",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_1_1",
+      "source": "CC0_ApartmentWall_front_5_1",
+      "actual_substrate": "Precast load jamb.033",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_2_0",
+      "source": "CC0_ApartmentWall_front_5_2",
+      "actual_substrate": "Precast load jamb.034",
+      "actual_substrate_delta": 0.05500030517578125,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_front_5_2_1",
+      "source": "CC0_ApartmentWall_front_5_2",
+      "actual_substrate": "Precast load jamb.035",
+      "actual_substrate_delta": 0.05500030145049095,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_1_0",
+      "source": "CC0_ApartmentWall_side_-1_0_1",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04500100389122963,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_1_1",
+      "source": "CC0_ApartmentWall_side_-1_0_1",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.045001376420259476,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_2_0",
+      "source": "CC0_ApartmentWall_side_-1_0_2",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04500049725174904,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_2_1",
+      "source": "CC0_ApartmentWall_side_-1_0_2",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04500080645084381,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_3_0",
+      "source": "CC0_ApartmentWall_side_-1_0_3",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04499991610646248,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_3_1",
+      "source": "CC0_ApartmentWall_side_-1_0_3",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_4_0",
+      "source": "CC0_ApartmentWall_side_-1_0_4",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.0449993759393692,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_0_4_1",
+      "source": "CC0_ApartmentWall_side_-1_0_4",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.04499969258904457,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_0_0",
+      "source": "CC0_ApartmentWall_side_-1_1_0",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500149190425873,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_0_1",
+      "source": "CC0_ApartmentWall_side_-1_1_0",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500183090567589,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_1_0",
+      "source": "CC0_ApartmentWall_side_-1_1_1",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500100389122963,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_1_1",
+      "source": "CC0_ApartmentWall_side_-1_1_1",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.045001376420259476,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_2_0",
+      "source": "CC0_ApartmentWall_side_-1_1_2",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500049725174904,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_2_1",
+      "source": "CC0_ApartmentWall_side_-1_1_2",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500080645084381,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_3_0",
+      "source": "CC0_ApartmentWall_side_-1_1_3",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04499991238117218,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_1_3_1",
+      "source": "CC0_ApartmentWall_side_-1_1_3",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_0_0",
+      "source": "CC0_ApartmentWall_side_-1_2_0",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.045001495629549026,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_0_1",
+      "source": "CC0_ApartmentWall_side_-1_2_0",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.04500183090567589,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_1_0",
+      "source": "CC0_ApartmentWall_side_-1_2_1",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.04500100389122963,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_1_1",
+      "source": "CC0_ApartmentWall_side_-1_2_1",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.045001376420259476,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_2_0",
+      "source": "CC0_ApartmentWall_side_-1_2_2",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.04500050097703934,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_2_1",
+      "source": "CC0_ApartmentWall_side_-1_2_2",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.04500081017613411,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_4_0",
+      "source": "CC0_ApartmentWall_side_-1_2_4",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.0449993796646595,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_2_4_1",
+      "source": "CC0_ApartmentWall_side_-1_2_4",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.04499969631433487,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_0_0",
+      "source": "CC0_ApartmentWall_side_-1_3_0",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04500149190425873,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_0_1",
+      "source": "CC0_ApartmentWall_side_-1_3_0",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04500183090567589,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_1_0",
+      "source": "CC0_ApartmentWall_side_-1_3_1",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04500100016593933,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_1_1",
+      "source": "CC0_ApartmentWall_side_-1_3_1",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.045001376420259476,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_3_0",
+      "source": "CC0_ApartmentWall_side_-1_3_3",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04499991238117218,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_3_1",
+      "source": "CC0_ApartmentWall_side_-1_3_3",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_4_0",
+      "source": "CC0_ApartmentWall_side_-1_3_4",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.0449993722140789,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_3_4_1",
+      "source": "CC0_ApartmentWall_side_-1_3_4",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.04499969258904457,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_0_0",
+      "source": "CC0_ApartmentWall_side_-1_4_0",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.045001499354839325,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_0_1",
+      "source": "CC0_ApartmentWall_side_-1_4_0",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04500183090567589,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_2_0",
+      "source": "CC0_ApartmentWall_side_-1_4_2",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04500049725174904,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_2_1",
+      "source": "CC0_ApartmentWall_side_-1_4_2",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04500080272555351,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_3_0",
+      "source": "CC0_ApartmentWall_side_-1_4_3",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04499991983175278,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_3_1",
+      "source": "CC0_ApartmentWall_side_-1_4_3",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_4_0",
+      "source": "CC0_ApartmentWall_side_-1_4_4",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.0449993759393692,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_4_4_1",
+      "source": "CC0_ApartmentWall_side_-1_4_4",
+      "actual_substrate": "Party wall structural spine.008",
+      "actual_substrate_delta": 0.04499969258904457,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_1_0",
+      "source": "CC0_ApartmentWall_side_-1_5_1",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04500100016593933,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_1_1",
+      "source": "CC0_ApartmentWall_side_-1_5_1",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04500137269496918,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_2_0",
+      "source": "CC0_ApartmentWall_side_-1_5_2",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04500049725174904,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_2_1",
+      "source": "CC0_ApartmentWall_side_-1_5_2",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04500080272555351,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_3_0",
+      "source": "CC0_ApartmentWall_side_-1_5_3",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04499991238117218,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_3_1",
+      "source": "CC0_ApartmentWall_side_-1_5_3",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_4_0",
+      "source": "CC0_ApartmentWall_side_-1_5_4",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.0449993759393692,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_-1_5_4_1",
+      "source": "CC0_ApartmentWall_side_-1_5_4",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.04499969258904457,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_0_0",
+      "source": "CC0_ApartmentWall_side_1_0_0",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.044999271631240845,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_0_1",
+      "source": "CC0_ApartmentWall_side_1_0_0",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.044999610632658005,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_1_0",
+      "source": "CC0_ApartmentWall_side_1_0_1",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.044999729841947556,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_1_1",
+      "source": "CC0_ApartmentWall_side_1_0_1",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.0450001023709774,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_2_0",
+      "source": "CC0_ApartmentWall_side_1_0_2",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_2_1",
+      "source": "CC0_ApartmentWall_side_1_0_2",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.045000605285167694,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_3_0",
+      "source": "CC0_ApartmentWall_side_1_0_3",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.04500080272555351,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_3_1",
+      "source": "CC0_ApartmentWall_side_1_0_3",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.04500119015574455,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_4_0",
+      "source": "CC0_ApartmentWall_side_1_0_4",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.04500140994787216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_0_4_1",
+      "source": "CC0_ApartmentWall_side_1_0_4",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.04500173032283783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_0_0",
+      "source": "CC0_ApartmentWall_side_1_1_0",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.044999271631240845,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_0_1",
+      "source": "CC0_ApartmentWall_side_1_1_0",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.044999610632658005,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_1_0",
+      "source": "CC0_ApartmentWall_side_1_1_1",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.044999729841947556,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_1_1",
+      "source": "CC0_ApartmentWall_side_1_1_1",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.0450000986456871,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_2_0",
+      "source": "CC0_ApartmentWall_side_1_1_2",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_2_1",
+      "source": "CC0_ApartmentWall_side_1_1_2",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.045000605285167694,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_3_0",
+      "source": "CC0_ApartmentWall_side_1_1_3",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.04500080272555351,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_3_1",
+      "source": "CC0_ApartmentWall_side_1_1_3",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.04500119015574455,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_4_0",
+      "source": "CC0_ApartmentWall_side_1_1_4",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.04500140994787216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_1_4_1",
+      "source": "CC0_ApartmentWall_side_1_1_4",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.04500173032283783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_0_0",
+      "source": "CC0_ApartmentWall_side_1_2_0",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04499927535653114,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_0_1",
+      "source": "CC0_ApartmentWall_side_1_2_0",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.0449996143579483,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_1_0",
+      "source": "CC0_ApartmentWall_side_1_2_1",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04499973729252815,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_1_1",
+      "source": "CC0_ApartmentWall_side_1_2_1",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.0450000986456871,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_2_0",
+      "source": "CC0_ApartmentWall_side_1_2_2",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04500029981136322,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_2_1",
+      "source": "CC0_ApartmentWall_side_1_2_2",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.045000605285167694,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_3_0",
+      "source": "CC0_ApartmentWall_side_1_2_3",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04500080645084381,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_3_1",
+      "source": "CC0_ApartmentWall_side_1_2_3",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04500119015574455,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_4_0",
+      "source": "CC0_ApartmentWall_side_1_2_4",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04500140994787216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_2_4_1",
+      "source": "CC0_ApartmentWall_side_1_2_4",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.04500173404812813,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_0_0",
+      "source": "CC0_ApartmentWall_side_1_3_0",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04499927535653114,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_0_1",
+      "source": "CC0_ApartmentWall_side_1_3_0",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.044999610632658005,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_1_0",
+      "source": "CC0_ApartmentWall_side_1_3_1",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.044999729841947556,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_1_1",
+      "source": "CC0_ApartmentWall_side_1_3_1",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.0450000986456871,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_2_0",
+      "source": "CC0_ApartmentWall_side_1_3_2",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_2_1",
+      "source": "CC0_ApartmentWall_side_1_3_2",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.045000605285167694,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_3_0",
+      "source": "CC0_ApartmentWall_side_1_3_3",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04500080645084381,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_3_1",
+      "source": "CC0_ApartmentWall_side_1_3_3",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04500119388103485,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_4_0",
+      "source": "CC0_ApartmentWall_side_1_3_4",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04500141367316246,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_3_4_1",
+      "source": "CC0_ApartmentWall_side_1_3_4",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.04500173032283783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_0_0",
+      "source": "CC0_ApartmentWall_side_1_4_0",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04499927908182144,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_0_1",
+      "source": "CC0_ApartmentWall_side_1_4_0",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.044999610632658005,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_1_0",
+      "source": "CC0_ApartmentWall_side_1_4_1",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04499972611665726,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_1_1",
+      "source": "CC0_ApartmentWall_side_1_4_1",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.0450001023709774,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_2_0",
+      "source": "CC0_ApartmentWall_side_1_4_2",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04500029608607292,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_2_1",
+      "source": "CC0_ApartmentWall_side_1_4_2",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.045000601559877396,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_3_0",
+      "source": "CC0_ApartmentWall_side_1_4_3",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04500080645084381,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_3_1",
+      "source": "CC0_ApartmentWall_side_1_4_3",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04500119388103485,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_4_0",
+      "source": "CC0_ApartmentWall_side_1_4_4",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04500140994787216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_4_4_1",
+      "source": "CC0_ApartmentWall_side_1_4_4",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.04500173032283783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_0_0",
+      "source": "CC0_ApartmentWall_side_1_5_0",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.044999271631240845,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_0_1",
+      "source": "CC0_ApartmentWall_side_1_5_0",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.044999610632658005,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_1_0",
+      "source": "CC0_ApartmentWall_side_1_5_1",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.044999729841947556,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_1_1",
+      "source": "CC0_ApartmentWall_side_1_5_1",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.0450001060962677,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_2_0",
+      "source": "CC0_ApartmentWall_side_1_5_2",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.04500030353665352,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_2_1",
+      "source": "CC0_ApartmentWall_side_1_5_2",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.045000601559877396,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_3_0",
+      "source": "CC0_ApartmentWall_side_1_5_3",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.04500081017613411,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_3_1",
+      "source": "CC0_ApartmentWall_side_1_5_3",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.04500119015574455,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_4_0",
+      "source": "CC0_ApartmentWall_side_1_5_4",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.04500140994787216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "BayAttachment_side_1_5_4_1",
+      "source": "CC0_ApartmentWall_side_1_5_4",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.04500173032283783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_1_0_0",
+      "source": "CC0_NeutralShutter_front_1_0",
+      "actual_substrate": "Precast sill below opening.002",
+      "actual_substrate_delta": 0.26500093936920166,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_1_0_1",
+      "source": "CC0_NeutralShutter_front_1_0",
+      "actual_substrate": "Precast sill below opening.002",
+      "actual_substrate_delta": 0.26500123739242554,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_1_2_0",
+      "source": "CC0_NeutralShutter_front_1_2",
+      "actual_substrate": "Precast sill below opening.004",
+      "actual_substrate_delta": 0.2649999260902405,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_1_2_1",
+      "source": "CC0_NeutralShutter_front_1_2",
+      "actual_substrate": "Precast sill below opening.004",
+      "actual_substrate_delta": 0.26500028371810913,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_3_1_0",
+      "source": "CC0_NeutralShutter_front_3_1",
+      "actual_substrate": "Precast sill below opening.009",
+      "actual_substrate_delta": 0.26500046253204346,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_3_1_1",
+      "source": "CC0_NeutralShutter_front_3_1",
+      "actual_substrate": "Precast sill below opening.009",
+      "actual_substrate_delta": 0.2650007903575897,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_5_0_0",
+      "source": "CC0_NeutralShutter_front_5_0",
+      "actual_substrate": "Precast sill below opening.014",
+      "actual_substrate_delta": 0.2650009095668793,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_5_0_1",
+      "source": "CC0_NeutralShutter_front_5_0",
+      "actual_substrate": "Precast sill below opening.014",
+      "actual_substrate_delta": 0.26500117778778076,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_5_2_0",
+      "source": "CC0_NeutralShutter_front_5_2",
+      "actual_substrate": "Precast sill below opening.016",
+      "actual_substrate_delta": 0.2649999260902405,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_front_5_2_1",
+      "source": "CC0_NeutralShutter_front_5_2",
+      "actual_substrate": "Precast sill below opening.016",
+      "actual_substrate_delta": 0.26500022411346436,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_0_3_0",
+      "source": "CC0_NeutralShutter_side_-1_0_3",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.24499979615211487,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_0_3_1",
+      "source": "CC0_NeutralShutter_side_-1_0_3",
+      "actual_substrate": "Party wall structural spine",
+      "actual_substrate_delta": 0.244999960064888,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_1_0_0",
+      "source": "CC0_NeutralShutter_side_-1_1_0",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.24500136077404022,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_1_0_1",
+      "source": "CC0_NeutralShutter_side_-1_1_0",
+      "actual_substrate": "Party wall structural spine.002",
+      "actual_substrate_delta": 0.24500150978565216,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_2_2_0",
+      "source": "CC0_NeutralShutter_side_-1_2_2",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.24500036239624023,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_2_2_1",
+      "source": "CC0_NeutralShutter_side_-1_2_2",
+      "actual_substrate": "Party wall structural spine.004",
+      "actual_substrate_delta": 0.24500049650669098,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_3_4_0",
+      "source": "CC0_NeutralShutter_side_-1_3_4",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.2449992299079895,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_3_4_1",
+      "source": "CC0_NeutralShutter_side_-1_3_4",
+      "actual_substrate": "Party wall structural spine.006",
+      "actual_substrate_delta": 0.24499937891960144,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_5_3_0",
+      "source": "CC0_NeutralShutter_side_-1_5_3",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.24499979615211487,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_-1_5_3_1",
+      "source": "CC0_NeutralShutter_side_-1_5_3",
+      "actual_substrate": "Party wall structural spine.010",
+      "actual_substrate_delta": 0.2449999749660492,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_0_3_0",
+      "source": "CC0_NeutralShutter_side_1_0_3",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.24500076472759247,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_0_3_1",
+      "source": "CC0_NeutralShutter_side_1_0_3",
+      "actual_substrate": "Party wall structural spine.001",
+      "actual_substrate_delta": 0.2450009137392044,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_1_0_0",
+      "source": "CC0_NeutralShutter_side_1_1_0",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.24499918520450592,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_1_0_1",
+      "source": "CC0_NeutralShutter_side_1_1_0",
+      "actual_substrate": "Party wall structural spine.003",
+      "actual_substrate_delta": 0.24499933421611786,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_2_2_0",
+      "source": "CC0_NeutralShutter_side_1_2_2",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.2450002282857895,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_2_2_1",
+      "source": "CC0_NeutralShutter_side_1_2_2",
+      "actual_substrate": "Party wall structural spine.005",
+      "actual_substrate_delta": 0.24500034749507904,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_3_4_0",
+      "source": "CC0_NeutralShutter_side_1_3_4",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.24500133097171783,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_3_4_1",
+      "source": "CC0_NeutralShutter_side_1_3_4",
+      "actual_substrate": "Party wall structural spine.007",
+      "actual_substrate_delta": 0.24500146508216858,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_4_1_0",
+      "source": "CC0_NeutralShutter_side_1_4_1",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.24499967694282532,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_4_1_1",
+      "source": "CC0_NeutralShutter_side_1_4_1",
+      "actual_substrate": "Party wall structural spine.009",
+      "actual_substrate_delta": 0.24499982595443726,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_5_3_0",
+      "source": "CC0_NeutralShutter_side_1_5_3",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.24500074982643127,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    },
+    {
+      "name": "ShutterAttachment_side_1_5_3_1",
+      "source": "CC0_NeutralShutter_side_1_5_3",
+      "actual_substrate": "Party wall structural spine.011",
+      "actual_substrate_delta": 0.2450009137392044,
+      "donor_contact_bounds": true,
+      "substrate_contact": true,
+      "pass": true
+    }
+  ],
+  "roof_guard_probes": [
+    {
+      "p": [
+        -8.05,
+        -12,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -8.05,
+        -7,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -8.05,
+        -2,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -8.05,
+        3,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -8.05,
+        8,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -8.05,
+        12,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        -12,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        -7,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        -2,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        3,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        8,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        8.05,
+        12,
+        21.84
+      ],
+      "hit": "Actual roof side perimeter parapet.001",
+      "pass": true
+    },
+    {
+      "p": [
+        -6,
+        12.84,
+        21.84
+      ],
+      "hit": "Actual rear roof perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -6,
+        -15.04,
+        22.34
+      ],
+      "hit": "South roof guard continuous rail.001",
+      "pass": true
+    },
+    {
+      "p": [
+        -3,
+        12.84,
+        21.84
+      ],
+      "hit": "Actual rear roof perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        -3,
+        -15.04,
+        22.34
+      ],
+      "hit": "South roof guard continuous rail.001",
+      "pass": true
+    },
+    {
+      "p": [
+        0,
+        12.84,
+        21.84
+      ],
+      "hit": "Actual rear roof perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        0,
+        -15.04,
+        22.34
+      ],
+      "hit": "South roof guard continuous rail.001",
+      "pass": true
+    },
+    {
+      "p": [
+        3,
+        12.84,
+        21.84
+      ],
+      "hit": "Actual rear roof perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        3,
+        -15.04,
+        22.34
+      ],
+      "hit": "South roof guard continuous rail.001",
+      "pass": true
+    },
+    {
+      "p": [
+        6,
+        12.84,
+        21.84
+      ],
+      "hit": "Actual rear roof perimeter parapet",
+      "pass": true
+    },
+    {
+      "p": [
+        6,
+        -15.04,
+        22.34
+      ],
+      "hit": "South roof guard continuous rail.001",
+      "pass": true
+    },
+    {
+      "p": [
+        1.61,
+        -8.9,
+        21.9
+      ],
+      "hit": "Stairhead continuous structural flank",
+      "pass": true
+    },
+    {
+      "p": [
+        5.31,
+        -8.9,
+        21.9
+      ],
+      "hit": "Stairhead continuous structural flank.001",
+      "pass": true
+    }
+  ],
+  "new_support_probes": [
+    {
+      "mesh": "Manifold anchored bearing sleeper.001",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter.005",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Manifold anchored bearing sleeper.003",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Manifold anchored bearing sleeper.002",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter.004",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Manifold anchored bearing sleeper",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Plant shade bolted post shoe.003",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter.001",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter.003",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Plant shade bolted post shoe.002",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Supported stacked damaged rooftop service filter.002",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Manifold anchored bearing sleeper.005",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Plant shade bolted post shoe.001",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Plant shade bolted post shoe",
+      "support": "Crown roof and real staircase aperture",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Manifold anchored bearing sleeper.004",
+      "support": "Crown roof and real staircase aperture.001",
+      "base_delta": -1.9073486328125e-06,
+      "pass": true
+    },
+    {
+      "mesh": "Open scavenged sink bowl actual geometry",
+      "support": "Kitchen worktop",
+      "base_delta": 0.000500023365020752,
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.067",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.051",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.005",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.008",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.012",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.013",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.047",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.001",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.061",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.036",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.050",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.007",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.011",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.046",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.060",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.003",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.035",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.020",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.002",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.012",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.049",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.006",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.019",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.001",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.010",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.045",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.029",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.018",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.059",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.034",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.022",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.011",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.005",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.027",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.071",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.040",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.009",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.044",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.028",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.057",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.003",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.030",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.017",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.058",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.056",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.002",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.033",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.021",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.055",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.001",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.010",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.004",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.026",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.070",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.054",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.008",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.043",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.027",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.017",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.007",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.016",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.024",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.006",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.016",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.032",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.020",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.023",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.005",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.015",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.009",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.039",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.025",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.022",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.004",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.014",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.069",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.053",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.007",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.066",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.012",
+      "support": "Party wall structural spine",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.004",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.042",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.026",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.065",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.011",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.015",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.003",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.031",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.064",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.010",
+      "support": "Party wall structural spine.008",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.019",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.008",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.063",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.038",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.024",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.017",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.068",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.052",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.006",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.016",
+      "support": "Party wall structural spine.009",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.009",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.041",
+      "support": "Party wall structural spine.011",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.025",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.015",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.013",
+      "support": "Party wall structural spine.010",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.014",
+      "support": "Party wall structural spine.004",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.048",
+      "support": "Party wall structural spine.001",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.002",
+      "support": "Party wall structural spine.002",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.014",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.018",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.021",
+      "support": "Party wall structural spine.006",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.062",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side deck real compression knee.013",
+      "support": "Party wall structural spine.005",
+      "pass": true
+    },
+    {
+      "mesh": "Side riser wall fixed clamp.037",
+      "support": "Party wall structural spine.003",
+      "pass": true
+    },
+    {
+      "mesh": "Side condenser load bracket.023",
+      "support": "Party wall structural spine.007",
+      "pass": true
+    }
+  ],
+  "fixture_contact_probes": [
+    {
+      "name": "Lantern_Hall_0_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_Hall_2_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_Hall_4_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_Entry_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_GroundStair_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_MidStair_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    },
+    {
+      "name": "Lantern_Flat0_Lens",
+      "emission": true,
+      "cage_contact": true,
+      "pass": true
+    }
+  ],
+  "channel_failures": [
+    [
+      "shell::Dusty dark window glass",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "shell::Blackened angle iron",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "shell::Rooted dull foliage",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "shell::Faded mended sage cotton",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "shell::Worn buff fabric repair",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "interior::Blackened angle iron",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "interior::Old padded upholstery",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "interior::Pale lamp lens",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "interior::Faded mended sage cotton",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "interior::Worn buff fabric repair",
+      "Normal",
+      "unexpected link"
+    ],
+    [
+      "partition actual union",
+      "R4_ActualCC0_stock_crate_0",
+      18,
+      18,
+      0.000365003281270256
+    ],
+    [
+      "partition actual union",
+      "R4_ActualCC0_stock_crate_1",
+      6,
+      6,
+      8.211832952871087e-05
+    ]
+  ],
+  "channel_checks": [
+    [
+      "shell::Neutral photographed concrete_wall_007",
+      "Base Color",
+      "concrete_wall_007_diff_2k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Neutral photographed concrete_wall_007",
+      "Roughness",
+      "concrete_wall_007_rough_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Neutral photographed concrete_wall_007",
+      "Normal",
+      "concrete_wall_007_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Service wing neutral composite",
+      "Base Color",
+      "futuristic_composite_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Service wing neutral composite",
+      "Roughness",
+      "futuristic_composite_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Service wing neutral composite",
+      "Metallic",
+      "futuristic_composite_metalness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Service wing neutral composite",
+      "Normal",
+      "futuristic_composite_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Neutral cast ribbed cement",
+      "Base Color",
+      "ribbed_precast_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Neutral cast ribbed cement",
+      "Roughness",
+      "ribbed_precast_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Neutral cast ribbed cement",
+      "Normal",
+      "ribbed_precast_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Weathered folded steel",
+      "Base Color",
+      "corroded_steel_plate_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Weathered folded steel",
+      "Roughness",
+      "corroded_steel_plate_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Weathered folded steel",
+      "Metallic",
+      "corroded_steel_plate_metalness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Weathered folded steel",
+      "Normal",
+      "corroded_steel_plate_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Neutral photographed concrete_wall_005",
+      "Base Color",
+      "concrete_wall_005_diff_2k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Neutral photographed concrete_wall_005",
+      "Roughness",
+      "concrete_wall_005_rough_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Neutral photographed concrete_wall_005",
+      "Normal",
+      "concrete_wall_005_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Cement stained poured panels",
+      "Base Color",
+      "mossy_concrete_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Cement stained poured panels",
+      "Roughness",
+      "mossy_concrete_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Cement stained poured panels",
+      "Normal",
+      "mossy_concrete_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Water-stained plaster infill",
+      "Base Color",
+      "water_stained_plaster_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::Water-stained plaster infill",
+      "Roughness",
+      "water_stained_plaster_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::Water-stained plaster infill",
+      "Normal",
+      "water_stained_plaster_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_objects",
+      "Base Color",
+      "modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_objects",
+      "Roughness",
+      "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_objects",
+      "Metallic",
+      "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_objects",
+      "Normal",
+      "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_glass",
+      "Base Color",
+      "modular_urban_apartments_facade_objects_diff_2k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_glass",
+      "Roughness",
+      "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_glass",
+      "Metallic",
+      "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_glass",
+      "Normal",
+      "modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::rollershutter_window_01",
+      "Base Color",
+      "cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::rollershutter_window_01",
+      "Roughness",
+      "b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::rollershutter_window_01",
+      "Metallic",
+      "f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::rollershutter_window_01",
+      "Normal",
+      "rollershutter_window_01_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_trim_01",
+      "Base Color",
+      "0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "sRGB",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_trim_01",
+      "Roughness",
+      "dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "shell::modular_urban_apartments_facade_trim_01",
+      "Normal",
+      "modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Cement stained poured panels",
+      "Base Color",
+      "mossy_concrete_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::Cement stained poured panels",
+      "Roughness",
+      "mossy_concrete_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Cement stained poured panels",
+      "Normal",
+      "mossy_concrete_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Weathered folded steel",
+      "Base Color",
+      "corroded_steel_plate_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::Weathered folded steel",
+      "Roughness",
+      "corroded_steel_plate_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Weathered folded steel",
+      "Metallic",
+      "corroded_steel_plate_metalness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Weathered folded steel",
+      "Normal",
+      "corroded_steel_plate_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Service wing neutral composite",
+      "Base Color",
+      "futuristic_composite_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::Service wing neutral composite",
+      "Roughness",
+      "futuristic_composite_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Service wing neutral composite",
+      "Metallic",
+      "futuristic_composite_metalness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Service wing neutral composite",
+      "Normal",
+      "futuristic_composite_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Water-stained plaster infill",
+      "Base Color",
+      "water_stained_plaster_albedo.png",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::Water-stained plaster infill",
+      "Roughness",
+      "water_stained_plaster_roughness.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::Water-stained plaster infill",
+      "Normal",
+      "water_stained_plaster_normal_gl.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::sofa_02",
+      "Base Color",
+      "sofa_02_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::sofa_02",
+      "Roughness",
+      "b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::sofa_02",
+      "Metallic",
+      "ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::sofa_02",
+      "Normal",
+      "sofa_02_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::dining_table",
+      "Base Color",
+      "dining_table_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::dining_table",
+      "Roughness",
+      "0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::dining_table",
+      "Normal",
+      "dining_table_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_bookshelf_worn",
+      "Base Color",
+      "wooden_bookshelf_worn_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::wooden_bookshelf_worn",
+      "Roughness",
+      "b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_bookshelf_worn",
+      "Metallic",
+      "c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_bookshelf_worn",
+      "Normal",
+      "wooden_bookshelf_worn_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove",
+      "Base Color",
+      "electric_stove_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::electric_stove",
+      "Roughness",
+      "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove",
+      "Metallic",
+      "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove",
+      "Normal",
+      "electric_stove_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove_glass",
+      "Base Color",
+      "electric_stove_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::electric_stove_glass",
+      "Roughness",
+      "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove_glass",
+      "Metallic",
+      "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::electric_stove_glass",
+      "Normal",
+      "electric_stove_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::trashbag",
+      "Base Color",
+      "trashbag_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::trashbag",
+      "Roughness",
+      "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::trashbag",
+      "Normal",
+      "trashbag_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::trashbag.001",
+      "Base Color",
+      "trashbag_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::trashbag.001",
+      "Roughness",
+      "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::trashbag.001",
+      "Normal",
+      "trashbag_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_crate_01",
+      "Base Color",
+      "wooden_crate_01_diff_1k.jpg",
+      "sRGB",
+      true
+    ],
+    [
+      "interior::wooden_crate_01",
+      "Roughness",
+      "83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_crate_01",
+      "Metallic",
+      "4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "Non-Color",
+      true
+    ],
+    [
+      "interior::wooden_crate_01",
+      "Normal",
+      "wooden_crate_01_nor_gl_1k.jpg",
+      "Non-Color",
+      true
+    ]
+  ],
+  "math_checks": [
+    {
+      "file": "e6acee528927_modular_urban_apartments_facade_objects_arm_2k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "7edb81a1aec9_modular_urban_apartments_facade_objects_arm_2k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "cd6a111473a3_rollershutter_window_01_diff_2k_albedo_r5_oriented.png",
+      "physical_top_first_linear_error": 1.0005008453717323e-05,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 7.77551218772432e-06,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "sRGB",
+      "pass": true
+    },
+    {
+      "file": "b4c624452dc2_rollershutter_window_01_arm_2k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "f1489e824929_rollershutter_window_01_arm_2k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.22268048702901e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 1.262216009489947e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "0f5a3f18b0a8_modular_urban_apartments_facade_trim_01_diff_2k_albedo_r5_oriented.png",
+      "physical_top_first_linear_error": 8.268933733790451e-06,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 7.501666603293433e-06,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "sRGB",
+      "pass": true
+    },
+    {
+      "file": "dbf2cc28bd9f_modular_urban_apartments_facade_trim_01_arm_2k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "b076d20bf6c5_sofa_02_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "ffd1f259774d_sofa_02_arm_1k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 1.8115137140339854e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 7.479798558307493e-09,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "0b847718cbc6_dining_table_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "b6e3a7d43dfc_wooden_bookshelf_worn_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "c61e011ba945_wooden_bookshelf_worn_arm_1k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 3.7165249100468145e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "1410a55b3496_electric_stove_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "6edcbf75cc3c_electric_stove_arm_1k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "ebf881aaded7_trashbag_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "83d84afe6a8b_wooden_crate_01_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "4c6d728052d6_wooden_crate_01_arm_1k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "c29c51e34469_plastic_crate_01_arm_1k_roughness_r5_oriented.png",
+      "physical_top_first_linear_error": 7.433049820093629e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 2.991919423322997e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    },
+    {
+      "file": "2013ecab8a69_plastic_crate_01_arm_1k_metalness_r5_oriented.png",
+      "physical_top_first_linear_error": 1.8582624550234073e-08,
+      "exact_uint16_codepoint_error": 0.0,
+      "blender_bottom_first_final_cs_error": 1.4959597116614987e-08,
+      "implicit_alpha_error": 0.0,
+      "colorspace": "Non-Color",
+      "pass": true
+    }
+  ],
+  "partition_checks": [
+    [
+      "R4_ActualCC0_stock_crate_0",
+      5508,
+      5508,
+      18,
+      18,
+      0.000365003281270256,
+      false
+    ],
+    [
+      "R4_ActualCC0_stock_crate_1",
+      376,
+      376,
+      6,
+      6,
+      8.211832952871087e-05,
+      false
+    ],
+    [
+      "R4_ActualCC0_stock_crate_2",
+      692,
+      692,
+      0,
+      0,
+      0.0003303425116228056,
+      true
+    ]
+  ],
+  "grade": "FAIL"
+}

@@ -1,6 +1,6 @@
 # Floorfall — canonical demo screenshots
 
-Private, source-faithful gallery at queue cutoff **105/129**. Includes all 86 eligible finished jobs, 164 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
+Private, source-faithful gallery at queue cutoff **106/129**. Includes all 87 eligible finished jobs, 167 genuine native preview PNGs: 3 per building/outdoor site, 1 per vetted prop/kit/material. All bytes copied exactly from approved local canonical receipts or immutable private snapshot indices. Original screenshot names and resolutions retained; older PNGs are not upscaled. No concept, reference-board or rejected candidate screenshots. A package checker pass is not AAA/hero art/final gameplay acceptance; building/outdoor art remains **HERO RETURN**. Latest approved building packages remain modular baselines only, and older canonical views have known art/rework deficiencies. No Studio runtime validation inferred.
 
 See [MANIFEST.json](MANIFEST.json) for each source path, version, exact SHA-256, dimensions and size. The gallery is an evidence index, not the game model export. See [REWORK_COMPARISON.md](REWORK_COMPARISON.md) for original-versus-related-polish navigation; all same-ID hero reworks remain open.
 
@@ -11,6 +11,7 @@ Add only independently approved canonical previews and their exact source/index 
 | Job | Category and state | Actual previews | Source |
 |---|---|---|---|
 | bld_apartment_tower | building — Modular/package baseline; HERO RETURN | [r3 exact street eye (1920x1080)](bld_apartment_tower/preview_r3_exact_street_eye.png) / [r3 exact wide complete (1920x1080)](bld_apartment_tower/preview_r3_exact_wide_complete.png) / [r3 exact flat kitchen (1920x1080)](bld_apartment_tower/preview_r3_exact_flat_kitchen.png) | v007 |
+| bld_apartment_tower_polish | building - Modular/package baseline; HERO RETURN 56/100; exact technical QA PASS; distinct polish ID, not original hero signoff | [r5 exact street eye (1920x1080)](bld_apartment_tower_polish/preview_r5_exact_street_eye.png) / [r5 exact wide complete (1920x1080)](bld_apartment_tower_polish/preview_r5_exact_wide_complete.png) / [r5 exact flat (1920x1080)](bld_apartment_tower_polish/preview_r5_exact_flat.png) | v024 |
 | bld_boarded_building | building — Modular/package baseline; HERO RETURN | [r2 street eye (1920x1080)](bld_boarded_building/preview_r2_street_eye.png) / [r2 wide complete (1920x1080)](bld_boarded_building/preview_r2_wide_complete.png) / [r2 furnished room front (1920x1080)](bld_boarded_building/preview_r2_furnished_room_front.png) | v008 |
 | bld_capitol_beacon | building — Modular/package baseline; HERO RETURN | [01 from curb (1060x720)](bld_capitol_beacon/preview_01_from_curb.png) / [02 sectional roof and beacon (1060x720)](bld_capitol_beacon/preview_02_sectional_roof_and_beacon.png) / [04 dais ascent and return (1060x720)](bld_capitol_beacon/preview_04_dais_ascent_and_return.png) | snapshot |
 | bld_city_landmark | building — Modular/package baseline; HERO RETURN | [01 crown from street (1000x680)](bld_city_landmark/preview_01_crown_from_street.png) / [02 sectional crown and steps (1000x680)](bld_city_landmark/preview_02_sectional_crown_and_steps.png) / [04 upper relay room (1000x680)](bld_city_landmark/preview_04_upper_relay_room.png) | snapshot |
@@ -108,7 +109,7 @@ Add only independently approved canonical previews and their exact source/index 
 
 ## Excluded source records (19 already file-counted)
 
-Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 26 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
+Do not infer these are ready or approved for publication: deprecated brick and the 18 old externally flagged 3DAssets.dev source prop jobs. Still awaiting distinct source replacement where required. 23 other queue jobs were unfinished at cutoff. No files from those jobs were copied.
 
 - mat_peeling_painted_brick
 - prop_bed_frame_mattress
