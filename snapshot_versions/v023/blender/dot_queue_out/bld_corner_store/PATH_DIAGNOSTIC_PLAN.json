@@ -1,0 +1,9 @@
+{
+  "status": "Source-only diagnostic; not run. No output assets, no save/export/render.",
+  "failed_export_sha256": "5e823edba7fa42d7711a01b200d2f826a43cd9ba17efb9d5158994380299aee1",
+  "source_preflight_sha256": "9a12e57d698804046da9adff2f00ae213f11faf631f192fddd73c819a9a10593",
+  "diagnostic_sha256": "50776086bb9b33dc7075e1dcec5ba5a97f12ae41cedd2d8297681757627ffd62",
+  "frozen_sidecar_index_sha256": "2e24594db1ad3956bb39cda9a95395d8284ebe1494a0ad790bef02f59bdc222c",
+  "failure_literal": "line117: node.image.filepath.startswith('//') and Path(node.image.filepath).name in native_bound; line112: Path(bpy.path.abspath(im.filepath)).name; Windows Path/PureWindowsPath tested on all actual 57 sidecar pseudo-relative names, all basenames correct outside Blender; cause not presumed.",
+  "guard": "Rebuild same pinned exact source in memory; reuse 51 original direct map SHA/size and six existing derivative SHA/size, independently recheck decoded non-color ARM pixels; reproduce old path conversion, log every actual material/node links/filepath/legacy predicate/explicit candidate path/SHA and material-specific binding; only strip literal // and verify resolved exact candidate-root path SHA, no unknown maps and no guessing; direct source-role graph independently checked. Report actual legacy vs strict guard. Unknown reachable source texture FAIL, stop. No asset writes or heavy without separate root approval."
+}

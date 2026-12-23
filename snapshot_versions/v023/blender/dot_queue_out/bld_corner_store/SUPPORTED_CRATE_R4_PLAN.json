@@ -1,0 +1,23 @@
+{
+  "status": "Source-only measured physical relocation successor. Not executed, rendered, exported or accepted. Freeze original R3 raw strict fail; no change to old inputs.",
+  "r3_frozen_pins": {
+    "source_sump_lantern_market_r3_crates.py": "56396de74843930a823bdfb693eb7970218b72cc9a80709493d5c4b2035608d4",
+    "preflight_sump_lantern_market_r3_crates.py": "7d242c4d3e6146e437fb897c641b9aeda668dc016e85b915083d94174fa9a11b",
+    "PRE_EXPORT_R3_CRATE_ACTUAL.json": "417522db15911db6f0c4d89e335aa05fdfaab898f121e4c7c8b54ea06f9a103a",
+    "CRATE_SOURCE_PLAN.json": "36f5a5b1ce70135f918436c45eb3cb4e51d6762a9d8d01b6ac0718bade3d9c42"
+  },
+  "source_sha256": "f6fc8296dd0138ea5e5a5b718eeb62996a7b2059e8a747c32b16c9069ac6731d",
+  "preflight_sha256": "fe6d10b5cefb476c626f1f760c305de6a70bdda4d1e0b4605f0ddd91f4932c8b",
+  "only_mesh_moved": "CC0_Supply_Crates_038_ExactCrate2",
+  "source_derived_host": "UpperRearSlab actual authored bounds X[-8.80,8.90],Y[5.74,8.60],Ztop3.60; EastUpperRetainingWall and RearUpperWall actual source vertex inside face.",
+  "method": "Compute actual source slab/east/rear wall raw vertices and first crate actual source bounds. Set moved crate target maxX=min(slab maxX,east wall minX)-.075; maxY=min(slab maxY,rear wall minY,crate1 minY)-.075; translate only moved crate2 in XY from actual donor bounds, no rotation, no rescale, no new geometry or other mesh motion. Expected source x max8.67, y max7.51975, dx~-0.4874,dy~-0.803, z untouched. These are source geometry-derived expectations, actual independent QA verifies full occupied bounds and floor support.",
+  "strict_gate": "Exact unchanged 476590 tris/3219 meshes, role total206875 shell+269715 interior; old frozen measured R3 group premove bbox matches reconstruction; crate1 actual before/after same bounds, crate2 actual translation only, measured final entire bbox inside actual evaluated slab AND east/rear wall and adjacent crate1 clearance .075, all eight individually based ray tests with >=3 distinct distributed contacts, all original 54 routes, 66 treads, 8 doors, 4 slots, 451 physical supports, 48 donors, rack/furniture intersections, zero raw geometry/UV, material actual role and source checks, extra moved crate triangle intersection tests against upper walls/guards/other stocks/fixtures. If FAIL freeze, never loosen support or blind retry.",
+  "expected_unchanged": {
+    "total_tris": 476590,
+    "max_chunk": 12347,
+    "mesh_count": 3219,
+    "shell": 206875,
+    "interior": 269715
+  },
+  "render": "No render/export in successor source. After separate actual preflight approval, source-only review may render new views and seek independent art approval."
+}

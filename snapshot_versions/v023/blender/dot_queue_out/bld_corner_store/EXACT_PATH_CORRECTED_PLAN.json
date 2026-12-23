@@ -1,0 +1,11 @@
+{
+  "status": "Distinct corrected source-only exporter, not executed. Same frozen folder, existing 57 exact sidecars only; no new texture writes, no prior source change.",
+  "export_source_sha256": "39e111b16c0e36a9b8999d845809eab176c66480bdc89205ded281d7f96a172e",
+  "independent_fresh_QA_sha256": "b534c52a8e6e77f1bab85ced7610f150f31addbeb134e6cf8c0514dc5f6687b3",
+  "previous_failed_export_sha256": "5e823edba7fa42d7711a01b200d2f826a43cd9ba17efb9d5158994380299aee1",
+  "actual_diagnostic_sha256": "ac18d5cb6e3010cc223839edac15177361f7b107aeb17a8c17596bc8967f085f",
+  "frozen_sidecar_index_sha256": "2e24594db1ad3956bb39cda9a95395d8284ebe1494a0ad790bef02f59bdc222c",
+  "measured_cause": "Blender embedded Path(\"//filename\").name returns empty for all60 actual reachable node paths, unlike standalone Python. Literal[2:] path with explicit candidate root + SHA + own material roles all60 PASS.",
+  "fix": "Exact diagnostic reuse: check 51 raw source SHA and 6 derived packed-channel PNG actual decoded pixels, never resave them. Repeat measured literal candidate explicit guard all60 and direct role equality before serialization. Save actual native once; reopen fresh exact native, verify default/explicit path resolves all60 nodes to exact local bytes, 53 map roles, native scalar constants, all 3219 actual meshes, 476590 tris, per-face material counts/bounds/zero geoUV. Freeze if native reopen FAIL. Only then export paired actual shell/interior from freshly reopened approved native and write exact manifest. Independently reimport actual FBX via prior separate pinned source; only actual full QA PASS warrants final renders.",
+  "projected_disk_guard": "Require >11.2 GiB initially, conservative extra <=1.2 GiB, reserve8 halt projected<10."
+}

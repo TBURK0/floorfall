@@ -1,0 +1,36 @@
+{
+  "status": "Actual 3 source comparison PNGs verified, independent visual nonregression PASS, hero RETURN49; exact technical/final review not yet performed.",
+  "source_pins": {
+    "source_sump_lantern_market_r4_supported_crate.py": "f6fc8296dd0138ea5e5a5b718eeb62996a7b2059e8a747c32b16c9069ac6731d",
+    "preflight_sump_lantern_market_r4_supported_crate.py": "fe6d10b5cefb476c626f1f760c305de6a70bdda4d1e0b4605f0ddd91f4932c8b",
+    "PRE_EXPORT_R4_SUPPORTED_CRATE_ACTUAL.json": "9a12e57d698804046da9adff2f00ae213f11faf631f192fddd73c819a9a10593",
+    "render_r4_source_comparison.py": "5823287e668fe2617f6e4bb27dd8d748113efa8f6d5f5ce763c89161fa6dc8c6"
+  },
+  "images": {
+    "source_r4_street_eye.png": {
+      "path": "candidate_sump_lantern_market_r4_supported_crate_source/r4_source_comparison_640/source_r4_street_eye.png",
+      "sha256": "970f5573c30ad83fdd01450916cfca963439d150e29f6625a473e030b2cff90e",
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    "source_r4_backstock.png": {
+      "path": "candidate_sump_lantern_market_r4_supported_crate_source/r4_source_comparison_640/source_r4_backstock.png",
+      "sha256": "24b1a21cd829afea49f50a126996765ec281df774d15459d4016902dbf6c0304",
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    "source_r4_upper_stock_support.png": {
+      "path": "candidate_sump_lantern_market_r4_supported_crate_source/r4_source_comparison_640/source_r4_upper_stock_support.png",
+      "sha256": "7b0e7daa00e775b2bd3fbd03d0154a12128de969ab529adba6bbc381ce178bc7",
+      "dimensions": [
+        640,
+        360
+      ]
+    }
+  },
+  "render_process": "All three images saved; wrapper EXIT1 after final render due H hash lambda shadowed by source floor-height float in receipt assembly; no render/geometry failure; post-run independent read-only verify. This receipt is separate and not a render rerun."
+}

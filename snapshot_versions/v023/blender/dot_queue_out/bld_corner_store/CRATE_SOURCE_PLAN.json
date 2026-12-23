@@ -1,0 +1,78 @@
+{
+  "status": "SOURCE ONLY, not executed, not exported, not technically approved or visually promoted. Isolated source successor; original unchanged.",
+  "original_source_pins": {
+    "render_sump_lantern_market_r2_corrected.py": "11773516fe009ac27b9e01e6180724d1ef2b13c3e059877a256c737148a5600e",
+    "preflight_sump_lantern_market_corrected.py": "631daf5d28aa64f27f35ac2c4d4f4129c34f03ba1fd7637a0d0a52bcc6c2609f",
+    "PRE_EXPORT_CORRECTED_ACTUAL.json": "19b01859ffb429dc076a6f31233d9ffc5604312428124404534581d8c3960cc3"
+  },
+  "additional_local_source_pins": {
+    "kit_interior_dressing_junk_and_scavenger_camp\\build_caretaker_cache_r5.py": "4cde903a9f1813662b16bdc1b3a97b3e1c3431eb2ce4e1a8d8337cabf37131bd",
+    "kit_interior_dressing_junk_and_scavenger_camp\\manifest.json": "8c582c09a922b9c1cf177141c6d1e7c1d5c4e140710510f1c9fedb45123815c1",
+    "prop_wooden_pallet_and_crates\\donor_wooden_crate_01.fbx": "e02c83a78a220d73d03941b22cfd1d926f5aebccd66d06eb43e6348ea8ab7fae",
+    "prop_wooden_pallet_and_crates\\donor_wooden_crate_02.fbx": "fc9389068ec8cfe60cc4d0ed0d81d67ac76c8974780ad6114942944d78ac9014",
+    "prop_wooden_pallet_and_crates\\SOURCE.md": "ea783d19c0830c1522d98a52995bafbacdc3c8594f9ba1299e7896250b345159"
+  },
+  "source_sha256": "56396de74843930a823bdfb693eb7970218b72cc9a80709493d5c4b2035608d4",
+  "preflight_sha256": "7d242c4d3e6146e437fb897c641b9aeda668dc016e85b915083d94174fa9a11b",
+  "previous_actual_total": 539694,
+  "previous_actual_mesh_count": 3223,
+  "previous_actual_shell": 238427,
+  "previous_actual_interior": 301267,
+  "old_exact_kit_crates_per_group_triangles": [
+    12347,
+    10476,
+    4705
+  ],
+  "replacement_exact_raw_binary_fbx_triangle_counts": [
+    6576,
+    5176
+  ],
+  "changed_groups": [
+    "CC0_Supply_Crates_031",
+    "CC0_Supply_Crates_032",
+    "CC0_Supply_Crates_037",
+    "CC0_Supply_Crates_038"
+  ],
+  "unchanged_full_kit_crate_groups": [
+    "CC0_Supply_Crates_030",
+    "CC0_Supply_Crates_036",
+    "CC0_Supply_Crates_040",
+    "CC0_Supply_Crates_042",
+    "CC0_Supply_Crates_043"
+  ],
+  "expected_total": 476590,
+  "expected_mesh_count": 3219,
+  "expected_shell": 206875,
+  "expected_interior": 269715,
+  "expected_triangle_reduction": 63104,
+  "budget_margin": 23410,
+  "local_original_source_boxes": [
+    {
+      "center": [
+        0,
+        0,
+        0.24
+      ],
+      "dimensions": [
+        0.68,
+        0.47,
+        0.48
+      ]
+    },
+    {
+      "center": [
+        0.96,
+        0.02,
+        0.25
+      ],
+      "dimensions": [
+        0.73,
+        0.53,
+        0.5
+      ]
+    }
+  ],
+  "method": "Direct official licensed existing raw crate01/02 meshes. Join each donor source components into one mesh, preserve face UV loops, face smoothness, use exact approved prior 2K timber shader, normalize actual source bbox to original kit source boxes, use exact existing placement anchor/rotation. No guessing, no dropping split crate parts, no decimation, no changes to rack/product/route/canopy/roof/lamps.",
+  "qa": "Previous full 54 route checks, 66 treads, 8 doors, 4 slots, 451 physical supports, 48 donor groups, rack intersections, actual shader role/source checks plus raw geometry and UV zero gate, expected exact triangle/mesh counts, four group bounds containment <=.020m + same actual floor, eight distinct actual individual crate grounding rays with 3+ distinct spread contacts and material face slots, no triangle intersections with rack/support furniture/other crate bodies. On FAIL freeze; no blind retry or relax thresholds.",
+  "visual": "Reference 10: grounded irregular stock clusters and utility-dense canyon; Ref13 vertical facade layering/wet asphalt. Existing R2 art HERO RETURN49; empty floor and uniform stock rows remain. Four duplicate groups keep volume/shape but use contrasting two authentic crate types; no destructive prop removal. No final hero/Studio/runtime claim. Separate review render only after actual source preflight PASS."
+}

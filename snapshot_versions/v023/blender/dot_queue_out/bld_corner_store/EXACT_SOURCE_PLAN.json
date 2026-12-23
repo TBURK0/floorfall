@@ -1,0 +1,15 @@
+{
+  "status": "Source-only exact export/independent reimport scripts prepared. No heavy until authorized.",
+  "source_pins": {
+    "source_sump_lantern_market_r4_supported_crate.py": "f6fc8296dd0138ea5e5a5b718eeb62996a7b2059e8a747c32b16c9069ac6731d",
+    "preflight_sump_lantern_market_r4_supported_crate.py": "fe6d10b5cefb476c626f1f760c305de6a70bdda4d1e0b4605f0ddd91f4932c8b",
+    "PRE_EXPORT_R4_SUPPORTED_CRATE_ACTUAL.json": "9a12e57d698804046da9adff2f00ae213f11faf631f192fddd73c819a9a10593",
+    "render_r4_source_comparison.py": "5823287e668fe2617f6e4bb27dd8d748113efa8f6d5f5ce763c89161fa6dc8c6"
+  },
+  "export_sha256": "5e823edba7fa42d7711a01b200d2f826a43cd9ba17efb9d5158994380299aee1",
+  "fresh_qa_sha256": "b534c52a8e6e77f1bab85ced7610f150f31addbeb134e6cf8c0514dc5f6687b3",
+  "comparison_receipt_sha256": "61b26203065ac1fbffa9f70b549c08009334e813c75601813fd15b92508aeeef",
+  "scene_geometry": "Exact R4 source and evaluated bevels. No physical/visual changes. 3219 meshes 476590 tris, expected roles 206875/269715, max12347.",
+  "maps": "Exact bytes of source image payloads, source SHA checks, packed non-color ARM G/B channel extraction to 8-bit linear PNG with actual decoded error <=.0041, direct channel normal links, preserved native scalar constants, unbound raw packs retained provenance. FBX scalar approximate receipt only, actual image roles and face material counts required.",
+  "fresh_qa": "Verify exact file hashes, all raw source and derived decoded channels, every per-face material count/role actual image linkage, actual source geometry bounds <=1e-5, zero raw degenerate geoUV, original full actual R4 physical gates including 54 routes, 66 treads, 8 doors, 4 slots, 451 supports, 48 donor groups, eight individual crates and moved crate measured entire support/overlap; independently read actual FBX. Freeze genuine fail. Full 1920 only actual PASS with separate authorization."
+}

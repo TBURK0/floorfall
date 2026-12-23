@@ -1,18 +1,18 @@
 {
   "schema": "floorfall-demo-gallery-v001",
-  "queue_done_cutoff": 104,
+  "queue_done_cutoff": 105,
   "queue_total": 129,
-  "eligible_finished_jobs": 85,
-  "image_count": 161,
+  "eligible_finished_jobs": 86,
+  "image_count": 164,
   "jobs_by_kind": {
-    "building": 33,
+    "building": 34,
     "kit": 8,
     "material": 17,
     "prop": 22,
     "outdoor": 5
   },
   "images_by_kind": {
-    "building": 99,
+    "building": 102,
     "kit": 8,
     "material": 17,
     "prop": 22,
@@ -138,6 +138,11 @@
       "source": "v022",
       "physical_index_path": "snapshot_versions/v022/progress/v022/index.json",
       "sha256": "a6126bd252f34ff0f4cfa9a587ec7dbd73a277e1ac2d08946827d08969d62434"
+    },
+    {
+      "source": "v023",
+      "physical_index_path": "snapshot_versions/v023/progress/v023/index.json",
+      "sha256": "6eeeb53164248c941ca433c526b2a09b65407d76f39e9d16f8e1c059ba5da54a"
     }
   ],
   "excluded_deprecated_or_noncompliant": [
@@ -161,7 +166,7 @@
     "prop_window_frame_boarded_and_shattered",
     "prop_wooden_pallet_and_crates"
   ],
-  "unfinished_at_cutoff": 25,
+  "unfinished_at_cutoff": 24,
   "images": [
     {
       "version": "v007",
@@ -2524,9 +2529,62 @@
       "width": 1920,
       "height": 1080,
       "classification": "Canonical Meridian Lightwell Residential Compound modular baseline KEEP only; HERO RETURN 44/100; exact QA PASS, 1404 meshes / 234441 triangles max12347, six protected volumes clear and three actual clothesline attachments, all nine exact previews inspected, no visible brick/neon/magenta. Review context not exported; no Studio/runtime/performance approval."
+    },
+    {
+      "version": "v023",
+      "source_path": "snapshot_versions/v023/blender/dot_queue_out/bld_corner_store/preview_r4_exact_street_eye.png",
+      "source_index": "snapshot_versions/v023/progress/v023/index.json",
+      "sha256": "6ad9f35922137fef87e34783457e27b6b56d3f94af1528537fd870fe87b1334e",
+      "bytes": 3009628,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_corner_store/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "26c8e257ec8757f3833ceaa4b1ed6299c14e67c0461af89a272a15550b426b88",
+      "job_id": "bld_corner_store",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_corner_store/preview_r4_exact_street_eye.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Sump Lantern Market Corner Store modular baseline KEEP only; HERO RETURN 49/100; independent fresh exact paired FBX technical QA PASS, 3219 meshes / 476590 triangles max12347, zero geometry/UV defects and verified support/route/material evidence; all nine exact 1920 previews independently reviewed. 5292 review-only context meshes and three stage-only road maps not exported. No Studio/runtime/performance approval."
+    },
+    {
+      "version": "v023",
+      "source_path": "snapshot_versions/v023/blender/dot_queue_out/bld_corner_store/preview_r4_exact_wide_plot.png",
+      "source_index": "snapshot_versions/v023/progress/v023/index.json",
+      "sha256": "029b4d52c4a67899fccd4375499c353373b182a31c176c95ecb1ce6227649ee7",
+      "bytes": 2872472,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_corner_store/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "26c8e257ec8757f3833ceaa4b1ed6299c14e67c0461af89a272a15550b426b88",
+      "job_id": "bld_corner_store",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_corner_store/preview_r4_exact_wide_plot.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Sump Lantern Market Corner Store modular baseline KEEP only; HERO RETURN 49/100; independent fresh exact paired FBX technical QA PASS, 3219 meshes / 476590 triangles max12347, zero geometry/UV defects and verified support/route/material evidence; all nine exact 1920 previews independently reviewed. 5292 review-only context meshes and three stage-only road maps not exported. No Studio/runtime/performance approval."
+    },
+    {
+      "version": "v023",
+      "source_path": "snapshot_versions/v023/blender/dot_queue_out/bld_corner_store/preview_r4_exact_upper_stock_support.png",
+      "source_index": "snapshot_versions/v023/progress/v023/index.json",
+      "sha256": "c57ab10ed004a08769a391c7e1abffd97f556fb7ead67434bfe6a478a63029c0",
+      "bytes": 3416259,
+      "source_kind": "verified private model archive stage; exact indexed canonical",
+      "canonical_receipt": "blender/dot_queue_out/bld_corner_store/PROMOTION_RECEIPT.json",
+      "canonical_receipt_sha256": "26c8e257ec8757f3833ceaa4b1ed6299c14e67c0461af89a272a15550b426b88",
+      "job_id": "bld_corner_store",
+      "kind": "building",
+      "gallery_path": "demo_screenshots/bld_corner_store/preview_r4_exact_upper_stock_support.png",
+      "width": 1920,
+      "height": 1080,
+      "classification": "Canonical Sump Lantern Market Corner Store modular baseline KEEP only; HERO RETURN 49/100; independent fresh exact paired FBX technical QA PASS, 3219 meshes / 476590 triangles max12347, zero geometry/UV defects and verified support/route/material evidence; all nine exact 1920 previews independently reviewed. 5292 review-only context meshes and three stage-only road maps not exported. No Studio/runtime/performance approval."
     }
   ],
-  "readme_sha256": "f59f03aa983dd3bd3799718e2b134d5dafb70f7bec4e9aa1b73af2cc74e388b0",
+  "readme_sha256": "1b4f9e88d686cd569e6432f5e3cbef640cf6ab2c67bae72f5a56ebdc4d164054",
   "selection_notes": "Genuine physical source PNGs, exact filename and size; no rejected candidates or reference board images; no runtime approval.",
-  "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification."
+  "append_policy": "Preserve prior PNG bytes; append exact canonical paths and source/index SHA. Same name plus same SHA no duplicate; changed SHA requires version-qualified unique filename. Increment job/image counts and README references only after verification.",
+  "rework_comparison": {
+    "path": "demo_screenshots/REWORK_COMPARISON.md",
+    "sha256": "fe281526ef27464520117ceb92a20f31c90ed8dc0b19c9ae4205268705ee65d5",
+    "status": "Related modular polish navigation only; exact original hero reworks remain open"
+  }
 }
