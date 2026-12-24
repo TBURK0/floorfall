@@ -1,0 +1,254 @@
+{
+  "status": "REJECTED_NOT_AAA_NOT_CANONICAL",
+  "job_id": "bld_apartment_tower",
+  "round": "R6B",
+  "historical_scores_total": [
+    35,
+    37,
+    40,
+    42,
+    42,
+    42
+  ],
+  "scores": {
+    "silhouette": 7,
+    "detail_density": 6,
+    "materials": 6,
+    "wear_and_story": 5,
+    "lighting": 7,
+    "theme_match": 6,
+    "reference_match": 5
+  },
+  "total": 42,
+  "max_total": 70,
+  "required_every_category": 8,
+  "hard_fails_proven_in_final": [],
+  "source_evidence": [
+    {
+      "path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_REVIEW_RECEIPT.json",
+      "sha256": "cc22bf5f53da5feaa537f7b9889d90368bccf2d62612361e8970b63c3aa8dd29"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/ORIGINAL_R7_NATIVE_PREFLIGHT.json",
+      "sha256": "7a89763231fff5d837cf9518e99e835d4b8d2bf3fe486bb12e47817ba6dc72cd"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/ORIGINAL_R7_EXACT_NATIVE_REPLAY_PROOF.json",
+      "sha256": "8c4aa9c36df62e7225fae20ba4049576f000198b988d70f3c05e57de0a6ca1cb"
+    },
+    {
+      "path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/INDEPENDENT_REVIEW_R6.md",
+      "sha256": "34cdd0cea99b29c95cf8e1c93404364af16507c1c2507c71208f52deebb4b419"
+    }
+  ],
+  "source_independent_visual_verification": {
+    "all_current_1920_pngs": 41,
+    "genuine_2k": 22,
+    "true_matched_1024": 19,
+    "all_prior_r5_1920_pngs": 41,
+    "same_camera_context_seed": true,
+    "actual_source_role_checks": 172,
+    "native_meshes": 3922,
+    "native_triangles": 320040,
+    "actual_native_strict_pass": true,
+    "not_art_pass": true
+  },
+  "gallery_whitelist_count": 7,
+  "gallery_png_bytes": 16160015,
+  "files": [
+    {
+      "file": "preview_r6final_R3B_native_only_street_eye_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_R3B_native_only_street_eye_2k.png",
+      "purpose": "Native-only eye-height street",
+      "sha256": "2df197ddc332acb2199eeb71ec853cbebc32923c889f54951c04ad0e5476ee04",
+      "bytes": 2189950,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 286,
+      "camera": [
+        [
+          -1.72,
+          -36.5,
+          1.68
+        ],
+        [
+          0.65,
+          -14.9,
+          6.2
+        ],
+        25
+      ]
+    },
+    {
+      "file": "preview_r6final_R3B_native_only_facade_detail_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_R3B_native_only_facade_detail_2k.png",
+      "purpose": "Native-only facade detail",
+      "sha256": "491ff63f90e8c90d1012edebb0f94d848b93b2421e9bcb65d9dce0a5a45f5ae2",
+      "bytes": 2236327,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 292,
+      "camera": [
+        [
+          2.7,
+          -22,
+          2.1
+        ],
+        [
+          -2.9,
+          -15.7,
+          4.15
+        ],
+        37
+      ]
+    },
+    {
+      "file": "preview_r6final_R1_east_interlocked_wide_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_R1_east_interlocked_wide_2k.png",
+      "purpose": "East interlocked mass wide",
+      "sha256": "edc4f1dc9ca73d637228a80bc6c4a66d9ab0da41f4ec943e7ada365eb58017a1",
+      "bytes": 2070698,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 272,
+      "camera": [
+        [
+          33,
+          -26,
+          16
+        ],
+        [
+          6.7,
+          1.9,
+          13
+        ],
+        28
+      ]
+    },
+    {
+      "file": "preview_r6final_roof_isolated_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_roof_isolated_2k.png",
+      "purpose": "Isolated rooftop",
+      "sha256": "c531b933ce22e49477cbd11e269331f0b7e8dc9f47b6653e61ca6957adc0018d",
+      "bytes": 2572036,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 333,
+      "camera": [
+        [
+          14,
+          -19,
+          34
+        ],
+        [
+          0,
+          0.3,
+          20.6
+        ],
+        30
+      ]
+    },
+    {
+      "file": "preview_r6final_R1_east_terrace_eye_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_R1_east_terrace_eye_2k.png",
+      "purpose": "East terrace eye height",
+      "sha256": "c64900769341d3fb84828644b7625ba6732b74937e96583b3a3002da08962207",
+      "bytes": 2036451,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 268,
+      "camera": [
+        [
+          20,
+          -9.0,
+          1.68
+        ],
+        [
+          11.3,
+          -0.2,
+          4.2
+        ],
+        25
+      ]
+    },
+    {
+      "file": "preview_r6final_flat_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_flat_2k.png",
+      "purpose": "Unfurnished flat architectural shell",
+      "sha256": "b88b4bba3c8fd791474813e445e9c21b613a47b782996d89eda97e4fb4cf109e",
+      "bytes": 2666673,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 344,
+      "camera": [
+        [
+          -2.78,
+          -5.08,
+          1.67
+        ],
+        [
+          -7.19,
+          -7.39,
+          1.05
+        ],
+        24
+      ]
+    },
+    {
+      "file": "preview_r6final_R1_hall_finish_eye_2k.png",
+      "source_path": "blender/dot_queue_out/bld_apartment_tower/candidate_original_r6b_final_exact_review_camera_mapping_source/R6_FINAL_QUALITY_1920/preview_r6final_R1_hall_finish_eye_2k.png",
+      "purpose": "Hall architectural finish eye height",
+      "sha256": "47975409ede31e8382dcdb206f17a1c4cdc2ab58a3e3872803f2f8664296a619",
+      "bytes": 2387880,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "review_context_visible": false,
+      "png_crc_chunks_verified": 310,
+      "camera": [
+        [
+          0,
+          7.04,
+          5.2
+        ],
+        [
+          0,
+          -4.1,
+          5.1
+        ],
+        23
+      ]
+    }
+  ],
+  "exclusions": [
+    "No user reference images or reference comparison boards.",
+    "No asset files, source code, canonical changes or existing gallery edits.",
+    "No furnishing penalty. No preview staging credit."
+  ]
+}
