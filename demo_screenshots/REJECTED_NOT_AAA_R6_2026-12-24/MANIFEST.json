@@ -1,0 +1,518 @@
+{
+  "status": "REJECTED_EVIDENCE_ONLY_NOT_AAA_NOT_CANONICAL",
+  "base_snapshot_commit": "446a6e256a278f24f79648f8e09e8cb41d949502",
+  "scope": "Seven exhausted original jobs, six actual independently rejected rounds each. These final standalone renders are byte-identical to their verified actual renderer receipts; no raw reference images, comparison composites, canonical assets, or source meshes included. A technical verification is not art approval.",
+  "png_count": 25,
+  "png_total_bytes": 65365638,
+  "jobs": [
+    {
+      "job_id": "bld_hospital",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 40,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 7,
+        "detail_density": 6,
+        "materials": 5,
+        "wear_and_story": 4,
+        "lighting": 6,
+        "theme_match": 6,
+        "reference_match": 6
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Genuine three-volume silhouette: old slab plus two tall interlocked volumes on real elevated columns improves massing. Additions still feature identical rectilinear window bands and plain narrow blank roofs.",
+        "Close interlocked east remains empty of architectural detail, with repetitive fogged flat inserts and thick generic frames, insufficient meshed HVAC/balcony/dead-tech layering; existing signs/sagging utilities give some depth but lived-in detail and rooted growth are sparse.",
+        "Upper cap roof corrugation overstretched/smeary in appearance; broad bare rooftop and side with tiny vines. No categorical hard fail proven from final independent review.",
+        "Readable tiled inpatient architectural foundation decent. Basement remains raised thick green glossy sheet without causal leakage, drain or waterline; no furnishing penalty.",
+        "Pale threshold practical credible but large dark soffits/side volumes and poor threshold/ward-spine contrast; no preview-stage-only art credit.",
+        "True matched 1024 texture comparison loses important detail in several close-up areas, particularly basement. Final 40/70, all seven categories below8."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/bld_hospital/review.json",
+      "source_root_review_sha256": "4e40862fcfe22cb9001f96693b8ba6b0ce76a2be8c75393bf5f0bb025e16cee0",
+      "source_final_render_receipt_path": "blender/dot_queue_out/bld_hospital/candidate_wardline_hospital_r6e_measured_terminal_root_pier/R6_REVIEW_RECEIPT.json",
+      "source_final_render_receipt_sha256": "dd5fbd805416aaeb4f9c24a993f14cd8b845fe5a46550e04e109df880656f796",
+      "screenshots": [
+        {
+          "path": "bld_hospital/preview_r6_native_only_street_eye_2k.png",
+          "source_path": "blender/dot_queue_out/bld_hospital/candidate_wardline_hospital_r6e_measured_terminal_root_pier/R6_QUALITY_1920/preview_r6_native_only_street_eye_2k.png",
+          "sha256": "58223fdb8b21a02f175c99b60e9e10bf40f4cd06dc340c753c050d703796cdf6",
+          "bytes": 2268032,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_hospital/preview_r6_threshold_detail_2k.png",
+          "source_path": "blender/dot_queue_out/bld_hospital/candidate_wardline_hospital_r6e_measured_terminal_root_pier/R6_QUALITY_1920/preview_r6_threshold_detail_2k.png",
+          "sha256": "83149d55d8abb9800d0d3e8f95f5b59d10c153b9f0359459ddba54df392d98c2",
+          "bytes": 2242403,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_hospital/preview_r6_roof_native_2k.png",
+          "source_path": "blender/dot_queue_out/bld_hospital/candidate_wardline_hospital_r6e_measured_terminal_root_pier/R6_QUALITY_1920/preview_r6_roof_native_2k.png",
+          "sha256": "479947736cbf67ec47e852efede3671a752e07a88c6ba9c5bebe8046999a1ab9",
+          "bytes": 2443584,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_hospital/preview_r6_inpatient_route_eye_2k.png",
+          "source_path": "blender/dot_queue_out/bld_hospital/candidate_wardline_hospital_r6e_measured_terminal_root_pier/R6_QUALITY_1920/preview_r6_inpatient_route_eye_2k.png",
+          "sha256": "d8156ce0b522de0044cf0218b78ce1aee4de4b5b31a495d7500c87d3062731b9",
+          "bytes": 2857436,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "bld_office_tower",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 38,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 6,
+        "detail_density": 6,
+        "materials": 6,
+        "wear_and_story": 4,
+        "lighting": 6,
+        "theme_match": 5,
+        "reference_match": 5
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Final primary core and local service openings have genuine depth, but dominant regular slab/window grid remains generic and repetitive; opaque teal windows and simple boxy roof HVAC weaken reference match.",
+        "Materials improved locally but white drip motifs repeat, concrete relief remains overetched, and smooth pinkish floor lacks convincing wear/aggregate character. Causal wear/story and rooted utility/weather detail still inadequate.",
+        "Fixed upper views are bright/washed rather than controlled practical-light chiaroscuro; exterior eye-close shutter remains too dark and lacks reference material readability. Unfurnished interiors are permitted; the finish is the problem, not absence of props.",
+        "Matched genuine 1024 controls still lose important floor texture edge information (independent reported lobby/stair floor losses45.78% and44.93%).",
+        "Independent final all-seven score38/70, every category below8; no categorical hard failure was proven in this final round. Never trade technical pass for art approval."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/bld_office_tower/review.json",
+      "source_root_review_sha256": "60f253ceccd99f5b4bf913ec531c0608253d37dc5dedca9123086c25a8e84218",
+      "source_final_render_receipt_path": "blender/dot_queue_out/bld_office_tower/candidate_records_relay_r14b_measured_runoff_clearance/review_round_06/RENDER_RECEIPT.json",
+      "source_final_render_receipt_sha256": "7507a9adafd7f06f28d9abc4343c129e12794b1c13a710087158a7dac5c4a284",
+      "screenshots": [
+        {
+          "path": "bld_office_tower/preview_r6_01_tower_approach.png",
+          "source_path": "blender/dot_queue_out/bld_office_tower/candidate_records_relay_r14b_measured_runoff_clearance/review_round_06/preview_r6_01_tower_approach.png",
+          "sha256": "56b93c1875f2685e9fc4ced7a8b62340a39cf1c9f8c3fb36c1170d5a5f941802",
+          "bytes": 2278311,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_office_tower/preview_r6_06_eye_close.png",
+          "source_path": "blender/dot_queue_out/bld_office_tower/candidate_records_relay_r14b_measured_runoff_clearance/review_round_06/preview_r6_06_eye_close.png",
+          "sha256": "6656db513753a8393409e04da669c5d88a7a96864131dd00808a0660709fcfb7",
+          "bytes": 1915103,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_office_tower/preview_r6_07_roof.png",
+          "source_path": "blender/dot_queue_out/bld_office_tower/candidate_records_relay_r14b_measured_runoff_clearance/review_round_06/preview_r6_07_roof.png",
+          "sha256": "91888c416b3ca81d2dbf16d13f9197bd08f56668a514493b810d674fcad954b2",
+          "bytes": 2428848,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_office_tower/preview_r6_12_lobby_route_eye.png",
+          "source_path": "blender/dot_queue_out/bld_office_tower/candidate_records_relay_r14b_measured_runoff_clearance/review_round_06/preview_r6_12_lobby_route_eye.png",
+          "sha256": "62018b454191daba9fa81513462652dee65e9e02c43d8401e9515c0206162fc7",
+          "bytes": 3395084,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "bld_city_landmark",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 40,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 7,
+        "detail_density": 6,
+        "materials": 6,
+        "wear_and_story": 4,
+        "lighting": 5,
+        "theme_match": 6,
+        "reference_match": 6
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Real supported central gallery and unequal upper bays improve layering; same stepped rectilinear spare silhouette still fails landmark/reference.",
+        "Deep apertures, signage, drainage improve exterior; repetitive windows/rails and sparse roof/pavement construction lack accumulated city density.",
+        "Reduced hammered normal strength improves roof and sign; opaque glazing, flat gray-green color and directional roof banding still weak.",
+        "Generic mottling, rust, token vegetation lack localized causal water/wear and repair history.",
+        "Pale practicals valid, but dark stair/central recess and hierarchy remain (intake44.15%, archive43.12%, transfer36.61%, stairs33.75% gray<=8).",
+        "Actual true1K eye edge loss15.22%, stair19.48%; no furnishing penalty or stage context credit."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/bld_city_landmark/review.json",
+      "source_root_review_sha256": "1f43d937b216ee3b43a02771a0a406067e2ff54bc333b8f8388343453ad4a806",
+      "source_final_render_receipt_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/RENDER_RECEIPT_ACTUAL.json",
+      "source_final_render_receipt_sha256": "aea815b274ab2806a95a9218ae13cc847e7231c5578c2f1cb0b084f83007828d",
+      "screenshots": [
+        {
+          "path": "bld_city_landmark/preview_r6.png",
+          "source_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/preview_r6.png",
+          "sha256": "51b7f117357d08ec48246457d17bb130d521f38d617125f280f5aba96df9bdfd",
+          "bytes": 2605838,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_city_landmark/preview_r6_eye_close.png",
+          "source_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/preview_r6_eye_close.png",
+          "sha256": "0585a5c02b6e74f4e80b7100dd841521016a57086e30e5557dee941b7d8d1cae",
+          "bytes": 2581959,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_city_landmark/preview_r6_roof_walk.png",
+          "source_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/preview_r6_roof_walk.png",
+          "sha256": "72d6826da603985e79169554aa22cca8b53f15dda5fbf466c72b8029655344e5",
+          "bytes": 2257547,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_city_landmark/preview_r6_archive.png",
+          "source_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/preview_r6_archive.png",
+          "sha256": "ad47d627697eb296b459249fdd01ae0201517ec8ee2f5b38e8ba73ab809afba0",
+          "bytes": 2302595,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "bld_city_landmark/preview_r6_central_transfer_eye.png",
+          "source_path": "blender/dot_queue_out/bld_city_landmark/candidate_splice_crown_visual_r15_central_transfer_architecture_source/review_round_r6_aces2/preview_r6_central_transfer_eye.png",
+          "sha256": "30a7021d523e4b1fb9b033754cf925817aab3623e85e74c4e439488eea9349c0",
+          "bytes": 2461018,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "kit_facade_modules_panels_balconies_fire_escapes",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 39,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 7,
+        "detail_density": 6,
+        "materials": 6,
+        "wear_and_story": 5,
+        "lighting": 5,
+        "theme_match": 5,
+        "reference_match": 5
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Real joinery and architectural depth improved, but the facade remains generic, flat and simplified compared with the reference.",
+        "Gray uniform material response; glass still reads like painted surface/crack and weathering is not convincingly physical.",
+        "Actual 1024 renders lost detail: close 41.69%, railing 24.25%, window 16.2%, glass 19.82%, full 3.37%.",
+        "No final proven enumerated hard fail; all seven visual categories nevertheless score under 8."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/review.json",
+      "source_root_review_sha256": "6920465bda316a6ff9598f9b267859b33bb41176e927f0c230c7a64506d5288d",
+      "source_final_render_receipt_path": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/candidate_local_cc0_facade_r6_deep_architectural_joinery/R6_REVIEW_PROOF.json",
+      "source_final_render_receipt_sha256": "9ebf01c0ca8205536f80fa61b9e399315af649b77d30f4af65b5019f7e3534b7",
+      "screenshots": [
+        {
+          "path": "kit_facade_modules_panels_balconies_fire_escapes/preview_r6.png",
+          "source_path": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/candidate_local_cc0_facade_r6_deep_architectural_joinery/R6_QUALITY_1920/preview_r6.png",
+          "sha256": "5f63fa5ae63a245baafafdae04bd91aa477d8dc1783259dadf3bdbdfba26e93f",
+          "bytes": 2621424,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "kit_facade_modules_panels_balconies_fire_escapes/preview_r6_close.png",
+          "source_path": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/candidate_local_cc0_facade_r6_deep_architectural_joinery/R6_QUALITY_1920/preview_r6_close.png",
+          "sha256": "51f8d75b1b4ed3deb037fa1ebb7fade18b30cd8b9c972706f74e144e10cf7805",
+          "bytes": 2494059,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "kit_facade_modules_panels_balconies_fire_escapes/preview_r6_full_architecture_2k.png",
+          "source_path": "blender/dot_queue_out/kit_facade_modules_panels_balconies_fire_escapes/candidate_local_cc0_facade_r6_deep_architectural_joinery/R6_QUALITY_1920/preview_r6_full_architecture_2k.png",
+          "sha256": "8fe43432c54c15d7ec9efb68ed4875072f9562dfd018611f029ec7dacf419110",
+          "bytes": 1989300,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "mat_mossy_concrete_wall",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 43,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 6,
+        "detail_density": 7,
+        "materials": 7,
+        "wear_and_story": 6,
+        "lighting": 6,
+        "theme_match": 6,
+        "reference_match": 5
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Actual clustered morphology is an improvement but the close still reads partly planar and patterned rather than convincingly volumetric biological growth.",
+        "Atlas and source scan material contrast improve; reference fidelity remains below shipped AAA level. Lighting remains insufficiently convincing as a real established environment.",
+        "Final independent category scores are all below 8; quality acceptance failed even without a new enumerated hard fail.",
+        "True 1024 same-camera review still loses meaningful foliage/surface detail (independent gradient measurement below)."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/mat_mossy_concrete_wall/review.json",
+      "source_root_review_sha256": "c80362613cc677951c52377dd8329a3a0355ad49ffd58a8b6d5dae3471e22aad",
+      "source_final_render_receipt_path": "blender/dot_queue_out/mat_mossy_concrete_wall/candidate_aaa_r6_source/round6_actual/ROUND6_ACTUAL_RECEIPT.json",
+      "source_final_render_receipt_sha256": "b30fc0ba3bebdbb2a0460e54a07c9a1229a29ae97a9c4aa52d31aacf7bd38d14",
+      "screenshots": [
+        {
+          "path": "mat_mossy_concrete_wall/preview_r6_eye_day_2k.png",
+          "source_path": "blender/dot_queue_out/mat_mossy_concrete_wall/candidate_aaa_r6_source/round6_actual/preview_r6_eye_day_2k.png",
+          "sha256": "f6c66d3b28eaa778094e9a842ba87d0bee97435e561433b6c8e4b8934d5cbde6",
+          "bytes": 2474420,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_mossy_concrete_wall/preview_r6_growth_close_day_2k.png",
+          "source_path": "blender/dot_queue_out/mat_mossy_concrete_wall/candidate_aaa_r6_source/round6_actual/preview_r6_growth_close_day_2k.png",
+          "sha256": "12ef5819c5f7cb9e4aa58011ba9362f0d6fa08c2136ad557279984f8c2962897",
+          "bytes": 2498827,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_mossy_concrete_wall/preview_r6_eye_practical_2k.png",
+          "source_path": "blender/dot_queue_out/mat_mossy_concrete_wall/candidate_aaa_r6_source/round6_actual/preview_r6_eye_practical_2k.png",
+          "sha256": "e29326face3ac01fe505058ada1cdd0a1e9d4be49e207fc4254f9000fc955310",
+          "bytes": 2624140,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "mat_rusted_corrugated_metal",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 43,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 7,
+        "detail_density": 6,
+        "materials": 7,
+        "wear_and_story": 6,
+        "lighting": 6,
+        "theme_match": 6,
+        "reference_match": 5
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Dual-source real oxide improved material score, but pale cool steel remains too smooth.",
+        "Sharp saturated chocolate marks read as glossy lacquer instead of layered powdery oxide and dirty, worn steel.",
+        "Reference 10 shutter has more believable bronze-gray material contrast; theme remains too clean-looking.",
+        "True1024 close high-frequency detail loss40.81%; source detail still insufficient for AAA."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/mat_rusted_corrugated_metal/review.json",
+      "source_root_review_sha256": "bfa8f9a57efb15ff2c3e7d332f5342e5d0fab99ab9935aa41bf8d36320a5a6b5",
+      "source_final_render_receipt_path": "blender/dot_queue_out/mat_rusted_corrugated_metal/candidate_corrugated_aaa_r6c_dual_scan_connected_weather/R6_REVIEW_PROOF.json",
+      "source_final_render_receipt_sha256": "a606f32b39393f183f719856c59b932c07ad1186194675639977c812493d7ae7",
+      "screenshots": [
+        {
+          "path": "mat_rusted_corrugated_metal/preview_r6.png",
+          "source_path": "blender/dot_queue_out/mat_rusted_corrugated_metal/candidate_corrugated_aaa_r6c_dual_scan_connected_weather/R6_QUALITY_1920/preview_r6.png",
+          "sha256": "ebde6293038da48a56140f4caaa519d1daae5a622dc2ff99ccfd693d80066620",
+          "bytes": 2546751,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_rusted_corrugated_metal/preview_r6_close.png",
+          "source_path": "blender/dot_queue_out/mat_rusted_corrugated_metal/candidate_corrugated_aaa_r6c_dual_scan_connected_weather/R6_QUALITY_1920/preview_r6_close.png",
+          "sha256": "507bf9c76a2ae6d8fcc7335d88d5afcae1a877a078642248a6207f47969a6eac",
+          "bytes": 2838861,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_rusted_corrugated_metal/preview_r6_raking.png",
+          "source_path": "blender/dot_queue_out/mat_rusted_corrugated_metal/candidate_corrugated_aaa_r6c_dual_scan_connected_weather/R6_QUALITY_1920/preview_r6_raking.png",
+          "sha256": "8f6b357cdc246aa302a2ad92c800c80df6185b12d866ffeede148c78fde02ea9",
+          "bytes": 2685249,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    },
+    {
+      "job_id": "mat_wet_cracked_asphalt",
+      "status": "REJECTED_NOT_AAA",
+      "completed_genuine_rounds": 6,
+      "independent_final_score": 35,
+      "max_score": 70,
+      "category_scores": {
+        "silhouette": 6,
+        "detail_density": 7,
+        "materials": 6,
+        "wear_and_story": 4,
+        "lighting": 4,
+        "theme_match": 4,
+        "reference_match": 4
+      },
+      "hard_fails": [],
+      "independent_final_flaws": [
+        "Ordinary same-camera ACES2 views still read dry, not convincing wet asphalt.",
+        "Insufficient believable weathering and material-story detail for the reference mood.",
+        "Actual 1024 test visibly blurred; independent reviewer measured approximately 68% high-frequency loss.",
+        "Separate physical sun diagnostic gives thin white outlines rather than natural puddle reflection; cannot substitute for main view.",
+        "Every final independent rubric category below 8. No unambiguous enumerated geometry/tiling hard fail identified in final review."
+      ],
+      "source_root_review_path": "blender/dot_queue_out/mat_wet_cracked_asphalt/review.json",
+      "source_root_review_sha256": "87dceb1be99e008881b2f29d858a06a5202a38f0802cda9c279a892b442b71db",
+      "source_final_render_receipt_path": "blender/dot_queue_out/mat_wet_cracked_asphalt/candidate_asphalt_aaa_r6b_exact_fragment_normal/R6_REVIEW_PROOF.json",
+      "source_final_render_receipt_sha256": "e13b21a849365e30413c7dcdef0d3dd8be09683c5f98e19a75e98d81467b29c3",
+      "screenshots": [
+        {
+          "path": "mat_wet_cracked_asphalt/preview_r6.png",
+          "source_path": "blender/dot_queue_out/mat_wet_cracked_asphalt/candidate_asphalt_aaa_r6b_exact_fragment_normal/R6_QUALITY_1920/preview_r6.png",
+          "sha256": "908347bcfcf784c9845212df552d1ec877e47c35533bf6455fc35ba4bc394bbf",
+          "bytes": 3198720,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_wet_cracked_asphalt/preview_r6_close.png",
+          "source_path": "blender/dot_queue_out/mat_wet_cracked_asphalt/candidate_asphalt_aaa_r6b_exact_fragment_normal/R6_QUALITY_1920/preview_r6_close.png",
+          "sha256": "e08e4fcff69ae46eeb43f8710624b33719b18a60573311544aa828ec6e2b525e",
+          "bytes": 3694126,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        },
+        {
+          "path": "mat_wet_cracked_asphalt/preview_r6_raking.png",
+          "source_path": "blender/dot_queue_out/mat_wet_cracked_asphalt/candidate_asphalt_aaa_r6b_exact_fragment_normal/R6_QUALITY_1920/preview_r6_raking.png",
+          "sha256": "7283a88f70ee9ed0dcc763c8471890c94d72b9facda6300e3c8e2d4f8442b8c7",
+          "bytes": 3662003,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "actual_receipt_sha_verified": true,
+          "review_only": true
+        }
+      ]
+    }
+  ]
+}
