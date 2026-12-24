@@ -1,0 +1,307 @@
+{
+  "status": "REJECTED_NOT_AAA_NOT_CANONICAL",
+  "job_id": "prop_game_item_salvage",
+  "round": "R6",
+  "historical_scores_total": [
+    25,
+    28,
+    32,
+    34,
+    35,
+    36
+  ],
+  "scores": {
+    "silhouette": 7,
+    "detail_density": 4,
+    "materials": 6,
+    "wear_and_story": 5,
+    "lighting": 5,
+    "theme_match": 5,
+    "reference_match": 4
+  },
+  "total": 36,
+  "max_total": 70,
+  "required_every_category": 8,
+  "hard_fails_proven_in_final": [],
+  "source_evidence": [
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_ACTUAL_REVIEW_RECEIPT.json",
+      "sha256": "f4cb6b93aa0697367a4f0aaec552cf7fd3baced87fde60a6bf6ecf6b0093343a"
+    },
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_ACTUAL_NATIVE_RECEIPT.json",
+      "sha256": "1aaddbde7fb54bd4d20ac7a0dbf765c35c81cbdaa4b41f19d9f6f883ba1f0c2e"
+    },
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_ACTUAL_MATERIAL_PIXEL_PROOF.json",
+      "sha256": "91d898b39c5c3add10e0e5065c692005a05f2334467d8987df394f97750bcc1f"
+    },
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1_ACTUAL_MATERIAL_RECEIPT.json",
+      "sha256": "a4e25ec82df2957bae23512f0bc033e3047d11d55dd8f0fdc98840f8ac624cd3"
+    },
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_ACTUAL_COMPARE_RECEIPT.json",
+      "sha256": "3f34e3a8039f7411a86595030489594cd631f971dc541b4df1f556e415c3bc96"
+    },
+    {
+      "path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/INDEPENDENT_REVIEW_R6.md",
+      "sha256": "42fd37c4dae83de77b218a0ea5115fb61d26f4d98c8bad66a6b36e007c061b18"
+    }
+  ],
+  "source_independent_visual_verification": {
+    "all_current_1920_pngs": 25,
+    "all_prior_r5_1920_pngs": 25,
+    "genuine_2k": 15,
+    "true_1024": 10,
+    "actual_comparison_boards": 120,
+    "same_camera_lighting": true,
+    "independent_material_map_checks": 64,
+    "actual_frame_channel_bindings": 220,
+    "native_meshes": 13,
+    "native_triangles": 10588,
+    "actual_native_strict_pass": true,
+    "not_art_pass": true,
+    "review_note": "Fixed neutral material review, no staged asset credit. Filenames historically retain r1 label but actual candidate receipt proves R6."
+  },
+  "gallery_whitelist_count": 7,
+  "gallery_png_bytes": 11843437,
+  "files": [
+    {
+      "file": "preview_r1_scrap_macro_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_scrap_macro_2k.png",
+      "fictional_item": "scrap",
+      "view": "macro",
+      "sha256": "689401e6e434991805747ea1ee0007dd51863f1e119c7e82826bc10619b88ffb",
+      "bytes": 1689779,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 225,
+      "camera": {
+        "kind": "macro",
+        "camera": [
+          0.3499999940395355,
+          -0.47999998927116394,
+          0.3199999928474426
+        ],
+        "camera_rotation": [
+          1.1137243509292603,
+          -6.052127332623058e-08,
+          0.6300339102745056
+        ],
+        "lens": 59.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "e8b8d29947d7fd7aa1a503eec09f22076cdec44aff34785d9af8ce6f055f4511",
+      "prior_r5_actual_frame_sha256": "b415b1204865a06a9a29af99c6b3ed56c010ca9372d6f828f77be5b87a66becb"
+    },
+    {
+      "file": "preview_r1_mechanical_parts_macro_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_mechanical_parts_macro_2k.png",
+      "fictional_item": "mechanical_parts",
+      "view": "macro",
+      "sha256": "c3a1bc0ebd0dd7cf23b83a6edfa0b552d47c7c52654a04ffb6ef07f8366d4092",
+      "bytes": 1735345,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 231,
+      "camera": {
+        "kind": "macro",
+        "camera": [
+          0.3499999940395355,
+          -0.47999998927116394,
+          0.3199999928474426
+        ],
+        "camera_rotation": [
+          1.1235305070877075,
+          5.3627250196086607e-08,
+          0.6300339102745056
+        ],
+        "lens": 59.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "1021e451a51587d3874b3d91f6df11a26aa4a8bfa0ba36734be00843c854343b",
+      "prior_r5_actual_frame_sha256": "9a5ba0032bebad4ea80ac242ee7144fa8c736c3e076609730b74aef1d6246570"
+    },
+    {
+      "file": "preview_r1_electronics_board_bundle_macro_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_electronics_board_bundle_macro_2k.png",
+      "fictional_item": "electronics_board_bundle",
+      "view": "macro",
+      "sha256": "c68cacbc36aa42468f430ddf8af8a76e73da83a84ac84c933bc472ea72511071",
+      "bytes": 1663172,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 222,
+      "camera": {
+        "kind": "macro",
+        "camera": [
+          0.3499999940395355,
+          -0.47999998927116394,
+          0.3199999928474426
+        ],
+        "camera_rotation": [
+          1.1124238967895508,
+          1.296079688017926e-09,
+          0.6300339102745056
+        ],
+        "lens": 59.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "6a646e3c7f1274fa7b746aef1a3d00f0da441c228a633ef394e9d8b3166846d1",
+      "prior_r5_actual_frame_sha256": "a8843a9f09c3893577997a76218e9ad2c97350ba7c6b2a0edfd944428f97bce6"
+    },
+    {
+      "file": "preview_r1_power_cell_macro_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_power_cell_macro_2k.png",
+      "fictional_item": "power_cell",
+      "view": "macro",
+      "sha256": "d3565842bc52d58d79d5b7cd4ed9f47f21bd56cc285707f014f92699769dbdf1",
+      "bytes": 1659090,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 222,
+      "camera": {
+        "kind": "macro",
+        "camera": [
+          0.3499999940395355,
+          -0.47999998927116394,
+          0.35499998927116394
+        ],
+        "camera_rotation": [
+          1.1495171785354614,
+          2.1938777905461393e-08,
+          0.6300338506698608
+        ],
+        "lens": 59.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "d8b6ea9e8f50433b6667c8e02f440b8daa1b2f5be8b1d7a261fb029c58aacf4f",
+      "prior_r5_actual_frame_sha256": "8a227bfd891967800fe034896004792dcc8d2b19d44510ac822ae56b377161e0"
+    },
+    {
+      "file": "preview_r1_bioflesh_pouch_macro_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_bioflesh_pouch_macro_2k.png",
+      "fictional_item": "bioflesh_pouch",
+      "view": "macro",
+      "sha256": "46384a1c914f65ca872691759081c7f35d6b6c5a548de2512d7a93c642bd9b64",
+      "bytes": 1723575,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 230,
+      "camera": {
+        "kind": "macro",
+        "camera": [
+          0.3499999940395355,
+          -0.47999998927116394,
+          0.3199999928474426
+        ],
+        "camera_rotation": [
+          1.1307812929153442,
+          1.8460326600688859e-09,
+          0.6300339102745056
+        ],
+        "lens": 59.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "940201b6ee34a1447b1dcc4aa4f19afca87ce338004a2c8d86bf6d7e302b3f61",
+      "prior_r5_actual_frame_sha256": "a65c0d230afec8fa38f602125a0db1ff9820be445861b646b1ce00c2e86d5319"
+    },
+    {
+      "file": "preview_r1_electronics_board_bundle_eye_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_electronics_board_bundle_eye_2k.png",
+      "fictional_item": "electronics_board_bundle",
+      "view": "eye",
+      "sha256": "76495443c9e83f2fbc520cfa3cc24bb6c627ec95ec458416cb0304e43c0f21c2",
+      "bytes": 1664969,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 222,
+      "camera": {
+        "kind": "eye",
+        "camera": [
+          0.3499999940395355,
+          -0.6700000166893005,
+          1.649999976158142
+        ],
+        "camera_rotation": [
+          0.435844749212265,
+          -2.852628533389634e-08,
+          0.48139727115631104
+        ],
+        "lens": 112.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "6a646e3c7f1274fa7b746aef1a3d00f0da441c228a633ef394e9d8b3166846d1",
+      "prior_r5_actual_frame_sha256": "37c7ce4ddb9e7f1f3c9a3a5f0df89d32537c622cfe1b124e7aaa3155a60a7c44"
+    },
+    {
+      "file": "preview_r1_bioflesh_pouch_eye_2k.png",
+      "source_path": "blender/dot_queue_out/prop_game_item_salvage/candidate_salvage_r6_weathered_fracture_cloth_source/R1B_QUALITY_1920/preview_r1_bioflesh_pouch_eye_2k.png",
+      "fictional_item": "bioflesh_pouch",
+      "view": "eye",
+      "sha256": "04d8cc2bb1a8fdc2841d2b140116883e85bd6ef8fc26994101ba6fd74182383c",
+      "bytes": 1707507,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "material_resolution": "2k",
+      "png_crc_chunks_verified": 228,
+      "camera": {
+        "kind": "eye",
+        "camera": [
+          0.3499999940395355,
+          -0.6700000166893005,
+          1.649999976158142
+        ],
+        "camera_rotation": [
+          0.43903544545173645,
+          4.155076283041126e-09,
+          0.48139724135398865
+        ],
+        "lens": 112.0,
+        "view": "ACES 2.0",
+        "actual_cycles_seed": 101,
+        "actual_samples": 48
+      },
+      "native_source_identity_sha256": "940201b6ee34a1447b1dcc4aa4f19afca87ce338004a2c8d86bf6d7e302b3f61",
+      "prior_r5_actual_frame_sha256": "454d797fcc443407d1ed3d1406849f6540e69ae4c946487610539882fd9f8031"
+    }
+  ],
+  "exclusions": [
+    "No user reference images or reference comparison boards.",
+    "No asset files, source code, canonical changes or existing gallery edits.",
+    "No functional systems or mechanism design."
+  ]
+}
