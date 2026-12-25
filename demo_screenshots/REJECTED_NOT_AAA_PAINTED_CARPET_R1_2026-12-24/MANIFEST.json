@@ -1,0 +1,247 @@
+{
+  "status": "REJECTED_NOT_AAA_INTERIM_R1_VISIBLE_TILING_HARD_FAIL",
+  "base_commit": "276b59d4795a984460091eedb7846c49a93beca0",
+  "round": 1,
+  "categories": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "scores": {
+    "painted": [
+      6,
+      4,
+      4,
+      5,
+      3,
+      5,
+      3
+    ],
+    "carpet": [
+      6,
+      7,
+      6,
+      3,
+      3,
+      4,
+      3
+    ]
+  },
+  "total_scores": {
+    "painted": 30,
+    "carpet": 32
+  },
+  "hard_fails": {
+    "painted": [
+      "visible tiling of distinctive repeating damage motifs"
+    ],
+    "carpet": [
+      "visible tiling of conspicuous repeating olive bands and clumps for this non-patterned ruined-carpet brief"
+    ]
+  },
+  "screenshot_count": 10,
+  "screenshot_bytes": 22096506,
+  "files": [
+    {
+      "gallery_path": "painted/preview_eye_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/preview_eye_2048.png",
+      "sha256": "5a038484b17f90272270368f572985bcc2e8e529cbcb812eec6c73b59e6bce41",
+      "bytes": 1989234,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "painted/preview_macro_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/preview_macro_2048.png",
+      "sha256": "e4ea3828764744ee2cece14902b7f71f24b745a006941783ba2781831641b3ac",
+      "bytes": 1698139,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "painted/preview_raking_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/preview_raking_2048.png",
+      "sha256": "f0c568633503fb3ecfeda88afd8acbfe1d9db3faa6c0f0227cbd9f3650b5b832",
+      "bytes": 1880319,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "painted/preview_repeat_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/preview_repeat_2048.png",
+      "sha256": "144aea6576ded6fde16fc4c60d5eecdfd8879e4c963bc675d750ac7bd7ca10a6",
+      "bytes": 1909365,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "painted/preview_wide_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/preview_wide_2048.png",
+      "sha256": "b1f4bb5c4f3aef8df1d03684f67dc280f292939e3628d2f423350158f55758d3",
+      "bytes": 1857956,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "carpet/preview_eye_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/preview_eye_2048.png",
+      "sha256": "e24e52a0b78b916294d1a0046bccc4c5967eda27ea1d1157f3e037449368f673",
+      "bytes": 2627784,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "carpet/preview_macro_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/preview_macro_2048.png",
+      "sha256": "a601bc33c633082169c27b191481f065f01468b248f49e63ce40a76500e4ca3d",
+      "bytes": 2597745,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "carpet/preview_raking_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/preview_raking_2048.png",
+      "sha256": "a6832c2bdc44f238672fa6ce0741177151f52bc5e0d8665adff99059d1094d8d",
+      "bytes": 2539321,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "carpet/preview_repeat_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/preview_repeat_2048.png",
+      "sha256": "5d09bfa610e33d2631a29a72d693758d4061d0d41346b80859ebbe205ce76382",
+      "bytes": 2553202,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    },
+    {
+      "gallery_path": "carpet/preview_wide_2048.png",
+      "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/preview_wide_2048.png",
+      "sha256": "9be32cb4676f21e9c60dd9afcff1f25524a4f4c8e185dd8cdcd43abe8fa0ffab",
+      "bytes": 2443441,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "maps": "actual production 2048",
+      "status": "REJECTED_NOT_AAA_R1_VISIBLE_TILING_HARD_FAIL"
+    }
+  ],
+  "evidence_origin_hashes_only": {
+    "painted": [
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/INDEPENDENT_REVIEW_R1.md",
+        "sha256": "4b10e4fc1ba7d667d53b641b3086decfd520f96cfdab5a236763bc5ceb833efb",
+        "bytes": 4927
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/candidate_painted_scan_r1c_cpu_source/NATIVE.json",
+        "sha256": "8d04709017b53e229322f564a3fb40c8aea82b05318b97d41e525548ba0bf3ee",
+        "bytes": 4431
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/candidate_painted_scan_r1c_cpu_source/PIXELS.json",
+        "sha256": "846f671091c6a33856364d9da867875897de8901c956e8a80aa4db499477ab49",
+        "bytes": 2262
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/candidate_painted_scan_r1c_cpu_source/ACTUAL_MAPS.json",
+        "sha256": "6d4367616e0c8032e48ab34d3f66853b63615846bb7ffd1e225206f923eda7c3",
+        "bytes": 3421
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/ACTUAL_ORIGIN_REPLAY.json",
+        "sha256": "bc1cb29a3a9a6028841bca1c48841c88e70067e1cc79b45eb70d22652be968e2",
+        "bytes": 5339
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/REVIEW.json",
+        "sha256": "04688a8933dfa7e0f623e9b6b84f465e376810c515f94126c314b5e23bff5822",
+        "bytes": 40621
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_painted_metal_panel_worn/r1e_review/REVIEW/COMPARE.json",
+        "sha256": "5c1c0015ea7b8a7b71da9fcccd76da922261341129cd334d61dae121b8301738",
+        "bytes": 6521
+      }
+    ],
+    "carpet": [
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/INDEPENDENT_REVIEW_R1.md",
+        "sha256": "60e4b14a3a05d9c4387beedd59f19f42dcc228ffd473ebbcd04cec18225131b2",
+        "bytes": 5183
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/candidate_carpet_scan_r1c_cpu_source/NATIVE.json",
+        "sha256": "5e0f02982eb224e666b328ee59017dbbaa5208b4d44763724e048336477fa535",
+        "bytes": 4575
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/candidate_carpet_scan_r1c_cpu_source/PIXELS.json",
+        "sha256": "705ce9e49a3c00c9855645580c69279e77bc1e73c90bc2f641869723e6584090",
+        "bytes": 2256
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/candidate_carpet_scan_r1c_cpu_source/ACTUAL_MAPS.json",
+        "sha256": "0e6a434d21d69b212784c2b97a22754a4f585abd75bba766163299622be78082",
+        "bytes": 3506
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/ORIGIN_REPLAY.json",
+        "sha256": "6cb7ff7d7d3c46cb56236eb3ca121ef38b6994afa69df54da60b045001b397b1",
+        "bytes": 822
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/REVIEW.json",
+        "sha256": "051543eb0c6dbd4aeea172fb5370f4d9a67a0216a1d3b43d4b041fdb5a45354b",
+        "bytes": 37988
+      },
+      {
+        "origin_repo_path": "blender/dot_queue_out/mat_fabric_mold_carpet/r1e_review_only/review_attempts/8dbb67890870408799aac50ad2533eb9/COMPARE.json",
+        "sha256": "8b93d7329a8d0d2b50fe6a43513c7daa1f4eb5516a91c6d05a188d83c18a6fa2",
+        "bytes": 3518
+      }
+    ]
+  },
+  "excluded": "raw user reference images, comparison boards, diagnostic exposures, canonical assets, old gallery edits"
+}
