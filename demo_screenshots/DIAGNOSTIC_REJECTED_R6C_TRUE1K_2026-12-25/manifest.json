@@ -1,0 +1,91 @@
+{
+  "state": "DIAGNOSTIC_REJECTED_NOT_AAA",
+  "source": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/DIAGNOSTIC",
+  "actual_diagnostic_receipt_sha256": "878ab5567895e033b88ebfa39e3fa9d1a3125401b9d9406f63c6f667b2345993",
+  "actual_native_sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3",
+  "actual_1k_pixel_replay_sha256": "022bc80f9298e7e6f3247b67ae46381a460813c7f44f2bfd5a9695fc29bb8ce9",
+  "files": [
+    {
+      "file": "preview_r6_street_canyon_forward_1024.png",
+      "sha256": "499eb5eaf25078d17a0ba05ddb1085553a78413f09b886318f41a8f5324e7cce",
+      "bytes": 1695066,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "c0edddf963779db6a4f6044d92cc838c2efe2d708c8cdfd45bad49007f9436f5"
+    },
+    {
+      "file": "preview_r6_street_canyon_reverse_1024.png",
+      "sha256": "b546f1ff3d51b7653dcd199b61ff6e7f93eb537f4e1d590c1a3c2ec8d52c2af8",
+      "bytes": 1828753,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "4c7a8c8b34bc4d6ab96a2f9f0a2890cd4113d0c38b05e6035b7cec1ac0ba230b"
+    },
+    {
+      "file": "preview_r6_rooftop_1024.png",
+      "sha256": "d87995568a67f219c35e64cf78ee75f921a18b087f6cff63d5c79b0690c3f79e",
+      "bytes": 2037290,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "774afcb91926040dab87a8ffc77aa25306fefa2538ea6c1fcaaf8f9d5fc17e12"
+    },
+    {
+      "file": "preview_r6_gutter_fallback_1024.png",
+      "sha256": "b15681f637847b9f8b72c7e7d5e827018fb6c563546a5abf63d123740a4561a6",
+      "bytes": 2016979,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "77061180fd16b3a233e066def7f58eade996e82e16e1d456d7495b103b84c386"
+    },
+    {
+      "file": "preview_r6_gutter_optical_1024.png",
+      "sha256": "2581ccf83b3a52111547f05ea3d55f9c52e1a8e4f70b583ca3545bb85e6b47ea",
+      "bytes": 1997168,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "8c1afc9b31912900f31c4a2e1eb931119a59b25d643ec75923fb3a2dc16116ec"
+    },
+    {
+      "file": "preview_r6_vestibule_off_1024.png",
+      "sha256": "633882058156ead7b812305c9901cd871e70ee4c1cb6c24c0d9c41a1aac8dcd4",
+      "bytes": 1099583,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "81c54af780a6f2630ae470b9c2f46b7e61b666e33d6baea7fc51422c87036092"
+    },
+    {
+      "file": "preview_r6_vestibule_on_1024.png",
+      "sha256": "5e8b57a57b59a07390c2ecf49b41e56e2cb4e89e9e50cc90f20f4ebe61accb2b",
+      "bytes": 1879575,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "0496b8cf2034ad72e91e45f68f0b22f8c88b32d04bfee92f08c8edb5f3b5e89f"
+    },
+    {
+      "file": "preview_r6_T_corner_1024.png",
+      "sha256": "79e4b662b09b7c251cdc29a19beec07c02b5b5d0f7b1d0546be4971b2487b1a6",
+      "bytes": 1840530,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "d1333de194735ceb9904dff365dd0b84e52822079108a25ac5335c361ef67a7a"
+    }
+  ],
+  "scope": "Eight true-1K material diagnostic renders at genuine 1920x1080; NOT full review, no runtime water claim, no AAA approval",
+  "independent_critique_sha256": "8c365d59c996f97188219fceb28a6f9eafb55b889b509bdfcf5cb9515f1e3dfd"
+}

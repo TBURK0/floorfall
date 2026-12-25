@@ -1,0 +1,154 @@
+{
+  "asset": "R6C urban-depth connected alley prototype, Rowhouse source family",
+  "created_utc": "2026-12-25T06:10:07.586625+00:00",
+  "diagnostic": {
+    "binding": {
+      "bytes": 16765,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/ACTUAL_NATIVE_BINDING.json",
+      "sha256": "2e4793e7433d48869078a97687dbc6ad755e9138ce900eec52051a66ada8f851"
+    },
+    "binding_state": "EXACT_ACTUAL_R6_NATIVE_BOUND_FOR_DIAGNOSTIC_NOT_ART",
+    "candidate": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source",
+    "expected_frames": 8,
+    "expected_true1K_texture_role_channels": 52,
+    "native_pixel_sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad",
+    "native_receipt_sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3",
+    "plan": {
+      "bytes": 171983,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/DIAG_SOURCE_PLAN.json",
+      "sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded"
+    },
+    "scope": "Actual bound true1K diagnostic only: 8 actual 1920 frames planned, exact historical and new fixed cameras, optical water comparison only gutter pair and owned pale marker comparison only vestibule pair; no 2K image loads, no full review/AAA.",
+    "script": {
+      "bytes": 31493,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/native_r6_diag_true1k.py",
+      "sha256": "3c2db89a2b6c260b186973f40e88fada31f53374e5b63fb92e166e5152f93e21"
+    },
+    "state_at_checkpoint": "EXACT_NATIVE_BOUND_GPU_DIAGNOSTIC_PENDING_COMPLETE_RECEIPT_NO_ART_JUDGMENT"
+  },
+  "exact_anchors": [
+    {
+      "bytes": 10745308,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/ACTUAL_NATIVE.json",
+      "sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3"
+    },
+    {
+      "bytes": 46223,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/ACTUAL_PIXELS.json",
+      "sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad"
+    },
+    {
+      "bytes": 2769356,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/portable/facade.fbx",
+      "sha256": "292610cee7b54f55bd48f182222beb326839a3044cf6ee5a3e5286e2bdfa099d"
+    },
+    {
+      "bytes": 181883,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/NATIVE_RUNNER_PLAN.json",
+      "sha256": "747bc3efc044dcecebcd4bacfe2113887b5afb5c67eac74137ad89ff3f8d067b"
+    },
+    {
+      "bytes": 21659,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/native_urban_depth.py",
+      "sha256": "b4e2f3bdc223e7d95cdd861d99135efc19bfe2609926532c6ac3e9d2f5c4cec3"
+    },
+    {
+      "bytes": 52328,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/MATERIAL_SOURCE_PLAN.json",
+      "sha256": "0c307a8b227d77f8151221f05e15c90fc3d3978a2ccecdcfaf02b94c6c146cdb"
+    },
+    {
+      "bytes": 4496093,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_GEOMETRY_PROOF.json",
+      "sha256": "1754acccdb90277f6b055af74a51c7866d542172d8b956dac0cef231aa1390d6"
+    },
+    {
+      "bytes": 634106,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CHUNK_PROOF.json",
+      "sha256": "99ade9db814f0e1e5f7742f99662b0b2eb92d9cadf9b22c310a99382e59f6fa5"
+    },
+    {
+      "bytes": 35015,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_RAY_PREFLIGHT_FINAL_SEAMED.json",
+      "sha256": "6472325c2e6a4518d7103a9169f4cae35dc6d1f389e0a7e1f75c26991ab79994"
+    },
+    {
+      "bytes": 6092,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CAMERA_PLAN.json",
+      "sha256": "4a079e0c0034eab4f3363a3d94bc9ecdb55fe5684b7036205a3095b8f4e81d4e"
+    },
+    {
+      "bytes": 11381,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/RECONSTRUCTED_ORDER_RECOVERY.json",
+      "sha256": "c78bd41ccde6cc13e98d40a7c0b827622d6f9120eeb2f61eb71f96a23c6cfa98"
+    },
+    {
+      "bytes": 16765,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/ACTUAL_NATIVE_BINDING.json",
+      "sha256": "2e4793e7433d48869078a97687dbc6ad755e9138ce900eec52051a66ada8f851"
+    },
+    {
+      "bytes": 171983,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/DIAG_SOURCE_PLAN.json",
+      "sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded"
+    },
+    {
+      "bytes": 31493,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/native_r6_diag_true1k.py",
+      "sha256": "3c2db89a2b6c260b186973f40e88fada31f53374e5b63fb92e166e5152f93e21"
+    }
+  ],
+  "native_actual_state": "ACTUAL_NATIVE_PORTABLE_PASS_NOT_ART",
+  "portable_index": {
+    "FBX": {
+      "bytes": 2769356,
+      "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/portable/facade.fbx",
+      "sha256": "292610cee7b54f55bd48f182222beb326839a3044cf6ee5a3e5286e2bdfa099d"
+    },
+    "PNG_count": 104,
+    "actual_count": 105,
+    "all_105_names_and_byte_sizes_rechecked_at_checkpoint": true,
+    "bulk_hash_recompute_not_repeated_here": true,
+    "directory": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/portable",
+    "exact_binding_receipt_matches_native_index": true,
+    "exact_hash_index": "ACTUAL_NATIVE.json actual_portable_105_files and identical ACTUAL_NATIVE_BINDING.json portable_exact_files"
+  },
+  "prior_checkpoint_preserved": {
+    "bytes": 17951,
+    "path": "agent-system/dot-queue/technical_checkpoints/2026-12-25_native_and_maps_checkpoint/TECHNICAL_CHECKPOINT.json",
+    "sha256": "791fe5594fb279ed8eb8f69b15f0fb7b1673cbdfcf7fb73696bcb8e64e95295e"
+  },
+  "restore_notes": "Keep earlier R6/R6B failures and partial checkpoint unchanged. Restore exact R6C source candidate and complete portable directory via its 105-entry hash index; verify all bytes before any reuse. Keep native receipt/pixel proof and diagnostic binding together. Existing actual native technical PASS only, no canonical job promotion; diagnostic renders must finish, actual receipt/hash and independent visual critique remain pending. No bulky artifact duplicate copy, no git staging/commit/push.",
+  "source_candidate": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source",
+  "state": "LOCAL_TECHNICAL_CHECKPOINT_R6C_NATIVE_PASS_NOT_ART_APPROVAL",
+  "supersedes_only_R6C_partial_entry": true,
+  "technical_scope": {
+    "actual_208_cpu_cache_release_events": 208,
+    "actual_material_role_channel_pairs": 52,
+    "actual_positive_contact_pairs": 6309,
+    "actual_same_prism_point_outside_nonfloor_solids": 3,
+    "actual_separate_basin_water_seats": 2,
+    "actual_source_fresh_complete_identity_equal": true,
+    "actual_source_fresh_reconstructed_geometry_equal": true,
+    "all_imported_strength_exact": true,
+    "all_old_protected_routes_clear": true,
+    "chunks": 485,
+    "cross_street_width_m": 3.38,
+    "fresh_shader_roles": 13,
+    "fresh_water_IOR_not_preserved_no_transmission_claim": true,
+    "lane_width_m": 4.6,
+    "max_chunk_triangles": 8136,
+    "native_water_opaque_portable_fallback": true,
+    "new_continuous_route_proofs": 3,
+    "no_runtime_optical_or_walkable_upper_or_city_AAA_claim": true,
+    "only_visible_owned_fixture": true,
+    "physical_pale_lens_and_receiver": {
+      "lens": "R6_Lantern_pale_lens",
+      "receiver": "Return_right_front_wall"
+    },
+    "physical_parts_reconstructed": 2114,
+    "source_shader_roles": 13,
+    "street_length_m": 26.090000858306887,
+    "total_triangles": 101284
+  }
+}
