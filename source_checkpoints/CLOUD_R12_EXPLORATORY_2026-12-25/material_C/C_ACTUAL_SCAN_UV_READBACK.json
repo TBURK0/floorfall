@@ -1,0 +1,535 @@
+{
+  "state": "ACTUAL_C_SCAN_SHADER_AND_BASE_MESH_METRIC_UV_NOT_ART_NOT_NATIVE",
+  "source_manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+  "source_B_blend_sha256": "8e965e1f5c7c989a9dc21fe632633fe48284c85b754c46ed3ccbdb05b906d16f",
+  "exact_B_camera_daylight": {
+    "camera_matrix": [
+      [
+        0.9029497504234314,
+        -0.0076073878444731236,
+        0.42967885732650757,
+        2.549999952316284
+      ],
+      [
+        0.42974618077278137,
+        0.015984103083610535,
+        -0.9028082489967346,
+        -5.650000095367432
+      ],
+      [
+        -1.8777077670506515e-08,
+        0.9998432993888855,
+        0.01770208775997162,
+        1.6699999570846558
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 43.0,
+    "sun_matrix": [
+      [
+        0.800000011920929,
+        0.40623387694358826,
+        -0.4415586292743683,
+        -3.0
+      ],
+      [
+        -0.6000000238418579,
+        0.5416452288627625,
+        -0.5887448191642761,
+        -4.0
+      ],
+      [
+        3.346394450431944e-08,
+        0.7359310388565063,
+        0.6770564913749695,
+        6.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sun_energy": 1.149999976158142,
+    "sun_angle": 0.6632251143455505,
+    "world_bg": [
+      0.6600000262260437,
+      0.7400000095367432,
+      0.800000011920929,
+      1.0
+    ],
+    "world_strength": 0.47999998927116394,
+    "exposure": 0.0,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "resolution": [
+      1920,
+      1080,
+      100
+    ]
+  },
+  "actual_image_roles": [
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "bytes": 2424125,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "bytes": 20920964,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "bytes": 7106481,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "metal",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    }
+  ],
+  "actual_material_roles": [
+    {
+      "material": "Cast concrete | weathered warm grey",
+      "asset": "concrete_slab_wall_02",
+      "metric_repeat_m": 2.1,
+      "B_causal_mask_nodes_preserved": true,
+      "albedo": "actual scan input to localized B stain",
+      "roughness": "actual scan input to localized B delta",
+      "normal": "GL tangent scan input to B aggregate bump",
+      "metallic": "exact dielectric zero"
+    },
+    {
+      "material": "Precast patch | pale mottled cement",
+      "asset": "concrete_slab_wall_02",
+      "metric_repeat_m": 2.1,
+      "B_causal_mask_nodes_preserved": true,
+      "albedo": "actual scan input to localized B stain",
+      "roughness": "actual scan input to localized B delta",
+      "normal": "GL tangent scan input to B aggregate bump",
+      "metallic": "exact dielectric zero"
+    },
+    {
+      "material": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "B_local_coat_loss_nodes_preserved": true,
+      "albedo": "actual scan input to original localized B edge/wear mask",
+      "roughness": "actual scan input to localized B delta",
+      "metallic": "actual noncolor map through B localized loss/bare metal math",
+      "normal": "GL tangent scan under B paint loss bump"
+    },
+    {
+      "material": "B access leaf | chipped coating at actual door perimeter",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "B_local_coat_loss_nodes_preserved": true,
+      "albedo": "actual scan input to original localized B edge/wear mask",
+      "roughness": "actual scan input to localized B delta",
+      "metallic": "actual noncolor map through B localized loss/bare metal math",
+      "normal": "GL tangent scan under B paint loss bump"
+    }
+  ],
+  "actual_mesh_uv": [
+    {
+      "name": "Real panel: left cast",
+      "source_role": "Cast concrete | weathered warm grey",
+      "asset": "concrete_slab_wall_02",
+      "metric_repeat_m": 2.1,
+      "offset_uv": [
+        0.22,
+        0.14
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.977963017818496e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Real panel: middle cast",
+      "source_role": "Cast concrete | weathered warm grey",
+      "asset": "concrete_slab_wall_02",
+      "metric_repeat_m": 2.1,
+      "offset_uv": [
+        0.22,
+        0.14
+      ],
+      "base_face_edge_count": 48,
+      "worst_absolute_uv_metric_error_m": 1.5705728584336498e-07,
+      "minimum_tangent_basis_right_handed_dot": 0.9999999701976776,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Real panel: right repair lower",
+      "source_role": "Precast patch | pale mottled cement",
+      "asset": "concrete_slab_wall_02",
+      "metric_repeat_m": 2.1,
+      "offset_uv": [
+        0.51,
+        0.32
+      ],
+      "base_face_edge_count": 48,
+      "worst_absolute_uv_metric_error_m": 2.8757970138570954e-07,
+      "minimum_tangent_basis_right_handed_dot": 0.9999999701976776,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Folded housing left",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.0456954724347156e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Folded housing right",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.0456954724347156e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Folded housing top",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.0837208486158545e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Folded housing bottom",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.0837208486158545e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Cabinet hinged access door",
+      "source_role": "B access leaf | chipped coating at actual door perimeter",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.1,
+        0.23
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.1203879735077749e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "vent left",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.21147641030106e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "vent right",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.21147641030106e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "vent bottom",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2127089576985384e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "vent top",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2127089576985384e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 00",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 01",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 02",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 03",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 04",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 05",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.2315009267904742e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Vent angled louver 06",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 1.7481436802302408e-07,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Hood wall flange",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 2.9103840407107562e-08,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Sloped steel rain hood",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 5.386245948563184e-08,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    },
+    {
+      "name": "Hood folded drip edge",
+      "source_role": "Cabinet oxide edge | desaturated coated steel",
+      "asset": "rusty_metal_04",
+      "metric_repeat_m": 2.0,
+      "offset_uv": [
+        0.42,
+        0.16
+      ],
+      "base_face_edge_count": 24,
+      "worst_absolute_uv_metric_error_m": 0.0,
+      "minimum_tangent_basis_right_handed_dot": 1.0,
+      "bevel_generated_faces_not_independently_measured": true
+    }
+  ],
+  "no_maps_rewritten": true,
+  "no_2K_derivative_or_1K_claim": true,
+  "original_external_source_folder_required": true,
+  "same_B_geometry_modifiers": true,
+  "retained_procedural_upper_repair": "Real panel: right upper cast",
+  "base_mesh_uv_not_evaluated_bevel_gate": true
+}

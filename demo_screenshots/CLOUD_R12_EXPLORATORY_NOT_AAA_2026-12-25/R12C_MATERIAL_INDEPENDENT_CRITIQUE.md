@@ -1,0 +1,32 @@
+# Independent R12 C material macro critique — real scan progress, not approval
+
+**Verdict: REJECT as a production look; retain genuine scan input and bounded physical details.** Diagnostic only, not native/FBX/queue/AAA. Independent view of actual matched 1920 × 1080 B and C RGB8 PNGs: B `cd9b55bb00a6fb305e6883b8ee41ae57110f58cf0dc1e064f2df56acaf3faca5`, 2,497,998 B/321 valid PNG chunks; C `24d8e654069b2d734428d3bd082e4c96ffa89f64d6a19916bb0ffd2a34ceb2b5`, 2,808,532 B/359 valid chunks. C actual receipt `6c7b5a620c76abb244e51c5aa03d039f536f55b45a1b233ffb7f124a23c0ae33`; actual source UV readback `bc8d881b749117478a6368d170ea068b14d26a053d2a7e3fef52eb86f9f16518`. Receipt reports natural CPU exit0, 64 samples, no denoising, original B geometry/camera/daylight. Original seven CC0 files pinned by source manifest `b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6`. Actual base UV readback reports 22 meshes,576 edges, worst metric edge error 2.876e-7m and min handedness dot .9999999702; no evaluated bevel tangent/export/engine gate. Visually judge reference board's worn close-range architectural metal/concrete, not matching a specific photographed object.
+
+## Measured fixed image changes
+
+Manual rectangle x0,y0,x1,y1 (exclusive), RGB8 luma round(.299R+.587G+.114B). Std is luma contrast, not roughness measurement. Delta uses maximum channel difference; not semantic segmentation. Whole median91→82, contrast std36.52→41.24, 65.679% pixels >2 and 29.584% >16, while unchanged regions below are near invariant.
+
+| Region | Rectangle | median B→C | std B→C | >16 delta % |
+|---|---|---:|---:|---:|
+| Former upper concrete |650,300,760,520|92→90|3.63→15.23|19.702|
+| Lower wall|650,920,760,1000|79→79|3.99→12.90|20.341|
+| Retained plain upper repair|1120,50,1300,150|92→92|4.11→4.15|0|
+| Cabinet door core|1120,570,1290,700|75→61|4.14→20.86|66.407|
+| Upper cabinet oxide edge|1010,541,1030,580|69→39|11.50→11.09|90.641|
+| Louver sample|1110,347,1300,364|98→25|34.97→15.75|84.954|
+| Runoff right below cabinet|1460,785,1500,950|53→44|14.23→11.88|22.045|
+| Left joint notch|790,555,812,614|39→39.5|33.53→33.06|0|
+| Lower anchor zone|1740,871,1820,944|95→90|12.02→15.12|10.668|
+
+## Actual visual judgment
+
+1. **C is substantially better at mineral and oxide scale.** Rust islands have an irregular edge and discontinuous remnants of blue-gray old paint rather than B's smooth soft orange airbrush. Actual material variation separates weathered cabinet from mineral wall and the retained upper panel. Cabinet door core median RGB [68,78,77]→[65,61,55], and the rust edge [70,70,65]→[53,35,24]. The thin bright remnants of paint and warm brown corrosion are more credible than B's homogeneous cover; not proof of correct metalness/roughness response in the runtime.
+2. **Major concrete theme risk.** Genuine cast-concrete source is not brick. However the horizontal near-identical dark seam rows and periodic pale vertical streaks read like stacked masonry or planks when the entire wall is covered, especially at left and far right. The identical cast pattern repeats on apparently monolithic concrete and doesn't align with every actual macro joint/pier. The GRC/board formwork is plausible only on specifically designed cast/precast zones, not as default for all brutalist architecture. Upper-right retained control proves less artificial visual mass but remains overly clean/flat; replace with a distinct genuine joint-free cast scan, and reserve the striped source for broad real cast bands where direction and period make architectural sense. No brick anywhere.
+3. **Too much corrosion across all metal.** The fan slats have all become dark rust with near-identical bright exposed remnants; the louver slice now median25 vs98 and loses distinct plane structure even though geometry remains. Housing, door, lips, brackets and ventilation slats have different exposure histories and should not share the same severe material uniformly. Keep severe oxide at rain-exposed upper lip, old leaf, fasteners and drainage point; assign distinct matte surviving coated galvanized/repair metal to selected recessed slats and protected surfaces. Maintain real corrosion transition as rough dielectric oxide vs exposed substrate, not indiscriminate uniformly metallic color. Pipe/clamps/handle look unusually new beside the ruined cabinet and need local wear/repair, not global grime.
+4. **Physical story remains too thin.** Left joint chip survives (unchanged geometry as intended), but still reads as a black slit with little broken aggregate relief; runoff right below cabinet appears darker/longer with the scan and original B mask, yet nearby horizontal rows obscure the causal path. Add actual exposed irregular chipped edge progression and a coherent water path from drain/lip, with isolated damp streak from pipe end to wall/base. Not more random grunge. The exact local B masks survive by source linkage; this fixed C image cannot isolate their contribution from the source photographs. Use same camera normal-off/on or dry/damp pair to test specific physical response rather than infer it from color variation.
+5. **No exterior material foundation pass.** Plain backdrop, crop excludes actual wet ground/deck and roof, no scattering/scene weather context, no two-period wide repeat witness, no engine/light response. The reference board demands coherent aged multi-material structure, varied weather and physically motivated wet-light surface response, not a single visually plausible coupon.
+
+## Ordered next actions
+- First assign true seam-free cast concrete to actual broad monolithic walls, restrict striped donor to intentional board-formed cast segments with visible geometric structure; keep exact source snapshots and independent visually distinct phases. Render same crop and a genuinely wider two-period specimen to reject repeated stains.
+- Split severe oxide, surviving coating and repair-sheet metal by actual exposure zones/roles; keep slat silhouette visible and weather clamp/pipe/handle only around real joints. Render matched crop with actual upper neutral control still present; preserve blue-gray/pale-gray muted contrast, no neon.
+- Then prioritize real visible crack/edge chips and drain/path damp patch. Use a raking dry/damp control, not stronger uniform normal, color tint or fake black stains. Validate actual lighting/optical response and portable UV/mesh separately before broader integration.
