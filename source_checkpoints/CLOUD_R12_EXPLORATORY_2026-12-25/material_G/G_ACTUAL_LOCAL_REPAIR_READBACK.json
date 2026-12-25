@@ -1,0 +1,462 @@
+{
+  "state": "ACTUAL_G_COMPACT_REPAIR_MATERIAL_SOURCE_NOT_ART_NOT_NATIVE",
+  "exact_F_blend_sha256": "98f6606809a7308b7d4ae753b24e03ed9c8adddd7b69abcbc3fc18152689109d",
+  "exact_F_camera_daylight": {
+    "camera_matrix": [
+      [
+        0.9029497504234314,
+        -0.0076073878444731236,
+        0.42967885732650757,
+        2.549999952316284
+      ],
+      [
+        0.42974618077278137,
+        0.015984103083610535,
+        -0.9028082489967346,
+        -5.650000095367432
+      ],
+      [
+        -1.8777077670506515e-08,
+        0.9998432993888855,
+        0.01770208775997162,
+        1.6699999570846558
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 43.0,
+    "sun_matrix": [
+      [
+        0.800000011920929,
+        0.40623387694358826,
+        -0.4415586292743683,
+        -3.0
+      ],
+      [
+        -0.6000000238418579,
+        0.5416452288627625,
+        -0.5887448191642761,
+        -4.0
+      ],
+      [
+        3.346394450431944e-08,
+        0.7359310388565063,
+        0.6770564913749695,
+        6.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sun_energy": 1.149999976158142,
+    "sun_angle": 0.6632251143455505,
+    "world_bg": [
+      0.6600000262260437,
+      0.7400000095367432,
+      0.800000011920929,
+      1.0
+    ],
+    "world_strength": 0.47999998927116394,
+    "exposure": 0.0,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "resolution": [
+      1920,
+      1080,
+      100
+    ]
+  },
+  "actual_source_images": [
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "bytes": 2424125,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "bytes": 20920964,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "bytes": 7106481,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "metal",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_diff_2k.jpg",
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "bytes": 4355641,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_nor_gl_2k.png",
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "bytes": 23850159,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_rough_2k.png",
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "bytes": 9879978,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "bytes": 2354199,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "bytes": 21207947,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "bytes": 9069878,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    }
+  ],
+  "actual_repair_scope_rows": [
+    {
+      "material": "Cast concrete | weathered warm grey",
+      "repair_linear_rgb_multiplier_approx_source_median_match": [
+        0.58,
+        0.535,
+        0.565
+      ],
+      "source_sample_calibration": {
+        "rough_cast_linear_rgb_median": [
+          0.29594149,
+          0.30189198,
+          0.25828291
+        ],
+        "fine_cast_linear_rgb_median": [
+          0.17126367,
+          0.16158375,
+          0.14603969
+        ],
+        "rough_repair_linear_rgb_median": [
+          0.32505049,
+          0.32547729,
+          0.27370279
+        ],
+        "fine_repair_linear_rgb_median": [
+          0.18294074,
+          0.16674068,
+          0.14603969
+        ],
+        "source_sample_method": "actual original diffuse JPEG 8px grid, sRGB decoded to linear, approximate HSV saturation multiplier and prior shader tint; no source pixel edit or exact photometric claim"
+      },
+      "replaced_old_local_mask_consumer_count": 4,
+      "per_region_exact_zero_outside_support": [
+        {
+          "anchor": {
+            "name": "Retained cast tie plug",
+            "actual_bounds": [
+              [
+                -1.965000033378601,
+                -0.006000000983476639,
+                0.8050000071525574
+              ],
+              [
+                -1.9350000619888306,
+                1.1324684523472683e-09,
+                0.8349999785423279
+              ]
+            ]
+          },
+          "kind": "compact irregular worn actual cast tie",
+          "world_x_bounds": [
+            -2.0196,
+            -1.8803999999999998
+          ],
+          "world_z_bounds": [
+            0.7707999999999999,
+            0.8692
+          ],
+          "world_y_bounds": [
+            -0.035,
+            0.035
+          ],
+          "mask_max": 0.62,
+          "no_claim_new_physical_hole": true
+        }
+      ],
+      "unsupported_old_base_oval_seam_ovals_removed": true,
+      "F_main_fine_substrate_source_nodes_unchanged": true,
+      "same_compact_mask_drives_all_three_local_PBR_roles_and_existing_patch_bump": true
+    },
+    {
+      "material": "Precast patch | pale mottled cement",
+      "repair_linear_rgb_multiplier_approx_source_median_match": [
+        0.56,
+        0.512,
+        0.535
+      ],
+      "source_sample_calibration": {
+        "rough_cast_linear_rgb_median": [
+          0.29594149,
+          0.30189198,
+          0.25828291
+        ],
+        "fine_cast_linear_rgb_median": [
+          0.17126367,
+          0.16158375,
+          0.14603969
+        ],
+        "rough_repair_linear_rgb_median": [
+          0.32505049,
+          0.32547729,
+          0.27370279
+        ],
+        "fine_repair_linear_rgb_median": [
+          0.18294074,
+          0.16674068,
+          0.14603969
+        ],
+        "source_sample_method": "actual original diffuse JPEG 8px grid, sRGB decoded to linear, approximate HSV saturation multiplier and prior shader tint; no source pixel edit or exact photometric claim"
+      },
+      "replaced_old_local_mask_consumer_count": 4,
+      "per_region_exact_zero_outside_support": [
+        {
+          "anchor": {
+            "name": "Retained cast tie plug.004",
+            "actual_bounds": [
+              [
+                0.38499999046325684,
+                -0.006000000983476639,
+                0.7050000429153442
+              ],
+              [
+                0.4150000214576721,
+                1.1324684523472683e-09,
+                0.7350000143051147
+              ]
+            ]
+          },
+          "kind": "compact irregular worn actual cast tie",
+          "world_x_bounds": [
+            0.3448,
+            0.45520000000000005
+          ],
+          "world_z_bounds": [
+            0.6719999999999999,
+            0.768
+          ],
+          "world_y_bounds": [
+            -0.035,
+            0.035
+          ],
+          "mask_max": 0.57,
+          "no_claim_new_physical_hole": true
+        },
+        {
+          "anchor": {
+            "name": "Retained cast tie plug.005",
+            "actual_bounds": [
+              [
+                1.965000033378601,
+                -0.006000000983476639,
+                0.7050000429153442
+              ],
+              [
+                1.9950000047683716,
+                1.1324684523472683e-09,
+                0.7350000143051147
+              ]
+            ]
+          },
+          "kind": "compact irregular worn actual cast tie",
+          "world_x_bounds": [
+            1.9068,
+            2.0532
+          ],
+          "world_z_bounds": [
+            0.6672,
+            0.7727999999999999
+          ],
+          "world_y_bounds": [
+            -0.035,
+            0.035
+          ],
+          "mask_max": 0.67,
+          "no_claim_new_physical_hole": true
+        },
+        {
+          "anchor": {
+            "physical_edge_spall": "Real panel: right repair lower",
+            "edge_x": 2.24,
+            "z": 0.39,
+            "depth_m": 0.021,
+            "height_m": 0.11,
+            "base_mesh_manifold_edge_incidence": true,
+            "actual_vertices": 16
+          },
+          "kind": "actual pre-existing geometry edge spall",
+          "world_x_bounds": [
+            2.196,
+            2.284
+          ],
+          "world_z_bounds": [
+            0.31,
+            0.47
+          ],
+          "world_y_bounds": [
+            -0.035,
+            0.035
+          ],
+          "mask_max": 0.8
+        }
+      ],
+      "unsupported_old_base_oval_seam_ovals_removed": true,
+      "F_main_fine_substrate_source_nodes_unchanged": true,
+      "same_compact_mask_drives_all_three_local_PBR_roles_and_existing_patch_bump": true
+    }
+  ],
+  "existing_boardform_and_steel_untouched": true,
+  "geometry_unchanged": true,
+  "prior_uv_unchanged": true,
+  "outside_old_and_new_local_repair_masks_main_shader_unchanged": true,
+  "no_new_emission_or_global_color_normal_change": true
+}
