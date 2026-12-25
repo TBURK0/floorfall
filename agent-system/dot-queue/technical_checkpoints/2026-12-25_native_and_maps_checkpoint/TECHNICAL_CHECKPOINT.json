@@ -1,0 +1,321 @@
+{
+  "all_entries_not_AAA": true,
+  "created_utc": "2026-12-25T05:59:42.747704+00:00",
+  "entries": [
+    {
+      "actual_attempt": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf",
+      "anchors": [
+        {
+          "bytes": 728679,
+          "path": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf/NATIVE_RECEIPT.json",
+          "sha256": "6c4bc4bc85c485de7a3ebaf3a48230895f566e77c35612b9766b49c3566805dd"
+        },
+        {
+          "bytes": 559740,
+          "path": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf/source.fbx",
+          "sha256": "4b4c1bb4907c3bc0b16ff415ef6801d42a51e6ca01f49979dde0267495030950"
+        },
+        {
+          "bytes": 42116,
+          "path": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf/ACTUAL_MATERIAL_PIXEL_PROOF.json",
+          "sha256": "2a8805d7d294bad3c3a028b8de1b5bc47a6c1439b857e4361f8dcd29c9112661"
+        },
+        {
+          "bytes": 77782,
+          "path": "blender/openai_pass/window_bank_r4b_mem/R4_SOURCE_PLAN.json",
+          "sha256": "25a8080e4e79bbbb4e6df160543ad0593f0d4856528d6123e33295cd3ca91422"
+        },
+        {
+          "bytes": 95732,
+          "path": "blender/openai_pass/window_bank_r4b_mem_vis_guard/REVIEW_SOURCE_PLAN.json",
+          "sha256": "fe1c1036f4786f1ded31460539606a4504acfeef10427fd6815d334f5c5143b5"
+        },
+        {
+          "bytes": 29439,
+          "path": "blender/openai_pass/window_bank_r4b_mem_vis_guard/review_exact_native.py",
+          "sha256": "080bd6a0cd018858c1beddc40c5621ac058ebc702132c3318a9bff84f4044e19"
+        },
+        {
+          "bytes": 19642,
+          "path": "blender/openai_pass/window_bank_r4b_mem_vis_guard/compare_exact_native.py",
+          "sha256": "7ef70510a09244056433952459aedac56103b61f0e9ee2cd2edb250bfa172802"
+        },
+        {
+          "bytes": 848,
+          "path": "blender/openai_pass/window_bank_r4b_mem_vis_guard/visual_lexical_guards.py",
+          "sha256": "4b9c09e678be1dfe6ca637bae33ec6101424b5ce6125a3bd45b8579b9a03c6a8"
+        }
+      ],
+      "asset": "Window Bank R4B (standalone nonqueue specimen)",
+      "bulk_artifacts": {
+        "exact_hash_index": "native receipt map_roles and roundtrip actual_export_tree + visual source-plan 401 pins",
+        "files_expected": 75,
+        "map_dir": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf/role_maps",
+        "portable_sidecar_dir": "blender/openai_pass/window_bank_r4b_mem/actual_attempts/BANK-8b10adbd-4ee5-44b8-9901-51930e5db4bf/source.fbm"
+      },
+      "observed_technical": {
+        "cache_release_events": 120,
+        "max_triangles": 160,
+        "meshes": 138,
+        "owned_receiver_rays": 3,
+        "roles": 8,
+        "source_fresh_identity_equal": true
+      },
+      "restore": "Retain complete attempt exactly as-is, restore from matching pinned artifact map/sidecar receipts. New visual replay must use exact-origin successor under window_bank_r4b_mem_vis_guard, no re-export or overwrite; original twelve views and independent comparator still pending.",
+      "source_candidate": "blender/openai_pass/window_bank_r4b_mem",
+      "status": "ACTUAL_NATIVE_PASS_NOT_ART_APPROVAL"
+    },
+    {
+      "actual_attempt": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b",
+      "anchors": [
+        {
+          "bytes": 420167,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/NATIVE_RECEIPT.json",
+          "sha256": "b8fa7b0b7738ae8df8a14b4457669471cb29b0a19a72307fcdebfdef1278cc61"
+        },
+        {
+          "bytes": 329020,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/prop_game_station_forge_workbench.fbx",
+          "sha256": "b798462f027088475055b61644d302204c84da835d3723952e64cb886c4910e1"
+        },
+        {
+          "bytes": 47784,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/ACTUAL_MATERIAL_PIXEL_PROOF.json",
+          "sha256": "58c5fe131314e5377628f38e19fb9b0eb8598e12e3466df604b485a009726ec8"
+        },
+        {
+          "bytes": 9752,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/R4A_MATERIAL_TRANSFER_RECEIPT.json",
+          "sha256": "d0a96f1dded334c85333afcc21d58a1cc4bb8201663e6df316de2bee7ed2ad79"
+        },
+        {
+          "bytes": 208685,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/ASHBENCH_EXECUTABLE_PLAN.json",
+          "sha256": "4f59d740438f723ab7551577fa8e9d425e1e6fd223553fc53f540fa6212ff6c6"
+        },
+        {
+          "bytes": 18011,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/r4b_origin_review_source_r1b/ORIGIN_REVIEW_PLAN.json",
+          "sha256": "a3be96e97aebbffe873815b3060e8740d55900887e85b265a20f90b801773e37"
+        },
+        {
+          "bytes": 24779,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/r4b_origin_review_source_r1b/review_existing_origin.py",
+          "sha256": "269085b029c981668ea3b4ab4f860e26e7bff07b44a5bdbea21b30492ce8f729"
+        },
+        {
+          "bytes": 18617,
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/r4b_origin_review_source_r1b/compare_existing_origin.py",
+          "sha256": "214b8ae390ca5d65d6556258187b9ee37cadb423af159a200388e9aca7f32ffc"
+        }
+      ],
+      "asset": "Forge Workbench R4B",
+      "bulk_artifacts": {
+        "exact_hash_index": "origin review plan origin_exact_files; native map_roles and actual_export_tree",
+        "files_expected": 94,
+        "map_dir": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/role_maps",
+        "portable_sidecar_dir": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem/actual_attempts/48ebcc0d-850f-4452-871a-bb013452012b/prop_game_station_forge_workbench.fbm"
+      },
+      "observed_technical": {
+        "cache_release_events": 150,
+        "max_triangles": 156,
+        "mesh_count": 61,
+        "optical_apertures": 3,
+        "roles": 10,
+        "source_fresh_identity_equal": true,
+        "support_pairs": 76,
+        "triangles": 3532
+      },
+      "restore": "Preserve exact origin; source-only R1B review successor uses original material/camera/geometry/optical checks but creates fresh review UUID only, no native import/export or old-file write. Twelve renders and independent judge pending.",
+      "source_candidate": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r4b_mem",
+      "status": "ACTUAL_NATIVE_PASS_NOT_ART_APPROVAL"
+    },
+    {
+      "anchors": [
+        {
+          "bytes": 13263,
+          "path": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/R1_ACTUAL_MATERIAL_RECEIPT.json",
+          "sha256": "e4ce92ffdea7a09cc8ba698e6aee6031c31e15098571c5424d120a74868db9e4"
+        },
+        {
+          "bytes": 9016,
+          "path": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/R3B_STRICT_SOURCE_PROOF.json",
+          "sha256": "3541a94aac090c1283676ebdc0c4e6fd0dbf0f3ebe56ccf8fab2b1ae03cda100"
+        },
+        {
+          "bytes": 17114,
+          "path": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/R3_IMMUTABLE_SOURCE_PLAN.json",
+          "sha256": "f2b678a77e7d459ccd05d703e1db4639b81466c440ba8688ff616c9515b68b9e"
+        },
+        {
+          "bytes": 30786,
+          "path": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/native_salvage_r1b.py",
+          "sha256": "6496a63e148fb50d1f871036eaa4e486271c2a4c6ddddb447cb6a8429a15e600"
+        },
+        {
+          "bytes": 6969,
+          "path": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/strict_material_pixels_r1b.py",
+          "sha256": "43e94b8fa4736925d0c88630bd7f8e6d4c165ba730865dd4a2b27577ccaee1b6"
+        }
+      ],
+      "asset": "Team Cache R3B local materials",
+      "bulk_artifacts": {
+        "exact_hash_index": "R1_ACTUAL_MATERIAL_RECEIPT.json outputs; exact 48 names and byte sizes checked at this checkpoint",
+        "map_dir": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict/actual_native_materials",
+        "no_native_receipt_observed": true
+      },
+      "observed_technical": {
+        "author_state": "ACTUAL_NATIVE_SOURCE_DERIVATIVES_2K_AND_TRUE_1K",
+        "map_file_count": 48,
+        "metalness_proxy_not_measured": "artist-derived roughness-linked proxy, not measured",
+        "paired_roles_channels": 24,
+        "source_no_upscale_crop": "rough_linen original 2048x2052, exact centre crop two rows top/bottom; no upscale"
+      },
+      "restore": "Copy original derived pairs exactly; do not resample or regenerate without explicit successor. Next strict independent actual pixel proof and native/fresh semantic FBX gate, no prior approval inferred from successful author return.",
+      "source_candidate": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r3b_strict",
+      "status": "ACTUAL_AUTHORED_48_MAP_FILES_NATIVE_AND_INDEPENDENT_PIXEL_GATES_PENDING"
+    },
+    {
+      "anchors": [
+        {
+          "bytes": 22560,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1K_NATIVE_SOURCE_READY.json",
+          "sha256": "ac8d8c5adc316805e1f0a9596ef5c0a6c71466667a506b581662300091881de8"
+        },
+        {
+          "bytes": 220921,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1K_SOURCE_PLANAR_CHAMFER_PROOF.json",
+          "sha256": "cfbb904f24ade2170d9eda9620b158de9094dddec7baff7dfebe24dc1bd43282"
+        },
+        {
+          "bytes": 154,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1_NATIVE_STRICT_FAIL.json",
+          "sha256": "2ec2348aae191108e3b41f33d7899f5441511b3b6d505d3aaf19e1b15378a1bc"
+        },
+        {
+          "bytes": 887532,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/candidate_sign_kit_r1d.fbx",
+          "sha256": "0a75c7e91df52a606be3e4dce344f93c01bafec10d94ddc36132571dfdcc2d4f"
+        },
+        {
+          "bytes": 58151,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1_MATERIAL_PROOF.json",
+          "sha256": "1c68d92024941f77db71be25c434e0bedd2d7dddea375c228256018f6a8bdd27"
+        },
+        {
+          "bytes": 19220,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1G_ACTUAL_INDEPENDENT_STREAM_MATERIAL_PROOF.json",
+          "sha256": "51758a4dbede0fb6da8cf7645a630f2010b78010437e90b279fd12a2227284d3"
+        },
+        {
+          "bytes": 32207,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1l_import_route_diagnostic/DIAGNOSTIC_PLAN.json",
+          "sha256": "f4b4ce2aef0a2290b99b9c51a913f7f5ef35b3b690b8a69466e13a2a94badb58"
+        },
+        {
+          "bytes": 10389,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1l_import_route_diagnostic/diagnose_existing_r1k_import.py",
+          "sha256": "df5514adafe8432bfe185cfa209e149c991f645122af27fb53506cd9e397e011"
+        },
+        {
+          "bytes": 2960,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/native_r1k_eb4f8b9f754744628b01ed79fb0acde1.stderr.log",
+          "sha256": "3c73de613381d8438ab2ccb40ce5d5cd6ca366309df39ec81630c8c6efec7f26"
+        },
+        {
+          "bytes": 310,
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/native_r1k_eb4f8b9f754744628b01ed79fb0acde1.stdout.log",
+          "sha256": "e14025ae66ae9951c971e9f1c5ab9c4f64882094156974a7e69903b2e5cdd7c8"
+        }
+      ],
+      "asset": "Blade Sign Kit R1K",
+      "bulk_artifacts": {
+        "exact_hash_index": "R1L DIAGNOSTIC_PLAN origin_exact_files; 58 map hashes in R1_MATERIAL_PROOF; 24 sidecar hashes in exact_portable_sidecars",
+        "map_dir": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines",
+        "portable_sidecar_dir": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/candidate_sign_kit_r1d.fbm"
+      },
+      "observed_technical": {
+        "actual_export_exists": true,
+        "failure": "fresh-import Vector route matched neither unlinked nor original explicit UVMAP assertion; semantic read-only diagnostic pending/independent",
+        "origin_exact_files": 133,
+        "portable_sidecars": 24,
+        "source_maps": 58
+      },
+      "restore": "Never promote or overwrite failed native origin. Read-only R1L diagnostic may observe actual route, extension and UV domain; it cannot approve native or waive CLIP/EXTEND semantics. New source successor only if warranted; no original files relinked.",
+      "source_candidate": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines",
+      "status": "ACTUAL_STRICT_FAILURE_NO_ART"
+    },
+    {
+      "anchors": [
+        {
+          "bytes": 181883,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/NATIVE_RUNNER_PLAN.json",
+          "sha256": "747bc3efc044dcecebcd4bacfe2113887b5afb5c67eac74137ad89ff3f8d067b"
+        },
+        {
+          "bytes": 11381,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/RECONSTRUCTED_ORDER_RECOVERY.json",
+          "sha256": "c78bd41ccde6cc13e98d40a7c0b827622d6f9120eeb2f61eb71f96a23c6cfa98"
+        },
+        {
+          "bytes": 4496093,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_GEOMETRY_PROOF.json",
+          "sha256": "1754acccdb90277f6b055af74a51c7866d542172d8b956dac0cef231aa1390d6"
+        },
+        {
+          "bytes": 634106,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CHUNK_PROOF.json",
+          "sha256": "99ade9db814f0e1e5f7742f99662b0b2eb92d9cadf9b22c310a99382e59f6fa5"
+        },
+        {
+          "bytes": 35015,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_RAY_PREFLIGHT_FINAL_SEAMED.json",
+          "sha256": "6472325c2e6a4518d7103a9169f4cae35dc6d1f389e0a7e1f75c26991ab79994"
+        },
+        {
+          "bytes": 6092,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CAMERA_PLAN.json",
+          "sha256": "4a079e0c0034eab4f3363a3d94bc9ecdb55fe5684b7036205a3095b8f4e81d4e"
+        },
+        {
+          "bytes": 46223,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/ACTUAL_PIXELS.json",
+          "sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad"
+        },
+        {
+          "bytes": 2769356,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/portable/facade.fbx",
+          "sha256": "292610cee7b54f55bd48f182222beb326839a3044cf6ee5a3e5286e2bdfa099d"
+        },
+        {
+          "bytes": 171983,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/DIAG_SOURCE_PLAN.json",
+          "sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded"
+        },
+        {
+          "bytes": 31493,
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/native_r6_diag_true1k.py",
+          "sha256": "3c2db89a2b6c260b186973f40e88fada31f53374e5b63fb92e166e5152f93e21"
+        }
+      ],
+      "asset": "R6C Urban Depth (Rowhouse prototype)",
+      "bulk_artifacts": {
+        "exact_hash_index": "NATIVE_RECEIPT only after successful end; current ACTUAL_PIXELS.json binds 52 material channel pairs, provisional FBX hash at this snapshot must be reverified",
+        "portable_dir": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/portable",
+        "snapshot_file_count": 105
+      },
+      "observed_technical": {
+        "actual_material_pixel_roles_channels": 52,
+        "actual_native_receipt_present_at_checkpoint": false,
+        "portable_snapshot_file_count": 105,
+        "portable_tree_provisional_until_native_final": true
+      },
+      "restore": "Retain R6/R6B prior source and failures; R6C may still be running native and must not be canonically promoted. Recheck actual receipt and final portable file tree, then distinct diagnostic source under candidate_facade_alley_r6c_diag_1k_source only after authorized guard. No generated art or full city claim.",
+      "source_candidate": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source",
+      "status": "PARTIAL_ACTUAL_PIXEL_AND_PORTABLE_OUTPUT_NATIVE_GATE_PENDING"
+    }
+  ],
+  "exact_anchor_records": "SHA-256 and byte sizes from local files; bulk maps/sidecars indexed by exact existing receipts instead of copied",
+  "no_git_changes_no_push_no_bulk_duplicate_files": true,
+  "state": "LOCAL_SOURCE_ONLY_TECHNICAL_CHECKPOINT_NOT_ART_APPROVAL"
+}
