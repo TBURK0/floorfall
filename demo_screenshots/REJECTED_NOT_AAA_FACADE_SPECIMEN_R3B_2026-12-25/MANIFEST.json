@@ -1,0 +1,186 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 15067,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/ACTUAL_COMPARE.json",
+        "sha256": "f45340fa183f246e02d7ca4151bbb74b4e1f386ee71cdae09b05cba9e6779c2f"
+      },
+      "hard_fails": [],
+      "job": "bld_rowhouse",
+      "native": {
+        "bytes": 959494,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/ACTUAL_NATIVE.json",
+        "sha256": "d73180c56302063a5766cbb960aa3f0cf76868745c3deeb9374d0f6c386979cc"
+      },
+      "prior_review": {
+        "bytes": 284775,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/ACTUAL_REVIEW.json",
+        "sha256": "4787ac28d2d72c6e148d2a341f88e3f9c368fb10c1d1be02c78241d2330f3375"
+      },
+      "render": {
+        "bytes": 856673,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/ACTUAL_REVIEW.json",
+        "sha256": "6509f20cd31c4e8159f36b4431994cbeca433f3e83e922116f2e723296e65782"
+      },
+      "review": {
+        "bytes": 10666,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/INDEPENDENT_REVIEW_SPECIMEN_R3B.md",
+        "sha256": "c3554e31b21e04dc8c05c08ca94e9c4aef8d69adb36af5727e12be5de1a99868"
+      },
+      "round": "facade_specimen_R3B",
+      "scope": "facade specimen with new return corridor only, not a completed rowhouse, building or full corner",
+      "score": 36,
+      "scores": [
+        6,
+        5,
+        6,
+        5,
+        3,
+        6,
+        5
+      ],
+      "screenshots": [
+        {
+          "bytes": 2120074,
+          "camera": "street",
+          "classification": "locked_primary",
+          "decoded_rgb8_sha256": "541c54282c5f0db2e1db515a7c82140d2357b8c010691fd161202d6abe33d5ce",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "2c811503ff2f866a22f78b5785f7e0eeac838f03a58df06e5de4371f70d435bd",
+          "gallery_name": "street.png",
+          "gallery_path": "locked_primary/street.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_street_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "b007bd61f90c68865c7d6121d35843ad00bf4376a3b5f45f99e35ba1d59e3a31",
+          "sha256": "68818381c324ce54ada664a3c77e94d318e4d42bfb03f26c42a83d0000399dc4"
+        },
+        {
+          "bytes": 2039045,
+          "camera": "elevated",
+          "classification": "locked_primary",
+          "decoded_rgb8_sha256": "6ba07940d259bc46a4b1e7319cb67b55f2ea882d00ac3482e654e43b3cf4ed32",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "58b8b1e1abf716880e67cc89f91aee0bac51bf2dd551d478ba8b7c115c189dc6",
+          "gallery_name": "elevated.png",
+          "gallery_path": "locked_primary/elevated.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_elevated_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "154048d4118a52ff96986c0881486d825efd445ffbd8cb193d7e6c25dea840a8",
+          "sha256": "a7519e4bd92873093dc0c1c23908727f2bfb0c3462ab87c4894a510f41fc4a6b"
+        },
+        {
+          "bytes": 2126743,
+          "camera": "portal",
+          "classification": "locked_primary",
+          "decoded_rgb8_sha256": "f437ef00f0da5a02159b250193e9ffb4460e5826db38c948ce0828c945e5fe31",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "f6a66e6d965781fc12bf6cad6c73775283c08d10aa58ea3618ccb759dbf6fcbd",
+          "gallery_name": "portal.png",
+          "gallery_path": "locked_primary/portal.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_portal_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "b79d4c88261b49b4c75d57fbc42954ffc4eef231955708f253000f05a9ad0a42",
+          "sha256": "40e1e0cc19500f1c7b11966e8e618f7db09363cf1782fd7ba9a6fa333a18331f"
+        },
+        {
+          "bytes": 2325172,
+          "camera": "window",
+          "classification": "locked_primary",
+          "decoded_rgb8_sha256": "1e697ccb806a003565b14ba504b9296d1433e10ac1e9d6dc89dcfc170cf518e2",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "1137f8d85477275f8d97fcaa4c89399cec719b2072c7ff4169808b99e783b43b",
+          "gallery_name": "window.png",
+          "gallery_path": "locked_primary/window.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_window_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "73e2b8204af4e9951adf37aeaaed30cfb7464d7f94918c7b231e498f10528d2e",
+          "sha256": "551dc013a5eb3f820afadc177be5ca6752f14a46103781876b05a3d09d8f2403"
+        },
+        {
+          "bytes": 2178412,
+          "camera": "material",
+          "classification": "locked_primary",
+          "decoded_rgb8_sha256": "1dd9d6ea57323812430441b79e38f087a253249ca60d7712e9f5dfa74f28cfd5",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "247df05ccaf7f2b7b60652d244d3a4d0f96f39d64ce29cc0fb93b59aed376186",
+          "gallery_name": "material.png",
+          "gallery_path": "locked_primary/material.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_material_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "74888477d6546c9b0ba6b8a6480a8142933fef5eae783d7a2b03639dbd9273b6",
+          "sha256": "f0168ad356ea667e58b242f19b155ddb5f493fc1de878c942a78f3512d3035cd"
+        },
+        {
+          "bytes": 1852960,
+          "camera": "uncropped",
+          "classification": "historically_fixed_supplementary_framing",
+          "decoded_rgb8_sha256": "4b8fe635abba9a6cd3d700cdb643db1f5b9aed478769d6bb726ee96c2568af5b",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "d5124153dc7cde83f3c431918eb16e9ff8df7a839b042b098f3de52f7f08d51b",
+          "gallery_name": "uncropped.png",
+          "gallery_path": "historically_fixed_supplemental_framing/uncropped.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_uncropped_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "cded5be0cfbfdc882f3177d073211a702abc81eda245583fa865b1aa340ef108",
+          "sha256": "04f573fdf3509f73af5e23974d678e6279d0af716d62fb97f7a966bc526d1190"
+        },
+        {
+          "bytes": 1891099,
+          "camera": "neutral_side",
+          "classification": "historically_fixed_supplementary_framing",
+          "decoded_rgb8_sha256": "974dba21a7d0aa5f59065ebefeeb9c1b620f86e08cff0f8455ea9f28d5603b91",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2B_camera_pose": true,
+          "frame_receipt_sha256": "1f7d97e57a85c4415f0b14cef480a9a302b92aead67d6b21c1bfccdc7918e7b0",
+          "gallery_name": "neutral_side.png",
+          "gallery_path": "historically_fixed_supplemental_framing/neutral_side.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/preview_neutral_side_2048.png",
+          "practical_off": true,
+          "previous_fixed_frame_sha256": "7c571aa52ca7b7f877574d53f804c7f538fa0427e21ddd5910175e08e5d9edcc",
+          "sha256": "a341b370876c91fe6642654220a8ba4c2d2274c83d5f23e4ec8cdd92f7526ff4"
+        }
+      ],
+      "status": "REJECTED_NOT_AAA"
+    }
+  ],
+  "scope": "Five locked primary and two historical supplementary framing views, all actual standalone RGB8 1920x1080 2048-map fixed images; practical light OFF. No raw reference or comparison board, no 1K or new practical control images.",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "Exact original file SHA and bytes, complete PNG CRC, decoded RGB8, frame receipt JSON hash, old and new camera pose identity and comparator left/right receipt linkage verified. Copied bytes and RGB8 unchanged.",
+  "status": "REJECTED_NOT_AAA"
+}
