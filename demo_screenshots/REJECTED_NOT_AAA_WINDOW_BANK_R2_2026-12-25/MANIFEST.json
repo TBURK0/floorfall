@@ -1,0 +1,130 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 8255,
+        "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/COMPARE_RECEIPT.json",
+        "sha256": "b43b3bacba149fac47d8142f3b41cb15a1d9ef5e58d00beb4a519759beac3a49"
+      },
+      "hard_fails": [
+        "visible repeating dark chip/scuff signature across the middle transfer brow; prior top-cap repetition cleared"
+      ],
+      "job": "window_bank_specimen",
+      "native": {
+        "bytes": 548820,
+        "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/NATIVE_RECEIPT.json",
+        "sha256": "d33cdcbd3f406fcc1db4fb3595dc98617501ed086e1c09bd7a1ef8fb8d9dc8da"
+      },
+      "prior_render": {
+        "bytes": 200727,
+        "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/RENDER_RECEIPT.json",
+        "sha256": "eb3b93ec5e6240c3b291b094b8943fe132aa29cc4b0978f11d5d5448e55a80b9"
+      },
+      "render": {
+        "bytes": 258091,
+        "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/RENDER_RECEIPT.json",
+        "sha256": "69974a4a6f20522510ddba833b74c6ff3d013bba569dc8988b4950bbcb8ea770"
+      },
+      "review": {
+        "bytes": 12056,
+        "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/INDEPENDENT_REVIEW_WINDOW_BANK_R2.md",
+        "sha256": "fecbfe8e26b9d9c5fe8860fbb50f644a1bdab896484db0a93e4758f18e856b86"
+      },
+      "round": "R2",
+      "scope": "architectural window bank specimen only, not a completed building or queue job",
+      "score": 32,
+      "scores": [
+        6,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4
+      ],
+      "screenshots": [
+        {
+          "bytes": 2119026,
+          "camera": "close_surface",
+          "decoded_rgb8_sha256": "88f11bcb16b97d53ac63e8b1ffe09257c06d356c73c2d8226af0ae7689f83c67",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R1D_camera": true,
+          "frame_receipt_sha256": "74d004e580d87d2db7a1115ef07b29b27f4cac357193f5b8c3f3873466b8a2b6",
+          "gallery_name": "close_surface.png",
+          "gallery_path": "close_surface.png",
+          "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/BANK__close_surface__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "f2a6ca2dcc23d19c91dd0337d0a994a9821bdb6f43c8d33a4555cfcd9701f888",
+          "sha256": "1de3dd966afdbdc33da5fcf0a64749c832117fefc87f7dae78964dae77f52521"
+        },
+        {
+          "bytes": 1999809,
+          "camera": "hero_front_threequarter",
+          "decoded_rgb8_sha256": "0303bbc1068030e9e40124ddde004925854ec43a83608ed7823a635d23e8cb50",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R1D_camera": true,
+          "frame_receipt_sha256": "65031496d7eef37c2c49e070d767b1a552d5b5dd6d40324196b69fb024096d57",
+          "gallery_name": "hero_front_threequarter.png",
+          "gallery_path": "hero_front_threequarter.png",
+          "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/BANK__hero_front_threequarter__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "506542953c575523f9f169137b2c7b50310345f14cf2691b8f3fe80f56049794",
+          "sha256": "d32df79752c6c03f599055936096710ad246fc03a5766150d1fe337fe7f64369"
+        },
+        {
+          "bytes": 2176374,
+          "camera": "player_eye_front",
+          "decoded_rgb8_sha256": "def2ed9265726121b0a0c11736e90af7a935a6651b4ae56dd34b921840aabd24",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R1D_camera": true,
+          "frame_receipt_sha256": "15d71d948975de418d1904c20619d22f1259666b959c2aa4004b9eb416871d06",
+          "gallery_name": "player_eye_front.png",
+          "gallery_path": "player_eye_front.png",
+          "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/BANK__player_eye_front__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "44403b2cc560fbf3d6ffab24180be152369f195c9a1bb3ab31c31b7bf2fe488c",
+          "sha256": "67129a32dcac5519e5b78148da9436044f1d5e00c3941ba97ee0cae9b79af294"
+        },
+        {
+          "bytes": 2250006,
+          "camera": "upper_oblique",
+          "decoded_rgb8_sha256": "8e4e442a4714b0be27863b9e9a23d78b14f7b2b9c8c40580b9a3871558f7ad2e",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R1D_camera": true,
+          "frame_receipt_sha256": "d6291c2bfb87ba68dc1f0643b2232b0acdb74942b231eca88d527a179d01193c",
+          "gallery_name": "upper_oblique.png",
+          "gallery_path": "upper_oblique.png",
+          "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/BANK__upper_oblique__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "c7e64c60750f2e063d65e896bd079f1ce4acd113aef143f0f4dd273eed7bfcad",
+          "sha256": "0efc4d8833487e204afd83be535a724ed13f8aec8e20c330888c8c9af78ede79"
+        }
+      ],
+      "status": "REJECTED_NOT_AAA"
+    }
+  ],
+  "scope": "Four locked historical primary standalone RGB8 1920x1080 frames with verified 2048 maps; fixture preview OFF. Excludes raw reference images, comparison boards, control/native-only/diagnostic views, true1K, source models or canonical art.",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "File size/SHA, PNG CRC, decoded RGB8/BGR, exact original frame receipt, renderer prior/post query, exact original R1D historical camera and independent compare proof verified. Copied bytes unchanged.",
+  "status": "REJECTED_NOT_AAA"
+}
