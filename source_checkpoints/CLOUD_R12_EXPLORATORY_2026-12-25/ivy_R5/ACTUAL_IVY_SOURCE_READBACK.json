@@ -1,0 +1,5683 @@
+{
+  "state": "ACTUAL_IVY_REVIEW_SOURCE_HOST_UV_ALPHA_NOT_NATIVE_NOT_ART",
+  "exact_source_R3_manifest_sha256": "1a7d50e0e57c2fe4ab1688dc0c9bcb76aa13298cfccf6e98714dcd80f62ef515",
+  "source_only_host_proof_sha256": "b2b99085ff002baee2cbe6cd5589c6a45ba8e63461e99bb201d0d32fe13a4875",
+  "frozen_R5_geometry_sha256": "caabd18c66e24421bffba031dda8f222cc7378a5cb4fe01616690ef48724252f",
+  "prior_failed_log_sha256": "104b937ea9109b0235bc08f8db5410d0d9e355c9c5a24d0fa870699e053fa0dd",
+  "exclusive_seven_output_guard": true,
+  "no_blender_runtime_source_regeneration": true,
+  "source_atlas_roles": [
+    {
+      "role": "Color",
+      "source_sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c",
+      "colorspace": "sRGB",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "NormalGL",
+      "source_sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "Roughness",
+      "source_sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "Opacity",
+      "source_sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "actual_wall_scan_roles": [
+    {
+      "role": "diff",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "colorspace": "sRGB",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "nor_gl",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "colorspace": "Non-Color",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "rough",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "colorspace": "Non-Color",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "actual_wall_metric_uv": [
+    {
+      "part": "base_crack_climber_left_cast",
+      "base_edges": 36,
+      "metric_error_m": 1.6324643770104785e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below0",
+      "base_edges": 36,
+      "metric_error_m": 7.992386884259073e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above0",
+      "base_edges": 36,
+      "metric_error_m": 9.307923631851622e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back0",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below1",
+      "base_edges": 36,
+      "metric_error_m": 4.8564518954907765e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above1",
+      "base_edges": 36,
+      "metric_error_m": 9.413025070514891e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back1",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below2",
+      "base_edges": 36,
+      "metric_error_m": 2.2910953995092243e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above2",
+      "base_edges": 36,
+      "metric_error_m": 5.141711678646743e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back2",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below3",
+      "base_edges": 36,
+      "metric_error_m": 7.023722348176165e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above3",
+      "base_edges": 36,
+      "metric_error_m": 2.218257084685149e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back3",
+      "base_edges": 36,
+      "metric_error_m": 1.4065589315492844e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below4",
+      "base_edges": 36,
+      "metric_error_m": 2.1958386831055776e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above4",
+      "base_edges": 36,
+      "metric_error_m": 2.2193677118309552e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back4",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_below5",
+      "base_edges": 36,
+      "metric_error_m": 5.983750382687614e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_above5",
+      "base_edges": 36,
+      "metric_error_m": 1.7353557080213022e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_crack_climber_back5",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_left_cast",
+      "base_edges": 36,
+      "metric_error_m": 1.402164708785847e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below0",
+      "base_edges": 36,
+      "metric_error_m": 1.1533983990119623e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above0",
+      "base_edges": 36,
+      "metric_error_m": 9.414545359964777e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back0",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below1",
+      "base_edges": 36,
+      "metric_error_m": 6.838411507892328e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above1",
+      "base_edges": 36,
+      "metric_error_m": 1.0260854718668888e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back1",
+      "base_edges": 36,
+      "metric_error_m": 1.4038402440519349e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below2",
+      "base_edges": 36,
+      "metric_error_m": 8.264075201935839e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above2",
+      "base_edges": 36,
+      "metric_error_m": 9.90099595088445e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back2",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below3",
+      "base_edges": 36,
+      "metric_error_m": 8.377447047180908e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above3",
+      "base_edges": 36,
+      "metric_error_m": 5.163427074794669e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back3",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below4",
+      "base_edges": 36,
+      "metric_error_m": 6.336522508088027e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above4",
+      "base_edges": 36,
+      "metric_error_m": 4.802856840013803e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back4",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_below5",
+      "base_edges": 36,
+      "metric_error_m": 1.1522313370093684e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_above5",
+      "base_edges": 36,
+      "metric_error_m": 5.364164971238816e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_hanging_drape_back5",
+      "base_edges": 36,
+      "metric_error_m": 1.4038336138000318e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_right",
+      "base_edges": 36,
+      "metric_error_m": 1.402164708785847e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_cap",
+      "base_edges": 36,
+      "metric_error_m": 9.247751098229173e-08,
+      "physical_period_m": 1.6
+    }
+  ],
+  "actual_original_blender_host_bounds": {
+    "base_crack_climber_left_cast": [
+      [
+        -1.649999976158142,
+        0.0,
+        0.0
+      ],
+      [
+        -0.9150000214576721,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below0": [
+      [
+        -0.9150000214576721,
+        0.0,
+        0.0
+      ],
+      [
+        -0.8690000176429749,
+        0.18000000715255737,
+        0.11599999666213989
+      ]
+    ],
+    "base_crack_climber_above0": [
+      [
+        -0.9150000214576721,
+        0.0,
+        0.125
+      ],
+      [
+        -0.8690000176429749,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil0": [
+      [
+        -0.9150000214576721,
+        0.0,
+        0.10499999672174454
+      ],
+      [
+        -0.8690000176429749,
+        0.18000000715255737,
+        0.14100000262260437
+      ]
+    ],
+    "base_crack_climber_back0": [
+      [
+        -0.9150000214576721,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.8690000176429749,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below1": [
+      [
+        -0.8690000176429749,
+        0.0,
+        0.0
+      ],
+      [
+        -0.8130000233650208,
+        0.18000000715255737,
+        0.10499999672174454
+      ]
+    ],
+    "base_crack_climber_above1": [
+      [
+        -0.8690000176429749,
+        0.0,
+        0.14100000262260437
+      ],
+      [
+        -0.8130000233650208,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil1": [
+      [
+        -0.8690000176429749,
+        0.0,
+        0.09200000017881393
+      ],
+      [
+        -0.8130000233650208,
+        0.18000000715255737,
+        0.1550000011920929
+      ]
+    ],
+    "base_crack_climber_back1": [
+      [
+        -0.8690000176429749,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.8130000233650208,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below2": [
+      [
+        -0.8130000233650208,
+        0.0,
+        0.0
+      ],
+      [
+        -0.75,
+        0.18000000715255737,
+        0.09200000017881393
+      ]
+    ],
+    "base_crack_climber_above2": [
+      [
+        -0.8130000233650208,
+        0.0,
+        0.1550000011920929
+      ],
+      [
+        -0.75,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil2": [
+      [
+        -0.8130000233650208,
+        0.0,
+        0.08799999952316284
+      ],
+      [
+        -0.75,
+        0.18000000715255737,
+        0.16500000655651093
+      ]
+    ],
+    "base_crack_climber_back2": [
+      [
+        -0.8130000233650208,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.75,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below3": [
+      [
+        -0.75,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7020000219345093,
+        0.18000000715255737,
+        0.0949999988079071
+      ]
+    ],
+    "base_crack_climber_above3": [
+      [
+        -0.75,
+        0.0,
+        0.14900000393390656
+      ],
+      [
+        -0.7020000219345093,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil3": [
+      [
+        -0.75,
+        0.0,
+        0.08799999952316284
+      ],
+      [
+        -0.7020000219345093,
+        0.18000000715255737,
+        0.16500000655651093
+      ]
+    ],
+    "base_crack_climber_back3": [
+      [
+        -0.75,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.7020000219345093,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below4": [
+      [
+        -0.7020000219345093,
+        0.0,
+        0.0
+      ],
+      [
+        -0.6589999794960022,
+        0.18000000715255737,
+        0.10599999874830246
+      ]
+    ],
+    "base_crack_climber_above4": [
+      [
+        -0.7020000219345093,
+        0.0,
+        0.1379999965429306
+      ],
+      [
+        -0.6589999794960022,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil4": [
+      [
+        -0.7020000219345093,
+        0.0,
+        0.0949999988079071
+      ],
+      [
+        -0.6589999794960022,
+        0.18000000715255737,
+        0.14900000393390656
+      ]
+    ],
+    "base_crack_climber_back4": [
+      [
+        -0.7020000219345093,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.6589999794960022,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_below5": [
+      [
+        -0.6589999794960022,
+        0.0,
+        0.0
+      ],
+      [
+        -0.5989999771118164,
+        0.18000000715255737,
+        0.11599999666213989
+      ]
+    ],
+    "base_crack_climber_above5": [
+      [
+        -0.6589999794960022,
+        0.0,
+        0.12700000405311584
+      ],
+      [
+        -0.5989999771118164,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "base_crack_climber_soil5": [
+      [
+        -0.6589999794960022,
+        0.0,
+        0.10599999874830246
+      ],
+      [
+        -0.5989999771118164,
+        0.18000000715255737,
+        0.1379999965429306
+      ]
+    ],
+    "base_crack_climber_back5": [
+      [
+        -0.6589999794960022,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.5989999771118164,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_left_cast": [
+      [
+        -0.5989999771118164,
+        0.0,
+        0.0
+      ],
+      [
+        0.5849999785423279,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below0": [
+      [
+        0.5849999785423279,
+        0.0,
+        0.0
+      ],
+      [
+        0.6309999823570251,
+        0.18000000715255737,
+        2.3359999656677246
+      ]
+    ],
+    "parapet_hanging_drape_above0": [
+      [
+        0.5849999785423279,
+        0.0,
+        2.3450000286102295
+      ],
+      [
+        0.6309999823570251,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil0": [
+      [
+        0.5849999785423279,
+        0.0,
+        2.325000047683716
+      ],
+      [
+        0.6309999823570251,
+        0.18000000715255737,
+        2.3610000610351562
+      ]
+    ],
+    "parapet_hanging_drape_back0": [
+      [
+        0.5849999785423279,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.6309999823570251,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below1": [
+      [
+        0.6309999823570251,
+        0.0,
+        0.0
+      ],
+      [
+        0.6869999766349792,
+        0.18000000715255737,
+        2.325000047683716
+      ]
+    ],
+    "parapet_hanging_drape_above1": [
+      [
+        0.6309999823570251,
+        0.0,
+        2.3610000610351562
+      ],
+      [
+        0.6869999766349792,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil1": [
+      [
+        0.6309999823570251,
+        0.0,
+        2.312000036239624
+      ],
+      [
+        0.6869999766349792,
+        0.18000000715255737,
+        2.375
+      ]
+    ],
+    "parapet_hanging_drape_back1": [
+      [
+        0.6309999823570251,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.6869999766349792,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below2": [
+      [
+        0.6869999766349792,
+        0.0,
+        0.0
+      ],
+      [
+        0.75,
+        0.18000000715255737,
+        2.312000036239624
+      ]
+    ],
+    "parapet_hanging_drape_above2": [
+      [
+        0.6869999766349792,
+        0.0,
+        2.375
+      ],
+      [
+        0.75,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil2": [
+      [
+        0.6869999766349792,
+        0.0,
+        2.308000087738037
+      ],
+      [
+        0.75,
+        0.18000000715255737,
+        2.384999990463257
+      ]
+    ],
+    "parapet_hanging_drape_back2": [
+      [
+        0.6869999766349792,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.75,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below3": [
+      [
+        0.75,
+        0.0,
+        0.0
+      ],
+      [
+        0.7979999780654907,
+        0.18000000715255737,
+        2.315000057220459
+      ]
+    ],
+    "parapet_hanging_drape_above3": [
+      [
+        0.75,
+        0.0,
+        2.36899995803833
+      ],
+      [
+        0.7979999780654907,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil3": [
+      [
+        0.75,
+        0.0,
+        2.308000087738037
+      ],
+      [
+        0.7979999780654907,
+        0.18000000715255737,
+        2.384999990463257
+      ]
+    ],
+    "parapet_hanging_drape_back3": [
+      [
+        0.75,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.7979999780654907,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below4": [
+      [
+        0.7979999780654907,
+        0.0,
+        0.0
+      ],
+      [
+        0.8410000205039978,
+        0.18000000715255737,
+        2.3259999752044678
+      ]
+    ],
+    "parapet_hanging_drape_above4": [
+      [
+        0.7979999780654907,
+        0.0,
+        2.3580000400543213
+      ],
+      [
+        0.8410000205039978,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil4": [
+      [
+        0.7979999780654907,
+        0.0,
+        2.315000057220459
+      ],
+      [
+        0.8410000205039978,
+        0.18000000715255737,
+        2.36899995803833
+      ]
+    ],
+    "parapet_hanging_drape_back4": [
+      [
+        0.7979999780654907,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.8410000205039978,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_below5": [
+      [
+        0.8410000205039978,
+        0.0,
+        0.0
+      ],
+      [
+        0.9010000228881836,
+        0.18000000715255737,
+        2.3359999656677246
+      ]
+    ],
+    "parapet_hanging_drape_above5": [
+      [
+        0.8410000205039978,
+        0.0,
+        2.3469998836517334
+      ],
+      [
+        0.9010000228881836,
+        0.18000000715255737,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_hanging_drape_soil5": [
+      [
+        0.8410000205039978,
+        0.0,
+        2.3259999752044678
+      ],
+      [
+        0.9010000228881836,
+        0.18000000715255737,
+        2.3580000400543213
+      ]
+    ],
+    "parapet_hanging_drape_back5": [
+      [
+        0.8410000205039978,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        0.9010000228881836,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "cast_right": [
+      [
+        0.9010000228881836,
+        0.0,
+        0.0
+      ],
+      [
+        1.649999976158142,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_cap": [
+      [
+        -1.649999976158142,
+        -0.04500000178813934,
+        2.5999999046325684
+      ],
+      [
+        1.649999976158142,
+        0.36000001430511475,
+        2.7200000286102295
+      ]
+    ],
+    "ground_walkway": [
+      [
+        -1.850000023841858,
+        -1.2599999904632568,
+        -0.1599999964237213
+      ],
+      [
+        1.850000023841858,
+        0.3199999928474426,
+        0.0
+      ]
+    ]
+  },
+  "actual_nominal_source_host_contact_readback": [
+    {
+      "variant": "base_crack_climber",
+      "actual_root_ring_irregular_soil_vertex_seats": [
+        [
+          "base_crack_climber_soil3"
+        ],
+        [
+          "base_crack_climber_soil3"
+        ],
+        [
+          "base_crack_climber_soil3"
+        ],
+        [
+          "base_crack_climber_soil2"
+        ],
+        [
+          "base_crack_climber_soil2"
+        ],
+        [
+          "base_crack_climber_soil2"
+        ],
+        [
+          "base_crack_climber_soil2"
+        ],
+        [
+          "base_crack_climber_soil3"
+        ]
+      ],
+      "actual_four_tips": [
+        {
+          "name": "ivy_base_crack_climber_main_runner_0_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above0"
+            ],
+            [
+              "base_crack_climber_above0"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_base_crack_climber_main_runner_1_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ],
+            [
+              "base_crack_climber_above4"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_base_crack_climber_main_runner_2_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ],
+            [
+              "base_crack_climber_above1"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_base_crack_climber_main_runner_3_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ],
+            [
+              "base_crack_climber_above5"
+            ]
+          ]
+        }
+      ],
+      "nominal_route_clearance_y_m": 0.3004237186908722
+    },
+    {
+      "variant": "parapet_hanging_drape",
+      "actual_root_ring_irregular_soil_vertex_seats": [
+        [
+          "parapet_hanging_drape_soil2"
+        ],
+        [
+          "parapet_hanging_drape_soil2"
+        ],
+        [
+          "parapet_hanging_drape_soil3"
+        ],
+        [
+          "parapet_hanging_drape_soil3"
+        ],
+        [
+          "parapet_hanging_drape_soil3"
+        ],
+        [
+          "parapet_hanging_drape_soil3"
+        ],
+        [
+          "parapet_hanging_drape_soil2"
+        ],
+        [
+          "parapet_hanging_drape_soil2"
+        ]
+      ],
+      "actual_four_tips": [
+        {
+          "name": "ivy_parapet_hanging_drape_main_runner_0_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ],
+            [
+              "parapet_hanging_drape_below1"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_parapet_hanging_drape_main_runner_1_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_parapet_hanging_drape_main_runner_2_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ],
+            [
+              "parapet_hanging_drape_below0"
+            ]
+          ]
+        },
+        {
+          "name": "ivy_parapet_hanging_drape_main_runner_3_wall_root",
+          "actual_tip_cast_vertex_seats": [
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ],
+            [
+              "parapet_hanging_drape_below5"
+            ]
+          ]
+        }
+      ],
+      "nominal_route_clearance_y_m": 0.3098824691772461
+    }
+  ],
+  "actual_leaf_UV_tangent_alpha_anchor": [
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_1_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.0070537071985375e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_1_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 1.826755473255162e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_2_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.777908987722998e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_3_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 2.824613028245212e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_3_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.8026534104177112e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_5_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 4.180356775567087e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_6_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 9.564867068404695e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_7_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.616406377287864e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_7_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.888573577173254e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_8_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 9.544297707481974e-08,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_8_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.7845851271828966e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_10_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.3127248464288006e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_10_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.4146717815993394e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_11_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.4867773087743752e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_11_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.050338569291724e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_12_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 7.610721246799879e-08,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_14_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.23731477328088e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_15_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.3015645651943557e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_15_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.2449087957360344e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_0_leaf_15_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.052398832677323e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_1_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 2.3056322192215506e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_1_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.1713493758030916e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_2_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 2.5285742761344263e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_2_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.826316070200323e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_2_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.600719318795716e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_3_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.594473149099826e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_3_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.812617119667721e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_4_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.2224707824561024e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_4_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.79701511370851e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_5_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 7.406123497003698e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_6_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 9.502037847681363e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_6_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.346323238291326e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_7_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 5.251132409629414e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_7_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.8381985433984e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_7_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.0165200471764615e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_8_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.4358593184408947e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_8_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 3.275443389673139e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_9_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 7.411790657169671e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_10_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 5.865218566283313e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_12_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.4871542651219976e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_13_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 3.5490877569997643e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_13_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.4858254500376987e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_13_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.482916166476924e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_14_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.617512897595552e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_14_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.880596791315952e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_14_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.0132530891507647e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_15_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.985272495581873e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_15_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.0931807068500296e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_16_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.2126948371776474e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_16_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.3091934876552095e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_1_leaf_17_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.078820222176889e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_1_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 7.099723628878773e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_1_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.895323130109271e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_1_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.8165033416022256e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_2_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.236040168775201e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_3_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 3.1579162767936576e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_4_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.70003081284881e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_4_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.1454712295019509e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_4_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 4.5552219950038585e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_5_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.1264146709233215e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_5_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.071886929247461e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_6_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 4.551135489869697e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_6_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 2.728786872987597e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_6_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 6.209529592103285e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_7_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 1.2310404833407043e-06,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_8_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 5.192402477815872e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_8_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 8.286221265578243e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_9_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 6.119519823624434e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_10_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.942006273952e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_10_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.252811396317387e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_2_leaf_11_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.1187923649552216e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_1_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 6.614204000854342e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_1_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.5028737231122235e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_2_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.560830988781039e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_2_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 1.6749942917366764e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_3_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.430456867264963e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_3_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 6.899367118388835e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_3_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 8.320114840143818e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_4_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.1760590542671654e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_5_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 6.938664174279022e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_5_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.8408648924108084e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_6_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 6.979155005363843e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_6_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.3371926982879096e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_7_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.9616788352889903e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_7_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 1.0240499576240516e-06,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_8_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.3229858885357887e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_8_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.8434396682308021e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_8_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 2.8468869063760834e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_9_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.197023818719385e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_9_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.8459837677007821e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_9_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 1.0040533873689318e-06,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_10_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.917120360350472e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_3_leaf_10_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.311262407622647e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_1_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 6.428660903314792e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_1_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.0662573091180557e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_1_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.0195894909511023e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_2_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.00704036329986e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_3_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.7090507607543094e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_3_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 6.514713923937395e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_3_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.184883502651451e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_4_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 2.9908550419629545e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_4_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 3.857331810066987e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_4_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.0158521823079492e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_5_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 2.0502359297511076e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_6_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.5892762030828346e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_6_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.4841740235675137e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_7_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.2767829207441593e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_7_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 8.868872388426483e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_7_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.772956138126248e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_8_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.106059106784473e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_8_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 8.071084060556303e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_9_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.7162049756661495e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_9_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 9.47691733705202e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_10_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.556002459842649e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_10_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.361680406560912e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_11_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 9.77943127526742e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_11_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.5319343044979012e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_12_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.810193039274972e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_12_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.5552398870845864e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_12_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.250427049581784e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_13_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 9.507684242880792e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_14_0",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 4.941173439588349e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_runner_4_leaf_14_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.4758700648282787e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_1_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 5.124970206868933e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_1_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.7241798471409904e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_2_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.2991042236364967e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_5_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 4.191086616991773e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_6_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.383583169546242e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_7_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.8503537776764394e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_7_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.861371959113556e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_7_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 9.433750240533407e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_8_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.5022250640997301e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_9_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 7.861428869618221e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_9_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 1.9177874981047376e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_9_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 8.64244771024289e-07,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_10_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.0676630872291926e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_10_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.858574386945552e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_11_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.725024028786358e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_11_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 9.409911016063909e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_12_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.344125000023187e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_12_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.1824014838430323e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_13_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.6501052755530347e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_13_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.460960860171651e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_14_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 5.041531141209643e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_15_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.759136327885983e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_15_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.2887433838042616e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_0_leaf_15_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.2924366079019878e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_1_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 4.969538992685727e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_1_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.0662199014499577e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_3_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.4026884389558795e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_3_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 7.993659567519603e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_4_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.9280861689195205e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_5_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 3.275793949055738e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_5_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 6.223852095929764e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_5_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.650933713672357e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_9_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 4.6186648949516886e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_10_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.308866260452308e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_10_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 4.917229557454673e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_10_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.359390594657785e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_11_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.3688963334337715e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_12_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.77214563983833e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_12_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 9.648638494526025e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_13_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.989938798130929e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_13_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 3.0021949663271333e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_13_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.5557711573533494e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_14_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 4.34518153411324e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_16_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 6.085214121666419e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_17_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.427943017878302e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_1_leaf_17_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.0434940392108003e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_1_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.578839531714082e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_1_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.542570895592593e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_2_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 6.183026235101437e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_4_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.7461760686945793e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_4_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.3270766412335433e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_4_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.113357978722421e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_5_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.5757963756251395e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_5_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.4881698085780067e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_7_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 4.6068452111109406e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_8_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.7813889885518347e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_8_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.4652530784897445e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_8_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.566779423197414e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_9_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 9.869226953102414e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_9_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.894023873285236e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_10_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.2206168737802386e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_2_leaf_11_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 7.429822881331388e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_1_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.245100141923137e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_2_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.1309184432114132e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_2_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.2431984470780308e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_3_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.5905952367064334e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_3_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 1.8120610389444555e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_4_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.2156793776255888e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_4_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.5401933361496657e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_4_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.092493915460449e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_5_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 3.026374158030321e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_5_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.5116326888278976e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_5_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 5.344788558113091e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_6_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 6.259375698243512e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_6_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.4775909408353578e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_7_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 7.207501998143231e-07,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_7_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.9553618294118884e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_7_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.8769681917319853e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_9_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.850747919839069e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_10_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.632779693780869e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_3_leaf_10_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.563379371574853e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_1_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 3.16859568756551e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_2_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.5535352706406714e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_2_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.902388079827528e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_3_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 2.347034146577988e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_3_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 7.708091564045491e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_3_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.1681704832209785e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_4_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.902853500366141e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_4_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.0202301034274001e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_5_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 9.412204853510465e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_5_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 8.235727092904174e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_5_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 4.949322480184804e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_6_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.857984646741223e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_6_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 6.471223038063762e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_6_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 2.2089108303910367e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_8_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.432715652389517e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_8_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.5410778669260545e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_9_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 1.5868950226904796e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_9_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 2.8463999536168637e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_10_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.022802470694982e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_11_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.2182949401879136e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_11_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.8064039742259376e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_11_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.833335948795796e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_12_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 2.4224499866986505e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_12_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 4.1536141226842574e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_runner_4_leaf_14_0",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 6.575220355430604e-07,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    }
+  ],
+  "source_leaf_count": 229,
+  "actual_source_mesh_count": 478,
+  "actual_irregular_host_parts": [
+    {
+      "name": "base_crack_climber_left_cast",
+      "role": "cement",
+      "front_xz": [
+        [
+          -1.649999976158142,
+          0.0
+        ],
+        [
+          -0.9150000214576721,
+          0.0
+        ],
+        [
+          -0.9150000214576721,
+          2.5999999046325684
+        ],
+        [
+          -1.649999976158142,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below0",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.9150000214576721,
+          0.0
+        ],
+        [
+          -0.8690000176429749,
+          0.0
+        ],
+        [
+          -0.8690000176429749,
+          0.10499999672174454
+        ],
+        [
+          -0.9150000214576721,
+          0.11599999666213989
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above0",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.9150000214576721,
+          0.125
+        ],
+        [
+          -0.8690000176429749,
+          0.14100000262260437
+        ],
+        [
+          -0.8690000176429749,
+          2.5999999046325684
+        ],
+        [
+          -0.9150000214576721,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil0",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.9150000214576721,
+          0.11599999666213989
+        ],
+        [
+          -0.8690000176429749,
+          0.10499999672174454
+        ],
+        [
+          -0.8690000176429749,
+          0.14100000262260437
+        ],
+        [
+          -0.9150000214576721,
+          0.125
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back0",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.9150000214576721,
+          0.0
+        ],
+        [
+          -0.8690000176429749,
+          0.0
+        ],
+        [
+          -0.8690000176429749,
+          2.5999999046325684
+        ],
+        [
+          -0.9150000214576721,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below1",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8690000176429749,
+          0.0
+        ],
+        [
+          -0.8130000233650208,
+          0.0
+        ],
+        [
+          -0.8130000233650208,
+          0.09200000017881393
+        ],
+        [
+          -0.8690000176429749,
+          0.10499999672174454
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above1",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8690000176429749,
+          0.14100000262260437
+        ],
+        [
+          -0.8130000233650208,
+          0.1550000011920929
+        ],
+        [
+          -0.8130000233650208,
+          2.5999999046325684
+        ],
+        [
+          -0.8690000176429749,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil1",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.8690000176429749,
+          0.10499999672174454
+        ],
+        [
+          -0.8130000233650208,
+          0.09200000017881393
+        ],
+        [
+          -0.8130000233650208,
+          0.1550000011920929
+        ],
+        [
+          -0.8690000176429749,
+          0.14100000262260437
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back1",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8690000176429749,
+          0.0
+        ],
+        [
+          -0.8130000233650208,
+          0.0
+        ],
+        [
+          -0.8130000233650208,
+          2.5999999046325684
+        ],
+        [
+          -0.8690000176429749,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below2",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8130000233650208,
+          0.0
+        ],
+        [
+          -0.75,
+          0.0
+        ],
+        [
+          -0.75,
+          0.08799999952316284
+        ],
+        [
+          -0.8130000233650208,
+          0.09200000017881393
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above2",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8130000233650208,
+          0.1550000011920929
+        ],
+        [
+          -0.75,
+          0.16500000655651093
+        ],
+        [
+          -0.75,
+          2.5999999046325684
+        ],
+        [
+          -0.8130000233650208,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil2",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.8130000233650208,
+          0.09200000017881393
+        ],
+        [
+          -0.75,
+          0.08799999952316284
+        ],
+        [
+          -0.75,
+          0.16500000655651093
+        ],
+        [
+          -0.8130000233650208,
+          0.1550000011920929
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back2",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.8130000233650208,
+          0.0
+        ],
+        [
+          -0.75,
+          0.0
+        ],
+        [
+          -0.75,
+          2.5999999046325684
+        ],
+        [
+          -0.8130000233650208,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below3",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.75,
+          0.0
+        ],
+        [
+          -0.7020000219345093,
+          0.0
+        ],
+        [
+          -0.7020000219345093,
+          0.0949999988079071
+        ],
+        [
+          -0.75,
+          0.08799999952316284
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above3",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.75,
+          0.16500000655651093
+        ],
+        [
+          -0.7020000219345093,
+          0.14900000393390656
+        ],
+        [
+          -0.7020000219345093,
+          2.5999999046325684
+        ],
+        [
+          -0.75,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil3",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.75,
+          0.08799999952316284
+        ],
+        [
+          -0.7020000219345093,
+          0.0949999988079071
+        ],
+        [
+          -0.7020000219345093,
+          0.14900000393390656
+        ],
+        [
+          -0.75,
+          0.16500000655651093
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back3",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.75,
+          0.0
+        ],
+        [
+          -0.7020000219345093,
+          0.0
+        ],
+        [
+          -0.7020000219345093,
+          2.5999999046325684
+        ],
+        [
+          -0.75,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below4",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.7020000219345093,
+          0.0
+        ],
+        [
+          -0.6589999794960022,
+          0.0
+        ],
+        [
+          -0.6589999794960022,
+          0.10599999874830246
+        ],
+        [
+          -0.7020000219345093,
+          0.0949999988079071
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above4",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.7020000219345093,
+          0.14900000393390656
+        ],
+        [
+          -0.6589999794960022,
+          0.1379999965429306
+        ],
+        [
+          -0.6589999794960022,
+          2.5999999046325684
+        ],
+        [
+          -0.7020000219345093,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil4",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.7020000219345093,
+          0.0949999988079071
+        ],
+        [
+          -0.6589999794960022,
+          0.10599999874830246
+        ],
+        [
+          -0.6589999794960022,
+          0.1379999965429306
+        ],
+        [
+          -0.7020000219345093,
+          0.14900000393390656
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back4",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.7020000219345093,
+          0.0
+        ],
+        [
+          -0.6589999794960022,
+          0.0
+        ],
+        [
+          -0.6589999794960022,
+          2.5999999046325684
+        ],
+        [
+          -0.7020000219345093,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "base_crack_climber_below5",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.6589999794960022,
+          0.0
+        ],
+        [
+          -0.5989999771118164,
+          0.0
+        ],
+        [
+          -0.5989999771118164,
+          0.11599999666213989
+        ],
+        [
+          -0.6589999794960022,
+          0.10599999874830246
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_above5",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.6589999794960022,
+          0.1379999965429306
+        ],
+        [
+          -0.5989999771118164,
+          0.12700000405311584
+        ],
+        [
+          -0.5989999771118164,
+          2.5999999046325684
+        ],
+        [
+          -0.6589999794960022,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_soil5",
+      "role": "soil",
+      "front_xz": [
+        [
+          -0.6589999794960022,
+          0.10599999874830246
+        ],
+        [
+          -0.5989999771118164,
+          0.11599999666213989
+        ],
+        [
+          -0.5989999771118164,
+          0.12700000405311584
+        ],
+        [
+          -0.6589999794960022,
+          0.1379999965429306
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "base_crack_climber_back5",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.6589999794960022,
+          0.0
+        ],
+        [
+          -0.5989999771118164,
+          0.0
+        ],
+        [
+          -0.5989999771118164,
+          2.5999999046325684
+        ],
+        [
+          -0.6589999794960022,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_left_cast",
+      "role": "cement",
+      "front_xz": [
+        [
+          -0.5989999771118164,
+          0.0
+        ],
+        [
+          0.5849999785423279,
+          0.0
+        ],
+        [
+          0.5849999785423279,
+          2.5999999046325684
+        ],
+        [
+          -0.5989999771118164,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below0",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.5849999785423279,
+          0.0
+        ],
+        [
+          0.6309999823570251,
+          0.0
+        ],
+        [
+          0.6309999823570251,
+          2.325000047683716
+        ],
+        [
+          0.5849999785423279,
+          2.3359999656677246
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above0",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.5849999785423279,
+          2.3450000286102295
+        ],
+        [
+          0.6309999823570251,
+          2.3610000610351562
+        ],
+        [
+          0.6309999823570251,
+          2.5999999046325684
+        ],
+        [
+          0.5849999785423279,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil0",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.5849999785423279,
+          2.3359999656677246
+        ],
+        [
+          0.6309999823570251,
+          2.325000047683716
+        ],
+        [
+          0.6309999823570251,
+          2.3610000610351562
+        ],
+        [
+          0.5849999785423279,
+          2.3450000286102295
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back0",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.5849999785423279,
+          0.0
+        ],
+        [
+          0.6309999823570251,
+          0.0
+        ],
+        [
+          0.6309999823570251,
+          2.5999999046325684
+        ],
+        [
+          0.5849999785423279,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below1",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6309999823570251,
+          0.0
+        ],
+        [
+          0.6869999766349792,
+          0.0
+        ],
+        [
+          0.6869999766349792,
+          2.312000036239624
+        ],
+        [
+          0.6309999823570251,
+          2.325000047683716
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above1",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6309999823570251,
+          2.3610000610351562
+        ],
+        [
+          0.6869999766349792,
+          2.375
+        ],
+        [
+          0.6869999766349792,
+          2.5999999046325684
+        ],
+        [
+          0.6309999823570251,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil1",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.6309999823570251,
+          2.325000047683716
+        ],
+        [
+          0.6869999766349792,
+          2.312000036239624
+        ],
+        [
+          0.6869999766349792,
+          2.375
+        ],
+        [
+          0.6309999823570251,
+          2.3610000610351562
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back1",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6309999823570251,
+          0.0
+        ],
+        [
+          0.6869999766349792,
+          0.0
+        ],
+        [
+          0.6869999766349792,
+          2.5999999046325684
+        ],
+        [
+          0.6309999823570251,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below2",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6869999766349792,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.75,
+          2.308000087738037
+        ],
+        [
+          0.6869999766349792,
+          2.312000036239624
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above2",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6869999766349792,
+          2.375
+        ],
+        [
+          0.75,
+          2.384999990463257
+        ],
+        [
+          0.75,
+          2.5999999046325684
+        ],
+        [
+          0.6869999766349792,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil2",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.6869999766349792,
+          2.312000036239624
+        ],
+        [
+          0.75,
+          2.308000087738037
+        ],
+        [
+          0.75,
+          2.384999990463257
+        ],
+        [
+          0.6869999766349792,
+          2.375
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back2",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.6869999766349792,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.75,
+          2.5999999046325684
+        ],
+        [
+          0.6869999766349792,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below3",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.7979999780654907,
+          0.0
+        ],
+        [
+          0.7979999780654907,
+          2.315000057220459
+        ],
+        [
+          0.75,
+          2.308000087738037
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above3",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.75,
+          2.384999990463257
+        ],
+        [
+          0.7979999780654907,
+          2.36899995803833
+        ],
+        [
+          0.7979999780654907,
+          2.5999999046325684
+        ],
+        [
+          0.75,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil3",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.75,
+          2.308000087738037
+        ],
+        [
+          0.7979999780654907,
+          2.315000057220459
+        ],
+        [
+          0.7979999780654907,
+          2.36899995803833
+        ],
+        [
+          0.75,
+          2.384999990463257
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back3",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.75,
+          0.0
+        ],
+        [
+          0.7979999780654907,
+          0.0
+        ],
+        [
+          0.7979999780654907,
+          2.5999999046325684
+        ],
+        [
+          0.75,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below4",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.7979999780654907,
+          0.0
+        ],
+        [
+          0.8410000205039978,
+          0.0
+        ],
+        [
+          0.8410000205039978,
+          2.3259999752044678
+        ],
+        [
+          0.7979999780654907,
+          2.315000057220459
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above4",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.7979999780654907,
+          2.36899995803833
+        ],
+        [
+          0.8410000205039978,
+          2.3580000400543213
+        ],
+        [
+          0.8410000205039978,
+          2.5999999046325684
+        ],
+        [
+          0.7979999780654907,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil4",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.7979999780654907,
+          2.315000057220459
+        ],
+        [
+          0.8410000205039978,
+          2.3259999752044678
+        ],
+        [
+          0.8410000205039978,
+          2.3580000400543213
+        ],
+        [
+          0.7979999780654907,
+          2.36899995803833
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back4",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.7979999780654907,
+          0.0
+        ],
+        [
+          0.8410000205039978,
+          0.0
+        ],
+        [
+          0.8410000205039978,
+          2.5999999046325684
+        ],
+        [
+          0.7979999780654907,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_below5",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.8410000205039978,
+          0.0
+        ],
+        [
+          0.9010000228881836,
+          0.0
+        ],
+        [
+          0.9010000228881836,
+          2.3359999656677246
+        ],
+        [
+          0.8410000205039978,
+          2.3259999752044678
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_above5",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.8410000205039978,
+          2.3580000400543213
+        ],
+        [
+          0.9010000228881836,
+          2.3469998836517334
+        ],
+        [
+          0.9010000228881836,
+          2.5999999046325684
+        ],
+        [
+          0.8410000205039978,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_soil5",
+      "role": "soil",
+      "front_xz": [
+        [
+          0.8410000205039978,
+          2.3259999752044678
+        ],
+        [
+          0.9010000228881836,
+          2.3359999656677246
+        ],
+        [
+          0.9010000228881836,
+          2.3469998836517334
+        ],
+        [
+          0.8410000205039978,
+          2.3580000400543213
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.18000000715255737
+      ]
+    },
+    {
+      "name": "parapet_hanging_drape_back5",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.8410000205039978,
+          0.0
+        ],
+        [
+          0.9010000228881836,
+          0.0
+        ],
+        [
+          0.9010000228881836,
+          2.5999999046325684
+        ],
+        [
+          0.8410000205039978,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.18000000715255737,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "cast_right",
+      "role": "cement",
+      "front_xz": [
+        [
+          0.9010000228881836,
+          0.0
+        ],
+        [
+          1.649999976158142,
+          0.0
+        ],
+        [
+          1.649999976158142,
+          2.5999999046325684
+        ],
+        [
+          0.9010000228881836,
+          2.5999999046325684
+        ]
+      ],
+      "depth": [
+        0.0,
+        0.3199999928474426
+      ]
+    },
+    {
+      "name": "parapet_cap",
+      "role": "cement",
+      "front_xz": [
+        [
+          -1.649999976158142,
+          2.5999999046325684
+        ],
+        [
+          1.649999976158142,
+          2.5999999046325684
+        ],
+        [
+          1.649999976158142,
+          2.7200000286102295
+        ],
+        [
+          -1.649999976158142,
+          2.7200000286102295
+        ]
+      ],
+      "depth": [
+        -0.04500000178813934,
+        0.36000001430511475
+      ]
+    },
+    {
+      "name": "ground_walkway",
+      "role": "ground",
+      "front_xz": [
+        [
+          -1.850000023841858,
+          -0.1599999964237213
+        ],
+        [
+          1.850000023841858,
+          -0.1599999964237213
+        ],
+        [
+          1.850000023841858,
+          0.0
+        ],
+        [
+          -1.850000023841858,
+          0.0
+        ]
+      ],
+      "depth": [
+        -1.2599999904632568,
+        0.3199999928474426
+      ]
+    }
+  ],
+  "actual_leaf_color_saturation_value": [
+    0.6399999856948853,
+    0.699999988079071
+  ],
+  "prior_fixed_camera_matrix": [
+    [
+      0.9780364632606506,
+      -0.029768778011202812,
+      0.20629721879959106,
+      0.6295434832572937
+    ],
+    [
+      0.20843398571014404,
+      0.1396843045949936,
+      -0.9680101275444031,
+      -0.71101313829422
+    ],
+    [
+      -6.084898807046102e-09,
+      0.9897485375404358,
+      0.14282116293907166,
+      1.7875815629959106
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "separate_unique_collections": [
+    "base_crack_climber",
+    "parapet_hanging_drape"
+  ],
+  "separate_opacity_actual_threshold": 0.5,
+  "actual_transparent_vs_bsdf_mix_verified": true,
+  "no_Color_alpha": true,
+  "no_PIL_runtime": true,
+  "actual_normal_camera_projection_bounds": [
+    [
+      0.17899072170257568,
+      0.04259838908910751,
+      5.337604522705078
+    ],
+    [
+      0.8236141204833984,
+      0.9765022397041321,
+      5.905450820922852
+    ]
+  ],
+  "actual_close_leaf_target": "ivy_parapet_hanging_drape_main_runner_2_leaf_7_0",
+  "actual_close_leaf_projection_bounds": [
+    [
+      0.1498466581106186,
+      0.38932907581329346,
+      0.6181824803352356
+    ],
+    [
+      0.37925848364830017,
+      0.7656609416007996,
+      0.64444500207901
+    ]
+  ],
+  "source_leaf_projection_not_occlusion": true,
+  "no_native_collision_or_game_acceptance": true
+}
