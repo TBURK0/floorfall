@@ -1,0 +1,65 @@
+{
+  "state": "ACTUAL_EXPLORATORY_SECONDARY_COURT_SOURCE_BINDING_NOT_NATIVE_NOT_ART",
+  "source_sha256": "1bf6295dff93f8a4913926585ea4ed4468eb8ccdbe8d835df593de26cabe1001",
+  "source_proof_sha256": "34625caff6335b587bdc8a4bc26fd45c427316aec5f8ac4c1eac1f2a54a3c199",
+  "actual_meshes": 1715,
+  "actual_base_box_bounds_max_abs_error_m": 1.8310546856525889e-06,
+  "actual_new_road_source_names": [
+    "Parallel service street",
+    "Rear loading service lane",
+    "Secondary east through connector",
+    "Secondary west through connector"
+  ],
+  "actual_new_cast_source_count": 541,
+  "old_four_rear_and_three_approach_wall_declarations_omitted": true,
+  "source_no_duplicate_original_floor_slabs": true,
+  "source_same_facing_positive_coplanar_pairs": 0,
+  "source_rooted_aperture_details": 1156,
+  "source_real_apertures": 143,
+  "source_clear_secondary_lane_width_m": 2.799999999999999,
+  "source_bearings": [
+    {
+      "volume": "West repair terrace",
+      "bearing": "existing_site_z-.25",
+      "area_m2": 28.75,
+      "foundation_top_m": 0.05
+    },
+    {
+      "volume": "Middle lodging service block",
+      "bearing": "existing_site_z-.25",
+      "area_m2": 27.1,
+      "foundation_top_m": 0.05
+    },
+    {
+      "volume": "Lower corner workshop",
+      "bearing": "existing_site_z-.25",
+      "area_m2": 26.909999999999997,
+      "foundation_top_m": 0.05
+    },
+    {
+      "volume": "East mixed service court",
+      "bearing": "existing_site_z-.25",
+      "area_m2": 28.89,
+      "foundation_top_m": 0.05
+    },
+    {
+      "volume": "West repair terrace upper inset",
+      "bearing": "West repair terrace continuous floor plate 2",
+      "area_m2": 13.125,
+      "foundation_top_m": 9.1
+    },
+    {
+      "volume": "Lower corner workshop upper inset",
+      "bearing": "Lower corner workshop continuous floor plate 1",
+      "area_m2": 11.898799999999998,
+      "foundation_top_m": 5.949999999999999
+    },
+    {
+      "volume": "East mixed service court upper inset",
+      "bearing": "East mixed service court continuous floor plate 2",
+      "area_m2": 12.395,
+      "foundation_top_m": 9.049999999999999
+    }
+  ],
+  "scope": "Actual emitted base boxes and exact source bearings/road partition. Full evaluated collision, native/playable routes and visual quality pending."
+}

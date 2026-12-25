@@ -1,0 +1,42 @@
+{
+  "state": "ACTUAL_EXPLORATORY_REFUSE_SOURCE_BINDING_NOT_NATIVE_NOT_ART",
+  "source_manifest_sha256": "dd929a9656a8d80162b7a4b0bed0a6b0327088cf8cf151c9a82fa2e43200de20",
+  "actual_meshes": 28,
+  "actual_triangles": 1840,
+  "rigid_origin_m": [
+    14.55,
+    -8.02,
+    0.05
+  ],
+  "actual_yaw_rad": 1.5707963267948966,
+  "source_transformed_bounds_m": [
+    [
+      14.113,
+      -8.0,
+      0.05
+    ],
+    [
+      14.47750384769,
+      -5.82549696832,
+      0.485375
+    ]
+  ],
+  "actual_niche_source_host_bounds_m": [
+    [
+      14.1,
+      -8.21,
+      0.05
+    ],
+    [
+      14.55,
+      -5.68,
+      1.57
+    ]
+  ],
+  "actual_interior_clear_y_interval_m": [
+    -8.125,
+    -5.765
+  ],
+  "whole_refuse_inside_building_edge_x14.1_and_out_of_T_road": true,
+  "scope": "source-grounded 7 assemblies within actual alcove; visual/native/collision and bag tie native articulation still pending."
+}

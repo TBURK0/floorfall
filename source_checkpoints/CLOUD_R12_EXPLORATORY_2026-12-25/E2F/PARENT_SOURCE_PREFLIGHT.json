@@ -1,0 +1,405 @@
+{
+  "state": "ACTUAL_PURE_SOURCE_INTEGRATION_PREFLIGHT_NOT_BLENDER_NOT_NATIVE_NOT_ART",
+  "source_sha256": "9d948f6bf8da78341151190cbe34ca22a5e0ae968b07e242027bf7d756427fd4",
+  "exact_pins": {
+    "E1E_source": {
+      "sha256": "4d03d7b5adc04477dfc9943bcdfc171e3ceadc36b5352859fc4539def4674981",
+      "bytes": 87338
+    },
+    "E1E_actual": {
+      "sha256": "889cffead6420274ab783401343f0a17605302af06fd7803e7fee0bea89be781",
+      "bytes": 13164
+    },
+    "profiles_source": {
+      "sha256": "9786d4cbf071e1517b98cbc880d03283aa08f6bcc02efa66aa1d7637a3d08e0e",
+      "bytes": 9741
+    },
+    "profiles_proof": {
+      "sha256": "352dca5ad8a840d2e72f331c5bce3b1ba723b506b729c4df5450dc2f9d313932",
+      "bytes": 98539
+    },
+    "bridge_source": {
+      "sha256": "abd751c357e00d50b768dfded3b61a5608168d613f17b29776714d5c31c1dab0",
+      "bytes": 10344
+    },
+    "bridge_proof": {
+      "sha256": "763d9983139982c9d9451eae7b69080c9a7a6c7f591ec4db159ed994d08b7c35",
+      "bytes": 3672
+    },
+    "court_R3_source": {
+      "sha256": "1bf6295dff93f8a4913926585ea4ed4468eb8ccdbe8d835df593de26cabe1001",
+      "bytes": 19507
+    },
+    "court_R3_proof": {
+      "sha256": "34625caff6335b587bdc8a4bc26fd45c427316aec5f8ac4c1eac1f2a54a3c199",
+      "bytes": 4389
+    },
+    "skyline_R1B_source": {
+      "sha256": "ef73605876333d98f47d8c3858fd21da5aac72901f62636c770b8b991d2b3ac4",
+      "bytes": 14686
+    },
+    "skyline_R1B_proof": {
+      "sha256": "8a3ea9e36882c07c67fba304131e3f5f91353e8e96cff06c5ee58e9495b98b27",
+      "bytes": 56300
+    },
+    "roof_host_source": {
+      "sha256": "12f7a0e8fea51a9185b4b71d62a91eae6db49652267b89bad94793d1b1a6d983",
+      "bytes": 10406
+    },
+    "roof_host_proof": {
+      "sha256": "3118df9c843d9d8b7451f38ef5a4e0debae158d4d8c7d65e58a19ed2ffb6e1e1",
+      "bytes": 10862
+    },
+    "wet_R1B_source": {
+      "sha256": "5a12603d2aa225bcb89b7ef745722f6dd1224915430eba3865010474c918a596",
+      "bytes": 4384
+    },
+    "wet_R1B_proof": {
+      "sha256": "e4fb67fdb21fe7c8b3d881170f37d0495a8da5f19aaa9e19be87cfcb53b98732",
+      "bytes": 40524
+    }
+  },
+  "actual_source_selective_apertures": {
+    "count": 20,
+    "source_parts": 161,
+    "near_count": 4,
+    "source_profile_rows": [
+      {
+        "bank": "L1_mixed",
+        "level": 1,
+        "bay": 0,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          -3.88,
+          -2.09,
+          4.26,
+          5.82
+        ]
+      },
+      {
+        "bank": "L1_mixed",
+        "level": 1,
+        "bay": 1,
+        "variant": "gallery_sliding_door",
+        "aperture_m": [
+          -1.82,
+          -0.34,
+          3.6,
+          5.82
+        ]
+      },
+      {
+        "bank": "L2_shifted",
+        "level": 2,
+        "bay": 0,
+        "variant": "asymmetric_covered_pair",
+        "aperture_m": [
+          -3.95,
+          -2.58,
+          7.38,
+          8.96
+        ]
+      },
+      {
+        "bank": "L2_shifted",
+        "level": 2,
+        "bay": 1,
+        "variant": "broad_three_leaf_band",
+        "aperture_m": [
+          -1.73,
+          0.54,
+          7.38,
+          8.96
+        ]
+      },
+      {
+        "bank": "Depth1North",
+        "level": 1,
+        "bay": 0,
+        "variant": "asymmetric_covered_pair",
+        "aperture_m": [
+          14.42,
+          15.706,
+          3.9799999999999995,
+          5.409999999999999
+        ]
+      },
+      {
+        "bank": "Depth1North",
+        "level": 1,
+        "bay": 1,
+        "variant": "deep_pair",
+        "aperture_m": [
+          15.998,
+          17.45,
+          3.9799999999999995,
+          5.409999999999999
+        ]
+      },
+      {
+        "bank": "Depth1North",
+        "level": 3,
+        "bay": 0,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          14.42,
+          15.706,
+          10.129999999999999,
+          11.66
+        ]
+      },
+      {
+        "bank": "Depth1North",
+        "level": 3,
+        "bay": 1,
+        "variant": "deep_pair",
+        "aperture_m": [
+          16.078,
+          17.43,
+          10.129999999999999,
+          11.66
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 1,
+        "bay": 0,
+        "variant": "deep_pair",
+        "aperture_m": [
+          14.45,
+          16.106,
+          4.03,
+          5.579999999999999
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 1,
+        "bay": 1,
+        "variant": "deep_pair",
+        "aperture_m": [
+          16.401,
+          17.994,
+          4.03,
+          5.579999999999999
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 1,
+        "bay": 2,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          18.348,
+          19.65,
+          4.03,
+          5.579999999999999
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 4,
+        "bay": 0,
+        "variant": "asymmetric_covered_pair",
+        "aperture_m": [
+          14.45,
+          16.106,
+          13.049999999999999,
+          14.48
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 4,
+        "bay": 1,
+        "variant": "deep_pair",
+        "aperture_m": [
+          16.521,
+          17.914,
+          13.049999999999999,
+          14.48
+        ]
+      },
+      {
+        "bank": "Depth1South",
+        "level": 4,
+        "bay": 2,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          18.348,
+          19.65,
+          13.049999999999999,
+          14.48
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 2,
+        "bay": 0,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          23.35,
+          25.21,
+          6.88,
+          8.56
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 2,
+        "bay": 1,
+        "variant": "deep_pair",
+        "aperture_m": [
+          25.625,
+          27.25,
+          6.88,
+          8.56
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 2,
+        "bay": 2,
+        "variant": "deep_pair",
+        "aperture_m": [
+          27.72,
+          29.029999999999998,
+          6.88,
+          8.56
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 4,
+        "bay": 0,
+        "variant": "offset_transom_pair",
+        "aperture_m": [
+          23.35,
+          25.21,
+          13.08,
+          14.360000000000001
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 4,
+        "bay": 1,
+        "variant": "asymmetric_covered_pair",
+        "aperture_m": [
+          25.535,
+          27.189999999999998,
+          13.08,
+          14.360000000000001
+        ]
+      },
+      {
+        "bank": "Depth2North",
+        "level": 4,
+        "bay": 2,
+        "variant": "deep_pair",
+        "aperture_m": [
+          27.68,
+          29.15,
+          13.08,
+          14.360000000000001
+        ]
+      }
+    ]
+  },
+  "actual_source_old_bank_geometry": {
+    "opposite_retained_boxes": 356,
+    "macro_boxes": 3948,
+    "macro_cylinders": 275,
+    "road_rectangles": 21,
+    "road_pairs": 210,
+    "foundation_road_pairs": 462,
+    "positive_ground_overlap": 0,
+    "old_four_and_three_backwalls_omitted": true,
+    "roof_source_host_bounds": {
+      "Depth2North_L4_loadbearing_plate": [
+        23,
+        29.5,
+        1.65,
+        6.0,
+        14.850000000000001,
+        15.05
+      ],
+      "Depth2North_roof rear parapet west retained": [
+        23.12,
+        23.925,
+        5.869999999999999,
+        6.0,
+        15.05,
+        15.4
+      ],
+      "Depth2North_roof rear parapet east retained": [
+        28.495,
+        29.38,
+        5.869999999999999,
+        6.0,
+        15.05,
+        15.4
+      ],
+      "Depth1NorthRear_L2_loadbearing_plate": [
+        17.75,
+        20,
+        0.45,
+        4.2,
+        9.05,
+        9.25
+      ]
+    },
+    "old_Depth1South_tank_retained": true,
+    "old_Depth1NorthRear_tank_and_2_seams_omitted": true,
+    "old_Depth2North_vent_and_rear_parapet_omitted_split_retained": true
+  },
+  "source_bridge_integration": {
+    "selected_mid_profile_and_lip_box_pair_tests": 7332,
+    "new_court_skyline_box_pair_tests": 92196,
+    "positive_overlap": 0,
+    "unchanged_exact_old_host_names": [
+      "Depth1North_L2_head0",
+      "Depth1North_L2_head1",
+      "Depth1North_L2_loadbearing_plate",
+      "Depth1North_L2_pier1",
+      "Depth1South_L2_head1",
+      "Depth1South_L2_head2",
+      "Depth1South_L2_loadbearing_plate",
+      "Depth1South_L2_pier2"
+    ],
+    "source_contact_pairs": 16,
+    "actual_mesh_host_bounds_and_SAT_gate_pending": true
+  },
+  "court_source": {
+    "boxes": 1715,
+    "role_counts": {
+      "C2": 382,
+      "C": 333,
+      "SS": 659,
+      "P": 111,
+      "GL": 185,
+      "RUST": 25,
+      "S": 16,
+      "AS": 4
+    },
+    "fine_cast_meshes": 541,
+    "rust_meshes": 25,
+    "real_road_meshes": 4
+  },
+  "skyline_source_boxes": 58,
+  "roof_R2B_host_source_ready_actual_pending": true,
+  "all_original_street_and_roof_controls_unchanged": true,
+  "new_macro_camera_eye_m": [
+    -38,
+    -60,
+    50
+  ],
+  "new_macro_target_m": [
+    18,
+    -5,
+    8
+  ],
+  "new_macro_lens_mm": 28,
+  "new_R5_ivy_context_HOLD": true,
+  "scope": "Pure source declaration replay and bounded pair/host proof. Actual Blender source mesh/UV/physics gates, five genuine images and independent art pending. No native/production/AAA."
+}

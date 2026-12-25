@@ -1,0 +1,34 @@
+{
+  "state": "ACTUAL_EXPLORATORY_R2B_MEASURED_ROOF_HOST_BINDING_NOT_NATIVE_NOT_ART",
+  "source_sha256": "12f7a0e8fea51a9185b4b71d62a91eae6db49652267b89bad94793d1b1a6d983",
+  "source_proof_sha256": "3118df9c843d9d8b7451f38ef5a4e0debae158d4d8c7d65e58a19ed2ffb6e1e1",
+  "actual_module_meshes": 111,
+  "source_triangles": 10100,
+  "actual_10_root_witness_gates_passed": true,
+  "actual_module_origin_m": [
+    23.92,
+    2.84,
+    15.05
+  ],
+  "actual_source_host_bounds_m": [
+    [
+      23.0,
+      1.6500000000000004,
+      14.850000000000001
+    ],
+    [
+      29.5,
+      6.0,
+      15.05
+    ]
+  ],
+  "original_vent_and_exact_rear_parapet_segment_omissions": {
+    "Depth2North_roof rear parapet": 1,
+    "Depth2North_roof offset vent service room": 1,
+    "Depth2North_roof vent face": 1,
+    "Depth2North_roof folded louver": 5,
+    "Depth2North_roof real service cap": 1
+  },
+  "source_clear_roof_route_min_m": 0.8000000000000007,
+  "scope": "Actual host base bounds and module root witnesses, source clear roof strip; no virtual host or gameplay/structural/native claim."
+}

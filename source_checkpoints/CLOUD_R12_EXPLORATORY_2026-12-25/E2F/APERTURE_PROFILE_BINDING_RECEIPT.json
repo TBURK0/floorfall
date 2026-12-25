@@ -1,0 +1,532 @@
+{
+  "state": "ACTUAL_EXPLORATORY_APERTURE_PROFILE_SOURCE_BINDING_NOT_NATIVE_NOT_ART",
+  "source_sha256": "d70840528c0c7231e3044b94c364713de49c2c711a397d83b1574c2a5addfff0",
+  "source_proof_sha256": "3341a012799782ad6c2cca94193b16e9e1102f579fb6a1daf628e2a0552787aa",
+  "actual_selected_apertures": [
+    {
+      "bank": "L1_mixed",
+      "level": 1,
+      "bay": 0,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        -3.88,
+        -2.09,
+        4.26,
+        5.82
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "L1_mixed",
+      "level": 1,
+      "bay": 1,
+      "variant": "gallery_sliding_door",
+      "actual_source_parts": 8,
+      "aperture_m": [
+        -1.82,
+        -0.34,
+        3.6,
+        5.82
+      ],
+      "source_host_proof": {
+        "variant": "gallery_sliding_door",
+        "parts": 8,
+        "base_triangles": 96,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 4,
+        "min_internal_overlap_m": 0.004000000000000059,
+        "projected_no_hole_arrangement_cells": 117,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": false
+    },
+    {
+      "bank": "L2_shifted",
+      "level": 2,
+      "bay": 0,
+      "variant": "asymmetric_covered_pair",
+      "actual_source_parts": 8,
+      "aperture_m": [
+        -3.95,
+        -2.58,
+        7.38,
+        8.96
+      ],
+      "source_host_proof": {
+        "variant": "asymmetric_covered_pair",
+        "parts": 8,
+        "base_triangles": 96,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 4,
+        "min_internal_overlap_m": 0.004000000000000031,
+        "projected_no_hole_arrangement_cells": 117,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "L2_shifted",
+      "level": 2,
+      "bay": 1,
+      "variant": "broad_three_leaf_band",
+      "actual_source_parts": 11,
+      "aperture_m": [
+        -1.73,
+        0.54,
+        7.38,
+        8.96
+      ],
+      "source_host_proof": {
+        "variant": "broad_three_leaf_band",
+        "parts": 11,
+        "base_triangles": 132,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 7,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 165,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1North",
+      "level": 1,
+      "bay": 0,
+      "variant": "asymmetric_covered_pair",
+      "actual_source_parts": 8,
+      "aperture_m": [
+        14.42,
+        15.706,
+        3.9799999999999995,
+        5.409999999999999
+      ],
+      "source_host_proof": {
+        "variant": "asymmetric_covered_pair",
+        "parts": 8,
+        "base_triangles": 96,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 4,
+        "min_internal_overlap_m": 0.004000000000000031,
+        "projected_no_hole_arrangement_cells": 117,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1North",
+      "level": 1,
+      "bay": 1,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        15.998,
+        17.45,
+        3.9799999999999995,
+        5.409999999999999
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1North",
+      "level": 3,
+      "bay": 0,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        14.42,
+        15.706,
+        10.129999999999999,
+        11.66
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1North",
+      "level": 3,
+      "bay": 1,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        16.078,
+        17.43,
+        10.129999999999999,
+        11.66
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.005000000000000782,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 1,
+      "bay": 0,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        14.45,
+        16.106,
+        4.03,
+        5.579999999999999
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 1,
+      "bay": 1,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        16.401,
+        17.994,
+        4.03,
+        5.579999999999999
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 1,
+      "bay": 2,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        18.348,
+        19.65,
+        4.03,
+        5.579999999999999
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.008000000000000007,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 4,
+      "bay": 0,
+      "variant": "asymmetric_covered_pair",
+      "actual_source_parts": 8,
+      "aperture_m": [
+        14.45,
+        16.106,
+        13.049999999999999,
+        14.48
+      ],
+      "source_host_proof": {
+        "variant": "asymmetric_covered_pair",
+        "parts": 8,
+        "base_triangles": 96,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 4,
+        "min_internal_overlap_m": 0.004000000000000031,
+        "projected_no_hole_arrangement_cells": 117,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 4,
+      "bay": 1,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        16.521,
+        17.914,
+        13.049999999999999,
+        14.48
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.005000000000000782,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth1South",
+      "level": 4,
+      "bay": 2,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        18.348,
+        19.65,
+        13.049999999999999,
+        14.48
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.005000000000000782,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 2,
+      "bay": 0,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        23.35,
+        25.21,
+        6.88,
+        8.56
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 2,
+      "bay": 1,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        25.625,
+        27.25,
+        6.88,
+        8.56
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 2,
+      "bay": 2,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        27.72,
+        29.029999999999998,
+        6.88,
+        8.56
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.004999999999999005,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 4,
+      "bay": 0,
+      "variant": "offset_transom_pair",
+      "actual_source_parts": 9,
+      "aperture_m": [
+        23.35,
+        25.21,
+        13.08,
+        14.360000000000001
+      ],
+      "source_host_proof": {
+        "variant": "offset_transom_pair",
+        "parts": 9,
+        "base_triangles": 108,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 5,
+        "min_internal_overlap_m": 0.005000000000000782,
+        "projected_no_hole_arrangement_cells": 121,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 4,
+      "bay": 1,
+      "variant": "asymmetric_covered_pair",
+      "actual_source_parts": 8,
+      "aperture_m": [
+        25.535,
+        27.189999999999998,
+        13.08,
+        14.360000000000001
+      ],
+      "source_host_proof": {
+        "variant": "asymmetric_covered_pair",
+        "parts": 8,
+        "base_triangles": 96,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 4,
+        "min_internal_overlap_m": 0.004000000000000031,
+        "projected_no_hole_arrangement_cells": 117,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    },
+    {
+      "bank": "Depth2North",
+      "level": 4,
+      "bay": 2,
+      "variant": "deep_pair",
+      "actual_source_parts": 7,
+      "aperture_m": [
+        27.68,
+        29.15,
+        13.08,
+        14.360000000000001
+      ],
+      "source_host_proof": {
+        "variant": "deep_pair",
+        "parts": 7,
+        "base_triangles": 84,
+        "host_face_seats": 4,
+        "min_host_penetration_m": 0.007999999999999119,
+        "internal_seats": 3,
+        "min_internal_overlap_m": 0.005000000000000782,
+        "projected_no_hole_arrangement_cells": 77,
+        "outward_projection_m": 0.0,
+        "lit_parts": 0
+      },
+      "real_drain_sill_not_duplicate": true
+    }
+  ],
+  "actual_profile_count": 20,
+  "actual_profile_mesh_count": 161,
+  "old_ground_door_routes_preserved": true,
+  "bridge_L2_anchors_unchanged": true,
+  "scope": "Actual emitted source boxes with checked metric source profiles; no optical transparency, evaluated bevel or gameplay access claim."
+}

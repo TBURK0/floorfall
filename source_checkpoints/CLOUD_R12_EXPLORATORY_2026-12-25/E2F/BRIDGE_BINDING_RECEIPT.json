@@ -1,0 +1,92 @@
+{
+  "state": "ACTUAL_EXPLORATORY_BRIDGE_BASE_HOST_BINDING_NOT_NATIVE_NOT_ART",
+  "source_sha256": "abd751c357e00d50b768dfded3b61a5608168d613f17b29776714d5c31c1dab0",
+  "source_proof_sha256": "763d9983139982c9d9451eae7b69080c9a7a6c7f591ec4db159ed994d08b7c35",
+  "actual_meshes": 52,
+  "actual_triangles": 624,
+  "actual_named_host_base_bounds_exact": 8,
+  "actual_base_contact_pairs": [
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1North_L2_head0",
+      "positive_base_SAT_projection_m": 0.03108801365183661
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.11649767366405628
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1South_L2_head1",
+      "positive_base_SAT_projection_m": 0.03649736848827645
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.11102327099145656
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1North_L2_head1",
+      "positive_base_SAT_projection_m": 0.03108801365183661
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.11649767366405633
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1South_L2_head2",
+      "positive_base_SAT_projection_m": 0.036497368488276505
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.11102327099145659
+    },
+    {
+      "bridge": "Continuous old service deck",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.1417803816826808
+    },
+    {
+      "bridge": "Continuous old service deck",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "positive_base_SAT_projection_m": 0.13026093818747747
+    },
+    {
+      "bridge": "South recessed pier bearing plate",
+      "host": "Depth1South_L2_pier2",
+      "positive_base_SAT_projection_m": 0.02999999999999975
+    },
+    {
+      "bridge": "North recessed pier bearing plate",
+      "host": "Depth1North_L2_pier1",
+      "positive_base_SAT_projection_m": 0.029999982118606605
+    },
+    {
+      "bridge": "South actual fan bracket 0",
+      "host": "Depth1South_L2_pier2",
+      "positive_base_SAT_projection_m": 0.0313913174750019
+    },
+    {
+      "bridge": "North actual fan bracket 0",
+      "host": "Depth1North_L2_pier1",
+      "positive_base_SAT_projection_m": 0.02385971046433144
+    },
+    {
+      "bridge": "South actual fan bracket 1",
+      "host": "Depth1South_L2_pier2",
+      "positive_base_SAT_projection_m": 0.024611200498156238
+    },
+    {
+      "bridge": "North actual fan bracket 1",
+      "host": "Depth1North_L2_pier1",
+      "positive_base_SAT_projection_m": 0.03083457015477975
+    }
+  ],
+  "actual_min_underside_m": 8.2,
+  "scope": "Exact rigid base mesh and identified host bounds/SAT; source sweep against prior bank and profile proofs. No full scene evaluated bevel collision, gameplay access or structural engineering claim."
+}
