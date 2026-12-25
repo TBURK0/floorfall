@@ -1,0 +1,162 @@
+{
+  "state": "ACTUAL_CLOUD_EXPLORATORY_R12D3_RENDER_NOT_NATIVE_NOT_AAA",
+  "source_and_output": {
+    "build_facade_D3.py": {
+      "bytes": 54221,
+      "sha256": "118480dcb78c183c96f7f466ea2c7e5af331d38296206b79890100d25f87b12c"
+    },
+    "facade_r12D3.blend": {
+      "bytes": 20179940,
+      "sha256": "f8b34babeb385ade844d6aa3104316bff03b79f01411fa6d0cf07093674986df"
+    },
+    "SOURCE_RECEIPT.json": {
+      "bytes": 2910,
+      "sha256": "ff88ff9ce30a33d19f7151d79befda1114a2d47798a14703f6111d296b8b4148"
+    },
+    "SCAN_BINDING_RECEIPT.json": {
+      "bytes": 111580,
+      "sha256": "f942da88d336ed6bb426377bb5f6993b7aa7f052a179ef5e2acaec20c2126644"
+    },
+    "street_eye.png": {
+      "bytes": 3744724,
+      "sha256": "d85dd087377cf7ef175d7027d3aad6feec2ba8fc78078f5be2a0c717c752a3e3"
+    },
+    "render_actual.log": {
+      "bytes": 454758,
+      "sha256": "7d18ca703c89b1c66efe8c176f6db85457eb4268af475ed80bae1080ea8944be"
+    }
+  },
+  "actual_png": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bit_depth": 8,
+    "color_type": 2,
+    "all_crc": true,
+    "png_chunks": 473
+  },
+  "actual_natural_exit_code": 0,
+  "actual_scene_render_time_s": 309.27,
+  "cpu_threads": 4,
+  "render_samples": 40,
+  "cycles_reported_peak_MB": 936.69,
+  "actual_map_files_rehash_and_PIL_verified": {
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg": {
+      "bytes": 2424125,
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268"
+    },
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png": {
+      "bytes": 20920964,
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca"
+    },
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png": {
+      "bytes": 7106481,
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg": {
+      "bytes": 3463347,
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png": {
+      "bytes": 21918173,
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png": {
+      "bytes": 7396254,
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png": {
+      "bytes": 7693556,
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_diff_2k.jpg": {
+      "bytes": 3999385,
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_nor_gl_2k.png": {
+      "bytes": 23448987,
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_rough_2k.png": {
+      "bytes": 9926232,
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_diff_2k.jpg": {
+      "bytes": 4355641,
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_nor_gl_2k.png": {
+      "bytes": 23850159,
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_rough_2k.png": {
+      "bytes": 9879978,
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+    }
+  },
+  "actual_scan_roles": 4,
+  "actual_scan_assignments": 282,
+  "actual_scan_assignment_counts": {
+    "CC0 DryAsphalt04 actual 2K": 13,
+    "CC0 RustPaint04 actual 2K": 16,
+    "CC0 FormSlab02 actual 2K": 3,
+    "CC0 BareCastRough actual 2K": 250
+  },
+  "actual_min_tangent_expected_dot": 0.9999998807907104,
+  "actual_max_normal_tangent_abs_dot": 0.0,
+  "matched_fixed_eye_pixel_samples_not_semantic_masks": {
+    "A": {
+      "png": {
+        "bytes": 3539889,
+        "sha256": "eef438477ef6926f25a3fbac1d44e65aee696d8798c296a591035921c3230915"
+      },
+      "whole_median_gray": 38.202,
+      "whole_gray_le8_fraction": 0.17306761188271605,
+      "sky_color_proxy_fraction": 0.0969849537037037,
+      "far_baseline_median_gray": 148.124,
+      "far_baseline_gray_le8_fraction": 6.201550387596899e-05
+    },
+    "B": {
+      "png": {
+        "bytes": 3587984,
+        "sha256": "aa9c4ba3d84a484d06e8ff81a302ee353b136aa5bc9b218a5b9512bb5ea8d446"
+      },
+      "whole_median_gray": 34.391,
+      "whole_gray_le8_fraction": 0.17973283179012345,
+      "sky_color_proxy_fraction": 0.02830150462962963,
+      "far_baseline_median_gray": 43.092,
+      "far_baseline_gray_le8_fraction": 0.2307596899224806
+    },
+    "CC": {
+      "png": {
+        "bytes": 3602732,
+        "sha256": "c46f9bf24486af5be83728a635cdbd8f101cab0f9db94a82b5bcea56ea9e287a"
+      },
+      "whole_median_gray": 34.913999999999994,
+      "whole_gray_le8_fraction": 0.18086998456790124,
+      "sky_color_proxy_fraction": 0.02830150462962963,
+      "far_baseline_median_gray": 55.647,
+      "far_baseline_gray_le8_fraction": 0.0026046511627906975
+    },
+    "D3": {
+      "png": {
+        "bytes": 3744724,
+        "sha256": "d85dd087377cf7ef175d7027d3aad6feec2ba8fc78078f5be2a0c717c752a3e3"
+      },
+      "whole_median_gray": 37.244,
+      "whole_gray_le8_fraction": 0.16317467206790123,
+      "sky_color_proxy_fraction": 0.06292872299382717,
+      "far_baseline_median_gray": 105.17399999999999,
+      "far_baseline_gray_le8_fraction": 0.004031007751937985
+    }
+  },
+  "scope": "Actual Blender4.3.2 exploratory source plus exact CC0 raw 2K, base mesh UV tangent proof only. No true1K/native/game/AAA/complete collision or wet art claim.",
+  "self_critique": [
+    "Real distant bilateral receding buildings, four cable families, street and turns now read as a plausible longer alley rather than near frontal terminal.",
+    "Wide top gray sky and narrow far horizon remain; far end broad bright blank building mass and repetitive window/AC rhythms, little second-layer depth and urban roof accumulation.",
+    "Barecast broad wall is materially better than slab courses; near shutter still dark and clean, sign pale practical grounded but lacks meaningful inhabited threshold spill.",
+    "Road appears dry, smoothish and too clean. Sparse vegetation and debris are weak motifs; no visible wet reflection.",
+    "Reject for final reference fidelity; next work should physical distant end street layering, credible asymmetric clutter/weather/water and secondary visible door/corner life without changing fixed camera."
+  ]
+}
