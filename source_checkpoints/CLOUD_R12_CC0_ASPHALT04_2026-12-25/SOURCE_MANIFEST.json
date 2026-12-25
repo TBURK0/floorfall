@@ -1,0 +1,84 @@
+{
+  "state": "ACTUAL_OFFICIAL_CC0_SOURCE_DOWNLOADS_NOT_NATIVE_NOT_ART",
+  "scope": "One unaltered public dry cracked asphalt source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+  "sets": {
+    "asphalt_04": {
+      "official_asset_page": "https://polyhaven.com/a/asphalt_04",
+      "license": "CC0 1.0",
+      "license_page": "https://polyhaven.com/license",
+      "provider": "Poly Haven",
+      "published_max_resolution": 16384,
+      "published_width_m": 4.0,
+      "authors": {
+        "photography": "Sergej Majboroda",
+        "processing": "Jenelle van Heerden"
+      },
+      "source_appearance": "Dry, fine aggregate and weathered cracked asphalt. No baked water/wet response claim.",
+      "actual_2k_role_files": {
+        "diff": {
+          "file": "asphalt_04_diff_2k.jpg",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+          "bytes": 3999385,
+          "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+          "computed_md5_not_provider": "a9c6f84cfd568368607898351fce9b51",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "sRGB diffuse",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 8,
+          "channels": 3,
+          "jpeg_sof_marker": "0xc0",
+          "pillow_full_decode_mode": "RGB"
+        },
+        "nor_gl": {
+          "file": "asphalt_04_nor_gl_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+          "bytes": 23448987,
+          "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+          "computed_md5_not_provider": "e6e6cbb986510d8bf08303a1ab90ccd3",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color normal GL",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 2866,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true,
+          "pillow_full_decode_mode": "RGB"
+        },
+        "rough": {
+          "file": "asphalt_04_rough_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+          "bytes": 9926232,
+          "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+          "computed_md5_not_provider": "bb67303909811dfa612bea296bf4596c",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color roughness",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 1238,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true,
+          "pillow_full_decode_mode": "RGB"
+        }
+      }
+    }
+  }
+}

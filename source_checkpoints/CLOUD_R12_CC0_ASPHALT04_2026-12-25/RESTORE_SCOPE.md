@@ -1,0 +1,3 @@
+# Verified CC0 dry asphalt source backup
+
+Three exact unmodified 2048×2048 original files totaling 37,374,604 bytes were downloaded and independently verified; diffuse JPEG8, GL normal and roughness PNG16, exact official URLs and SHA256 in manifest. Real fine aggregate and fine cracks; roughness is genuinely matte, not wet. Raw source bytes are preserved on the cloud work computer and also in a private ChatGPT Library backup (`Floorfall_CC0_Asphalt04_Exact_Source_Backup.zip`, SHA256 `83d6c17d4bd89eabce8d98ced9f5eadb5a76b68b45b9c7354bc2ba292e826a82`). For repository portability without duplicating large public assets, use the pinned exact restore helper. No native, game integration, wet optics, or AAA claim.
