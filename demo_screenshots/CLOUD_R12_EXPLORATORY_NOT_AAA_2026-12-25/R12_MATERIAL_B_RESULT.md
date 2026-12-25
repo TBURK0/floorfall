@@ -1,0 +1,3 @@
+# R12 material B — fixed-view exploratory rework, rejected
+
+Actual Blender Cycles 1920×1080 CPU4 64 samples natural exit 0, SHA-256 `cd9b55bb00a6fb305e6883b8ee41ae57110f58cf0dc1e064f2df56acaf3faca5`. The physical chips and localized cabinet rust/runoff make a genuine bounded difference, but the broad wall still reads too new and uniform for the references. The next material pass uses independently verified original CC0 maps instead of continually layering procedural noise. No formal native, queue, or AAA approval. Editable B scene ZIP SHA-256 `bab9868dc0b4975676e2765a953e00b6d8dd9bf00d61a357315f92bb5abd3174` is in `source_checkpoints/CLOUD_R12_EXPLORATORY_2026-12-25/material_B`.
