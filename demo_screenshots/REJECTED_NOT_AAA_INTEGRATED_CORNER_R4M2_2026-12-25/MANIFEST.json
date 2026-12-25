@@ -1,0 +1,278 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 4660,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/ACTUAL_COMPARE.json",
+        "sha256": "7b41da8dcca769e7a8968de573eff7bf8133e7b576cd77be71e854f07ad0d7aa"
+      },
+      "hard_fails": [],
+      "job": "bld_rowhouse",
+      "native": {
+        "bytes": 3622526,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/ACTUAL_NATIVE.json",
+        "sha256": "3d670299fad3e686210c37573ec5c689cd1800cbc88e10e70c441fa2a55e944e"
+      },
+      "prior_review": {
+        "bytes": 856673,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r3b_return_adapter/REVIEW/ACTUAL_REVIEW.json",
+        "sha256": "6509f20cd31c4e8159f36b4431994cbeca433f3e83e922116f2e723296e65782"
+      },
+      "render": {
+        "bytes": 509006,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/ACTUAL_REVIEW.json",
+        "sha256": "d1b646fae2184f4b7e7b7b07be729b220091aad80937eb050b49d46ae09efe85"
+      },
+      "review": {
+        "bytes": 10067,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/INDEPENDENT_REVIEW_CORNER_R4M2.md",
+        "sha256": "706837f39776e435c8c26b1750ebb4ed181ee6038982346a6e9bbb0e9242a824"
+      },
+      "round": "integrated_corner_R4M2",
+      "scope": "first genuine integrated macro corner prototype only, not full city/building completion or queue approval",
+      "score": 32,
+      "scores": [
+        6,
+        4,
+        6,
+        4,
+        3,
+        5,
+        4
+      ],
+      "screenshots": [
+        {
+          "actual_camera_definition": {
+            "eye": [
+              5.634754216460517,
+              -10.169902328477027,
+              1.67
+            ],
+            "id": "corner_street",
+            "lens": 35,
+            "light": [
+              -2,
+              -3,
+              4
+            ],
+            "practical": "off",
+            "require_full_fit": false,
+            "target": [
+              -1.2700003385543823,
+              0.25,
+              3.1
+            ]
+          },
+          "actual_full_fit": null,
+          "bytes": 2134361,
+          "camera": "corner_street",
+          "classification": "fixed_primary_integrated_corner",
+          "decoded_rgb8_sha256": "8e5d8b8481772fba81f971ec3c7f263ab822839a0f152c63c75ee6faa57edff7",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "3e87d1d4d941671a92776a7dbac69e9c6d5bc73d5888e6685e58524a1282c864",
+          "gallery_name": "corner_street.png",
+          "gallery_path": "corner_street.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/preview_corner_street_2048.png",
+          "practical_off": true,
+          "sha256": "e2cf2f840b13f65d824f1565e1b6a14983c1321ad1c19ecabc91ff975a70a4d6"
+        },
+        {
+          "actual_camera_definition": {
+            "eye": [
+              -9.030000715255738,
+              -1.55,
+              1.67
+            ],
+            "id": "corner_return",
+            "lens": 35,
+            "light": [
+              -2,
+              -3,
+              4
+            ],
+            "practical": "off",
+            "require_full_fit": false,
+            "target": [
+              -4.930000715255738,
+              1.7000002384185793,
+              2.6
+            ]
+          },
+          "actual_full_fit": null,
+          "bytes": 2476489,
+          "camera": "corner_return",
+          "classification": "fixed_primary_integrated_corner",
+          "decoded_rgb8_sha256": "7d7b017f549a1a00d05e199856b3250aec4e69f705457ed8e72fd6ab976ec383",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "8f52396055e48669c45f1b88e8693d7ec6205ad7cb6ca6d686bbabf30c4c53ec",
+          "gallery_name": "corner_return.png",
+          "gallery_path": "corner_return.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/preview_corner_return_2048.png",
+          "practical_off": true,
+          "sha256": "1a57f9ab061bb73ff7c7f5ea2da732e66fecfb5c987a0d9cea18da1a4fd6d40c"
+        },
+        {
+          "actual_camera_definition": {
+            "eye": [
+              -3.0800004768371583,
+              -3.3,
+              1.67
+            ],
+            "id": "neighbor_shop_close",
+            "lens": 42,
+            "light": [
+              -2,
+              -3,
+              4
+            ],
+            "practical": "off",
+            "require_full_fit": false,
+            "target": [
+              -3.3300004768371583,
+              0.0,
+              1.55
+            ]
+          },
+          "actual_full_fit": null,
+          "bytes": 2392277,
+          "camera": "neighbor_shop_close",
+          "classification": "fixed_primary_integrated_corner",
+          "decoded_rgb8_sha256": "7356b57b10a0b9a5641ac923a5d1bf15cc766f65ee2046ec52a77df87912942a",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "9a1992614efc493fffaeea0e15b76db892e5e01b8272cce4f4824bf8fb25f9a5",
+          "gallery_name": "neighbor_shop_close.png",
+          "gallery_path": "neighbor_shop_close.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/preview_neighbor_shop_close_2048.png",
+          "practical_off": true,
+          "sha256": "3435e046addc133c71834924f66cb9847fd14db3975d710e46e63417b83a9a2d"
+        },
+        {
+          "actual_camera_definition": {
+            "eye": [
+              -13.248781685993908,
+              -14.426003497681027,
+              1.67
+            ],
+            "id": "whole_eye",
+            "lens": 35,
+            "light": [
+              -2,
+              -3,
+              4
+            ],
+            "practical": "off",
+            "require_full_fit": true,
+            "target": [
+              -1.2700003385543823,
+              1.0875002145767212,
+              3.59000051766634
+            ]
+          },
+          "actual_full_fit": {
+            "actual_ndc_bounds": [
+              [
+                0.2624446749687195,
+                0.10617783665657043,
+                14.774565696716309
+              ],
+              [
+                0.7087064981460571,
+                0.8914371132850647,
+                23.135286331176758
+              ]
+            ],
+            "actual_world_vertex_count": 22780
+          },
+          "bytes": 1974883,
+          "camera": "whole_eye",
+          "classification": "fixed_primary_integrated_corner",
+          "decoded_rgb8_sha256": "5a4c29945b7d6e37b1f16a9876d8e6ae38e9528fb20ab20c54c5d70d54412dec",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "1d468d0a74a26b7f53a309b4272de6aa4ec79586b5091ef50a3bc96cbbf36a01",
+          "gallery_name": "whole_eye.png",
+          "gallery_path": "whole_eye.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/preview_whole_eye_2048.png",
+          "practical_off": true,
+          "sha256": "4f17fb770f8c2b8ffae298e2fe2842e0d24ba813ea3da5f7f73cc9a31c5eb239"
+        },
+        {
+          "actual_camera_definition": {
+            "eye": [
+              -15.281917826608334,
+              -16.260588103966267,
+              18.631540443252455
+            ],
+            "id": "corner_rooftop",
+            "lens": 35,
+            "light": [
+              -2,
+              -3,
+              4
+            ],
+            "practical": "off",
+            "require_full_fit": true,
+            "target": [
+              -1.2700003385543823,
+              1.0875002145767212,
+              3.59000051766634
+            ]
+          },
+          "actual_full_fit": {
+            "actual_ndc_bounds": [
+              [
+                0.31658655405044556,
+                0.1065576821565628,
+                22.825349807739258
+              ],
+              [
+                0.6378570199012756,
+                0.7659031748771667,
+                32.02533721923828
+              ]
+            ],
+            "actual_world_vertex_count": 22780
+          },
+          "bytes": 1878140,
+          "camera": "corner_rooftop",
+          "classification": "fixed_primary_integrated_corner",
+          "decoded_rgb8_sha256": "1b8fbd67603ff36a62bbb83dfa8b80734ba5fdc5427fbea055683d9836ceed65",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "15703d93654d2ca9333ae43b9f5b6f7c3720eae14c9c11ee3a07a6c26dc0fdfd",
+          "gallery_name": "corner_rooftop.png",
+          "gallery_path": "corner_rooftop.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_corner_r4m2_exact_size_source/REVIEW/preview_corner_rooftop_2048.png",
+          "practical_off": true,
+          "sha256": "8be5c262d02fda8aa6777317bbb27b0a43ac0c08abc358bceec608c6cd50a131"
+        }
+      ],
+      "status": "REJECTED_NOT_AAA"
+    }
+  ],
+  "scope": "Five first integrated macro corner fixed primary standalone actual RGB8 1920x1080 2048-map frames, owned practical fixture OFF. Not a completed building, street canyon, city or queue pass. Prior R3B reference is different specimen scope, not comparable same-scene score.",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "Exact original image file bytes and SHA, full PNG CRC, decoded RGB8, original frame JSON receipts, actual comparison receipt 2K binding, current camera definitions and two whole/roof actual full-fit proofs verified. Copied PNG bytes unchanged.",
+  "status": "REJECTED_NOT_AAA"
+}
