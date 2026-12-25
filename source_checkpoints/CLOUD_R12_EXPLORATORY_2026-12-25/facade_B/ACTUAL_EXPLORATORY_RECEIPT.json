@@ -1,0 +1,120 @@
+{
+  "state": "ACTUAL_CLOUD_EXPLORATORY_R12B_RENDER_NOT_NATIVE_NOT_AAA",
+  "source_and_output": {
+    "build_facade_B.py": {
+      "bytes": 33670,
+      "sha256": "51e630176bd5abaf7f406861b9193b927a8d3b7ff3f7e0d7f48bca7f1de22fcb"
+    },
+    "facade_r12B.blend": {
+      "bytes": 8471320,
+      "sha256": "b3dba320f00c7ddb25cd6b7920ae1bc0ec2e42698fee6534cef3868ba9f18d9e"
+    },
+    "SOURCE_RECEIPT.json": {
+      "bytes": 800,
+      "sha256": "05359b466eaf33e4c64c3ed08f813ff4857661a3f8a45876817a99c9a77dbfb5"
+    },
+    "street_eye.png": {
+      "bytes": 3587984,
+      "sha256": "aa9c4ba3d84a484d06e8ff81a302ee353b136aa5bc9b218a5b9512bb5ea8d446"
+    },
+    "render_actual.log": {
+      "bytes": 166796,
+      "sha256": "56d0e545c6367cc42c8e38de305661dad14db4960bb6606c44dc6c9adb6b655f"
+    }
+  },
+  "exact_A_preserved": {
+    "source": {
+      "bytes": 25427,
+      "sha256": "5b60c63ae1dc3ea2610ceea2d39447854ad6f15ee781ad34c7459614318bb014"
+    },
+    "blend": {
+      "bytes": 7123004,
+      "sha256": "b211e08a4d3f5d914009d591eb7ff3f04d198da3c35978332020a6c125c3e725"
+    },
+    "png": {
+      "bytes": 3539889,
+      "sha256": "eef438477ef6926f25a3fbac1d44e65aee696d8798c296a591035921c3230915"
+    }
+  },
+  "actual_png": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bit_depth": 8,
+    "color_type": 2,
+    "all_crc": true,
+    "png_chunks": 454
+  },
+  "actual_natural_exit_code": 0,
+  "render_samples": 40,
+  "cpu_threads": 4,
+  "actual_scene_render_time_s": 318.3,
+  "cycles_reported_peak_MB": 263.73,
+  "matched_image_measurements": {
+    "method": "Identical fixed A eye and controls; RGB sky proxy (209,214,216 +/-1), manual conservative rectangular samples as independent A note, no semantic segmentation or causal isolated ablation.",
+    "A": {
+      "whole": {
+        "median_gray": 38.202,
+        "gray_le8_fraction": 0.17306761188271605
+      },
+      "sky_color_proxy_fraction": 0.0969849537037037,
+      "shutter": {
+        "median_gray": 11.565,
+        "gray_le8_fraction": 0.4136161616161616
+      },
+      "sign": {
+        "median_gray": 44.201,
+        "gray_le8_fraction": 0.005251141552511416
+      },
+      "concrete": {
+        "median_gray": 57.636,
+        "gray_le8_fraction": 0.014238095238095239
+      },
+      "road": {
+        "median_gray": 89.309,
+        "gray_le8_fraction": 0.0
+      },
+      "dark_bracket": {
+        "median_gray": 2.1849999999999996,
+        "gray_le8_fraction": 0.8863768115942029
+      }
+    },
+    "B": {
+      "whole": {
+        "median_gray": 34.391,
+        "gray_le8_fraction": 0.17973283179012345
+      },
+      "sky_color_proxy_fraction": 0.02830150462962963,
+      "shutter": {
+        "median_gray": 10.544,
+        "gray_le8_fraction": 0.43732323232323234
+      },
+      "sign": {
+        "median_gray": 44.087,
+        "gray_le8_fraction": 0.00578386605783866
+      },
+      "concrete": {
+        "median_gray": 55.199999999999996,
+        "gray_le8_fraction": 0.010047619047619048
+      },
+      "road": {
+        "median_gray": 43.092,
+        "gray_le8_fraction": 0.0
+      },
+      "dark_bracket": {
+        "median_gray": 1.9999999999999998,
+        "gray_le8_fraction": 0.8882125603864734
+      }
+    }
+  },
+  "scope": "Original procedural authoring study only. No production UV, FBX, collision, map binaries, game integration, queue or AAA claim. No external assets.",
+  "self_critique": [
+    "Actual sky/road end is more enclosed and far volume has true recessed window/repair/shutter/balcony hierarchy, but still reads flat terminal without visible turn.",
+    "Far white horizontal gap comes from incomplete foundation/grade junction. Far T road overlap and sidewalk overlap require explicit nonoverlap partition; source contact proof pending.",
+    "Near cables visibly thinner and less dominating, still parallel simple routes, not real full utility network.",
+    "Shared metric material anchor reduces per-object repeating noise; sample noise and aging remain weak.",
+    "Authored water has real recessed geometry and dielectric shader, but fixed eye gives no readable water effect; exact coincident slope interfaces need audit; no reflection/optical runtime claims.",
+    "Right street plain blank low context, incomplete rooted vegetation, roof story absent."
+  ]
+}
