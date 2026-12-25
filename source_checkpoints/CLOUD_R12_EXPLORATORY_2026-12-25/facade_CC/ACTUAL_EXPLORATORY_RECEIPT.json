@@ -1,0 +1,181 @@
+{
+  "state": "ACTUAL_CLOUD_EXPLORATORY_R12CC_RENDER_NOT_NATIVE_NOT_AAA",
+  "source_and_output": {
+    "build_facade_CC.py": {
+      "bytes": 45866,
+      "sha256": "94d85bf60a285b6d0c9ed625cbb96555e9f014ef295646531446032525a7bdc8"
+    },
+    "facade_r12CC.blend": {
+      "bytes": 9268076,
+      "sha256": "5a1a3e619cefa933006baa333e66cb3d43a698aaf1a982e1ee6a3667e7aa2337"
+    },
+    "SOURCE_RECEIPT.json": {
+      "bytes": 1292,
+      "sha256": "66a7138430a5b9c48075344efac96c764f430571f3f15db8c2c7b6d20b3e5770"
+    },
+    "SCAN_BINDING_RECEIPT.json": {
+      "bytes": 31807,
+      "sha256": "49f3c5595688012c70ef93b877abc84d47e2bef078a24b7a5de27e66a1ff7628"
+    },
+    "street_eye.png": {
+      "bytes": 3602732,
+      "sha256": "c46f9bf24486af5be83728a635cdbd8f101cab0f9db94a82b5bcea56ea9e287a"
+    },
+    "render_actual.log": {
+      "bytes": 190880,
+      "sha256": "f41b54d2777d27eda55c82d017f98fcfe76fb2e861a22c33815fd1e9c6bfecd6"
+    }
+  },
+  "A_B_preserved": {
+    "A_source": {
+      "bytes": 25427,
+      "sha256": "5b60c63ae1dc3ea2610ceea2d39447854ad6f15ee781ad34c7459614318bb014"
+    },
+    "A_blend": {
+      "bytes": 7123004,
+      "sha256": "b211e08a4d3f5d914009d591eb7ff3f04d198da3c35978332020a6c125c3e725"
+    },
+    "A_png": {
+      "bytes": 3539889,
+      "sha256": "eef438477ef6926f25a3fbac1d44e65aee696d8798c296a591035921c3230915"
+    },
+    "B_source": {
+      "bytes": 33670,
+      "sha256": "51e630176bd5abaf7f406861b9193b927a8d3b7ff3f7e0d7f48bca7f1de22fcb"
+    },
+    "B_blend": {
+      "bytes": 8471320,
+      "sha256": "b3dba320f00c7ddb25cd6b7920ae1bc0ec2e42698fee6534cef3868ba9f18d9e"
+    },
+    "B_png": {
+      "bytes": 3587984,
+      "sha256": "aa9c4ba3d84a484d06e8ff81a302ee353b136aa5bc9b218a5b9512bb5ea8d446"
+    }
+  },
+  "actual_png": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bit_depth": 8,
+    "color_type": 2,
+    "all_crc": true,
+    "png_chunks": 456
+  },
+  "actual_natural_exit_code": 0,
+  "render_samples": 40,
+  "cpu_threads": 4,
+  "actual_scene_render_time_s": 314.68,
+  "cycles_reported_peak_MB": 482.55,
+  "actual_scan_roles": 2,
+  "actual_source_map_files": 7,
+  "actual_base_mesh_scan_assignments": 75,
+  "actual_min_UV_tangent_expected_dot": 0.9999998807907104,
+  "actual_max_normal_tangent_abs_dot": 0.0,
+  "matched_image_measurements": {
+    "method": "Identical A/B/CC eye and render controls. Approximate sky RGB proxy and fixed manual rectangular samples; no semantic segmentation or isolated material causal ablation.",
+    "images": {
+      "A": {
+        "whole": {
+          "median_gray": 38.202,
+          "gray_le8_fraction": 0.17306761188271605
+        },
+        "sky_color_proxy_fraction": 0.0969849537037037,
+        "shutter": {
+          "median_gray": 11.565,
+          "gray_le8_fraction": 0.4136161616161616
+        },
+        "sign": {
+          "median_gray": 44.201,
+          "gray_le8_fraction": 0.005251141552511416
+        },
+        "concrete": {
+          "median_gray": 57.636,
+          "gray_le8_fraction": 0.014238095238095239
+        },
+        "road": {
+          "median_gray": 89.309,
+          "gray_le8_fraction": 0.0
+        },
+        "dark_bracket": {
+          "median_gray": 2.1849999999999996,
+          "gray_le8_fraction": 0.8863768115942029
+        },
+        "far_baseline": {
+          "median_gray": 148.124,
+          "gray_le8_fraction": 6.201550387596899e-05
+        }
+      },
+      "B": {
+        "whole": {
+          "median_gray": 34.391,
+          "gray_le8_fraction": 0.17973283179012345
+        },
+        "sky_color_proxy_fraction": 0.02830150462962963,
+        "shutter": {
+          "median_gray": 10.544,
+          "gray_le8_fraction": 0.43732323232323234
+        },
+        "sign": {
+          "median_gray": 44.087,
+          "gray_le8_fraction": 0.00578386605783866
+        },
+        "concrete": {
+          "median_gray": 55.199999999999996,
+          "gray_le8_fraction": 0.010047619047619048
+        },
+        "road": {
+          "median_gray": 43.092,
+          "gray_le8_fraction": 0.0
+        },
+        "dark_bracket": {
+          "median_gray": 1.9999999999999998,
+          "gray_le8_fraction": 0.8882125603864734
+        },
+        "far_baseline": {
+          "median_gray": 43.092,
+          "gray_le8_fraction": 0.2307596899224806
+        }
+      },
+      "CC": {
+        "whole": {
+          "median_gray": 34.913999999999994,
+          "gray_le8_fraction": 0.18086998456790124
+        },
+        "sky_color_proxy_fraction": 0.02830150462962963,
+        "shutter": {
+          "median_gray": 10.472999999999999,
+          "gray_le8_fraction": 0.4382929292929293
+        },
+        "sign": {
+          "median_gray": 44.01599999999999,
+          "gray_le8_fraction": 0.005707762557077625
+        },
+        "concrete": {
+          "median_gray": 56.331999999999994,
+          "gray_le8_fraction": 0.009523809523809525
+        },
+        "road": {
+          "median_gray": 43.793,
+          "gray_le8_fraction": 0.0
+        },
+        "dark_bracket": {
+          "median_gray": 2.1849999999999996,
+          "gray_le8_fraction": 0.8680193236714976
+        },
+        "far_baseline": {
+          "median_gray": 55.647,
+          "gray_le8_fraction": 0.0026046511627906975
+        }
+      }
+    }
+  },
+  "scope": "Original procedural source plus exact official CC0 raw 2K maps, base mesh UV tangent proof only; no normalized true1K, evaluated bevel tangent, FBX, full collision, game integration, queue or AAA claim.",
+  "self_critique": [
+    "Actual previous white bottom baseline removed and turn pavement reads more continuous. Through passage actual source remains only partial from locked eye, no walk-through claim.",
+    "Far scan shows distinct cast concrete course/grime, right shop physical canopy, service case and threshold visible; still generic slab-heavy architecture.",
+    "Rusty lower shutter strips/sign frame actual realistic variation, but dark and noisy near shutter, no new lamp.",
+    "Road is still not visibly wet; authored dielectric basin off camera/too subtle, no optical claim.",
+    "Need stronger rooted vegetation, skyline variation and layered detail, far upper grammar and secondary material story."
+  ]
+}

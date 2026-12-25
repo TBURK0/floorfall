@@ -1,0 +1,785 @@
+{
+  "state": "ACTUAL_CLOUD_EXPLORATORY_SCAN_BINDINGS_NOT_NATIVE_NOT_ART",
+  "manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+  "actual_roles": {
+    "CC0 FormSlab02 actual 2K": {
+      "source_asset": "concrete_slab_wall_02",
+      "license": "CC0 1.0",
+      "official_page": "https://polyhaven.com/a/concrete_slab_wall_02",
+      "physical_U_repeat_width_m": 2.1,
+      "V_repeat_m_assumed_square_source": 2.1,
+      "actual_normal_space": "TANGENT",
+      "normal_strength": 0.65,
+      "actual_file_roles": {
+        "diff": {
+          "source_path": "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+          "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+          "bytes": 2424125,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "sRGB",
+          "source_bit_depth": 8
+        },
+        "nor_gl": {
+          "source_path": "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+          "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+          "bytes": 20920964,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "Non-Color",
+          "source_bit_depth": 16
+        },
+        "rough": {
+          "source_path": "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+          "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+          "bytes": 7106481,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "Non-Color",
+          "source_bit_depth": 16
+        }
+      },
+      "metallic_rule": "explicit dielectric zero"
+    },
+    "CC0 RustPaint04 actual 2K": {
+      "source_asset": "rusty_metal_04",
+      "license": "CC0 1.0",
+      "official_page": "https://polyhaven.com/a/rusty_metal_04",
+      "physical_U_repeat_width_m": 2.0,
+      "V_repeat_m_assumed_square_source": 2.0,
+      "actual_normal_space": "TANGENT",
+      "normal_strength": 0.75,
+      "actual_file_roles": {
+        "diff": {
+          "source_path": "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+          "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+          "bytes": 3463347,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "sRGB",
+          "source_bit_depth": 8
+        },
+        "nor_gl": {
+          "source_path": "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+          "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+          "bytes": 21918173,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "Non-Color",
+          "source_bit_depth": 16
+        },
+        "rough": {
+          "source_path": "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+          "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+          "bytes": 7396254,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "Non-Color",
+          "source_bit_depth": 16
+        },
+        "metal": {
+          "source_path": "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+          "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+          "bytes": 7693556,
+          "actual_RNA_dimensions": [
+            2048,
+            2048
+          ],
+          "actual_colorspace": "Non-Color",
+          "source_bit_depth": 16
+        }
+      },
+      "metallic_rule": "source metal map"
+    }
+  },
+  "actual_mesh_assignments": {
+    "Blade sign outer pressed frame": {
+      "previous_role": "Oxidized rolled steel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_end_pier": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_physical_sill": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_physical_sill.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_head": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_head.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_head.002": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_pier": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999998807907104,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_pier.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_pier.002": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_sill": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level0_real_sill.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_end_pier": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_physical_sill": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_physical_sill.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999998807907104,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_physical_sill.002": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_head": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_head.001": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_head.002": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_pier": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_pier.001": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_pier.002": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_sill": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_sill.001": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Far T block level1_real_sill.002": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_endpier": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_0": {
+      "previous_role": "Oxidized rolled steel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_1": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_2": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_3": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_4": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_fold0_5": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_head_0": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_head_1": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_head_2": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_head_3": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_pier_0": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_pier_1": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_pier_2": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_pier_3": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_shutterHood0": {
+      "previous_role": "Oxidized rolled steel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_sillCap0": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_sillCap2": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_sillCap3": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_sill_2": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "G_shop_sill_3": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_endpier": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_head_0": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999998807907104,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_head_1": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_head_2": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_head_3": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_pier_0": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_pier_1": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_pier_2": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_pier_3": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sillCap0": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sillCap1": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sillCap2": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sillCap3": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sill_0": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999998807907104,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sill_1": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sill_2": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "L2_shifted_sill_3": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right cabinet rusted access strip": {
+      "previous_role": "Sheet repair umber",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.001": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.002": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.003": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.004": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.005": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.006": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right industrial rolled shutter.007": {
+      "previous_role": "Faded teal maintenance enamel",
+      "new_role": "CC0 RustPaint04 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.0,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right shop actual pier": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right shop actual pier.001": {
+      "previous_role": "Repaired pale precast",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 1.0,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right shop cast head": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    },
+    "Right shop cast head.001": {
+      "previous_role": "Form-cast mineral concrete",
+      "new_role": "CC0 FormSlab02 actual 2K",
+      "base_faces": 6,
+      "min_actual_UV_tangent_bitangent_expected_dot": 0.9999999403953552,
+      "max_actual_normal_tangent_abs_dot": 0.0,
+      "physical_UV_repeat_m": 2.1,
+      "no_evaluated_bevel_or_export_tangent_claim": true
+    }
+  },
+  "scope": "Exact raw source 2K in Blender4.3.2 with measured metric UV, no derived 1K or production/native admission."
+}
