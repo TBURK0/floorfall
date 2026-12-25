@@ -1,0 +1,71 @@
+{
+  "state": "ACTUAL_CLOUD_ORIGINAL_MATERIAL_STUDY_RENDERED_REJECT_ART_NOT_GAME_NOT_AAA",
+  "files": {
+    "NOTES.md": {
+      "bytes": 1137,
+      "sha256": "8405cb493bfe98b89582968e27fe645ea7d73fea20f7cb28e1da062e9307255b"
+    },
+    "R12_material_macro_cpu.png": {
+      "bytes": 2486656,
+      "sha256": "697559dbf598b8e1f097dc36f140f00151dc0b0335b1482514454fb4af0c12e3"
+    },
+    "R12_material_study.blend": {
+      "bytes": 2272616,
+      "sha256": "aecb62e9b244644fba3e87ec791693a54565d125138e51198da067e95f6d174e"
+    },
+    "R12_material_study_cpu.blend": {
+      "bytes": 2272888,
+      "sha256": "d284db61fcefebf157830502fe5fb02135fd6b2dc40543b096abf9055baed5cc"
+    },
+    "REVIEW.md": {
+      "bytes": 2508,
+      "sha256": "f37cf65d7ad8fe13b27e231eccdb0dad7ed8fc922514eff50ccd4ea7ca65ec3a"
+    },
+    "SOURCE_NODE_READBACK.json": {
+      "bytes": 8937,
+      "sha256": "f9f54975ec6d29b853196a7e93078ce4c8decd5a0d9e5221ad5bef57ebf9715a"
+    },
+    "build.py": {
+      "bytes": 14227,
+      "sha256": "d6953a1eac68cb286f4df89d0cfe4803a52a21475edafc0fc7fa9982f0fd3e3b"
+    },
+    "render.log": {
+      "bytes": 13065,
+      "sha256": "b3e60c13105418d9a8fd770727de538998ca64c12ceb195de936a05c301ad73a"
+    },
+    "render_cpu_recovery.log": {
+      "bytes": 17973,
+      "sha256": "b6933be335a82647824d01d54604cc6e5bd0557dd09d978fdb65677ea78954c9"
+    },
+    "render_cpu_recovery.py": {
+      "bytes": 2160,
+      "sha256": "7e25e5b2cb003003fdf5dcc01d621c7ab9932ad40bb761e2734b96eba2504c5e"
+    }
+  },
+  "png_actual": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bit_depth": 8,
+    "color_type": 2,
+    "all_chunk_crc": true,
+    "chunk_count": 320,
+    "decoded_rgb8_sha256": "3e27fbe1b3a5596515400be48254916a65429e432d20ab348b480d8cf9f7ecb9"
+  },
+  "actual_cpu": {
+    "exit_code": 0,
+    "samples": 64,
+    "threads": 2,
+    "denoise": false,
+    "peak_RSS_KiB": 380884,
+    "minimum_environment_available_KiB": 9060376,
+    "render_seconds": 578.01
+  },
+  "actual_geometry": {
+    "mesh_count": 82,
+    "total_triangles": 10648,
+    "max_mesh_triangles": 236
+  },
+  "no_native_FBX_no_runtime_PBR_no_queue_approval": true
+}

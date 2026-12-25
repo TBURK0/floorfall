@@ -1,0 +1,3 @@
+# R12 material A — rejected exploratory material study
+
+Actual Blender 4.3.2 CPU render 1920×1080, 64 samples, natural exit 0, SHA-256 `697559dbf598b8e1f097dc36f140f00151dc0b0335b1482514454fb4af0c12e3`. Original procedural materials only. The source checkpoint's editable ZIP already contains the exact recovered `.blend` used for this render. This is not native, game-ready, AAA, a real scan, a verified texture set, or queue credit. Real recesses, seams and metal/concrete separation are useful, but the material remains too clean and uniform; weathering and coating damage require real causal detail. See independent critique and actual measurement.
