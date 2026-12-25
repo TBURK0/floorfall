@@ -1,0 +1,47 @@
+{
+  "state": "ACTUAL_EXPLORATORY_R3_PHYSICAL_WET_ROAD_BINDING_NOT_NATIVE_NOT_ART",
+  "source_sha256": "d27f03f6f10da33730f796108576d9b05f89aa2e3c4962ca815e462f79b3014e",
+  "source_receipt_sha256": "05a3390cef602b886bd53ba4a7ed8945a7b742c9e34d770d7061b5243e564c0c",
+  "actual_replacement_road": "D4E R3 replacement east integral road",
+  "actual_closed_water": "D4E R3 small closed real water",
+  "actual_metric_tangent_min": 0.999999656512955,
+  "actual_evaluated_optical_path": {
+    "actual_eye_to_water_first_hit": [
+      [
+        "D4E R3 small closed real water",
+        [
+          2.265169620513916,
+          -1.7632702589035034,
+          -0.05299997329711914
+        ]
+      ]
+    ],
+    "actual_water_to_owned_lens_first_hit": [
+      [
+        "Physical deep street air volume",
+        [
+          8.0,
+          -0.7964334487915039,
+          1.0310297012329102
+        ]
+      ],
+      [
+        "Middle receding shop practical visible pale lens",
+        [
+          14.290000915527344,
+          0.26399993896484375,
+          2.220000743865967
+        ]
+      ]
+    ],
+    "owned_area_away_no_bright_reflection_claim": true
+  },
+  "initial_actual_condition": "water",
+  "planned_fixed_render_controls": [
+    "water",
+    "dry",
+    "damp"
+  ],
+  "old_east_road_removed_exact_once": true,
+  "scope": "Actual current scene path, original scan role and optical material validated before render. Integrated fixed dry/damp/water controls required subsequently; no art/game claim in this pre-render receipt."
+}

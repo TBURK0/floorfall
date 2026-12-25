@@ -1,0 +1,236 @@
+{
+  "state": "ACTUAL_SOURCE_PREFLIGHT_NOT_BLENDER_NOT_NATIVE_NOT_ART",
+  "source_sha256": "4d03d7b5adc04477dfc9943bcdfc171e3ceadc36b5352859fc4539def4674981",
+  "predecessor_E1D_sha256": "d288f169a3ff07518cda62e6b314f45d52abb91bca53c1c02f52a7e290d618e8",
+  "exact_prior_dependencies": {
+    "D4E/build_facade_D4E.py": {
+      "sha256": "f47855db826a7e46471c4fac19c932880b12823a80a063c460fc1279e7beda8e",
+      "bytes": 67193
+    },
+    "D4E/street_eye.png": {
+      "sha256": "10866ddff19f5ec3a9c01526f03cfcc062bdb8106d76756f9cf328899e30c5fa",
+      "bytes": 4029360
+    },
+    "D4E/ACTUAL_EXPLORATORY_RECEIPT.json": {
+      "sha256": "ecc5bd6af4f12af344b4b4b4894dde7fcffaf34206d0a18e37149bf9a9c61649",
+      "bytes": 8059
+    },
+    "direct_cylinder.py": {
+      "sha256": "4797de91292acb46931a63b135cf3431c4acd7ce9905c1bc2db2396aa3465f31",
+      "bytes": 4634
+    },
+    "direct_actual_benchmark.json": {
+      "sha256": "947ecab807b2a3d4a6f8ddaf3b0625ede2d4c1eb25d78e6b5ce921df06a22141",
+      "bytes": 9544
+    },
+    "material_G_actual.json": {
+      "sha256": "4cee1375effd2992b2ae25f350843b1309a69085f4910feb6dcbc8250779dd2d",
+      "bytes": 7991
+    },
+    "material_G_source.py": {
+      "sha256": "b67f5156852816c8f93c7d838069dd482f208c249a2597903919b1e852ab4707",
+      "bytes": 10554
+    },
+    "ivy_R3_manifest.json": {
+      "sha256": "1a7d50e0e57c2fe4ab1688dc0c9bcb76aa13298cfccf6e98714dcd80f62ef515",
+      "bytes": 897
+    },
+    "refuse_exact_manifest.json": {
+      "sha256": "dd929a9656a8d80162b7a4b0bed0a6b0327088cf8cf151c9a82fa2e43200de20",
+      "bytes": 624
+    },
+    "wet_exact_helper.py": {
+      "sha256": "d27f03f6f10da33730f796108576d9b05f89aa2e3c4962ca815e462f79b3014e",
+      "bytes": 23472
+    },
+    "wet_exact_source_receipt.json": {
+      "sha256": "05a3390cef602b886bd53ba4a7ed8945a7b742c9e34d770d7061b5243e564c0c",
+      "bytes": 13915
+    },
+    "fine_source_manifest.json": {
+      "sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+      "bytes": 4019
+    }
+  },
+  "actual_pure_source_replay": {
+    "primary_cast_G_positive_boxes": 59,
+    "opposite_gallery_positive_boxes": 360,
+    "opposite_gallery_cylinder_declarations": 62,
+    "original_opposite_rear_heights_m": [
+      9.6,
+      6.7,
+      9.2,
+      12.1
+    ],
+    "opposing_outer_h_store_only_line": 342,
+    "macro_positive_boxes": 3929,
+    "macro_cylinder_declarations": 278,
+    "road_rectangle_count": 21,
+    "road_pair_tests": 210,
+    "foundation_road_pair_tests": 462,
+    "positive_xy_overlap": 0,
+    "roof_host_top_m": 15.17,
+    "roof_host_actual_plate_bounds_m": [
+      [
+        14.1,
+        -9.05,
+        14.97
+      ],
+      [
+        20,
+        -5.25,
+        15.17
+      ]
+    ],
+    "new_roof_module_actual_pending_original_tank_retained": true
+  },
+  "fixed_eye_blank_wall_identification": {
+    "source_D4E_ray_result": "FarCourtSouth_L0/L1/L2_sides at actual x32.6, broad old blank return world y-3.2..-0.8,z.88..8.84",
+    "E1_new_source": "two physically partitioned actual aperture slots per side level and one deep ground doorway, true head/jamb/sill solids"
+  },
+  "actual_roof_camera_source_parameter_projection": {
+    "eye_m": [
+      -30,
+      -48,
+      44
+    ],
+    "target_m": [
+      14,
+      -1,
+      8
+    ],
+    "lens_mm": 28,
+    "approx_finite_architecture_AABB_projection_px": [
+      [
+        303,
+        39
+      ],
+      [
+        1693,
+        992
+      ]
+    ],
+    "selected_roof_AABB_projection_px": [
+      [
+        1025,
+        374
+      ],
+      [
+        1176,
+        461
+      ]
+    ],
+    "scope": "source estimated architecture envelope excludes stage/volume; actual render pending, not complete city fit"
+  },
+  "source_ivy_local_geometry": {
+    "actual_original_CC0_3_clusters_planned": 183,
+    "source_triangles_total": 7956,
+    "right_rot180_root_m": [
+      7.16,
+      -5.6,
+      5.65
+    ],
+    "right_world_bounds_m": [
+      [
+        6.77868386,
+        -5.61767129,
+        3.9936823
+      ],
+      [
+        7.55396094,
+        -5.45265207,
+        5.6531319
+      ]
+    ],
+    "right_actual_fixed_eye_projection_px": [
+      [
+        1681.1747,
+        303.5964
+      ],
+      [
+        1707.3626,
+        480.7674
+      ]
+    ],
+    "right_source_triangle_clips_selected_window_sill_jamb_shutter_hood_rail_envelopes": 0,
+    "upper_climber_root_m": [
+      2.42,
+      0,
+      6.86
+    ],
+    "upper_actual_source_stem_soil_clipped_triangles": 7,
+    "upper_actual_source_clipped_area_m2": 0.00019531746767837603,
+    "upper_old_cast_seam_removed_only_where_source_triangle_intersection_would_occur": true,
+    "upper_planter_positive_soil_overlap_m": 0.0035,
+    "upper_planter_positive_actual_landing_overlap_m": 0.005,
+    "scope": "source geometry only; actual alpha/host/render checks required"
+  },
+  "refuse_source_recess": {
+    "source_module_extent_world_m": [
+      [
+        14.113,
+        -8.0,
+        0.05
+      ],
+      [
+        14.47750384769,
+        -5.82549696832,
+        0.485375
+      ]
+    ],
+    "actual_clear_y_m": [
+      -8.125,
+      -5.765
+    ],
+    "actual_T_road_ends_x14p1": true,
+    "positive_road_intrusion": false,
+    "source_7_grounded_assemblies": true
+  },
+  "source_gallery": {
+    "actual_clear_door_width_m": 0.9,
+    "actual_clear_door_height_m": 2.18,
+    "actual_slab_extent_m": [
+      [
+        4.83,
+        -5.62,
+        2.83
+      ],
+      [
+        7.62,
+        -4.72,
+        3.0
+      ]
+    ],
+    "actual_original_floor_edge_y": -5.58,
+    "actual_source_seat_y_overlap_m": 0.04,
+    "actual_clear_lane_height_min_m": 2.83,
+    "no_gameplay_claim": true
+  },
+  "local_material_G_source_correction": {
+    "prior_E_desat": 0.66,
+    "prior_E_linear_tint": [
+      0.61,
+      0.64,
+      0.67
+    ],
+    "G_ratio": [
+      0.58,
+      0.535,
+      0.565
+    ],
+    "combined_linear_tint": [
+      0.35379999999999995,
+      0.34240000000000004,
+      0.37855
+    ],
+    "actual_two_small_physical_repair_inserts": true,
+    "no_broad_rough": true
+  },
+  "actual_pending": [
+    "all source adapter readbacks",
+    "evaluated wet eye\u2192water\u2192lens ray gate",
+    "actual four 1920 CPU images water/dry/damp/roof",
+    "independent visual comparison",
+    "no native/production/AAA claim"
+  ]
+}
