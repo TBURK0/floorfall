@@ -1,0 +1,128 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 8255,
+        "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/COMPARE_RECEIPT.json",
+        "sha256": "8cebfd5f064048f81e9bc79c3aff3f112410b2526cb4087bf981136df55807b7"
+      },
+      "hard_fails": [],
+      "job": "window_bank_specimen",
+      "native": {
+        "bytes": 568670,
+        "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/NATIVE_RECEIPT.json",
+        "sha256": "9e3007974d37fc08d73584e6dfbf36e1b959a22c3d4a65b12f16f2e735883797"
+      },
+      "prior_render": {
+        "bytes": 258091,
+        "path": "blender/openai_pass/window_bank_r2_source/actual_attempts/BANK-9ae6088c-6610-4545-b892-3c1a89b584f8/RENDER_RECEIPT.json",
+        "sha256": "69974a4a6f20522510ddba833b74c6ff3d013bba569dc8988b4950bbcb8ea770"
+      },
+      "render": {
+        "bytes": 261090,
+        "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/RENDER_RECEIPT.json",
+        "sha256": "5efede29b04a3fdd18148f613039a9c54b71559c1bedfb58e5d396d959e285ff"
+      },
+      "review": {
+        "bytes": 10851,
+        "path": "blender/openai_pass/window_bank_r3_cast_seams/INDEPENDENT_REVIEW_WINDOW_BANK_R3.md",
+        "sha256": "ce268e5ca8851c52bc33f76d7a5e78c66f1d396c85198110f08659b7d7d747bc"
+      },
+      "round": "R3",
+      "scope": "architectural window bank specimen only, not a completed building or queue job",
+      "score": 35,
+      "scores": [
+        6,
+        5,
+        6,
+        5,
+        3,
+        5,
+        5
+      ],
+      "screenshots": [
+        {
+          "bytes": 2126171,
+          "camera": "close_surface",
+          "decoded_rgb8_sha256": "a5c70e94e64a65c512915c5a3f99b2c27cc4901925efe29f1027152af635f189",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2_camera": true,
+          "frame_receipt_sha256": "58454c8b2936518e65fb6289f2f7ecd66cf12a42dc4cfb00947c73bdeb0583bd",
+          "gallery_name": "close_surface.png",
+          "gallery_path": "close_surface.png",
+          "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/BANK__close_surface__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "1de3dd966afdbdc33da5fcf0a64749c832117fefc87f7dae78964dae77f52521",
+          "sha256": "25b2ce5146ae23c4bca8f631a440c053df51924f450e1c912fbb49abe80fa22c"
+        },
+        {
+          "bytes": 2004771,
+          "camera": "hero_front_threequarter",
+          "decoded_rgb8_sha256": "fa36140d0d43b78fc145f70c64c348259e87d10e76626bcd1f227648c08ba52c",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2_camera": true,
+          "frame_receipt_sha256": "64a3bc7051d1e7d6838d25a7dd5e84ccb346580ff607e6a4dcaec7fdb1f7f9e2",
+          "gallery_name": "hero_front_threequarter.png",
+          "gallery_path": "hero_front_threequarter.png",
+          "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/BANK__hero_front_threequarter__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "d32df79752c6c03f599055936096710ad246fc03a5766150d1fe337fe7f64369",
+          "sha256": "a42a16c455903f9355b62faf7e6d29b4a0a287581a02d46977e3e37bce87f516"
+        },
+        {
+          "bytes": 2191581,
+          "camera": "player_eye_front",
+          "decoded_rgb8_sha256": "0f6541b4cc5c9cbfd9adb01b5b54e9796e9145389af4eee022eb8aa28115de96",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2_camera": true,
+          "frame_receipt_sha256": "89cd115a72561254aa397b4723838b996de78c1762af579a8ea67d0b8774c33d",
+          "gallery_name": "player_eye_front.png",
+          "gallery_path": "player_eye_front.png",
+          "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/BANK__player_eye_front__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "67129a32dcac5519e5b78148da9436044f1d5e00c3941ba97ee0cae9b79af294",
+          "sha256": "8ee6a9ecc2d35c9f6accd8d9c20fe2fc1380ec5f6b60fad9924939e18cd212c7"
+        },
+        {
+          "bytes": 2262666,
+          "camera": "upper_oblique",
+          "decoded_rgb8_sha256": "90d31f656f2c2078dff41b9a259e020337b7426ce936fbc9966d9fd2a935b89e",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "exact_prior_R2_camera": true,
+          "frame_receipt_sha256": "771206bf05477d4679b374bcef95640250ced2634e8647d377ee72ea5f491d0e",
+          "gallery_name": "upper_oblique.png",
+          "gallery_path": "upper_oblique.png",
+          "path": "blender/openai_pass/window_bank_r3_cast_seams/actual_attempts/BANK-2df0b64e-df37-4986-8f65-699c07724d4b/BANK__upper_oblique__fixed_2048.png",
+          "practical_off": true,
+          "prior_frame_SHA256": "0efc4d8833487e204afd83be535a724ed13f8aec8e20c330888c8c9af78ede79",
+          "sha256": "61648b591c4c56bc3eb1210e7ebde7cfc98b87e316a5a2bb7c1bb479226aafff"
+        }
+      ],
+      "status": "REJECTED_NOT_AAA"
+    }
+  ],
+  "scope": "Four locked historical primary standalone RGB8 1920x1080 frames with verified 2048 maps; owned fixture preview OFF. No raw references, comparison boards, 1K/control/native diagnostic or practical/neutral raking images, models, or canonical replacement.",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "Original file bytes/SHA, whole PNG CRC, decoded RGB8/BGR, original frame receipts and independent pre/post renderer query, explicit exact R2 camera equality verified. Copied bytes unchanged.",
+  "status": "REJECTED_NOT_AAA"
+}
