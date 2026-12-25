@@ -1,0 +1,35 @@
+Blender 4.3.2
+Fra:1 Mem:11.26M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Single closed recessed asphalt and integral damp perimeter
+Fra:1 Mem:11.27M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical cast_pier
+Fra:1 Mem:11.27M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical pale_diffuser
+Fra:1 Mem:11.28M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical steel_housing
+Fra:1 Mem:11.28M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical steel_arm_right
+Fra:1 Mem:11.28M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical backplate
+Fra:1 Mem:11.28M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Owned practical steel_arm_left
+Fra:1 Mem:11.32M (Peak 154.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:10.77M (Peak 154.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Failed to denoise, build has no OpenImageDenoise support
+Fra:1 Mem:10.78M (Peak 154.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:10.78M (Peak 154.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:10.78M (Peak 154.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:10.86M (Peak 154.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:10.86M (Peak 154.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Failed to denoise, build has no OpenImageDenoise support
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_road_wet_study/road_wet_study.py", line 260, in <module>
+    elif a.output:build_and_render(a.output)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/workspace/shared/floorfall_cloud_r12_road_wet_study/road_wet_study.py", line 249, in build_and_render
+    bpy.ops.render.render(write_still=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+
+Error: script failed, file: '/workspace/shared/floorfall_cloud_r12_road_wet_study/road_wet_study.py', exiting.
+Info: Saved "01_dry_recess.blend"
+Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Blender quit

@@ -1,0 +1,35 @@
+# Independent wet-road R1B mechanism and art review
+
+**Optical mechanism PASS for this controlled CPU Blender diagnostic only. Art REJECT for scene insertion as-is.** No native/game/runtime/queue or AAA. Inspected actual fixed frames dry, damp/no water, damp/physical water. Exact ACTUAL_FRAMES `9d9d26df7ada4caced422be14b814188b69e67683fa2cb2f3473484155d98829`; ACTUAL_SETUP `d4a0a29b47193a5430be6f7990931ca05576442463ba8731ec41aa8ad8c8c1bf`, setup and final fields equal other than state/frames. Exact R1B source `62cfa657c46cc511d3468c606d84651296211ef7d56fc64bb7f9ce15ddf8e463`; source receipt `2226a982fd8e71e14a338beba1500b246a62fb1f3b68566b55c019dd4d102533`. Original failed denoise setup retained separately; R1B no denoising, CPU48 samples, fixed seed179,4 threads,12 max bounce/8 transmission per source. Same 1.61m eye,27mm lens, actual camera matrix, same owned rectangular 24W source aligned visible lens, cool overcast world, no new fill. Actual original asphalt 2K roles, exact real dielectric IOR1.333 and roughness .035; source air clearance and closed volumes, not a full actual renderer light-path or BVH proof.
+
+| Actual frame | SHA256 | Bytes | Verified PNG CRC chunks |
+|---|---|---:|---:|
+| 01 dry recess | `9997536d064d1640432a6d2e5dc8837d0540882e76d99a3b9b0df462e90054c5` |2359676|304|
+| 02 damp no water | `6feca81b837b986fb76f5d809663438177e151bd38b12e843b5d9c7d81eb633b` |2402751|309|
+| 03 damp+water | `85f50718d4912fbe625fd6734ee5d8f0fd4248d0260d76288cb88f140b1d4019` |2460211|316|
+
+All three actual 1920×1080 RGB8 files independently SHA/CRC verified. Frame states source: wet toggle0/no volume, toggle1/no volume, toggle1/volume shown. The fixed lamp and sampled remote road confirm controls visually and numerically.
+
+## Actual optical evidence
+
+Manual rectangle x0,y0,x1,y1 exclusive, luma round(.299R+.587G+.114B); >2 change means max absolute channel delta; not semantic masks or radiance measurements.
+
+| Region | Rectangle | luma median dry/damp/water | >2 delta damp→water % |
+|---|---|---|---:|
+| Predicted reflected lamp core |1075,850,1129,897|97/116/219|99.921|
+| Reflected pillar above lamp |1020,780,1080,835|97/114/64|99.879|
+| Adjacent basin water |1210,865,1280,930|94/98/93|99.780|
+| Damp margin |950,750,1000,770|88.5/76/78|46.200|
+| Bright right shoreline |1305,910,1325,950|90/84/173|100|
+| Bright left shoreline |905,925,920,960|98/86/173|100|
+| Remote road |700,570,900,650|99/99/99|0.006|
+| Owned visible lamp |1100,70,1140,95|227/227/227|0|
+
+Analytic specular center predicted (1102.222,872.625). Independent actual threshold luma≥245 in rectangle x1065–1140/y835–912 gives **1049 pixels** only with water, centroid **(1101.781,872.908)**, error **0.524px**. Dry and damp have zero such pixels, max luma in narrow predicted core148/142 vs255. Water core41.332% luma≥245. In the image, actual pillar silhouette and rectangular pale practical reflection are plainly visible only in volume-on; dry/damp shows roughened diffuse dark/warm patch only. Existing wetness toggle also behaves physically plausibly: outer damp margin darkens, basin under light brightens somewhat due changed roughness; no exact radiance/wetness certification. Whole-frame >2 changes8.609% dry→damp and6.386% damp→water. This is a genuine controlled differential and precise spatial alignment of actual visible reflection; no fabricated painted highlight. The virtual emitter/lens are physically co-located but current saturated reflection may include area specular as well as lens emission; cannot independently partition them from PNG. Source has actual owned lens with aligned area2mm ahead, so not ambient light from nowhere. Direct lamp luma227 remains fixed; reflection saturated255 is not a calibrated energy/photometry claim.
+
+## Art problems and focused next correction
+
+1. **Puddle looks like an excavated polygon bowl.** Dry recess already reveals a steep regular contour, damp version reads tan circular depression as opposed to road wetness, water-on shows conspicuous black rim and pale white cut triangles/strips. Source road floor−65mm, water top−18mm, closed bottom−64mm, 46mm depth and .004 radial factor gap plus 1mm floor gap. They are valid non-intersection safeguards but visually create a genuine adjacent air interface. Bright edge median≈173 vs damp84/86 strongly signals new optical boundary. Could be air-gap refraction/TIR through visible side facets and/or water geometry normal/sidewall lighting; PNG alone cannot isolate mechanism. Do NOT merely darken shoreline or paint a black edge to hide it. Make graded shallower asphalt depression with mild irregular actual silhouette, e.g. broad asymmetric basin <20–30mm depth, separated micro-puddles, lowered roughness in damp boundary itself, same actual contained water. Use denser constrained smooth contour (no repeated radial faceting), taper edge nearer road level, align water side boundary to real sloped wetted host with minimal verified clearance hidden below irregular actual bank. Preserve distinct closed volumes and no coincident exposed top faces; validate actual watertight orientation, non-overlap and clear camera-to-light path. Render side/grazing and same bright-edge ROI to check artifacts disappeared. A separate exact side-interface-only differential (same top IOR/light) could establish whether high reflection is TIR or gap, rather than asserting cause.
+2. **Mirror too perfect and clipped.** Water shows a razor rectangular pillar and saturated white lamp; large broad patches in references are more broken, merge into asphalt micro-roughness and split into shallow reflective puddles. Keep real dielectric IOR1.333, compare roughness .035 vs .07–.11 with small physically bounded uneven water surface/ripple normals below a millimetre-ish amplitude, no diffuse-painted reflection material. Preserve specular centroid and clear real owner, reduce saturation using coherent single owned fixture luminance/area energy at fixed exposure, compare lamp-off/on and unchanged original fixed three; do not simply make water opaque or fake blue neon. Then verify distinct shape and visible warm/cool separation. Reflection strength must be judged by actual path control, not solely bright pixel count.
+3. **Road surface remains uniform dry in large area.** Existing real asphalt fine texture is good and outside local effect is invariant; damp zone's circular symmetric color/roughness pattern looks deliberately painted. Use actual irregular worn gutter low point, cracks, tiny pothole network with gentle falloff from drainage/curb, natural multiple local wetness levels, avoid all-road uniform dark wash. Retain true 4m source scan repeat and ground-contact utility; wide two-period witness later.
+4. **Integrate only after mechanism correction** on actual D3 or successor source road segment with near/far ground and visible pale practical at source-proven mirror path. Ensure real surface below grade, valid curb/body route, no floating overlay, retain same camera and independent dry/damp/real water control. Current standalone ground sample no facade/roof/game scale/collision/weather context; no production approval.
