@@ -1,0 +1,260 @@
+{
+  "analytic_lens_pixel": [
+    1122.1975418064321,
+    81.8629453197006
+  ],
+  "analytic_reflection_alignment_dot": 1.0,
+  "analytic_reflection_pixel": [
+    1102.3193463380571,
+    868.7849715077365
+  ],
+  "analytic_specular_point_m": [
+    0.4712619300106045,
+    0.03457051961823954,
+    -0.006
+  ],
+  "basin_floor_m": -0.065,
+  "camera_eye_m": [
+    0.0,
+    -3.2,
+    1.61
+  ],
+  "camera_lens_mm": 27.0,
+  "camera_target_m": [
+    0.18,
+    1.6,
+    0.45
+  ],
+  "conservative_radial_gap_min_m": 0.00019325366475188302,
+  "controls": [
+    "dry empty recessed road, original scan only",
+    "bounded damp band and basin shader, no water volume",
+    "same bounded damp shader plus closed dielectric volume"
+  ],
+  "damp_band_plan_area_m2": 1.067149428710259,
+  "exact_original_2k_roles": {
+    "diff": {
+      "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+      "actual_role": "sRGB diffuse",
+      "bit_depth": 8,
+      "bytes": 3999385,
+      "channels": 3,
+      "computed_md5_not_provider": "a9c6f84cfd568368607898351fce9b51",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "file": "asphalt_04_diff_2k.jpg",
+      "jpeg_sof_marker": "0xc0",
+      "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+      "pillow_full_decode_mode": "RGB",
+      "provider_content_md5": null,
+      "provider_etag": null,
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    "nor_gl": {
+      "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+      "actual_role": "Non-Color normal GL",
+      "bit_depth": 16,
+      "bytes": 23448987,
+      "channels": 3,
+      "computed_md5_not_provider": "e6e6cbb986510d8bf08303a1ab90ccd3",
+      "crc_chunks": 2866,
+      "decoded_zlib_scanline_bytes": 25167872,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "file": "asphalt_04_nor_gl_2k.png",
+      "no_interlace": true,
+      "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+      "pillow_full_decode_mode": "RGB",
+      "png_color_type": 2,
+      "provider_content_md5": null,
+      "provider_etag": null,
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+    },
+    "rough": {
+      "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+      "actual_role": "Non-Color roughness",
+      "bit_depth": 16,
+      "bytes": 9926232,
+      "channels": 3,
+      "computed_md5_not_provider": "bb67303909811dfa612bea296bf4596c",
+      "crc_chunks": 1238,
+      "decoded_zlib_scanline_bytes": 25167872,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "file": "asphalt_04_rough_2k.png",
+      "no_interlace": true,
+      "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+      "pillow_full_decode_mode": "RGB",
+      "png_color_type": 2,
+      "provider_content_md5": null,
+      "provider_etag": null,
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+    }
+  },
+  "fixture_AABB_optical_segments_clear_except_owned_lens": true,
+  "fixture_parts": [
+    [
+      "cast_pier",
+      [
+        0.65,
+        5.0,
+        -0.08
+      ],
+      [
+        1.65,
+        5.35,
+        3.35
+      ],
+      "concrete"
+    ],
+    [
+      "backplate",
+      [
+        0.9,
+        4.96,
+        2.0
+      ],
+      [
+        1.3,
+        5.025,
+        2.3
+      ],
+      "steel"
+    ],
+    [
+      "steel_arm_left",
+      [
+        0.93,
+        4.39,
+        2.0
+      ],
+      [
+        1.01,
+        4.98,
+        2.07
+      ],
+      "steel"
+    ],
+    [
+      "steel_arm_right",
+      [
+        1.19,
+        4.39,
+        2.0
+      ],
+      [
+        1.27,
+        4.98,
+        2.07
+      ],
+      "steel"
+    ],
+    [
+      "steel_housing",
+      [
+        0.91,
+        4.36,
+        2.02
+      ],
+      [
+        1.29,
+        4.58,
+        2.28
+      ],
+      "steel"
+    ],
+    [
+      "pale_diffuser",
+      [
+        0.97,
+        4.344,
+        2.075
+      ],
+      [
+        1.23,
+        4.36,
+        2.225
+      ],
+      "lens"
+    ]
+  ],
+  "grade_crossing_points": [
+    [
+      0.4730116648992577,
+      0.0465800636267231
+    ],
+    [
+      0.4695121951219513,
+      0.022560975609755972
+    ]
+  ],
+  "guaranteed_inner_radius_m": 0.5197222393798506,
+  "horizontal_basin_to_water_radius_factor_gap": 0.00035,
+  "image_dimensions": [
+    1920,
+    1080
+  ],
+  "lip_plan_area_m2": 1.7112723359689843,
+  "manifest_sha256": "0c71fc43952cffc1dc9e07491c768b33efcee02602c9717d9f3157f640cc0635",
+  "max_water_depth_m": 0.05870000000000001,
+  "no_full_scene_BVH_or_actual_light_path_claim": true,
+  "no_positive_solid_intrusion_above_grade": true,
+  "road_bounds_m": [
+    -1.9,
+    -4.0,
+    1.9,
+    5.0
+  ],
+  "road_clear_width_m": 3.8,
+  "road_mesh": {
+    "closed_oriented_two_manifold": true,
+    "faces": 800,
+    "signed_volume_m3": 7.4518037018419125,
+    "triangles": 1400,
+    "vertices": 702
+  },
+  "roughness_R2_water": 0.1,
+  "shore_contour_vertices": 100,
+  "shore_floor_scale": 0.62,
+  "shore_shoal_depth_m": -0.02,
+  "shore_shoal_scale": 0.86,
+  "source_sha256": "400bb5ce16a6f7d6891740f831a0531ae86e937186903dbfc48132666b0a3f4d",
+  "state": "SOURCE_ONLY_NUMERIC_WATER_DIAGNOSTIC_NOT_RENDERED_NOT_NATIVE_NOT_AAA",
+  "visible_practical_lens_center_m": [
+    1.1,
+    4.35,
+    2.15
+  ],
+  "water_bottom_m": -0.06470000000000001,
+  "water_floor_gap_m": 0.0003,
+  "water_mesh": {
+    "closed_oriented_two_manifold": true,
+    "faces": 400,
+    "signed_volume_m3": 0.06210111504972437,
+    "triangles": 600,
+    "vertices": 302
+  },
+  "water_slope_levels": [
+    [
+      -0.006,
+      0.95765
+    ],
+    [
+      -0.02,
+      0.85965
+    ],
+    [
+      -0.06470000000000001,
+      0.62125
+    ]
+  ],
+  "water_surface_plan_area_m2": 1.5693967745505992,
+  "water_top_m": -0.006,
+  "wetness_source_is_spatial_vertex_attribute_not_scan_claim": true
+}

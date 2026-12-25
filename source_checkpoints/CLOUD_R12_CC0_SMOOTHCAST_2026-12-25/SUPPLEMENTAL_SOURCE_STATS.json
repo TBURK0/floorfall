@@ -1,0 +1,50 @@
+{
+  "state": "ACTUAL_SOURCE_NORMAL_SCALAR_DECODE_STATS_NOT_NATIVE_NOT_ART",
+  "source_manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+  "actual_source_roles": {
+    "nor_gl": {
+      "source_sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "actual_decoded_RGB48BE_sha256": "1be934e368b5683fca86606379ca974eebab3e91e88ccfb91b7a2ffedb50886b",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "source_png_bit_depth": 16,
+      "decoder": "FFmpeg lossless PNG to RGB48BE, no gamma or authored conversion",
+      "normalized_units": "OpenGL signed component = uint16/32767.5-1",
+      "actual_GL_min_Z": 0.5085374116897583,
+      "actual_normal_tilt_degrees_quantile_50_95": [
+        2.21482515335083,
+        5.979553341865528
+      ],
+      "actual_mean_vector_length": 0.9970756769180298,
+      "comparison_previous_rough_concrete_tilt_degrees_50_95": [
+        26.49661255,
+        53.38448734
+      ],
+      "comparison_previous_raw_source_SHA256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+    },
+    "rough": {
+      "source_sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "actual_decoded_RGB48BE_sha256": "e98f197e72b39ba35caf136686129ad01dccd9e58b771e5ce3e6d8b593c44ff7",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "source_png_bit_depth": 16,
+      "decoder": "FFmpeg lossless PNG to RGB48BE, no gamma or authored conversion",
+      "actual_decoded_dtype": "uint16 RGB channels exact equal",
+      "normalized_units": "linear non-color dimensionless code/65535",
+      "actual_min": 0.7142748149843595,
+      "actual_mean": 0.7510496555244551,
+      "actual_max": 0.8320439459830625,
+      "actual_std_population": 0.005782542392795693,
+      "actual_percentiles_05_50_95": [
+        0.7433127336537728,
+        0.7503471427481498,
+        0.7609521629663538
+      ]
+    }
+  },
+  "scope": "Original bytes only. Smoother real normal comparison to prior raw Rough Concrete is a source measurement, not rendered art; low roughness variation is genuine and no strict role threshold waiver is implied."
+}

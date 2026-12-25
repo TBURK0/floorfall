@@ -1,0 +1,3 @@
+# Verified fine cement CC0 source
+
+Poly Haven Scuffed Cement original real photography of a worn cast floor, physical1.6m, 3 original native2048² maps32,632,024 bytes. Fine smooth binder with scuffs/pits, not concrete wall photography; use as a compatible smooth substrate or repair with causal vertical wear, not blindly repeat floor scuffs. Actual GL normal map median tilt2.215° versus previous roughcast26.497°, so materially smoother source; raw roughness low variance, no strict gate waiver. Raw original privately backed up as `Floorfall_CC0_ScuffedCement_Exact_Source_Backup.zip` SHA256 `7bd541ce3025079de70e96aa7ba45f97a2cb04b56c8fe552d6c74ffb22402e54`. Exact source URLs and restore helper here; no native, art, or wet claim.

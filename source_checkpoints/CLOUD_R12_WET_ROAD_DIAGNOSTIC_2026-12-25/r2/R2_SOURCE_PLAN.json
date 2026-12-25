@@ -1,0 +1,43 @@
+{
+  "actual_blender_runner_only_roughness_delta": ".035 -> .10",
+  "changed_source_functions": [
+    "rings",
+    "mesh",
+    "proof",
+    "build_and_render"
+  ],
+  "geometry_change": "100 contour samples; shallow two-stage actual basin slope; grade recess6mm; near-contact radial/floor gaps; actual damp gradient ring; same basin center",
+  "no_actual_render_or_native_claim": true,
+  "prior_actual_pins": {
+    "RECOVERY_PLAN.json": "40d70376ae45ad894dd8d9cb69c407787e434e8013a232d71f3bc5b59aac5d62",
+    "SOURCE_RECEIPT.json": "2226a982fd8e71e14a338beba1500b246a62fb1f3b68566b55c019dd4d102533",
+    "actual_attempt_r1b_20261225T082426Z.log": "6e13ffd5ed21b0c1bd002d4fc2eb1aa53288e832536733489f54d513e7565320",
+    "actual_attempt_r1b_20261225T082426Z/01_dry_recess.blend": "0f47ad6e3f002b39c91d78ca7cb158869930a15399458c2058de37164037a0c7",
+    "actual_attempt_r1b_20261225T082426Z/01_dry_recess.png": "9997536d064d1640432a6d2e5dc8837d0540882e76d99a3b9b0df462e90054c5",
+    "actual_attempt_r1b_20261225T082426Z/02_damp_no_water.blend": "74c234c3a743b4577fbd4258a7b5e2a33c30f3c76d963fe8a8a057dbfbac5057",
+    "actual_attempt_r1b_20261225T082426Z/02_damp_no_water.png": "6feca81b837b986fb76f5d809663438177e151bd38b12e843b5d9c7d81eb633b",
+    "actual_attempt_r1b_20261225T082426Z/03_damp_and_water.blend": "65eb2a9670adee77f261b8b5ab1e4cab36970a8d7219b76ff38e7695730bdb06",
+    "actual_attempt_r1b_20261225T082426Z/03_damp_and_water.png": "85f50718d4912fbe625fd6734ee5d8f0fd4248d0260d76288cb88f140b1d4019",
+    "actual_attempt_r1b_20261225T082426Z/ACTUAL_FRAMES.json": "9d9d26df7ada4caced422be14b814188b69e67683fa2cb2f3473484155d98829",
+    "actual_attempt_r1b_20261225T082426Z/ACTUAL_SETUP.json": "d4a0a29b47193a5430be6f7990931ca05576442463ba8731ec41aa8ad8c8c1bf",
+    "road_wet_study.py": "62cfa657c46cc511d3468c606d84651296211ef7d56fc64bb7f9ce15ddf8e463"
+  },
+  "prior_actual_reflection_centroid_px": [
+    1101.694489465154,
+    873.3200972447326
+  ],
+  "source_receipt_sha256": "584e78decd1d343be439d1823bc5acf5d03661fcea1b4ffae46dd92bc3f8d0e1",
+  "source_script_sha256": "400bb5ce16a6f7d6891740f831a0531ae86e937186903dbfc48132666b0a3f4d",
+  "state": "R2_SOURCE_ONLY_REFINED_SHORE_NOT_RENDERED_NOT_NATIVE_NOT_AAA",
+  "unchanged_controls": [
+    "original camera eye,target,lens",
+    "owned fixture/light",
+    "cool sky",
+    "AgX/exposure",
+    "48 samples",
+    "seed179",
+    "no denoise",
+    "same three toggles",
+    "exact source PBR roles"
+  ]
+}

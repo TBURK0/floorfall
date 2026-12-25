@@ -1,0 +1,81 @@
+{
+  "state": "ACTUAL_OFFICIAL_CC0_SOURCE_DOWNLOADS_NOT_NATIVE_NOT_ART",
+  "scope": "One unaltered official bare-cast concrete source set. Actual source is original worn indoor floor, not scanned wall; visually appropriate for localized troweled cement/repaired substrate, with explicit floor abrasion caveat. No upscale or 1K derivation, no provider MD5/ETag available; local modeled weather not claimed.",
+  "sets": {
+    "scuffed_cement": {
+      "official_asset_page": "https://polyhaven.com/a/scuffed_cement",
+      "license": "CC0 1.0",
+      "license_page": "https://polyhaven.com/license",
+      "provider": "Poly Haven",
+      "published_max_resolution": 8192,
+      "published_width_m": 1.6,
+      "author": "Dimitrios Savva (Photography), Dario Barresi (Processing)",
+      "source_appearance": "Actual official preview and original diffuse visually inspected: smooth warm grey/taupe binder, subtle hairline cracks, sparse pits, local rubbed abrasion including one tread-like cluster, no horizontal courses or brick. Original floor source; use cautiously as fine repaired substrate on walls and add only causal gravity wear; do not blindly tile recognizable scuff across vista.",
+      "actual_2k_role_files": {
+        "diff": {
+          "file": "scuffed_cement_diff_2k.jpg",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/scuffed_cement/scuffed_cement_diff_2k.jpg",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/scuffed_cement/scuffed_cement_diff_2k.jpg",
+          "bytes": 2354199,
+          "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+          "computed_md5_not_provider": "ba82d109952d61bebea71dbda426e023",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "sRGB diffuse",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "pillow_full_decode_mode": "RGB",
+          "bit_depth": 8,
+          "channels": 3,
+          "jpeg_sof_marker": "0xc0"
+        },
+        "nor_gl": {
+          "file": "scuffed_cement_nor_gl_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+          "bytes": 21207947,
+          "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+          "computed_md5_not_provider": "8630302f43d27cf1aaed3443e76f9b92",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color normal GL",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "pillow_full_decode_mode": "RGB",
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 2593,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true
+        },
+        "rough": {
+          "file": "scuffed_cement_rough_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/scuffed_cement/scuffed_cement_rough_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/scuffed_cement/scuffed_cement_rough_2k.png",
+          "bytes": 9069878,
+          "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+          "computed_md5_not_provider": "1205c1d37a63852204193896d584f7ee",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color roughness",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "pillow_full_decode_mode": "RGB",
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 1113,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true
+        }
+      }
+    }
+  }
+}
