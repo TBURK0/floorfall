@@ -1,0 +1,3 @@
+# R12 material F — finer real cement donor, rejected local repair art
+
+Actual 1920×1080 Cycles 64 samples CPU4 natural exit 0, SHA256 `00ad2aa85fe287033dce03b29e4003060c0a461a05d7918d8e1caaf634ddb13b`. Fixed camera/lighting and prior hardware preserved. F's broad fine cement (genuine floor-source proxy) is the strongest material direction; localized rough repair ovals are excessively bright and unrealistic. Preserve F broad surface, correct only physically causal local masks and relative brightness. No formal native/AAA. Editable scene ZIP SHA256 `839f2d5c24fcd3d4b54251590fcd45aa6d3d5e5a271c0c0a91987523a0fff765` in `source_checkpoints/CLOUD_R12_EXPLORATORY_2026-12-25/material_F`, exact external CC0 original sources must be restored.

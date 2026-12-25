@@ -1,0 +1,340 @@
+{
+  "state": "ACTUAL_F_SOURCE_ROLES_AND_METRIC_BASE_UV_NOT_ART_NOT_NATIVE",
+  "exact_E_blend_sha256": "09096d8615f3bdb782fba414bd49c0a0a5aef5de9ec6b0209efe9fa8ade8f4a9",
+  "exact_E_camera_daylight": {
+    "camera_matrix": [
+      [
+        0.9029497504234314,
+        -0.0076073878444731236,
+        0.42967885732650757,
+        2.549999952316284
+      ],
+      [
+        0.42974618077278137,
+        0.015984103083610535,
+        -0.9028082489967346,
+        -5.650000095367432
+      ],
+      [
+        -1.8777077670506515e-08,
+        0.9998432993888855,
+        0.01770208775997162,
+        1.6699999570846558
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 43.0,
+    "sun_matrix": [
+      [
+        0.800000011920929,
+        0.40623387694358826,
+        -0.4415586292743683,
+        -3.0
+      ],
+      [
+        -0.6000000238418579,
+        0.5416452288627625,
+        -0.5887448191642761,
+        -4.0
+      ],
+      [
+        3.346394450431944e-08,
+        0.7359310388565063,
+        0.6770564913749695,
+        6.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sun_energy": 1.149999976158142,
+    "sun_angle": 0.6632251143455505,
+    "world_bg": [
+      0.6600000262260437,
+      0.7400000095367432,
+      0.800000011920929,
+      1.0
+    ],
+    "world_strength": 0.47999998927116394,
+    "exposure": 0.0,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "resolution": [
+      1920,
+      1080,
+      100
+    ]
+  },
+  "actual_source_images": [
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "bytes": 2424125,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "bytes": 20920964,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "concrete_slab_wall_02",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "bytes": 7106481,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rusty_metal_04",
+      "role": "metal",
+      "path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_diff_2k.jpg",
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "bytes": 4355641,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_nor_gl_2k.png",
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "bytes": 23850159,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "rough_concrete",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_rough_2k.png",
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "bytes": 9879978,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "diff",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "bytes": 2354199,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "nor_gl",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "bytes": 21207947,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    },
+    {
+      "asset": "scuffed_cement",
+      "role": "rough",
+      "path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "bytes": 9069878,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "source_original_bytes": true,
+      "not_baked": true
+    }
+  ],
+  "actual_broad_material_roles": [
+    {
+      "material": "Cast concrete | weathered warm grey",
+      "main_source": "scuffed_cement CC0 original floor photograph, matte fine binder proxy not actual measured wall",
+      "main_repeat_m": 1.6,
+      "main_tangent_normal_strength": 1.0,
+      "source_roughness_true_mean": 0.7510496555244551,
+      "source_roughness_true_std": 0.005782542392795693,
+      "no_strict_roughness_std_claim": true,
+      "shader_saturation": 0.45,
+      "shader_linear_neutral_tint": [
+        0.88,
+        0.94,
+        1.0
+      ],
+      "local_repair_source": "rough_concrete E 1.2m exact retained source underlying coupled original B aggregate mask",
+      "A_ground_moss_B_streak_B_local_repair_C_D_E_steel_untouched": true
+    },
+    {
+      "material": "Precast patch | pale mottled cement",
+      "main_source": "scuffed_cement CC0 original floor photograph, matte fine binder proxy not actual measured wall",
+      "main_repeat_m": 1.6,
+      "main_tangent_normal_strength": 1.0,
+      "source_roughness_true_mean": 0.7510496555244551,
+      "source_roughness_true_std": 0.005782542392795693,
+      "no_strict_roughness_std_claim": true,
+      "shader_saturation": 0.45,
+      "shader_linear_neutral_tint": [
+        0.94,
+        0.97,
+        1.0
+      ],
+      "local_repair_source": "rough_concrete E 1.2m exact retained source underlying coupled original B aggregate mask",
+      "A_ground_moss_B_streak_B_local_repair_C_D_E_steel_untouched": true
+    }
+  ],
+  "actual_new_main_scan_base_UV": [
+    {
+      "name": "Real panel: left cast",
+      "physical_scan_period_m": 1.6,
+      "phase_uv": [
+        0.19,
+        0.12
+      ],
+      "base_face_edges": 24,
+      "max_metric_error_m": 1.3667307108278237e-07,
+      "min_tangent_handedness": 1.0,
+      "prior_1p2m_coarse_uv_preserved": true
+    },
+    {
+      "name": "Real panel: right upper cast",
+      "physical_scan_period_m": 1.6,
+      "phase_uv": [
+        0.61,
+        0.47
+      ],
+      "base_face_edges": 24,
+      "max_metric_error_m": 1.1328173532554331e-07,
+      "min_tangent_handedness": 1.0,
+      "prior_1p2m_coarse_uv_preserved": true
+    },
+    {
+      "name": "Real panel: right repair lower",
+      "physical_scan_period_m": 1.6,
+      "phase_uv": [
+        0.43,
+        0.29
+      ],
+      "base_face_edges": 48,
+      "max_metric_error_m": 9.808861878290998e-08,
+      "min_tangent_handedness": 0.9999999701976776,
+      "prior_1p2m_coarse_uv_preserved": true
+    }
+  ],
+  "D_E_steel_and_hardware_untouched": true,
+  "existing_local_patch_mask_all_three_cement_roles": true,
+  "one_boardform_insert_untouched": true,
+  "source_pixels_unchanged": true,
+  "geometry_unchanged": true,
+  "no_evaluated_bevel_or_runtime_proof": true
+}

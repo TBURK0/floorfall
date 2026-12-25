@@ -1,0 +1,3 @@
+# Actual isolated cylinder construction benchmark — pass
+
+Blender 4.3.2, exact 14 representative cases and all six segment counts. Face corner order, actual directed triangle topology, material/UV roles exact; tiny bounded numerical differences (worst local 2.98e-8m, world 2.38e-7m, UV5.96e-8, actual normal7.79e-6) under explicit gates. Balanced 196-object batches, three alternating actual runs: median legacy4.273s, direct0.0752s = 56.82× isolated median speedup. Cold calibration0.0114s total measured separately. This is not end-to-end scene performance, not bit-exact geometry, not a native or production pass. Integration into a distinct future scene requires actual role/selection/context and source-gate equivalence plus whole-build timing. Existing scene unchanged.
