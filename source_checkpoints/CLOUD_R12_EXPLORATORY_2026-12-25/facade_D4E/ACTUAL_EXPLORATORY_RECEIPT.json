@@ -1,0 +1,178 @@
+{
+  "state": "ACTUAL_CLOUD_EXPLORATORY_R12D4E_RENDER_NOT_NATIVE_NOT_AAA",
+  "source_and_output": {
+    "build_facade_D4E.py": {
+      "bytes": 67193,
+      "sha256": "f47855db826a7e46471c4fac19c932880b12823a80a063c460fc1279e7beda8e"
+    },
+    "facade_r12D4E.blend": {
+      "bytes": 34535788,
+      "sha256": "2fa06c2bf4626a6dcaeb2edd187b31e992c36826f1347f2ca6414d7cc848fcd8"
+    },
+    "SOURCE_PREFLIGHT.json": {
+      "bytes": 3981,
+      "sha256": "284a00919319dc01710961649c246d6dc049b5d3ecc7c501d6f8acd405c8125d"
+    },
+    "SOURCE_RECEIPT.json": {
+      "bytes": 3336,
+      "sha256": "40405ac0784f725faca7ce29ad91194e0219a4d827116ef907564998b7ee335e"
+    },
+    "SCAN_BINDING_RECEIPT.json": {
+      "bytes": 211893,
+      "sha256": "f7b3cfd5de9303997ca3999c122a08f6138c8c4c664878aa29c94aec08c7c9e7"
+    },
+    "IVY_BINDING_RECEIPT.json": {
+      "bytes": 2416,
+      "sha256": "3c730321664f41522d6119a3373741ae67ccba63578c479abe47694565a43689"
+    },
+    "street_eye.png": {
+      "bytes": 4029360,
+      "sha256": "10866ddff19f5ec3a9c01526f03cfcc062bdb8106d76756f9cf328899e30c5fa"
+    },
+    "render_actual.log": {
+      "bytes": 808118,
+      "sha256": "6f1fe84f8290cfb8c5e000d20b44483bc007d764803e17f4805eccc392d375dd"
+    }
+  },
+  "prior_D4D_failure_unchanged": {
+    "bytes": 524,
+    "sha256": "540baacffbf0cb5043c1f5257de646d2be6c2b0758185114085a9ed552e39937"
+  },
+  "actual_png": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bit_depth": 8,
+    "color_type": 2,
+    "all_crc": true,
+    "png_chunks": 508
+  },
+  "actual_natural_exit_code": 0,
+  "actual_scene_render_time_s": 359.82,
+  "cpu_threads": 4,
+  "render_samples": 40,
+  "cycles_reported_peak_MB": 1267.08,
+  "actual_map_files_rehash_and_PIL_verified": {
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg": {
+      "bytes": 2424125,
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268"
+    },
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png": {
+      "bytes": 20920964,
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca"
+    },
+    "../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png": {
+      "bytes": 7106481,
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg": {
+      "bytes": 3463347,
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png": {
+      "bytes": 21918173,
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png": {
+      "bytes": 7396254,
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+    },
+    "../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png": {
+      "bytes": 7693556,
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_diff_2k.jpg": {
+      "bytes": 3999385,
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_nor_gl_2k.png": {
+      "bytes": 23448987,
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+    },
+    "../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_rough_2k.png": {
+      "bytes": 9926232,
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_diff_2k.jpg": {
+      "bytes": 4355641,
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_nor_gl_2k.png": {
+      "bytes": 23850159,
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+    },
+    "../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_rough_2k.png": {
+      "bytes": 9879978,
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+    },
+    "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Color.png": {
+      "bytes": 3064858,
+      "sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c"
+    },
+    "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_NormalGL.png": {
+      "bytes": 10270531,
+      "sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811"
+    },
+    "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Roughness.png": {
+      "bytes": 613185,
+      "sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99"
+    },
+    "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Opacity.png": {
+      "bytes": 79531,
+      "sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a"
+    }
+  },
+  "actual_cast_road_scan_roles": 4,
+  "actual_scan_assignments": 548,
+  "actual_scan_assignment_counts": {
+    "CC0 DryAsphalt04 actual 2K": 19,
+    "CC0 RustPaint04 actual 2K": 16,
+    "CC0 FormSlab02 actual 2K": 3,
+    "CC0 BareCastRough actual 2K": 510
+  },
+  "actual_min_tangent_expected_dot": 0.9999998807907104,
+  "actual_max_normal_tangent_abs_dot": 0.0,
+  "actual_ivy_objects": 61,
+  "actual_ivy_triangles": 2652,
+  "actual_ivy_leaf_objects": 24,
+  "actual_leaf_tangent_min_length": 0.9999998062848857,
+  "actual_leaf_tangent_orthogonality_error": 9.872019290924072e-08,
+  "matched_fixed_eye_pixel_samples_not_semantic_masks": {
+    "D3": {
+      "png": {
+        "bytes": 3744724,
+        "sha256": "d85dd087377cf7ef175d7027d3aad6feec2ba8fc78078f5be2a0c717c752a3e3"
+      },
+      "whole_median_gray": 37.244,
+      "whole_gray_le8_fraction": 0.16317467206790123,
+      "sky_color_proxy_fraction": 0.06292872299382717,
+      "far_baseline_median_gray": 105.17399999999999,
+      "far_baseline_gray_le8_fraction": 0.004031007751937985,
+      "old_lower_slit_sky_proxy_fraction": 0.3993560606060606,
+      "old_tight_slit_sky_proxy_fraction": 0.6767260095527573
+    },
+    "D4E": {
+      "png": {
+        "bytes": 4029360,
+        "sha256": "10866ddff19f5ec3a9c01526f03cfcc062bdb8106d76756f9cf328899e30c5fa"
+      },
+      "whole_median_gray": 36.724999999999994,
+      "whole_gray_le8_fraction": 0.16739052854938272,
+      "sky_color_proxy_fraction": 0.00853587962962963,
+      "far_baseline_median_gray": 106.77199999999999,
+      "far_baseline_gray_le8_fraction": 0.0027286821705426356,
+      "old_lower_slit_sky_proxy_fraction": 0.0,
+      "old_tight_slit_sky_proxy_fraction": 0.0
+    }
+  },
+  "scope": "Actual Blender4.3.2 exploratory source plus exact CC0 raw2K, base mesh UV/tangent/ivy alpha shader gate. Real source geometry/atmosphere/light modifications combined, no isolated lighting/material attribution. No true1K/native/game/AAA/complete collision or wet art claim.",
+  "self_critique": [
+    "Actual visible distant horizon slit largely filled by actual pale atmospheric layered mass, three practical lights appear and multiple signage depth. Still far receiver broad repetitive blank mass and bright sky.",
+    "Ivy is genuinely visible at high front pier above AC but sparse/thin and tiny in composition; need planned seated foliage pockets and denser drape elsewhere, not random vegetation.",
+    "Right shop real blade, shutter/casings and pale door lens clearer, but close left threshold remains underlit and mostly clean.",
+    "Concrete coarse grain apparent in broad mid wall, smoother barecast source/targeted repair and realistic runoff would be better.",
+    "Road remains matte dry and empty; use separately validated physical wet patch and curated grounded refuse; avoid giant glossy mirror.",
+    "Reject for final reference fidelity; no game/queue acceptance."
+  ]
+}

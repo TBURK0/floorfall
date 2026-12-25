@@ -1,0 +1,75 @@
+{
+  "state": "ACTUAL_PURE_SOURCE_CHECKS_NOT_BLENDER_NOT_NATIVE_NOT_ART",
+  "source_sha256": "27e404d3702462ee8e3f0c8885c82fc96a2a2b750d9ed0ed2b30974549cde437",
+  "prior_D3_source_sha256": "118480dcb78c183c96f7f466ea2c7e5af331d38296206b79890100d25f87b12c",
+  "prior_D3_png_sha256": "d85dd087377cf7ef175d7027d3aad6feec2ba8fc78078f5be2a0c717c752a3e3",
+  "source_bank_geometry_scoped_replay": {
+    "metric_boxes": 3846,
+    "cylinder_declarations": 277,
+    "road_rectangles": 21,
+    "road_pair_tests": 210,
+    "building_foundation_vs_road_pair_tests": 462,
+    "positive_xy_overlap": 0,
+    "scope": "pure source metric parameter replay, not all geometry or actual Blender."
+  },
+  "source_fixed_camera_AABB_preflight": {
+    "method": "actual D3 pixel RGB209,214,216 +/-1 proxy only, sample stride5, intersect new structural box source only; exclude roads, haze, stage, cables and old architecture; not semantic image or triangle-level occlusion proof",
+    "old_slit_ROI_1250_1330_490_820": {
+      "actual_sky_sample": 431,
+      "new_structural_AABB_hits": 416,
+      "first_hit_distance_range_m": [
+        57.7054268952,
+        73.1415511779
+      ],
+      "actual_groups": [
+        "LongDepth4South",
+        "LongDepth5South"
+      ]
+    },
+    "tight_slit_ROI_1260_1307_510_804": {
+      "actual_sky_sample": 390,
+      "new_structural_AABB_hits": 375
+    },
+    "broad_upper_ROI_1150_1530_0_500": {
+      "actual_sky_sample": 4775,
+      "new_structural_AABB_hits": 958
+    }
+  },
+  "ivy_source_preflight": {
+    "manifest_sha256": "1a7d50e0e57c2fe4ab1688dc0c9bcb76aa13298cfccf6e98714dcd80f62ef515",
+    "root_world_m": [
+      2.18,
+      0,
+      5.82
+    ],
+    "old_vertical_power_contact_candidates": [
+      12,
+      7,
+      1
+    ],
+    "old_right_root_drain_contact_candidates": 22,
+    "new_power_axis_x": [
+      2.64,
+      2.7,
+      2.76
+    ],
+    "upper_axis_y": -0.09,
+    "upper_radius_m": 0.025,
+    "nearest_source_projected_triangle_distances_m": [
+      0.08261,
+      0.14136,
+      0.20069
+    ],
+    "source_seam_exhaust_sill_triangle_AABB_clip_hits": [
+      0,
+      0,
+      0
+    ],
+    "leaf_triangle_count": 768,
+    "leaf_triangle_min_abs_UV_determinant": 1.3053417205810555e-05,
+    "leaf_triangle_min_cross_length": 6.432680048097317e-07,
+    "scope": "projected source triangle conservative cable sweep test + scoped triangle clipping, not all-scene native."
+  },
+  "source_narrow_D4C_correction": "mid blade z2.60\u21923.06 clears local lamp; same geometry/material roles except sign location and labels",
+  "actual_Blender_pending": true
+}

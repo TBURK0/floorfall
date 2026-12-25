@@ -1,0 +1,60 @@
+{
+  "state": "ACTUAL_EXPLORATORY_SOURCE_IVY_BINDING_NOT_NATIVE_NOT_ART",
+  "source_manifest_sha256": "1a7d50e0e57c2fe4ab1688dc0c9bcb76aa13298cfccf6e98714dcd80f62ef515",
+  "root_world_m": [
+    2.18,
+    0.0,
+    5.82
+  ],
+  "actual_objects": 61,
+  "actual_triangles": 2652,
+  "actual_leaf_objects": 24,
+  "exact_original_source_roles": {
+    "Color": {
+      "relative_source_path": "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Color.png",
+      "sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c",
+      "bytes": 3064858,
+      "decoded_RNA_dimensions": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    "NormalGL": {
+      "relative_source_path": "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_NormalGL.png",
+      "sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "bytes": 10270531,
+      "decoded_RNA_dimensions": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    "Roughness": {
+      "relative_source_path": "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Roughness.png",
+      "sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "bytes": 613185,
+      "decoded_RNA_dimensions": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    "Opacity": {
+      "relative_source_path": "../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Opacity.png",
+      "sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a",
+      "bytes": 79531,
+      "decoded_RNA_dimensions": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    }
+  },
+  "opacity_rule": "separate original linear grayscale >127.5/255; transparent/Principled mix, two-sided",
+  "actual_base_leaf_tangent_min_length": 0.9999998062848857,
+  "actual_base_leaf_tangent_orthogonality_error": 9.872019290924072e-08,
+  "source_yz_habitat": "measured L1 cast pier; real soil pocket and failure-weather niche; high drape above route",
+  "upper_power_wire_repair": "actual x2.64/2.70/2.76 m at y-.09; source triangle distance nearest .08261 m >0.025 radius; clamps x2.60..2.80 above existing cast pier",
+  "scope": "source-level cable triangle projection and cast contact only; no full scene collision or visibility/alpha art claim until image."
+}

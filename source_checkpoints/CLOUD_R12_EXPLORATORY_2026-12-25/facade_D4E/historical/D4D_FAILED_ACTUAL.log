@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_facade_D4D/build_facade_D4D.py", line 381, in <module>
+    bounds('Opposite rear',a,b,-8.1,-7.8,0,h,C,context)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/floorfall_cloud_r12_facade_D4D/build_facade_D4D.py", line 80, in bounds
+    assert x1>x0 and y1>y0 and z1>z0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'build_facade_D4D.py', exiting.
+Blender 4.3.2
+
+Blender quit
