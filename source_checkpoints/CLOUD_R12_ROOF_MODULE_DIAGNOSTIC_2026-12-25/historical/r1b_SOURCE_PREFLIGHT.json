@@ -1,0 +1,27 @@
+{
+  "state": "SOURCE_ONLY_EXPLICIT_TRIANGLE_CORRECTION_NOT_NATIVE_NOT_ART",
+  "module_sha256": "b76a6e1e81c4801c16a838eaac0ccf0ccf51273416f1923f8fb02433296da730",
+  "module_proof_sha256": "7614e406ee1941fe1e5c44685242023862b54d515cfdfcc67bcefc9943938086",
+  "harness_sha256": "c1a06db0f37d7f1bfadf1702013cef069e2eb794eb5bae487778672aaf3f79e1",
+  "prior_actual_fail_sha256": "634bcf974baa9e07b5d64cff44f34f6c9c053dfb22dd95ef4b76c320628ca56f",
+  "exact_original_camera_and_stage_settings_unchanged": true,
+  "prior_camera_analytic_preflight": {
+    "hero_all_source_vertices_and_slab_normalized_bounds": [
+      0.18094344062,
+      0.80845576572,
+      0.02318721289,
+      0.88637458997
+    ],
+    "close_target_projected_xy": [
+      [
+        0.25424173876,
+        0.55213433941
+      ],
+      [
+        0.77520738423,
+        0.49188508201
+      ]
+    ],
+    "scope": "analytic metric camera preflight; actual Blender view check required"
+  }
+}

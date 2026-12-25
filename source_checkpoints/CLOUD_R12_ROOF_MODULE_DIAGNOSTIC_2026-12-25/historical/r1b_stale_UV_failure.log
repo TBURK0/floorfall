@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_roof_service_review_R1B/review_roof_cluster_r1b.py", line 144, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/workspace/shared/floorfall_cloud_r12_roof_service_review_R1B/review_roof_cluster_r1b.py", line 74, in main
+    assert mesh_min>.999 and uv_err<2e-6,(n,mesh_min,uv_err)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Parapet_rear_west_cast', 0.9999998211860728, 4.16)
+
+Error: script failed, file: '/workspace/shared/floorfall_cloud_r12_roof_service_review_R1B/review_roof_cluster_r1b.py', exiting.
+Blender 4.3.2
+
+Blender quit

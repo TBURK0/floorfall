@@ -1,0 +1,17 @@
+Blender 4.3.2
+Error: Tangent space can only be computed for tris/quads, aborting
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_roof_service_review/review_roof_cluster.py", line 143, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/workspace/shared/floorfall_cloud_r12_roof_service_review/review_roof_cluster.py", line 53, in main
+    coll=mod.build_bpy(s,origin=(0.,0.,0.),yaw_radians=0.)
+  File "/workspace/shared/floorfall_cloud_r12_roof_service_cluster/roof_service_cluster.py", line 318, in build_bpy
+    me.calc_tangents(uvmap=uv.name)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+RuntimeError: Error: Tangent space can only be computed for tris/quads, aborting
+
+
+Error: script failed, file: '/workspace/shared/floorfall_cloud_r12_roof_service_review/review_roof_cluster.py', exiting.
+
+Blender quit
