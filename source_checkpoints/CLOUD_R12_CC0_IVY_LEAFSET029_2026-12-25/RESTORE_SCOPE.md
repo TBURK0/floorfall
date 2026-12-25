@@ -1,0 +1,3 @@
+# Verified original CC0 ivy leaf atlas
+
+AmbientCG LeafSet029 photometric ivy leaf atlas, 25cm×25cm, original 2K source archive 33,141,693 bytes. Provider SHA1 and local SHA256 matched, all 12 original ZIP members verified. Actual separate opacity map is the coverage role (not interchangeable with Color alpha), GL normal 16-bit, roughness 8-bit, nine identified leaf silhouettes. This is an atlas, not a finished wall vine mesh. Original archive preserved in private Library `Floorfall_CC0_Ivy_LeafSet029_Exact_Source_Backup.zip`, SHA256 `210898ba5061b6c275636f55900e1812619e99c934ec05f021af21b86e543313`. Restore helper pins the original provider archive and exact member hashes with fresh destination; no overwrite. No actual geometry, alpha render, native, or art approval.
