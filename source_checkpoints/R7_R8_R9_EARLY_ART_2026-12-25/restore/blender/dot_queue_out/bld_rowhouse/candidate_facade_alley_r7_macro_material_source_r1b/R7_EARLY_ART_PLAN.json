@@ -1,0 +1,229 @@
+{
+  "state": "R7_EARLY_ART_SOURCE_ONLY_NOT_NATIVE_NOT_AAA",
+  "script_sha256": "0a181f15a2b5f68722ed6b0f701f3f4992b7d6d70aed8f1549636ad0e7900930",
+  "design_sha256": "f2392d207b41ae0d5fbc11af234121f9beb5f9b1216cff475872f7077e3e90e7",
+  "frozen_r6_native_sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3",
+  "frozen_r6_pixel_sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad",
+  "frozen_r6_diag_plan_sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded",
+  "source_predecessor_adapter_sha256": "1f9ecc4c14ec5e653f901bfdd4ad7931e0505732b77a70b3ed5105a020d310d8",
+  "source_exact_r6_diagnostic_script_sha256": "3c2db89a2b6c260b186973f40e88fada31f53374e5b63fb92e166e5152f93e21",
+  "fixed_views": [
+    {
+      "id": "r6_street_canyon_forward",
+      "eye": [
+        -5.1900002384185795,
+        -3.9400000000000004,
+        1.6099999999999999
+      ],
+      "target": [
+        5.4800006198883064,
+        -4.3,
+        2.68
+      ],
+      "lens": 28,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "require_full_fit": false,
+      "historical_view_id": "street_canyon_forward",
+      "water_optical": "off",
+      "historical_actual_camera_matrix": [
+        [
+          -0.033720340579748154,
+          -0.09966776520013809,
+          -0.994449257850647,
+          -5.190000057220459
+        ],
+        [
+          -0.999431312084198,
+          0.0033626907970756292,
+          0.03355225548148155,
+          -3.940000057220459
+        ],
+        [
+          -5.306291939177754e-08,
+          0.9950150847434998,
+          -0.09972447901964188,
+          1.6100000143051147
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r6_street_canyon_reverse",
+      "eye": [
+        5.460000619888307,
+        -4.4,
+        1.6099999999999999
+      ],
+      "target": [
+        -5.210000238418579,
+        -4.1000000000000005,
+        2.5
+      ],
+      "lens": 28,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "require_full_fit": false,
+      "historical_view_id": "street_canyon_reverse",
+      "water_optical": "off",
+      "historical_actual_camera_matrix": [
+        [
+          0.02810508944094181,
+          0.08305733650922775,
+          0.9961483478546143,
+          5.460000514984131
+        ],
+        [
+          0.9996050000190735,
+          -0.0023354676086455584,
+          -0.028007885441184044,
+          -4.400000095367432
+        ],
+        [
+          2.118832185260544e-07,
+          0.9965420365333557,
+          -0.0830901637673378,
+          1.6100000143051147
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r6_T_corner",
+      "eye": [
+        11.490000619888306,
+        -4.2,
+        1.61
+      ],
+      "target": [
+        10.790000619888307,
+        -8.7,
+        2.25
+      ],
+      "lens": 30,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "water_optical": "off",
+      "require_full_fit": false
+    },
+    {
+      "id": "r7_context_roof_fullfit",
+      "eye": [
+        -9.353654211735662,
+        -46.73416825085452,
+        78.47546733312758
+      ],
+      "target": [
+        0.485,
+        -4.1,
+        8.785
+      ],
+      "lens": 35,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "water_optical": "off",
+      "require_full_fit": true
+    }
+  ],
+  "exact_source_sanity_summary": {
+    "state": "R7_EARLY_ART_SOURCE_DRAFT_SANITY_NOT_NATIVE_NOT_AAA",
+    "source_part_count": 3627,
+    "source_triangles": 120464,
+    "largest_source_part_triangles": 8136,
+    "changed_context_part_count": 1908,
+    "coarse_AABB_positive_overlap_candidates": [],
+    "positive_AABB_face_seat_candidate_count": 1908,
+    "route_candidate_penetrations": [
+      [
+        "West_T_transverse_route",
+        []
+      ],
+      [
+        "East_T_transverse_route",
+        []
+      ],
+      [
+        "R6_main_lane",
+        []
+      ],
+      [
+        "West_R7_north_side_route",
+        []
+      ],
+      [
+        "West_R7_south_side_route",
+        []
+      ],
+      [
+        "East_R7_north_side_route",
+        []
+      ],
+      [
+        "East_R7_south_side_route",
+        []
+      ]
+    ],
+    "gantry_parts_remaining": 0,
+    "extent": [
+      [
+        -18.40999984741211,
+        -15.800000190734863,
+        -0.23999999463558197
+      ],
+      [
+        19.380001068115234,
+        7.599999904632568,
+        17.809999465942383
+      ]
+    ]
+  },
+  "roof_AABB_projected_NDC_bounds": [
+    [
+      0.23921858767761978,
+      0.1176745557065959
+    ],
+    [
+      0.7887787679437729,
+      0.876079578931797
+    ]
+  ],
+  "intent": "Early reject-only source geometry actual render, real 1K maps, no production proof; no FBX, no export, no native fresh, no queue count or AAA.",
+  "parent_geometry_only_plan_sha256": "457ae9fb7e385969bd8497f53b991704613bc75b784634518bca18ecaad61642",
+  "parent_geometry_only_design_sha256": "8f26e732a99976ef3e84e50c30ff99cd8e504f20354a11dfb27850abc353293a",
+  "material_only_delta": {
+    "new_context_007_all_regular_piers_and_parapets": true,
+    "exact_isolated_concrete005_repairs": [
+      "WestTerminal_front_0_lintel_1",
+      "EastTurnSouth_front_1_lintel_0",
+      "WestFarSouth_front_0_low_0"
+    ],
+    "all_mesh_construction_dimensions_and_camera_unchanged": true,
+    "no_storefront_integration_yet": true
+  }
+}

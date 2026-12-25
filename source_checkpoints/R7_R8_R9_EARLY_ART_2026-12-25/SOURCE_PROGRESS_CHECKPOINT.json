@@ -1,0 +1,724 @@
+{
+  "schema": "floorfall_facade_early_art_checkpoint_v1",
+  "date_utc": "2026-12-25",
+  "scope": "Source-progress receipt index, not a new render, source archive, production admission or queue status. All restore paths are repository-relative; no source dependencies are copied. Raw references, tokens, account data, bulky assets, source photos and map binaries excluded. Review images are already rendered and indexed only.",
+  "stages": [
+    {
+      "stage": "R7A macro material",
+      "state": "ACTUAL_R7_EARLY_ART_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+      "actual_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json",
+        "sha256": "3b13c26d66e7662ca88234e15a1cec0f8424eab81b95c6698e726375befa5d28",
+        "bytes": 306852
+      },
+      "actual_frame_count": 4,
+      "frames": [
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_draft.png",
+            "sha256": "6efb81a36e0e3a2168a0ab379641908ddf38a3063a06308e4625f9d1694cdb4e",
+            "bytes": 2030940
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_draft.frame.json",
+            "sha256": "aa1b7ea191ebdafaa87439e3ee0b99a65e55d685ecf84f7bf7b4d6f29be37de8",
+            "bytes": 69400
+          },
+          "view_id": "r6_street_canyon_forward",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_draft.png",
+            "sha256": "8c18b2519b5470dc2efeb3be056af38de5e5f0a3fbc274f2123bf935e6eebf22",
+            "bytes": 1964156
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_draft.frame.json",
+            "sha256": "2c67121d617971a52849705ccf9d9adc79b11d2c07652a5923316dc3471783ba",
+            "bytes": 69391
+          },
+          "view_id": "r6_street_canyon_reverse",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_draft.png",
+            "sha256": "d6d1aeff49d8a411e40ccd20232c8604593c2388498bf60ae63a02b9724f101f",
+            "bytes": 1853231
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_draft.frame.json",
+            "sha256": "861d7db366ad71fdfcf7cce2265043d666c069b615bf90113a12f5e00447c5b6",
+            "bytes": 68785
+          },
+          "view_id": "r6_T_corner",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_draft.png",
+            "sha256": "8ee9d187f5cc12d38f25f2e943773b243308b8bd873eb55c4d91f559d5c49edc",
+            "bytes": 1965394
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_draft.frame.json",
+            "sha256": "083b152d0307d0964c2da111e472d1fe5c1c811387d919c750dba4e97b7c7606",
+            "bytes": 69080
+          },
+          "view_id": "r7_context_roof_fullfit",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "small_editable_source_and_plan_files": [
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/design_urban_depth_r7_draft.py",
+          "sha256": "f2392d207b41ae0d5fbc11af234121f9beb5f9b1216cff475872f7077e3e90e7",
+          "bytes": 35435
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/render_early_art_r7_draft_r1b.py",
+          "sha256": "0a181f15a2b5f68722ed6b0f701f3f4992b7d6d70aed8f1549636ad0e7900930",
+          "bytes": 26506
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/R7_EARLY_ART_PLAN.json",
+          "sha256": "c251ea3100b69e8ad330bdb1b85e8e006884a10f29ccb87a14b920b0a373a604",
+          "bytes": 5813
+        }
+      ],
+      "scope": "Early-art/lighting diagnostic only. Not production-native, FBX, Studio, canonical assets, or AAA. Scope is expanded context not a <=30m plot.",
+      "source_part_count": 3627,
+      "actual_chunk_count": 597,
+      "actual_triangle_count": 120464,
+      "no_2k_texture_image_load": true,
+      "no_native_fbx_reimport_or_production_proof": true,
+      "no_queue_or_canonical_credit": true,
+      "material_replay_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/ACTUAL_1K_PIXEL_REPLAY.json",
+        "sha256": "022bc80f9298e7e6f3247b67ae46381a460813c7f44f2bfd5a9695fc29bb8ce9",
+        "bytes": 26203
+      },
+      "verified_existing_gallery_repo_path": "demo_screenshots/EARLY_ART_REJECTED_R7A_2026-12-25"
+    },
+    {
+      "stage": "R7B overcast differential",
+      "state": "ACTUAL_R7_OVERCAST_B_DIFFERENTIAL_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+      "actual_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/ACTUAL_OVERCAST_B_DIAGNOSTIC.json",
+        "sha256": "3f3d870b62edd3cbee484036981ebe1f3d90dfbdbc1c04ea9ad26eb6818652df",
+        "bytes": 251803
+      },
+      "actual_frame_count": 3,
+      "frames": [
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.png",
+            "sha256": "9c6c12c9a19900d01c3b18340da779088331ae9db3e840b409a8b1a7105c7b06",
+            "bytes": 2145447
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.frame.json",
+            "sha256": "26b863cdec70b1d30a2fbbbeea4aa1d497830ad4ea1dfd6457a0fa8e3ab7b5da",
+            "bytes": 75389
+          },
+          "view_id": "r6_street_canyon_forward",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.png",
+            "sha256": "743849e0eed910b1d2a5ede753be11ca03d260cdef0bd6893121bba2396fde0e",
+            "bytes": 2145795
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.frame.json",
+            "sha256": "cfcedc0043e9ed7a4cf73fb216a4dcafe3ca2d7214f6aaecc702681a99380ac9",
+            "bytes": 75377
+          },
+          "view_id": "r6_street_canyon_reverse",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.png",
+            "sha256": "10c2d1c3fdd736df77b9012a99943b69271a7ed2c89e2cf8bfa99824adbce88d",
+            "bytes": 1956060
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.frame.json",
+            "sha256": "b657a6abc4e9024e4b4ded655a09e0f0831624022c9233bc88a4774fac1c34ef",
+            "bytes": 74767
+          },
+          "view_id": "r6_T_corner",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "small_editable_source_and_plan_files": [
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/render_overcast_B.py",
+          "sha256": "932ea2e2757b4200aae5266e4d88c52e43117db0ea452b81da1fdb4d8f66ecf7",
+          "bytes": 32144
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/B_SOURCE_PLAN.json",
+          "sha256": "67f0a547cd6a6e26677370fe9025860b569fa6218b7bd582132360b577577a2d",
+          "bytes": 4939
+        }
+      ],
+      "scope": "Early-art/lighting diagnostic only. Not production-native, FBX, Studio, canonical assets, or AAA. Scope is expanded context not a <=30m plot.",
+      "source_part_count": 3627,
+      "actual_chunk_count": 597,
+      "actual_triangle_count": 120464,
+      "no_2k_texture_image_load": true,
+      "no_native_fbx_reimport_or_production_proof": true,
+      "no_queue_or_canonical_credit": true,
+      "material_replay_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/A_1K_EXACT_BYTE_REUSE.json",
+        "sha256": "83de7982fd7286356745d90e314c40686073ec1be7ca86a768cc65d78e411b5f",
+        "bytes": 27843
+      },
+      "verified_existing_gallery_repo_path": "demo_screenshots/R7B_OVERCAST_DIAGNOSTIC_NOT_AAA_2026-12-25"
+    },
+    {
+      "stage": "R8B vital corner",
+      "state": "ACTUAL_R8_B_EARLY_ART_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+      "actual_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json",
+        "sha256": "ed5bf85f845f10b538e8294ec71682751fd4f1bc276430d1e146b269790d8610",
+        "bytes": 511475
+      },
+      "actual_frame_count": 5,
+      "frames": [
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.png",
+            "sha256": "4f8c7ccb992395ff42e2a18d28922dc7b1fa68d1af9d38e4a77a597c07223a09",
+            "bytes": 2150780
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.frame.json",
+            "sha256": "3916ec51821b96317dc09c14f003d96aae7f7294d034de874105b92b7b3245a4",
+            "bytes": 92353
+          },
+          "view_id": "r6_street_canyon_forward",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.png",
+            "sha256": "1518e644daa67fe5d6596e04617038397b0dd7de13c06e521fc0d911d587954f",
+            "bytes": 2148890
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.frame.json",
+            "sha256": "0daf0fa7b964fe3922cdca6b107a0b3b201cf240d3cc091f55f346f26af94657",
+            "bytes": 92344
+          },
+          "view_id": "r6_street_canyon_reverse",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.png",
+            "sha256": "818b69928998b6217b7616ba95f4ed4c25c2a6715346460fa6ddf80660f561a6",
+            "bytes": 1978046
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.frame.json",
+            "sha256": "2950639dd974cbc0f98b63a443cd7c75b2801505706ac512aea15ad92b92d62b",
+            "bytes": 91738
+          },
+          "view_id": "r6_T_corner",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_overcast_B.png",
+            "sha256": "e97859283013763c7a1439d7673aca9338ff00dc61f5c9bfffabdfe03bd07917",
+            "bytes": 1954298
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_overcast_B.frame.json",
+            "sha256": "cc55a7b28967cc3fefb85c26843b680bdd458b9e0fe19431abbd33d0acb3a2a1",
+            "bytes": 91763
+          },
+          "view_id": "r7_context_roof_fullfit",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r8_context_roof_fullfit_1024_overcast_B.png",
+            "sha256": "bc9e84aabcc2b3b21ac4942c570128919a7ed2dc607e0c28f811e04db1c2c06d",
+            "bytes": 1898079
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r8_context_roof_fullfit_1024_overcast_B.frame.json",
+            "sha256": "da6fd8d78d1de45011c6abbe21192becac26cd07c42c2f72e1f606efc8fb6f9e",
+            "bytes": 92036
+          },
+          "view_id": "r8_context_roof_fullfit",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "small_editable_source_and_plan_files": [
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/design_r8_vital_corner_draft_r1c.py",
+          "sha256": "410332cdb9b8a5bfc075361e5e4904a278b8f83baf9c7b7e5a23501d72ad9dca",
+          "bytes": 12985
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/r8_existing_maps_and_meshes.py",
+          "sha256": "5b86743cf53f438996cedec7e6f00ad8cda59c909c1f7b314f55f941e954cfeb",
+          "bytes": 5420
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/render_early_art_r8_draft_r1d.py",
+          "sha256": "53ca65df22e1ec30d566c356b284ff5fbbe7fd4a53df6567b6b4f75a208f9427",
+          "bytes": 28372
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/R8_EARLY_ART_PLAN.json",
+          "sha256": "7848d0fb0ce9eb2a8031f5ab8170566ae15eb498231795dd3dc43a4b6a5f0499",
+          "bytes": 16464
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/render_r8_overcast_B_early.py",
+          "sha256": "b9e8fe3ea289eb5d7e0c3f989397337e1d832fc236ffe72236ddc144847c4f5e",
+          "bytes": 32355
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/R8_B_SOURCE_PLAN.json",
+          "sha256": "2ea1c35e2f30f4d41211ae81d1b7f2a724c60093118037140e7dc2be59ef62b0",
+          "bytes": 5875
+        }
+      ],
+      "scope": "Early-art/lighting diagnostic only. Not production-native, FBX, Studio, canonical assets, or AAA. Scope is expanded context not a <=30m plot.",
+      "source_part_count": 3844,
+      "actual_chunk_count": 886,
+      "actual_triangle_count": 136412,
+      "no_2k_texture_image_load": true,
+      "no_native_fbx_reimport_or_production_proof": true,
+      "no_queue_or_canonical_credit": true,
+      "material_replay_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/ACTUAL_1K_PIXEL_REPLAY.json",
+        "sha256": "022bc80f9298e7e6f3247b67ae46381a460813c7f44f2bfd5a9695fc29bb8ce9",
+        "bytes": 26203
+      },
+      "verified_existing_gallery_repo_path": "demo_screenshots/EARLY_ART_REJECTED_R8B_2026-12-25"
+    },
+    {
+      "stage": "R9B live street",
+      "state": "ACTUAL_R9_B_EARLY_ART_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+      "actual_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json",
+        "sha256": "73dd6f747eb2566484ce711a3b5ef2f528646d8169928a7c79edc36dd99db0d7",
+        "bytes": 563350
+      },
+      "actual_frame_count": 5,
+      "frames": [
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.png",
+            "sha256": "67fcba459c949d5f8021d4fba9919fe609320b45f9638a6369ff567389c0f91e",
+            "bytes": 2180793
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.frame.json",
+            "sha256": "7f9ca8ba59d09c0a3d3727ae8e6be1a61ced7e4bd1cc1291e71e031b78fa01c6",
+            "bytes": 101629
+          },
+          "view_id": "r6_street_canyon_forward",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.png",
+            "sha256": "816589c0b1bfb79d018cc1dcd2ef0b851ae54dcdcd17c5ef549d0fa6736ee641",
+            "bytes": 2152098
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.frame.json",
+            "sha256": "bb90c74994ec73446909b422f78496a2513bfdd6bffcc8fbcf0a9b60cde7f743",
+            "bytes": 101620
+          },
+          "view_id": "r6_street_canyon_reverse",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.png",
+            "sha256": "8affebe978699f661c45c29bec0ebe14396b55734b39d89dd96ad0b573ba7da2",
+            "bytes": 1990120
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.frame.json",
+            "sha256": "a8d03faa4d3b5250c78365a55eb6104e1ac560943233c7c0f19a56c406a73c23",
+            "bytes": 101014
+          },
+          "view_id": "r6_T_corner",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_overcast_B.png",
+            "sha256": "acd6e72caf0e01cf886cec26466c12f40d834004eac397294aa66956ef2afff7",
+            "bytes": 1962129
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_overcast_B.frame.json",
+            "sha256": "1a07a5f2efbc4240259c07ccbd523b53b9d14911ed382df52cb075e26c6724da",
+            "bytes": 101039
+          },
+          "view_id": "r7_context_roof_fullfit",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "image": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r8_context_roof_fullfit_1024_overcast_B.png",
+            "sha256": "324c5fe728befc298b7c2d2d94b6528e626ad9fa4893c8f0c45472c21716f78c",
+            "bytes": 1903943
+          },
+          "frame_receipt": {
+            "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r8_context_roof_fullfit_1024_overcast_B.frame.json",
+            "sha256": "d52983039b46af325fc4c87865f5e5d742db00ed4093011011b22b3ab753177f",
+            "bytes": 101313
+          },
+          "view_id": "r8_context_roof_fullfit",
+          "dimensions": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "small_editable_source_and_plan_files": [
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/design_r9_live_street_draft_r1c.py",
+          "sha256": "6c5b2476905979e2ba4b707e2be3f2517094f684af1ce97d6479ded6cb42ad7e",
+          "bytes": 13626
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/r9_existing_maps_and_meshes.py",
+          "sha256": "eae672a34a6c26a56f3fbd0eba35aba644c3e9c3592eea3feeb5854b948f8138",
+          "bytes": 5856
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/render_r9_overcast_B_early_r1c.py",
+          "sha256": "ccc8329fb6d746e69964ff13aae806c5733a700329f6ee8928d2e0e22342124b",
+          "bytes": 32992
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/R9_EARLY_ART_PLAN.json",
+          "sha256": "d810060672f9e21fa47a339b15ac526d04c412a54860517ebd84406de1244074",
+          "bytes": 32654
+        },
+        {
+          "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/R9_B_SOURCE_PLAN.json",
+          "sha256": "3b6a57049487b9b98f54279dd51e97fbdc7fa4b9d806067c283e82c2254c0e88",
+          "bytes": 6968
+        }
+      ],
+      "scope": "Early-art/lighting diagnostic only. Not production-native, FBX, Studio, canonical assets, or AAA. Scope is expanded context not a <=30m plot.",
+      "source_part_count": 3889,
+      "actual_chunk_count": 1011,
+      "actual_triangle_count": 169126,
+      "no_2k_texture_image_load": true,
+      "no_native_fbx_reimport_or_production_proof": true,
+      "no_queue_or_canonical_credit": true,
+      "material_replay_receipt": {
+        "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/ACTUAL_1K_PIXEL_REPLAY.json",
+        "sha256": "022bc80f9298e7e6f3247b67ae46381a460813c7f44f2bfd5a9695fc29bb8ce9",
+        "bytes": 26203
+      },
+      "gallery_status": "Not yet archived in local snapshot at checkpoint; root may add reviewed rejected gallery later."
+    }
+  ],
+  "source_dependency_pointers_only": [
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/NATIVE_RUNNER_PLAN.json",
+      "sha256": "747bc3efc044dcecebcd4bacfe2113887b5afb5c67eac74137ad89ff3f8d067b",
+      "bytes": 181883
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/MATERIAL_SOURCE_PLAN.json",
+      "sha256": "0c307a8b227d77f8151221f05e15c90fc3d3978a2ccecdcfaf02b94c6c146cdb",
+      "bytes": 52328
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_GEOMETRY_PROOF.json",
+      "sha256": "1754acccdb90277f6b055af74a51c7866d542172d8b956dac0cef231aa1390d6",
+      "bytes": 4496093
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CHUNK_PROOF.json",
+      "sha256": "99ade9db814f0e1e5f7742f99662b0b2eb92d9cadf9b22c310a99382e59f6fa5",
+      "bytes": 634106
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/SOURCE_CAMERA_PLAN.json",
+      "sha256": "4a079e0c0034eab4f3363a3d94bc9ecdb55fe5684b7036205a3095b8f4e81d4e",
+      "bytes": 6092
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/ACTUAL_NATIVE.json",
+      "sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3",
+      "bytes": 10745308
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_urban_depth_source/ACTUAL_PIXELS.json",
+      "sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad",
+      "bytes": 46223
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/DIAG_SOURCE_PLAN.json",
+      "sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded",
+      "bytes": 171983
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r6c_diag_1k_source/native_r6_diag_true1k.py",
+      "sha256": "3c2db89a2b6c260b186973f40e88fada31f53374e5b63fb92e166e5152f93e21",
+      "bytes": 31493
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_concept_source/design_urban_depth_r7_draft.py",
+      "sha256": "8f26e732a99976ef3e84e50c30ff99cd8e504f20354a11dfb27850abc353293a",
+      "bytes": 35069
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_concept_source/R7_EARLY_ART_PLAN.json",
+      "sha256": "457ae9fb7e385969bd8497f53b991704613bc75b784634518bca18ecaad61642",
+      "bytes": 5221
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_source_r1b_receipts/overcast_B.py",
+      "sha256": "4602c164b858b3c101102de782398a512660f2e51b3a81f1d3c6e31600cfcebe",
+      "bytes": 12027
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_source_r1b_receipts/SOURCE_PLAN.json",
+      "sha256": "252a2ac7c6246eb31fa6deac4d7d70e67f4ddc0dbafcd4136f604d5b7d080a9e",
+      "bytes": 2034
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_groundfloor_storefront_bay_r2_source/SOURCE_BAY_R2B_PROPOSAL.json",
+      "sha256": "31b7fc4a90acde1e5eac87c68c3e73caaf1be3865321e936c3bf80bf2ce51ded",
+      "bytes": 99145
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_groundfloor_storefront_bay_r2_source/source_closed_geometry.py",
+      "sha256": "ae8aaee76b69f85f14fe03c467282934811bb52405a6759f2c188783b39f415f",
+      "bytes": 5363
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/design_urban_depth_r7_draft.py",
+      "sha256": "f2392d207b41ae0d5fbc11af234121f9beb5f9b1216cff475872f7077e3e90e7",
+      "bytes": 35435
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/R7_EARLY_ART_PLAN.json",
+      "sha256": "c251ea3100b69e8ad330bdb1b85e8e006884a10f29ccb87a14b920b0a373a604",
+      "bytes": 5813
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json",
+      "sha256": "3b13c26d66e7662ca88234e15a1cec0f8424eab81b95c6698e726375befa5d28",
+      "bytes": 306852
+    },
+    {
+      "restore_path": "blender/openai_pass/vertical_service_stack_r1_source/VERTICAL_SERVICE_STACK_SOURCE.json",
+      "sha256": "45626f0153dee57f29f9fa28ad58f6b186d55816ec84c94c6e3fe9958634effe",
+      "bytes": 2460682
+    },
+    {
+      "restore_path": "blender/openai_pass/roof_service_module_r1_source/ROOF_SERVICE_MODULE_SOURCE_R1B.json",
+      "sha256": "2f0a1412de590508333f6f5f25195349e9d3436bf54564b0223dd56b7dda3e9a",
+      "bytes": 160991
+    },
+    {
+      "restore_path": "blender/dot_queue_out/kit_cable_pipe_and_utility_clutter/r1j_win/PURE_FINAL_NOMINAL_CONTACTS.json",
+      "sha256": "52a6db298dadd893b0951c4cfdbef739f8b58a17623c0bffa2d0edde5104df21",
+      "bytes": 476515
+    },
+    {
+      "restore_path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1_MATERIAL_PROOF.json",
+      "sha256": "1c68d92024941f77db71be25c434e0bedd2d7dddea375c228256018f6a8bdd27",
+      "bytes": 58151
+    },
+    {
+      "restore_path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1G_ACTUAL_INDEPENDENT_STREAM_MATERIAL_PROOF.json",
+      "sha256": "51758a4dbede0fb6da8cf7645a630f2010b78010437e90b279fd12a2227284d3",
+      "bytes": 19220
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/design_r8_vital_corner_draft_r1c.py",
+      "sha256": "410332cdb9b8a5bfc075361e5e4904a278b8f83baf9c7b7e5a23501d72ad9dca",
+      "bytes": 12985
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/render_early_art_r8_draft_r1d.py",
+      "sha256": "53ca65df22e1ec30d566c356b284ff5fbbe7fd4a53df6567b6b4f75a208f9427",
+      "bytes": 28372
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/R8_EARLY_ART_PLAN.json",
+      "sha256": "7848d0fb0ce9eb2a8031f5ab8170566ae15eb498231795dd3dc43a4b6a5f0499",
+      "bytes": 16464
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/render_r8_overcast_B_early.py",
+      "sha256": "b9e8fe3ea289eb5d7e0c3f989397337e1d832fc236ffe72236ddc144847c4f5e",
+      "bytes": 32355
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/R8_B_SOURCE_PLAN.json",
+      "sha256": "2ea1c35e2f30f4d41211ae81d1b7f2a724c60093118037140e7dc2be59ef62b0",
+      "bytes": 5875
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json",
+      "sha256": "ed5bf85f845f10b538e8294ec71682751fd4f1bc276430d1e146b269790d8610",
+      "bytes": 511475
+    },
+    {
+      "restore_path": "blender/openai_pass/storefront_refuse_cluster_r1_source/REFUSE_CLUSTER_SOURCE.json",
+      "sha256": "6e6942035c3fd7f0a8d27f02c61c17a09cc6069a8bc46ae4fee90c3d26572b5b",
+      "bytes": 4626644
+    },
+    {
+      "restore_path": "blender/openai_pass/storefront_refuse_cluster_r1_source/build_refuse.py",
+      "sha256": "ad65f0af4b1e8f4c2d08a2aef3617e4b19020fd9b23c1a11f7594f33573fd2b6",
+      "bytes": 10378
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.frame.json",
+      "sha256": "3916ec51821b96317dc09c14f003d96aae7f7294d034de874105b92b7b3245a4",
+      "bytes": 92353
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_street_canyon_reverse_1024_overcast_B.frame.json",
+      "sha256": "0daf0fa7b964fe3922cdca6b107a0b3b201cf240d3cc091f55f346f26af94657",
+      "bytes": 92344
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r6_T_corner_1024_overcast_B.frame.json",
+      "sha256": "2950639dd974cbc0f98b63a443cd7c75b2801505706ac512aea15ad92b92d62b",
+      "bytes": 91738
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r7_context_roof_fullfit_1024_overcast_B.frame.json",
+      "sha256": "cc55a7b28967cc3fefb85c26843b680bdd458b9e0fe19431abbd33d0acb3a2a1",
+      "bytes": 91763
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC/preview_r8_context_roof_fullfit_1024_overcast_B.frame.json",
+      "sha256": "da6fd8d78d1de45011c6abbe21192becac26cd07c42c2f72e1f606efc8fb6f9e",
+      "bytes": 92036
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_source/r8_existing_maps_and_meshes.py",
+      "sha256": "5b86743cf53f438996cedec7e6f00ad8cda59c909c1f7b314f55f941e954cfeb",
+      "bytes": 5420
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/B_SOURCE_PLAN.json",
+      "sha256": "67f0a547cd6a6e26677370fe9025860b569fa6218b7bd582132360b577577a2d",
+      "bytes": 4939
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/render_overcast_B.py",
+      "sha256": "932ea2e2757b4200aae5266e4d88c52e43117db0ea452b81da1fdb4d8f66ecf7",
+      "bytes": 32144
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/SOURCE_PLAN.json",
+      "sha256": "4e7e9ecd0d2bdade6935fe7a5094d8e3177651fe7c8460b19b08258f5e3a0018",
+      "bytes": 4870
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/probe_only.py",
+      "sha256": "76dd0e9daf5fd8dfc1ea19b3963fecdc1d83c56394a7414dcd1885ba48af2e8e",
+      "bytes": 3913
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/sky_probe_0f1a25e3c6ab45fd939fdf24efcbc586/RUN_RECEIPT.json",
+      "sha256": "68aab4575d26162840e012cd3d05f2ad50cdbecdfddd0911570a07d3fd65f710",
+      "bytes": 1082
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/sky_probe_0f1a25e3c6ab45fd939fdf24efcbc586/ACTUAL_SKY_PROBE.json",
+      "sha256": "9a599810cff6c2cbf8dd28d034936622cc028c66f9fc4bc44d3ef3395935bf82",
+      "bytes": 5023
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC/preview_r6_street_canyon_forward_1024_overcast_B.frame.json",
+      "sha256": "26b863cdec70b1d30a2fbbbeea4aa1d497830ad4ea1dfd6457a0fa8e3ab7b5da",
+      "bytes": 75389
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/R9_EARLY_ART_PLAN.json",
+      "sha256": "d810060672f9e21fa47a339b15ac526d04c412a54860517ebd84406de1244074",
+      "bytes": 32654
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/design_r9_live_street_draft_r1c.py",
+      "sha256": "6c5b2476905979e2ba4b707e2be3f2517094f684af1ce97d6479ded6cb42ad7e",
+      "bytes": 13626
+    },
+    {
+      "restore_path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r9_live_street_source/r9_existing_maps_and_meshes.py",
+      "sha256": "eae672a34a6c26a56f3fbd0eba35aba644c3e9c3592eea3feeb5854b948f8138",
+      "bytes": 5856
+    }
+  ],
+  "restore_guidance": "Restore editable scripts/plans to exact paths and verify SHA/bytes before use. Each stage plan pins its original local dependencies, including prior R6C sources, map roles, source geometry and analytic sky probe. R8 A is source-only and was not rendered, R8 B uses its exact source. This compact index is not self-contained. Do not infer admission from a technical diagnostic receipt. Preserve source and actual receipts; no canonical or queue changes.",
+  "small_editable_source_total_bytes": 298404,
+  "actual_frames_indexed": 17
+}

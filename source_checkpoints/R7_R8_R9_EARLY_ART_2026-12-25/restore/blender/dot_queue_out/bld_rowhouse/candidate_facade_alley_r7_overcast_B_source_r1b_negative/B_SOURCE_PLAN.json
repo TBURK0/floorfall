@@ -1,0 +1,81 @@
+{
+  "state": "SOURCE_ONLY_R7_B_OVERCAST_DIAGNOSTIC_HOLD",
+  "adapter_sha256": "932ea2e2757b4200aae5266e4d88c52e43117db0ea452b81da1fdb4d8f66ecf7",
+  "pins": {
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/render_early_art_r7_draft_r1b.py": {
+      "sha256": "0a181f15a2b5f68722ed6b0f701f3f4992b7d6d70aed8f1549636ad0e7900930",
+      "bytes": 26506
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/R7_EARLY_ART_PLAN.json": {
+      "sha256": "c251ea3100b69e8ad330bdb1b85e8e006884a10f29ccb87a14b920b0a373a604",
+      "bytes": 5813
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/design_urban_depth_r7_draft.py": {
+      "sha256": "f2392d207b41ae0d5fbc11af234121f9beb5f9b1216cff475872f7077e3e90e7",
+      "bytes": 35435
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_source_r1b_receipts/overcast_B.py": {
+      "sha256": "4602c164b858b3c101102de782398a512660f2e51b3a81f1d3c6e31600cfcebe",
+      "bytes": 12027
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_source_r1b_receipts/SOURCE_PLAN.json": {
+      "sha256": "252a2ac7c6246eb31fa6deac4d7d70e67f4ddc0dbafcd4136f604d5b7d080a9e",
+      "bytes": 2034
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1b_no_cache/probe_only.py": {
+      "sha256": "902cd526d9b137742857f67e88ca90a98cb082f860701f29a3535c1c0999c932",
+      "bytes": 3881
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1b_no_cache/SOURCE_PLAN.json": {
+      "sha256": "8c2c9703e0330da01d4182981dde7c9b638aa0d24a63060b91dbb4af60ab344a",
+      "bytes": 2581
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source/B_SOURCE_PLAN.json": {
+      "sha256": "77ea72c5e17271f9afb4c11ecd7403e6e8a00d9231f90b05047b0443cf87af53",
+      "bytes": 3715
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source/render_overcast_B.py": {
+      "sha256": "7a309d71da5263c0bef82db50284e6b7b6bc2c56f63fe511cd3dc2cc5102f729",
+      "bytes": 32133
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/SOURCE_PLAN.json": {
+      "sha256": "4e7e9ecd0d2bdade6935fe7a5094d8e3177651fe7c8460b19b08258f5e3a0018",
+      "bytes": 4870
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_overcast_renderer_probe_r1c_explicit_negative/probe_only.py": {
+      "sha256": "76dd0e9daf5fd8dfc1ea19b3963fecdc1d83c56394a7414dcd1885ba48af2e8e",
+      "bytes": 3913
+    }
+  },
+  "exact_A_plan_sha256": "c251ea3100b69e8ad330bdb1b85e8e006884a10f29ccb87a14b920b0a373a604",
+  "helper_sha256": "4602c164b858b3c101102de782398a512660f2e51b3a81f1d3c6e31600cfcebe",
+  "helper_plan_sha256": "252a2ac7c6246eb31fa6deac4d7d70e67f4ddc0dbafcd4136f604d5b7d080a9e",
+  "probe_entry_sha256": "76dd0e9daf5fd8dfc1ea19b3963fecdc1d83c56394a7414dcd1885ba48af2e8e",
+  "probe_entry_plan_sha256": "4e7e9ecd0d2bdade6935fe7a5094d8e3177651fe7c8460b19b08258f5e3a0018",
+  "exact_text_patch_labels": [
+    "scope doc",
+    "source A path",
+    "exact dynamic A and probe binding",
+    "B isolated output",
+    "reuse actual exact A pixel readback rather than pretend repeat",
+    "source count identity",
+    "same GPU and explicit exposure",
+    "create separate B world",
+    "three same fixed views only and honest A pixel reuse receipt",
+    "restore A controls and apply B exactly",
+    "distinct B file suffix",
+    "compare all nonlighting receipts and bind exact A per frame",
+    "explicit differential-only receipt",
+    "explicit_negative_sign_path_only_after_actual_plus1_failure"
+  ],
+  "fixed_views": [
+    "r6_street_canyon_forward",
+    "r6_street_canyon_reverse",
+    "r6_T_corner"
+  ],
+  "actual_A_receipt_sha256": null,
+  "actual_probe_run_receipt_sha256": null,
+  "required_dynamic_bind": "Exact full A actual four-frame receipt, frame PNG/CRC/SHA/row, exact A validated 1K replay; exact standalone actual probe run and actual probe receipt only when present. Both actual SHA passed by operator, no fake data. If A geometry art reject or probe fails, root decides HOLD.",
+  "scope": "Three 1920 true1K differential only, same exact source generator and actual F32 triangle readback, source sanity, material/shader/owned practical/water/camera/stage/GPU equal A. Only visible analytic upper sky, softer sun .5/35deg and min physical bounce changes. No new native/FBX/full art/queue claim; no repeated 1K pixel re-decode claim, actual exact A validated bytes/current source CRC/links instead.",
+  "source_recovery": "Actual +1 sky probe failed direction ordering; require exact new -1 probe entry and actual sign, make world with -1. No helper/tolerance, geometry/material/camera/practical/render changes beyond expected sign path. No actual B launched."
+}

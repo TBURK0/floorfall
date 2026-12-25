@@ -1,0 +1,430 @@
+{
+  "state": "R8_EARLY_ART_SOURCE_ONLY_NOT_NATIVE_NOT_AAA",
+  "script_sha256": "53ca65df22e1ec30d566c356b284ff5fbbe7fd4a53df6567b6b4f75a208f9427",
+  "design_sha256": "410332cdb9b8a5bfc075361e5e4904a278b8f83baf9c7b7e5a23501d72ad9dca",
+  "extra_helper_sha256": "5b86743cf53f438996cedec7e6f00ad8cda59c909c1f7b314f55f941e954cfeb",
+  "frozen_r6_native_sha256": "52a11be17c98b629ba4557b2f4fd6e7bef241fff20f1b8262513248161c54ee3",
+  "frozen_r6_pixel_sha256": "e0022a0faeb603ee4c2652b1d86244bc77d028be84f6b0cff1d17fe39a9740ad",
+  "frozen_r6_diag_plan_sha256": "aa13ac24dc6e1166b08b0d0810395f1b92656a970f1ac3fc69c90d7e8f777ded",
+  "additional_source_pins": {
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/design_urban_depth_r7_draft.py": {
+      "sha256": "f2392d207b41ae0d5fbc11af234121f9beb5f9b1216cff475872f7077e3e90e7",
+      "bytes": 35435
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/R7_EARLY_ART_PLAN.json": {
+      "sha256": "c251ea3100b69e8ad330bdb1b85e8e006884a10f29ccb87a14b920b0a373a604",
+      "bytes": 5813
+    },
+    "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_macro_material_source_r1b/EARLY_ART_DIAGNOSTIC/ACTUAL_EARLY_ART_DIAGNOSTIC.json": {
+      "sha256": "3b13c26d66e7662ca88234e15a1cec0f8424eab81b95c6698e726375befa5d28",
+      "bytes": 306852
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_groundfloor_storefront_bay_r2_source/SOURCE_BAY_R2B_PROPOSAL.json": {
+      "sha256": "31b7fc4a90acde1e5eac87c68c3e73caaf1be3865321e936c3bf80bf2ce51ded",
+      "bytes": 99145
+    },
+    "blender/dot_queue_out/bld_rowhouse/r7_groundfloor_storefront_bay_r2_source/source_closed_geometry.py": {
+      "sha256": "ae8aaee76b69f85f14fe03c467282934811bb52405a6759f2c188783b39f415f",
+      "bytes": 5363
+    },
+    "blender/openai_pass/vertical_service_stack_r1_source/VERTICAL_SERVICE_STACK_SOURCE.json": {
+      "sha256": "45626f0153dee57f29f9fa28ad58f6b186d55816ec84c94c6e3fe9958634effe",
+      "bytes": 2460682
+    },
+    "blender/openai_pass/roof_service_module_r1_source/ROOF_SERVICE_MODULE_SOURCE_R1B.json": {
+      "sha256": "2f0a1412de590508333f6f5f25195349e9d3436bf54564b0223dd56b7dda3e9a",
+      "bytes": 160991
+    },
+    "blender/dot_queue_out/kit_cable_pipe_and_utility_clutter/r1j_win/PURE_FINAL_NOMINAL_CONTACTS.json": {
+      "sha256": "52a6db298dadd893b0951c4cfdbef739f8b58a17623c0bffa2d0edde5104df21",
+      "bytes": 476515
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1_MATERIAL_PROOF.json": {
+      "sha256": "1c68d92024941f77db71be25c434e0bedd2d7dddea375c228256018f6a8bdd27",
+      "bytes": 58151
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/R1G_ACTUAL_INDEPENDENT_STREAM_MATERIAL_PROOF.json": {
+      "sha256": "51758a4dbede0fb6da8cf7645a630f2010b78010437e90b279fd12a2227284d3",
+      "bytes": 19220
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_albedo_1024.png": {
+      "sha256": "499642492b41fe2e7703b2f25e905042cab5170afc416f1513ab7f5123167b93",
+      "bytes": 5695284
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_normal_gl_1024.png": {
+      "sha256": "b7e5a90455f816732ef09c5530007333f69ceec41a3f7be0c6a2184f14923410",
+      "bytes": 3822356
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_roughness_1024.png": {
+      "sha256": "b9eead164fd77836f137a9f47d75f32cc5874abf4d04dc127456743f240d3fc7",
+      "bytes": 2586831
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_metalness_1024.png": {
+      "sha256": "198401619f6d369545c87652153fa803501ea5cf5d6aeceab412a93f8ed96e41",
+      "bytes": 283414
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_albedo_1024.png": {
+      "sha256": "937868fa77338381166acf658b1dd4fa9c42415eab47b66192052b177ead77f2",
+      "bytes": 5704509
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_normal_gl_1024.png": {
+      "sha256": "ffd1ca916e0a23fc0a29161e436c7457e5654bf4376572b2be32e08f791336b0",
+      "bytes": 3921510
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_roughness_1024.png": {
+      "sha256": "108e917979f4ed00ab9498a95b59040a08d304d658f60d1c53ad3eef01169185",
+      "bytes": 2598654
+    },
+    "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_metalness_1024.png": {
+      "sha256": "00b954bf04989d7a08b833f81438e874cd23ddd121134778858bc76d2ffdc770",
+      "bytes": 284286
+    },
+    "blender/interiors/raw/utility_box_01/textures/utility_box_01_diff_1k.jpg": {
+      "sha256": "6a703a4cdf20c3fc3d0400fa815e5a1834836c96c207bdb57ba9e4a5db3a5532",
+      "bytes": 558681
+    },
+    "blender/interiors/raw/utility_box_01/textures/utility_box_01_nor_gl_1k.jpg": {
+      "sha256": "1c4e377906c13e864c9c7ffbd31a7d86075f28b948bf54872d6ad3ab38a08124",
+      "bytes": 557001
+    },
+    "blender/interiors/raw/utility_box_01/textures/utility_box_01_arm_1k.jpg": {
+      "sha256": "e65428774e94b6a8aeb7a23802e0af8f1568952ea79e21a7a3475b957e34956b",
+      "bytes": 716061
+    },
+    "blender/interiors/raw/utility_box_01/meta.json": {
+      "sha256": "261214cdc70f698f42b65148717497fd3a3052389841edf3c426df492e029278",
+      "bytes": 336
+    },
+    "blender/interiors/raw/utility_box_01/utility_box_01.bin": {
+      "sha256": "e4249eb754d7802154eed36bb12070dc24c90fc331f355d60ef7570d61fc0f5c",
+      "bytes": 142552
+    },
+    "blender/interiors/raw/utility_box_01/utility_box_01_1k.gltf": {
+      "sha256": "5b9f8c45f2640c9dd831dc3450529e45b24c987208ddcf73010fe717ce8c454e",
+      "bytes": 2766
+    }
+  },
+  "additional_1k_roles": {
+    "BladeCinder": {
+      "source": "Exact existing source 2K/true1K independently verified authored glyph face maps; no native sign kit admission claimed.",
+      "maps": {
+        "albedo": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_albedo_1024.png",
+          "sha256": "499642492b41fe2e7703b2f25e905042cab5170afc416f1513ab7f5123167b93",
+          "bytes": 5695284,
+          "independent_RGB16LE_sha256": "a96bcf919058632e7bad9e9990a2661ee090ebeec3dca531505ebe136c9b73c9"
+        },
+        "normal_gl": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_normal_gl_1024.png",
+          "sha256": "b7e5a90455f816732ef09c5530007333f69ceec41a3f7be0c6a2184f14923410",
+          "bytes": 3822356,
+          "independent_RGB16LE_sha256": "ba723b274d99791a652d2d9c209f01db19a4f63bb2942d4b96c8a1e844510991"
+        },
+        "roughness": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_roughness_1024.png",
+          "sha256": "b9eead164fd77836f137a9f47d75f32cc5874abf4d04dc127456743f240d3fc7",
+          "bytes": 2586831,
+          "independent_RGB16LE_sha256": "eb32d9b69dc344becc7cb9c982c050a41338f77f425d2cb12fbf71cd3a719fbf"
+        },
+        "metalness": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/blade_cinder_metalness_1024.png",
+          "sha256": "198401619f6d369545c87652153fa803501ea5cf5d6aeceab412a93f8ed96e41",
+          "bytes": 283414,
+          "independent_RGB16LE_sha256": "f3129994898da2e461a4e1b4be0f2fa61cbd3b395eae96aec91f4a8cea6f3bdb"
+        }
+      }
+    },
+    "BladeBoardRegistry": {
+      "source": "Exact existing source 2K/true1K independently verified authored glyph face maps; no native sign kit admission claimed.",
+      "maps": {
+        "albedo": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_albedo_1024.png",
+          "sha256": "937868fa77338381166acf658b1dd4fa9c42415eab47b66192052b177ead77f2",
+          "bytes": 5704509,
+          "independent_RGB16LE_sha256": "c30de214bdafdfb4473de1fe27230641cddc1adfc830d379f1e1b32cf228054f"
+        },
+        "normal_gl": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_normal_gl_1024.png",
+          "sha256": "ffd1ca916e0a23fc0a29161e436c7457e5654bf4376572b2be32e08f791336b0",
+          "bytes": 3921510,
+          "independent_RGB16LE_sha256": "aab6896ffc450932ee8406d758e18e9e421ef172fa4f0d07e53e5c068a98625c"
+        },
+        "roughness": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_roughness_1024.png",
+          "sha256": "108e917979f4ed00ab9498a95b59040a08d304d658f60d1c53ad3eef01169185",
+          "bytes": 2598654,
+          "independent_RGB16LE_sha256": "fda9db748b232ecf65bd14b5bd78987fed8e7cfa0b53ae09e7d3766169293dfd"
+        },
+        "metalness": {
+          "path": "blender/dot_queue_out/kit_blade_signs_billboards_glyphs/r1k_planar_tubes_and_outlines/board_registry_metalness_1024.png",
+          "sha256": "00b954bf04989d7a08b833f81438e874cd23ddd121134778858bc76d2ffdc770",
+          "bytes": 284286,
+          "independent_RGB16LE_sha256": "e686837192b88a1907a29e7831cd3bdf51305285165fdd1aa6afe573bd3bfa38"
+        }
+      }
+    },
+    "CC0_UtilityBox_OriginalAtlas_1K_ONLY": {
+      "source": "Original CC0 Utility Box 01 native 1K JPEG maps, ORM green roughness/blue metallic, no 2K claim.",
+      "maps": {
+        "albedo": {
+          "path": "blender/interiors/raw/utility_box_01/textures/utility_box_01_diff_1k.jpg",
+          "sha256": "6a703a4cdf20c3fc3d0400fa815e5a1834836c96c207bdb57ba9e4a5db3a5532",
+          "bytes": 558681
+        },
+        "normal_gl": {
+          "path": "blender/interiors/raw/utility_box_01/textures/utility_box_01_nor_gl_1k.jpg",
+          "sha256": "1c4e377906c13e864c9c7ffbd31a7d86075f28b948bf54872d6ad3ab38a08124",
+          "bytes": 557001
+        },
+        "arm": {
+          "path": "blender/interiors/raw/utility_box_01/textures/utility_box_01_arm_1k.jpg",
+          "sha256": "e65428774e94b6a8aeb7a23802e0af8f1568952ea79e21a7a3475b957e34956b",
+          "bytes": 716061
+        }
+      }
+    }
+  },
+  "exact_source_sanity_summary": {
+    "state": "R8_SOURCE_DRAFT_AABB_SANITY_NOT_NATIVE_NOT_AAA",
+    "parts": 3844,
+    "triangles": 136412,
+    "changed_parts": 298,
+    "removed_parts": 81,
+    "max_part_triangles": 8136,
+    "source_extent": [
+      [
+        -18.40999984741211,
+        -21.899999618530273,
+        -0.23999999463558197
+      ],
+      [
+        19.380001068115234,
+        7.599999904632568,
+        17.809999465942383
+      ]
+    ],
+    "AABB_overlap_candidates_unresolved": [],
+    "donor_nominal_prior_sha": "52a6db298dadd893b0951c4cfdbef739f8b58a17623c0bffa2d0edde5104df21",
+    "new_route_positive_AABB_hits": [
+      [
+        "West_R7_north_side_route",
+        []
+      ],
+      [
+        "West_R7_south_side_route",
+        []
+      ],
+      [
+        "East_R7_north_side_route",
+        []
+      ],
+      [
+        "East_R7_south_side_route",
+        []
+      ],
+      [
+        "West_T_transverse_route",
+        []
+      ],
+      [
+        "East_T_transverse_route",
+        []
+      ],
+      [
+        "R6_main_lane",
+        []
+      ],
+      [
+        "R8_store_door",
+        []
+      ]
+    ],
+    "scope": "Coarse source diagnostic. Prior nominal seats are not actual native. No Blender or FBX."
+  },
+  "inherited_same_rigid_donor_AABB_count": 22,
+  "source_context": {
+    "storefront_payload_sha": "31b7fc4a90acde1e5eac87c68c3e73caaf1be3865321e936c3bf80bf2ce51ded",
+    "vertical_service_payload_sha": "45626f0153dee57f29f9fa28ad58f6b186d55816ec84c94c6e3fe9958634effe",
+    "storefront_actual_source_mesh_count": 71,
+    "roof_service_payload_sha": "2f0a1412de590508333f6f5f25195349e9d3436bf54564b0223dd56b7dda3e9a",
+    "roof_tank_status": "Roof island deferred from early street diagnostic, existing R7 roof preserved."
+  },
+  "fixed_views": [
+    {
+      "id": "r6_street_canyon_forward",
+      "eye": [
+        -5.1900002384185795,
+        -3.9400000000000004,
+        1.6099999999999999
+      ],
+      "target": [
+        5.4800006198883064,
+        -4.3,
+        2.68
+      ],
+      "lens": 28,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "require_full_fit": false,
+      "historical_view_id": "street_canyon_forward",
+      "water_optical": "off",
+      "historical_actual_camera_matrix": [
+        [
+          -0.033720340579748154,
+          -0.09966776520013809,
+          -0.994449257850647,
+          -5.190000057220459
+        ],
+        [
+          -0.999431312084198,
+          0.0033626907970756292,
+          0.03355225548148155,
+          -3.940000057220459
+        ],
+        [
+          -5.306291939177754e-08,
+          0.9950150847434998,
+          -0.09972447901964188,
+          1.6100000143051147
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r6_street_canyon_reverse",
+      "eye": [
+        5.460000619888307,
+        -4.4,
+        1.6099999999999999
+      ],
+      "target": [
+        -5.210000238418579,
+        -4.1000000000000005,
+        2.5
+      ],
+      "lens": 28,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "require_full_fit": false,
+      "historical_view_id": "street_canyon_reverse",
+      "water_optical": "off",
+      "historical_actual_camera_matrix": [
+        [
+          0.02810508944094181,
+          0.08305733650922775,
+          0.9961483478546143,
+          5.460000514984131
+        ],
+        [
+          0.9996050000190735,
+          -0.0023354676086455584,
+          -0.028007885441184044,
+          -4.400000095367432
+        ],
+        [
+          2.118832185260544e-07,
+          0.9965420365333557,
+          -0.0830901637673378,
+          1.6100000143051147
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r6_T_corner",
+      "eye": [
+        11.490000619888306,
+        -4.2,
+        1.61
+      ],
+      "target": [
+        10.790000619888307,
+        -8.7,
+        2.25
+      ],
+      "lens": 30,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "water_optical": "off",
+      "require_full_fit": false
+    },
+    {
+      "id": "r7_context_roof_fullfit",
+      "eye": [
+        -9.353654211735662,
+        -46.73416825085452,
+        78.47546733312758
+      ],
+      "target": [
+        0.485,
+        -4.1,
+        8.785
+      ],
+      "lens": 35,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "water_optical": "off",
+      "require_full_fit": false
+    },
+    {
+      "id": "r8_context_roof_fullfit",
+      "eye": [
+        -10.82945234349601,
+        -56.17929348848269,
+        88.92903743309671
+      ],
+      "target": [
+        0.485,
+        -7.15,
+        8.785
+      ],
+      "lens": 35,
+      "light": [
+        -2,
+        -3,
+        4
+      ],
+      "practical": "off",
+      "water_optical": "off",
+      "require_full_fit": true
+    }
+  ],
+  "old_roof_camera_unchanged_only_full_fit_disabled_for_comparison": "expanded scene clips old frame conservatively, supplemental fullfit is required",
+  "new_roof_conservative_NDC": [
+    [
+      0.27130885306714514,
+      0.11512681995098578
+    ],
+    [
+      0.7588621707981914,
+      0.866934750056728
+    ]
+  ],
+  "intent": "Source art-only; fixed street/t + original roof comparison and new roof fullfit, exact existing source maps. One owned storefront lens added; no arbitrary fill or brightness. No 2K decode, native/FBX/AAA/queue credit."
+}
