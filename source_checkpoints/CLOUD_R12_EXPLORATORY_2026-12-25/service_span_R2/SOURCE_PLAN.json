@@ -1,0 +1,1560 @@
+{
+  "actual_required": [
+    "exact F32 mesh and quad order, fresh named legacy/modern UV before/calc/free, signed tangent/bitangent",
+    "exact CC0 source roles, raw color spaces, shared four channel physical weather mask, scalar original steel retained",
+    "actual all673 source seat overlaps incl two sample receivers, zero same-facing coplanar overlaps, protected street bounds",
+    "actual two1920 RGB CRC PNGs, editable blend and natural exit"
+  ],
+  "camera_source_projection": {
+    "span_grazing": {
+      "camera_frame_xy_bounds": [
+        [
+          0.06068133451749924,
+          0.2103145745360221
+        ],
+        [
+          0.9291096321586922,
+          0.7869226979228523
+        ]
+      ],
+      "eye": [
+        10.0,
+        -3.2,
+        3.9
+      ],
+      "lens_mm": 33.0,
+      "target": [
+        3.37,
+        -2.8,
+        6.8
+      ]
+    },
+    "span_hero": {
+      "camera_frame_xy_bounds": [
+        [
+          0.13789398102272937,
+          0.10361385470595708
+        ],
+        [
+          0.7684266619640145,
+          0.7871385508333433
+        ]
+      ],
+      "eye": [
+        10.0,
+        -9.0,
+        10.1
+      ],
+      "lens_mm": 40.0,
+      "target": [
+        3.37,
+        -2.8,
+        6.85
+      ]
+    }
+  },
+  "controls": {
+    "engine": "Cycles CPU",
+    "no_denoise": true,
+    "no_fake_light": true,
+    "samples": 32,
+    "seed": 179,
+    "threads": 4,
+    "view": "AgX Medium High Contrast exposure .35",
+    "world_only_cool_overcast": true
+  },
+  "exact_R2_corrected_source_geometry": true,
+  "exact_module_pins": {
+    "SOURCE_PLAN.json": "3b6c3ff3c4e3920b4b44d7e30e82ea92d7a795114a80825ac32784f711092f03",
+    "service_span_r2.py": "4ab1f681a5554d41df2dbf7ddbb3d89baa941239845160ea3de86e34c7d5e46e"
+  },
+  "module_prior_proof": {
+    "T_route_prism_m": [
+      11,
+      -9.2,
+      -0.05,
+      14.1,
+      4.6,
+      3.1
+    ],
+    "changed_parts": {
+      "grate_long_control_0": {
+        "after": [
+          -0.368,
+          0.1335,
+          6.699,
+          -0.352,
+          5.4665,
+          6.7185
+        ],
+        "before": [
+          -0.368,
+          0.132,
+          6.699,
+          -0.352,
+          5.468,
+          6.72
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "grate_long_control_1": {
+        "after": [
+          -0.128,
+          0.1335,
+          6.699,
+          -0.11199999999999999,
+          5.4665,
+          6.7185
+        ],
+        "before": [
+          -0.128,
+          0.132,
+          6.699,
+          -0.11199999999999999,
+          5.468,
+          6.72
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "grate_long_control_2": {
+        "after": [
+          0.11199999999999999,
+          0.1335,
+          6.699,
+          0.128,
+          5.4665,
+          6.7185
+        ],
+        "before": [
+          0.11199999999999999,
+          0.132,
+          6.699,
+          0.128,
+          5.468,
+          6.72
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "grate_long_control_3": {
+        "after": [
+          0.352,
+          0.1335,
+          6.699,
+          0.368,
+          5.4665,
+          6.7185
+        ],
+        "before": [
+          0.352,
+          0.132,
+          6.699,
+          0.368,
+          5.468,
+          6.72
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "guard_horizontal_0_0": {
+        "after": [
+          -0.599,
+          0.0785,
+          7.07,
+          -0.5609999999999999,
+          5.5215,
+          7.11
+        ],
+        "before": [
+          -0.599,
+          0.077,
+          7.07,
+          -0.5609999999999999,
+          5.523,
+          7.11
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "guard_horizontal_0_1": {
+        "after": [
+          -0.599,
+          0.0785,
+          7.42,
+          -0.5609999999999999,
+          5.5215,
+          7.46
+        ],
+        "before": [
+          -0.599,
+          0.077,
+          7.42,
+          -0.5609999999999999,
+          5.523,
+          7.46
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "guard_horizontal_0_2": {
+        "after": [
+          -0.599,
+          0.0785,
+          7.76,
+          -0.5609999999999999,
+          5.5215,
+          7.7985
+        ],
+        "before": [
+          -0.599,
+          0.077,
+          7.76,
+          -0.5609999999999999,
+          5.523,
+          7.8
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "guard_horizontal_1_0": {
+        "after": [
+          0.5609999999999999,
+          0.0785,
+          7.07,
+          0.599,
+          5.5215,
+          7.11
+        ],
+        "before": [
+          0.5609999999999999,
+          0.077,
+          7.07,
+          0.599,
+          5.523,
+          7.11
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "guard_horizontal_1_1": {
+        "after": [
+          0.5609999999999999,
+          0.0785,
+          7.42,
+          0.599,
+          5.5215,
+          7.46
+        ],
+        "before": [
+          0.5609999999999999,
+          0.077,
+          7.42,
+          0.599,
+          5.523,
+          7.46
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "guard_horizontal_1_2": {
+        "after": [
+          0.5609999999999999,
+          0.0785,
+          7.76,
+          0.599,
+          5.5215,
+          7.7985
+        ],
+        "before": [
+          0.5609999999999999,
+          0.077,
+          7.76,
+          0.599,
+          5.523,
+          7.8
+        ],
+        "inset_faces": [
+          1,
+          4,
+          5
+        ]
+      },
+      "longitudinal_web_0": {
+        "after": [
+          -0.548,
+          0.0615,
+          6.4415000000000004,
+          -0.492,
+          5.5385,
+          6.6735
+        ],
+        "before": [
+          -0.548,
+          0.06,
+          6.44,
+          -0.492,
+          5.54,
+          6.675
+        ],
+        "inset_faces": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "longitudinal_web_1": {
+        "after": [
+          0.492,
+          0.0615,
+          6.4415000000000004,
+          0.548,
+          5.5385,
+          6.6735
+        ],
+        "before": [
+          0.492,
+          0.06,
+          6.44,
+          0.548,
+          5.54,
+          6.675
+        ],
+        "inset_faces": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "north_beam_shoe_0": {
+        "after": [
+          -0.62,
+          -0.0035,
+          6.37,
+          -0.42000000000000004,
+          0.1285,
+          6.65
+        ],
+        "before": [
+          -0.62,
+          -0.005,
+          6.37,
+          -0.42000000000000004,
+          0.13,
+          6.65
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "north_beam_shoe_1": {
+        "after": [
+          0.42000000000000004,
+          -0.0035,
+          6.37,
+          0.62,
+          0.1285,
+          6.65
+        ],
+        "before": [
+          0.42000000000000004,
+          -0.005,
+          6.37,
+          0.62,
+          0.13,
+          6.65
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "south_beam_shoe_0": {
+        "after": [
+          -0.62,
+          5.4715,
+          6.37,
+          -0.42000000000000004,
+          5.6035,
+          6.65
+        ],
+        "before": [
+          -0.62,
+          5.47,
+          6.37,
+          -0.42000000000000004,
+          5.605,
+          6.65
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "south_beam_shoe_1": {
+        "after": [
+          0.42000000000000004,
+          5.4715,
+          6.37,
+          0.62,
+          5.6035,
+          6.65
+        ],
+        "before": [
+          0.42000000000000004,
+          5.47,
+          6.37,
+          0.62,
+          5.605,
+          6.65
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "toe_angle_0": {
+        "after": [
+          -0.6,
+          0.0615,
+          6.66,
+          -0.5599999999999999,
+          5.5385,
+          6.78
+        ],
+        "before": [
+          -0.6,
+          0.06,
+          6.66,
+          -0.5599999999999999,
+          5.54,
+          6.78
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      },
+      "toe_angle_1": {
+        "after": [
+          0.5599999999999999,
+          0.0615,
+          6.66,
+          0.6,
+          5.5385,
+          6.78
+        ],
+        "before": [
+          0.5599999999999999,
+          0.06,
+          6.66,
+          0.6,
+          5.54,
+          6.78
+        ],
+        "inset_faces": [
+          1,
+          4
+        ]
+      }
+    },
+    "coating_linear_base": [
+      0.16,
+      0.19,
+      0.18,
+      1.0
+    ],
+    "coating_metallic": 0.32,
+    "coating_roughness": 0.68,
+    "coverage_not_increased": true,
+    "exact_prior_pins": {
+      "floorfall_cloud_r12_service_span_r1b_uv/README.md": "4f805df22d77f51b004f9238f0898198f269f77140ebc0f36437537ec1421626",
+      "floorfall_cloud_r12_service_span_r1b_uv/SOURCE_GEOMETRY_RECEIPT.json": "6ef5edaa75fae13e0e1dac2997c0eaa245ddcabb367cc6acc3ed023515bb324c",
+      "floorfall_cloud_r12_service_span_r1b_uv/service_span.py": "2810c6d66310cad4997aa4547ce4f08556cc6973d845a4ac4c6a97ed107958f6",
+      "floorfall_cloud_r12_service_span_review_r1/SOURCE_PLAN.json": "558014479417176d945d0fcbfac24c6d24ca04e0410621fce7b49d0eacfc649f",
+      "floorfall_cloud_r12_service_span_review_r1/actual_20261225T093408Z_6556fc97-5a2f-4fb2-8cc6-b4620e7d6024/ACTUAL_RENDER_RECEIPT.json": "470c539a927c7ff3138758994f047126dbeb0fd48b18b94629b18d48cf62feae",
+      "floorfall_cloud_r12_service_span_review_r1/actual_20261225T093408Z_6556fc97-5a2f-4fb2-8cc6-b4620e7d6024/ACTUAL_SOURCE_AND_STAGE.json": "fa3227e6e8c7c9eab8426dc7b0d792396a3a5935e7a0b075c27aabea29c13fbd",
+      "floorfall_cloud_r12_service_span_review_r1/actual_20261225T093408Z_6556fc97-5a2f-4fb2-8cc6-b4620e7d6024/service_span_editable.blend": "35f8e2946ea1b60cc5aa8fed549292ed04b44698a68dc0a13459faf94761fe21",
+      "floorfall_cloud_r12_service_span_review_r1/actual_20261225T093408Z_6556fc97-5a2f-4fb2-8cc6-b4620e7d6024/span_grazing.png": "ec3d2c8bc78820c8ccdcc2f27714beb6f86952bd601b7dd16e231f3b2ab72843",
+      "floorfall_cloud_r12_service_span_review_r1/actual_20261225T093408Z_6556fc97-5a2f-4fb2-8cc6-b4620e7d6024/span_hero.png": "4acc447269a351bcc75e346f8eff1ee251a09f7e7f52d3806d868f193adb69b1",
+      "floorfall_cloud_r12_service_span_review_r1/review_service_span.py": "372be67aaff628f629b7f314bfe6f855cba7e60449744dfbd2030916a9e23b5f"
+    },
+    "faces_inset_m": 0.0015,
+    "local_raw_source_oxide_masks": {
+      "individual": {
+        "conduit_case_run": {
+          "rules": [
+            [
+              1,
+              -0.07,
+              0.045,
+              0.25,
+              0.9,
+              "end clamp connection"
+            ],
+            [
+              1,
+              -5.53,
+              0.045,
+              0.25,
+              0.9,
+              "end clamp connection"
+            ],
+            [
+              1,
+              -0.35,
+              0.012,
+              0.07,
+              0.62,
+              "conduit clamp water edge"
+            ],
+            [
+              1,
+              -1.4,
+              0.012,
+              0.07,
+              0.62,
+              "conduit clamp water edge"
+            ],
+            [
+              1,
+              -2.7,
+              0.012,
+              0.07,
+              0.62,
+              "conduit clamp water edge"
+            ],
+            [
+              1,
+              -3.98,
+              0.012,
+              0.07,
+              0.62,
+              "conduit clamp water edge"
+            ],
+            [
+              1,
+              -5.24,
+              0.012,
+              0.07,
+              0.62,
+              "conduit clamp water edge"
+            ]
+          ],
+          "surface_area_m2": 1.1851199999999962,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.08010193363322184
+        },
+        "conduit_standoff_0": {
+          "rules": [
+            [
+              0,
+              2.71,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ],
+            [
+              0,
+              2.83,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ]
+          ],
+          "surface_area_m2": 0.028160000000000025,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.37102043237588245
+        },
+        "conduit_standoff_1": {
+          "rules": [
+            [
+              0,
+              2.71,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ],
+            [
+              0,
+              2.83,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ]
+          ],
+          "surface_area_m2": 0.028159999999999956,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.37102043237588234
+        },
+        "conduit_standoff_2": {
+          "rules": [
+            [
+              0,
+              2.71,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ],
+            [
+              0,
+              2.83,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ]
+          ],
+          "surface_area_m2": 0.028159999999999956,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.37102043237588234
+        },
+        "conduit_standoff_3": {
+          "rules": [
+            [
+              0,
+              2.71,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ],
+            [
+              0,
+              2.83,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ]
+          ],
+          "surface_area_m2": 0.028160000000000098,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.37102043237588583
+        },
+        "conduit_standoff_4": {
+          "rules": [
+            [
+              0,
+              2.71,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ],
+            [
+              0,
+              2.83,
+              0.008,
+              0.035,
+              0.8,
+              "small connector edge"
+            ]
+          ],
+          "surface_area_m2": 0.028159999999999956,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.37102043237588234
+        },
+        "guard_post_0_0": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.206632,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.1604965203269661
+        },
+        "guard_post_0_1": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999965,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_0_2": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663200000000062,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_0_3": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663200000000062,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_0_4": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999862,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696649
+        },
+        "guard_post_0_5": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999862,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696649
+        },
+        "guard_post_1_0": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.206632,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.1604965203269661
+        },
+        "guard_post_1_1": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999965,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_1_2": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663200000000062,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_1_3": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663200000000062,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696618
+        },
+        "guard_post_1_4": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999862,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696649
+        },
+        "guard_post_1_5": {
+          "rules": [
+            [
+              2,
+              6.7,
+              0.035,
+              0.18,
+              0.9,
+              "post foot runoff"
+            ],
+            [
+              2,
+              7.8,
+              0.006,
+              0.05,
+              0.55,
+              "top rail joint"
+            ],
+            [
+              2,
+              7.09,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ],
+            [
+              2,
+              7.44,
+              0.008,
+              0.045,
+              0.46,
+              "rail-post seat"
+            ]
+          ],
+          "surface_area_m2": 0.20663199999999862,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16049652032696649
+        },
+        "longitudinal_web_0": {
+          "rules": [
+            [
+              1,
+              -0.0615,
+              0.035,
+              0.26,
+              0.9,
+              "bearing shoe end joint"
+            ],
+            [
+              1,
+              -5.5385,
+              0.035,
+              0.26,
+              0.9,
+              "bearing shoe end joint"
+            ],
+            [
+              2,
+              6.4415000000000004,
+              0.009,
+              0.034,
+              0.66,
+              "web to flange seated edge"
+            ],
+            [
+              2,
+              6.6735,
+              0.009,
+              0.034,
+              0.66,
+              "web to flange seated edge"
+            ]
+          ],
+          "surface_area_m2": 3.180735999999993,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.2557535304988682
+        },
+        "longitudinal_web_1": {
+          "rules": [
+            [
+              1,
+              -0.0615,
+              0.035,
+              0.26,
+              0.9,
+              "bearing shoe end joint"
+            ],
+            [
+              1,
+              -5.5385,
+              0.035,
+              0.26,
+              0.9,
+              "bearing shoe end joint"
+            ],
+            [
+              2,
+              6.4415000000000004,
+              0.009,
+              0.034,
+              0.66,
+              "web to flange seated edge"
+            ],
+            [
+              2,
+              6.6735,
+              0.009,
+              0.034,
+              0.66,
+              "web to flange seated edge"
+            ]
+          ],
+          "surface_area_m2": 3.180735999999993,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.2557535304988682
+        },
+        "north_bearing_plate": {
+          "rules": [
+            [
+              2,
+              6.23,
+              0.025,
+              0.095,
+              0.9,
+              "lower water runoff and receiver lip"
+            ],
+            [
+              0,
+              2.9000000000000004,
+              0.025,
+              0.075,
+              0.38,
+              "small shoe/repair seam"
+            ],
+            [
+              0,
+              3.84,
+              0.025,
+              0.075,
+              0.38,
+              "small shoe/repair seam"
+            ]
+          ],
+          "surface_area_m2": 1.3724999999999974,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.2722631117109474
+        },
+        "south_bearing_plate": {
+          "rules": [
+            [
+              2,
+              6.23,
+              0.025,
+              0.095,
+              0.9,
+              "lower water runoff and receiver lip"
+            ],
+            [
+              0,
+              2.9000000000000004,
+              0.025,
+              0.075,
+              0.38,
+              "small shoe/repair seam"
+            ],
+            [
+              0,
+              3.84,
+              0.025,
+              0.075,
+              0.38,
+              "small shoe/repair seam"
+            ]
+          ],
+          "surface_area_m2": 1.3725,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.27226311171094686
+        },
+        "toe_angle_0": {
+          "rules": [
+            [
+              2,
+              6.66,
+              0.008,
+              0.036,
+              0.78,
+              "lower toe drainage edge"
+            ],
+            [
+              1,
+              -0.0615,
+              0.02,
+              0.19,
+              0.8,
+              "end seat"
+            ],
+            [
+              1,
+              -5.5385,
+              0.02,
+              0.19,
+              0.8,
+              "end seat"
+            ]
+          ],
+          "surface_area_m2": 1.7622400000000014,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.21017091915830105
+        },
+        "toe_angle_1": {
+          "rules": [
+            [
+              2,
+              6.66,
+              0.008,
+              0.036,
+              0.78,
+              "lower toe drainage edge"
+            ],
+            [
+              1,
+              -0.0615,
+              0.02,
+              0.19,
+              0.8,
+              "end seat"
+            ],
+            [
+              1,
+              -5.5385,
+              0.02,
+              0.19,
+              0.8,
+              "end seat"
+            ]
+          ],
+          "surface_area_m2": 1.7622400000000014,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.21017091915830105
+        },
+        "transverse_tie_0": {
+          "rules": [
+            [
+              0,
+              2.825,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ],
+            [
+              0,
+              3.915,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ]
+          ],
+          "surface_area_m2": 0.28953999999999896,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.1608712452354448
+        },
+        "transverse_tie_1": {
+          "rules": [
+            [
+              0,
+              2.825,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ],
+            [
+              0,
+              3.915,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ]
+          ],
+          "surface_area_m2": 0.289539999999999,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16087124523544477
+        },
+        "transverse_tie_2": {
+          "rules": [
+            [
+              0,
+              2.825,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ],
+            [
+              0,
+              3.915,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ]
+          ],
+          "surface_area_m2": 0.289539999999999,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16087124523544477
+        },
+        "transverse_tie_3": {
+          "rules": [
+            [
+              0,
+              2.825,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ],
+            [
+              0,
+              3.915,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ]
+          ],
+          "surface_area_m2": 0.289539999999999,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16087124523544477
+        },
+        "transverse_tie_4": {
+          "rules": [
+            [
+              0,
+              2.825,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ],
+            [
+              0,
+              3.915,
+              0.025,
+              0.14,
+              0.9,
+              "tie to web weld seat"
+            ]
+          ],
+          "surface_area_m2": 0.289539999999999,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.16087124523544477
+        },
+        "utility_tray_upright_S": {
+          "rules": [
+            [
+              2,
+              5.7,
+              0.025,
+              0.14,
+              0.9,
+              "tray end clamp root"
+            ],
+            [
+              2,
+              6.57,
+              0.025,
+              0.14,
+              0.9,
+              "tray end clamp root"
+            ]
+          ],
+          "surface_area_m2": 0.25295000000000006,
+          "weighted_raw_oxide_fraction_source_quadrature": 0.19738445521283882
+        }
+      },
+      "new_source_weighted_raw_oxide_area_fraction": 0.21740131804760277,
+      "old_raw_oxide_part_surface_m2": 18.137105999999974,
+      "scope": "deterministic source 16x16 midpoint quadrature per face; not actual visible pixel fraction"
+    },
+    "minimum_F32_source_seat_m": 0.005000114440917969,
+    "new_F32_world_same_facing_pairs": 0,
+    "new_downward_coverage": 0.5294436224489785,
+    "new_same_facing_pairs": 0,
+    "no_actual_review_or_game_integration": true,
+    "no_source_protected_route_intrusion": true,
+    "normal_neutral": [
+      0.5,
+      0.5,
+      1.0,
+      1.0
+    ],
+    "original_downward_coverage": 0.5294436224489785,
+    "parts": 226,
+    "prior_known_defect_overlap_m2": 1.697048,
+    "prior_known_defect_same_facing_pairs": 296,
+    "same_CC0_raw_roles_no_new_maps": true,
+    "same_open_grate_top_and_guard_width": true,
+    "sample_hosts_unchanged": {
+      "north_receiver": [
+        -0.72,
+        -0.21,
+        6.19,
+        0.72,
+        0.01,
+        6.69
+      ],
+      "south_receiver": [
+        -0.72,
+        5.59,
+        6.19,
+        0.72,
+        5.81,
+        6.69
+      ]
+    },
+    "source_contact_count": 673,
+    "source_sha256": "4ab1f681a5554d41df2dbf7ddbb3d89baa941239845160ea3de86e34c7d5e46e",
+    "source_signed_UV": {
+      "all_signed_uv_determinants_positive": true,
+      "faces_by_world_normal": {
+        "(-1, 0, 0)": 226,
+        "(0, -1, 0)": 226,
+        "(0, 0, -1)": 226,
+        "(0, 0, 1)": 226,
+        "(0, 1, 0)": 226,
+        "(1, 0, 0)": 226
+      },
+      "max_metric_derivative_error_m": 0.0,
+      "min_signed_frame_dot": 1.0,
+      "triangles_checked": 2712
+    },
+    "state": "SOURCE_ONLY_SERVICE_SPAN_R2_PHYSICAL_JOINT_AND_LOCAL_COATING_NOT_ACTUAL_NOT_NATIVE_NOT_AAA",
+    "street_clear_prism_m": [
+      -9,
+      -4.77,
+      -0.05,
+      11,
+      -0.97,
+      4.0
+    ],
+    "triangles": 2712,
+    "unchanged_parts": 208,
+    "unchanged_roles_and_triangles": true
+  },
+  "sample_actual_receivers_local": {
+    "north_receiver": [
+      -0.72,
+      -0.21,
+      6.19,
+      0.72,
+      0.01,
+      6.69
+    ],
+    "south_receiver": [
+      -0.72,
+      5.59,
+      6.19,
+      0.72,
+      5.81,
+      6.69
+    ]
+  },
+  "sample_host_faces_and_metric_CC0_FormSlab02": true,
+  "sample_host_scope": "two exact virtual receiver volumes materialized as isolated sample objects; neither foundation nor game site/upper access claim",
+  "source_sha256": "64e917247b038607e77ccf833c596846a77ed5c3a5da0d3c4a6294e8153c8c98",
+  "state": "SOURCE_ONLY_STANDALONE_SERVICE_SPAN_R2_REVIEW_NOT_NATIVE_NOT_ART"
+}

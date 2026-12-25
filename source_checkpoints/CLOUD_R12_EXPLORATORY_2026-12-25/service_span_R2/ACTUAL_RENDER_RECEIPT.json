@@ -1,0 +1,28 @@
+{
+  "state": "EXPLORATORY_ACTUAL_TWO_VIEWS_NOT_NATIVE_NOT_AAA",
+  "source_stage_sha256": "94b3023b71282e9d940fd27dbe9f94f84d771110fe3d43dce0af0de3cfb4a828",
+  "actual_frames": {
+    "span_hero": {
+      "path": "span_hero.png",
+      "bytes": 2159432,
+      "sha256": "75a1b578860cad41c5418f9c293f9a37b02ab5543b730d5f0f18e7e5c4fddeb8",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "all_png_chunk_crc_pass": true,
+      "render_wall_sec": 13.775744987000508
+    },
+    "span_grazing": {
+      "path": "span_grazing.png",
+      "bytes": 2162447,
+      "sha256": "abfadcabf352ec6a8066c90384dcd48d8c028dbe30a9544bf6f905da581a9071",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "all_png_chunk_crc_pass": true,
+      "render_wall_sec": 13.952368883999952
+    }
+  }
+}
