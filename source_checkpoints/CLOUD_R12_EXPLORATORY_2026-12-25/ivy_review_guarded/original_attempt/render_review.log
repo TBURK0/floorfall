@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_ivy_review/build_review.py", line 9, in <module>
+    variants,source=verify();assert json.loads(json.dumps(source))==json.loads((P/'PURE_HOST_PROOF.json').read_text())
+                    ~~~~~~^^
+  File "/workspace/shared/floorfall_cloud_r12_ivy_review/host_source.py", line 36, in verify
+    for k,v in variants.items():assert json.loads(json.dumps(v[1]))==prior['variants'][k]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'build_review.py', exiting.
+Blender 4.3.2
+
+Blender quit

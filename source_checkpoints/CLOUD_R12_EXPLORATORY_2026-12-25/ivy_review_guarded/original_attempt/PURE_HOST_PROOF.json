@@ -1,0 +1,334 @@
+{
+  "state": "PURE_SOURCE_NOMINAL_REAL_SAMPLE_HOST_NOT_NATIVE_NOT_ART",
+  "prior_R3_receipt_sha256": "c8b74aa1e09e66c208c6c1704a87f9b5ae37e1e2003b472a623aabe734842df8",
+  "original_atlas_manifest_sha256": "5fa7eea8d9bc7e52c1d273a281756348a574f23be5ebf4bc0382601c3b2cabfb",
+  "actual_source_host_boxes": {
+    "cast_left": [
+      [
+        -1.65,
+        0,
+        0
+      ],
+      [
+        -0.92,
+        0.32,
+        2.6
+      ],
+      "cement"
+    ],
+    "cast_base_above": [
+      [
+        -0.92,
+        0,
+        0.22
+      ],
+      [
+        -0.58,
+        0.32,
+        2.6
+      ],
+      "cement"
+    ],
+    "base_niche_back": [
+      [
+        -0.92,
+        0.18,
+        0
+      ],
+      [
+        -0.58,
+        0.32,
+        0.22
+      ],
+      "cement"
+    ],
+    "base_soil_niche": [
+      [
+        -0.92,
+        0,
+        0
+      ],
+      [
+        -0.58,
+        0.18,
+        0.22
+      ],
+      "soil"
+    ],
+    "cast_mid": [
+      [
+        -0.58,
+        0,
+        0
+      ],
+      [
+        0.58,
+        0.32,
+        2.6
+      ],
+      "cement"
+    ],
+    "cast_hanging_below": [
+      [
+        0.58,
+        0,
+        0
+      ],
+      [
+        0.92,
+        0.32,
+        2.22
+      ],
+      "cement"
+    ],
+    "hanging_niche_back": [
+      [
+        0.58,
+        0.18,
+        2.22
+      ],
+      [
+        0.92,
+        0.32,
+        2.4
+      ],
+      "cement"
+    ],
+    "hanging_soil_niche": [
+      [
+        0.58,
+        0,
+        2.22
+      ],
+      [
+        0.92,
+        0.18,
+        2.4
+      ],
+      "soil"
+    ],
+    "cast_hanging_above": [
+      [
+        0.58,
+        0,
+        2.4
+      ],
+      [
+        0.92,
+        0.32,
+        2.6
+      ],
+      "cement"
+    ],
+    "cast_right": [
+      [
+        0.92,
+        0,
+        0
+      ],
+      [
+        1.65,
+        0.32,
+        2.6
+      ],
+      "cement"
+    ],
+    "parapet_cap": [
+      [
+        -1.65,
+        -0.045,
+        2.6
+      ],
+      [
+        1.65,
+        0.36,
+        2.72
+      ],
+      "cement"
+    ],
+    "ground_walkway": [
+      [
+        -1.85,
+        -1.26,
+        -0.16
+      ],
+      [
+        1.85,
+        0.32,
+        0
+      ],
+      "ground"
+    ]
+  },
+  "actual_route_clear_envelope": [
+    [
+      -1.65,
+      -1.26,
+      0
+    ],
+    [
+      1.65,
+      -0.445,
+      2.1
+    ]
+  ],
+  "actual_route_width_m": 0.815,
+  "variant_rows": [
+    {
+      "variant": "base_crack_climber",
+      "source_translation_m": [
+        -0.75,
+        0.0,
+        0.12
+      ],
+      "geometry_count": 61,
+      "leaf_count": 24,
+      "triangle_count": 2652,
+      "max_mesh_triangles": 172,
+      "nominal_soil_host": "base_soil_niche",
+      "actual_root_center_world": [
+        -0.75,
+        0.009,
+        0.12
+      ],
+      "actual_root_center_min_inside_margin_m": 0.009,
+      "actual_root_initial_ring_inside_count": 8,
+      "actual_four_wall_root_tips": [
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_2",
+          "host": "cast_base_above",
+          "tip_world": [
+            -0.754,
+            0.004,
+            0.332
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_4",
+          "host": "cast_base_above",
+          "tip_world": [
+            -0.766,
+            0.004,
+            0.6819999999999999
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_6",
+          "host": "cast_base_above",
+          "tip_world": [
+            -0.6839999999999999,
+            0.004,
+            1.0419999999999998
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_8",
+          "host": "cast_base_above",
+          "tip_world": [
+            -0.753,
+            0.004,
+            1.3820000000000001
+          ],
+          "actual_tip_ring_inside_count": 8
+        }
+      ],
+      "actual_source_bounds_world_m": [
+        [
+          -1.1697869016670475,
+          -0.16308384988788668,
+          0.11686809542769701
+        ],
+        [
+          -0.3256474310932264,
+          0.017671287970063093,
+          1.740464596169764
+        ]
+      ],
+      "nominal_route_y_clearance_m": 0.28191615011211335,
+      "actual_leaves_outside_wall_plane": true,
+      "actual_host_nominal_contact_only_not_native": true
+    },
+    {
+      "variant": "parapet_hanging_drape",
+      "source_translation_m": [
+        0.75,
+        0.0,
+        2.34
+      ],
+      "geometry_count": 61,
+      "leaf_count": 24,
+      "triangle_count": 2652,
+      "max_mesh_triangles": 172,
+      "nominal_soil_host": "hanging_soil_niche",
+      "actual_root_center_world": [
+        0.75,
+        0.009,
+        2.34
+      ],
+      "actual_root_center_min_inside_margin_m": 0.009,
+      "actual_root_initial_ring_inside_count": 8,
+      "actual_four_wall_root_tips": [
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_2",
+          "host": "cast_hanging_below",
+          "tip_world": [
+            0.746,
+            0.004,
+            2.0919999999999996
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_4",
+          "host": "cast_hanging_below",
+          "tip_world": [
+            0.734,
+            0.004,
+            1.742
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_6",
+          "host": "cast_hanging_below",
+          "tip_world": [
+            0.8160000000000001,
+            0.004,
+            1.382
+          ],
+          "actual_tip_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_8",
+          "host": "cast_hanging_below",
+          "tip_world": [
+            0.747,
+            0.004,
+            1.0419999999999998
+          ],
+          "actual_tip_ring_inside_count": 8
+        }
+      ],
+      "actual_source_bounds_world_m": [
+        [
+          0.35603906116293454,
+          -0.14734792744139588,
+          0.6836822953544102
+        ],
+        [
+          1.1313161399727207,
+          0.017671287970063093,
+          2.343131904572303
+        ]
+      ],
+      "nominal_route_y_clearance_m": 0.29765207255860415,
+      "actual_leaves_outside_wall_plane": true,
+      "actual_host_nominal_contact_only_not_native": true
+    }
+  ],
+  "variant_x_envelopes_disjoint": true,
+  "no_runtime_collision_or_native_geometry_claim": true
+}

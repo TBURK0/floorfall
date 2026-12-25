@@ -1,0 +1,89 @@
+{
+  "state": "ACTUAL_IVY_TWO_VIEW_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+  "frames": {
+    "IVY_NORMAL.png": {
+      "sha256": "2aa9bc88927a1a8accd86a9421383d6630e771f9be8b98394f0c38abff134596",
+      "bytes": 2357734,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "RGB8": true,
+      "all_chunk_crc": true,
+      "chunk_count": 304,
+      "actual_camera_name": "Fixed human-eye full wall",
+      "actual_camera_matrix": [
+        [
+          0.9998942613601685,
+          -0.0006076044519431889,
+          0.014531218446791172,
+          0.07999999821186066
+        ],
+        [
+          0.014543915167450905,
+          0.041772786527872086,
+          -0.9990212917327881,
+          -5.5
+        ],
+        [
+          3.066433218457121e-10,
+          0.9991269707679749,
+          0.04177720844745636,
+          1.5800000429153442
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_camera_lens": 38.0
+    },
+    "IVY_CLOSE.png": {
+      "sha256": "4d13866c9f94e905ca97e696fc6a306aea7ff61f8fe6390ed336801992c49013",
+      "bytes": 2564523,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "RGB8": true,
+      "all_chunk_crc": true,
+      "chunk_count": 329,
+      "actual_camera_name": "Fixed actual leaf detail",
+      "actual_camera_matrix": [
+        [
+          0.9780364632606506,
+          -0.029768778011202812,
+          0.20629721879959106,
+          0.6295434832572937
+        ],
+        [
+          0.20843398571014404,
+          0.1396843045949936,
+          -0.9680101275444031,
+          -0.71101313829422
+        ],
+        [
+          -6.084898807046102e-09,
+          0.9897485375404358,
+          0.14282116293907166,
+          1.7875815629959106
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "actual_camera_lens": 65.0
+    }
+  },
+  "source_readback_sha256": "a67976321caf3acd9cc4ebe97bc89974d402e593d9f2529d2ab57db62c4679c7",
+  "blend_sha256": "564f0f4e2795a95b871e9a9f7e67ddbc8114c6aca780ea570178808a2bd5cb1a",
+  "actual_48_leaf_cards": true,
+  "source_host_nominal_only": true,
+  "actual_samples": 36,
+  "actual_threads": 4
+}

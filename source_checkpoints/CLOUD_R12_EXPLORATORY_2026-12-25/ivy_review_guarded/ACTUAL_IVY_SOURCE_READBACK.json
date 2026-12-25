@@ -1,0 +1,1002 @@
+{
+  "state": "ACTUAL_IVY_REVIEW_SOURCE_HOST_UV_ALPHA_NOT_NATIVE_NOT_ART",
+  "exact_source_R3_manifest_sha256": "1a7d50e0e57c2fe4ab1688dc0c9bcb76aa13298cfccf6e98714dcd80f62ef515",
+  "source_only_host_proof_sha256": "7067a14fb77785343ccdca5169359300148ed9e6e6aea7e7c74309786da54045",
+  "frozen_R3_geometry_sha256": "8c2293a576dcf737a9488f1d7e3de7d7f431d9504f73a8c34be8693cfb47cd55",
+  "prior_failed_log_sha256": "104b937ea9109b0235bc08f8db5410d0d9e355c9c5a24d0fa870699e053fa0dd",
+  "exclusive_seven_output_guard": true,
+  "no_blender_runtime_source_regeneration": true,
+  "source_atlas_roles": [
+    {
+      "role": "Color",
+      "source_sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c",
+      "colorspace": "sRGB",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "NormalGL",
+      "source_sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "Roughness",
+      "source_sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "Opacity",
+      "source_sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a",
+      "colorspace": "Non-Color",
+      "image_size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "actual_wall_scan_roles": [
+    {
+      "role": "diff",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "colorspace": "sRGB",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "nor_gl",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "colorspace": "Non-Color",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "rough",
+      "source_path": "/workspace/shared/floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "colorspace": "Non-Color",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "actual_wall_metric_uv": [
+    {
+      "part": "cast_left",
+      "base_edges": 24,
+      "metric_error_m": 1.3938317300343783e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_base_above",
+      "base_edges": 24,
+      "metric_error_m": 2.4442913160171997e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "base_niche_back",
+      "base_edges": 24,
+      "metric_error_m": 3.330847353488764e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_mid",
+      "base_edges": 24,
+      "metric_error_m": 1.3938317300343783e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_hanging_below",
+      "base_edges": 24,
+      "metric_error_m": 5.15499625208804e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "hanging_niche_back",
+      "base_edges": 24,
+      "metric_error_m": 9.437408718393492e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_hanging_above",
+      "base_edges": 24,
+      "metric_error_m": 3.330847353488764e-08,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "cast_right",
+      "base_edges": 24,
+      "metric_error_m": 1.3938317300343783e-07,
+      "physical_period_m": 1.6
+    },
+    {
+      "part": "parapet_cap",
+      "base_edges": 24,
+      "metric_error_m": 9.247751098229173e-08,
+      "physical_period_m": 1.6
+    }
+  ],
+  "actual_original_blender_host_bounds": {
+    "cast_left": [
+      [
+        -1.649999976158142,
+        0.0,
+        0.0
+      ],
+      [
+        -0.9199999570846558,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "cast_base_above": [
+      [
+        -0.9200000166893005,
+        0.0,
+        0.21999990940093994
+      ],
+      [
+        -0.5799999833106995,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "base_niche_back": [
+      [
+        -0.9200000166893005,
+        0.18000000715255737,
+        0.0
+      ],
+      [
+        -0.5799999833106995,
+        0.3199999928474426,
+        0.2199999988079071
+      ]
+    ],
+    "base_soil_niche": [
+      [
+        -0.9200000166893005,
+        0.0,
+        0.0
+      ],
+      [
+        -0.5799999833106995,
+        0.18000000715255737,
+        0.2199999988079071
+      ]
+    ],
+    "cast_mid": [
+      [
+        -0.5799999833106995,
+        0.0,
+        0.0
+      ],
+      [
+        0.5799999833106995,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "cast_hanging_below": [
+      [
+        0.5799999833106995,
+        0.0,
+        0.0
+      ],
+      [
+        0.9200000166893005,
+        0.3199999928474426,
+        2.2200000286102295
+      ]
+    ],
+    "hanging_niche_back": [
+      [
+        0.5799999833106995,
+        0.18000000715255737,
+        2.2200000286102295
+      ],
+      [
+        0.9200000166893005,
+        0.3199999928474426,
+        2.3999998569488525
+      ]
+    ],
+    "hanging_soil_niche": [
+      [
+        0.5799999833106995,
+        0.0,
+        2.2200000286102295
+      ],
+      [
+        0.9200000166893005,
+        0.18000000715255737,
+        2.3999998569488525
+      ]
+    ],
+    "cast_hanging_above": [
+      [
+        0.5799999833106995,
+        0.0,
+        2.4000000953674316
+      ],
+      [
+        0.9200000166893005,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "cast_right": [
+      [
+        0.9199999570846558,
+        0.0,
+        0.0
+      ],
+      [
+        1.649999976158142,
+        0.3199999928474426,
+        2.5999999046325684
+      ]
+    ],
+    "parapet_cap": [
+      [
+        -1.649999976158142,
+        -0.04500000178813934,
+        2.6000001430511475
+      ],
+      [
+        1.649999976158142,
+        0.36000001430511475,
+        2.7200000286102295
+      ]
+    ],
+    "ground_walkway": [
+      [
+        -1.850000023841858,
+        -1.2599999904632568,
+        -0.1599999964237213
+      ],
+      [
+        1.850000023841858,
+        0.320000022649765,
+        0.0
+      ]
+    ]
+  },
+  "actual_nominal_source_host_contact_readback": [
+    {
+      "variant": "base_crack_climber",
+      "soil": "base_soil_niche",
+      "actual_initial_ring_inside_count": 8,
+      "actual_four_tips": [
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_2",
+          "host": "cast_base_above",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_4",
+          "host": "cast_base_above",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_6",
+          "host": "cast_base_above",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_base_crack_climber_main_wall_root_8",
+          "host": "cast_base_above",
+          "actual_ring_inside_count": 8
+        }
+      ],
+      "nominal_route_clearance_y_m": 0.28191614866256715
+    },
+    {
+      "variant": "parapet_hanging_drape",
+      "soil": "hanging_soil_niche",
+      "actual_initial_ring_inside_count": 8,
+      "actual_four_tips": [
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_2",
+          "host": "cast_hanging_below",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_4",
+          "host": "cast_hanging_below",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_6",
+          "host": "cast_hanging_below",
+          "actual_ring_inside_count": 8
+        },
+        {
+          "root": "ivy_parapet_hanging_drape_main_wall_root_8",
+          "host": "cast_hanging_below",
+          "actual_ring_inside_count": 8
+        }
+      ],
+      "nominal_route_clearance_y_m": 0.29765207290649415
+    }
+  ],
+  "actual_leaf_UV_tangent_alpha_anchor": [
+    {
+      "name": "ivy_base_crack_climber_main_branch_2_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.841458333887984e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_2_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 1.963972925158152e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_2_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.4042681756994784e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_3_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.1259543764268746e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_3_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.0902673287983671e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_3_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.100412943815689e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_4_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 6.547981890267792e-08,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_4_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.0836268667230133e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_4_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 1.3403208000295839e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_5_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 7.59060280291565e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_5_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.5789285345287844e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_5_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 3.2607892564474627e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_6_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.4818979956692536e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_6_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.096439126065367e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_6_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 4.996735075185845e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_7_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 7.078095307406834e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_7_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 6.701891813353953e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_7_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.509924675269141e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_8_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 1.0874761678834106e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_8_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 6.053502551456842e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_8_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.2280208887729753e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_9_leaf_1",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 5.442953439967602e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_9_leaf_2",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 2.2343597914679726e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_base_crack_climber_main_branch_9_leaf_3",
+      "variant": "base_crack_climber",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 5.350851889464363e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_2_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 8.304248886406434e-08,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_2_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 2.4490906342795887e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_2_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 4.5172989853857053e-07,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_3_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.8317535557191256e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_3_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 1.4474169055075583e-07,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_3_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00012159347534179688,
+      "min_positive_tangent_handedness": 1.509920544602263e-06,
+      "actual_opaque_source_anchor_px": [
+        887,
+        1723
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_4_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 4.263008504967187e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_4_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 3.621536179364613e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_4_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 3.17029947749704e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_5_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 6.974270212235003e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_5_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 8.48177580212725e-08,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_5_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.00010898709297180176,
+      "min_positive_tangent_handedness": 2.632306690174137e-07,
+      "actual_opaque_source_anchor_px": [
+        161,
+        357
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_6_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 6.85779404801732e-08,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_6_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.4586529287659574e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_6_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 9.918209975652116e-08,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_7_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 8.339212658072878e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_7_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.3053417205810547e-05,
+      "min_positive_tangent_handedness": 4.1547520751994985e-08,
+      "actual_opaque_source_anchor_px": [
+        751,
+        1022
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_7_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.545948028564453e-05,
+      "min_positive_tangent_handedness": 6.160832818973814e-08,
+      "actual_opaque_source_anchor_px": [
+        132,
+        1717
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_8_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 2.598060921050192e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_8_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 3.9696693420410156e-05,
+      "min_positive_tangent_handedness": 2.3464538410526797e-07,
+      "actual_opaque_source_anchor_px": [
+        1607,
+        1696
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_8_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 0.0001620948314666748,
+      "min_positive_tangent_handedness": 3.505475252356216e-07,
+      "actual_opaque_source_anchor_px": [
+        783,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_9_leaf_1",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 1.940131187438965e-05,
+      "min_positive_tangent_handedness": 1.1503261272079176e-07,
+      "actual_opaque_source_anchor_px": [
+        1551,
+        341
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_9_leaf_2",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 7.88569450378418e-05,
+      "min_positive_tangent_handedness": 3.367314673760563e-07,
+      "actual_opaque_source_anchor_px": [
+        1516,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    },
+    {
+      "name": "ivy_parapet_hanging_drape_main_branch_9_leaf_3",
+      "variant": "parapet_hanging_drape",
+      "exact_float32_source_vertices_and_uv": true,
+      "triangle_count": 32,
+      "min_positive_UV_determinant": 5.835294723510742e-05,
+      "min_positive_tangent_handedness": 1.036835162475446e-07,
+      "actual_opaque_source_anchor_px": [
+        183,
+        1019
+      ],
+      "actual_anchor_alpha8": 255
+    }
+  ],
+  "source_leaf_count": 48,
+  "actual_source_mesh_count": 122,
+  "separate_unique_collections": [
+    "base_crack_climber",
+    "parapet_hanging_drape"
+  ],
+  "separate_opacity_actual_threshold": 0.5,
+  "actual_transparent_vs_bsdf_mix_verified": true,
+  "no_Color_alpha": true,
+  "no_PIL_runtime": true,
+  "actual_normal_camera_projection_bounds": [
+    [
+      0.17899072170257568,
+      0.04259838908910751,
+      5.341533184051514
+    ],
+    [
+      0.8236141204833984,
+      0.9765022397041321,
+      5.905450820922852
+    ]
+  ],
+  "actual_close_leaf_target": "ivy_parapet_hanging_drape_main_branch_4_leaf_2",
+  "actual_close_leaf_projection_bounds": [
+    [
+      0.3815230429172516,
+      0.34453868865966797,
+      0.6066520810127258
+    ],
+    [
+      0.6188069581985474,
+      0.6675088405609131,
+      0.6536654829978943
+    ]
+  ],
+  "source_leaf_projection_not_occlusion": true,
+  "no_native_collision_or_game_acceptance": true
+}
