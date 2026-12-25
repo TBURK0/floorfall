@@ -1,0 +1,113 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 6247,
+        "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/COMPARE_RECEIPT.json",
+        "sha256": "064802576646e51e3a9e977180d1d17d071aa546838e4f709e293d4710721792"
+      },
+      "hard_fails": [
+        "visible tiling/repeated salient pale scrape across the continuous painted concrete cap"
+      ],
+      "job": "window_bank_specimen",
+      "native": {
+        "bytes": 500943,
+        "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/NATIVE_RECEIPT.json",
+        "sha256": "764f2d56fe249adec5293a8e2941cb5bf6916baa6c9e89f90c09f76098ee9fb0"
+      },
+      "render": {
+        "bytes": 200727,
+        "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/RENDER_RECEIPT.json",
+        "sha256": "eb3b93ec5e6240c3b291b094b8943fe132aa29cc4b0978f11d5d5448e55a80b9"
+      },
+      "review": {
+        "bytes": 9642,
+        "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/INDEPENDENT_REVIEW_WINDOW_BANK_R1D.md",
+        "sha256": "407b67a9432b0bf9f992eebcd076ea971635677aecaed0a7db7999292c9a6441"
+      },
+      "round": "R1D",
+      "scope": "architectural window bank specimen only, not a completed building or queue job",
+      "score": 24,
+      "scores": [
+        5,
+        4,
+        3,
+        3,
+        2,
+        4,
+        3
+      ],
+      "screenshots": [
+        {
+          "bytes": 2044130,
+          "camera": "close_surface",
+          "decoded_rgb8_sha256": "4369b172c6c2ac06fc217c96e31f8154b4284815e5ae72591a06ba50466b9df8",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "d1153cf36e8f2800ad94b56edd3df4f4b8fac964480e68f93b9e1b6bfc322422",
+          "gallery_name": "close_surface.png",
+          "gallery_path": "close_surface.png",
+          "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/BANK__close_surface__fixed_2048.png",
+          "sha256": "f2a6ca2dcc23d19c91dd0337d0a994a9821bdb6f43c8d33a4555cfcd9701f888"
+        },
+        {
+          "bytes": 2194116,
+          "camera": "hero_front_threequarter",
+          "decoded_rgb8_sha256": "89d71e1190ae75e5698fd10d5830cc9b61b8caed7c10ce3c1a6defe70fafeb8f",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "7ef12be749341e4c076e2586307d280d9143eb7d50907582cdc0b1d6f6fdba87",
+          "gallery_name": "hero_front_threequarter.png",
+          "gallery_path": "hero_front_threequarter.png",
+          "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/BANK__hero_front_threequarter__fixed_2048.png",
+          "sha256": "506542953c575523f9f169137b2c7b50310345f14cf2691b8f3fe80f56049794"
+        },
+        {
+          "bytes": 2392590,
+          "camera": "player_eye_front",
+          "decoded_rgb8_sha256": "e9a3262f33e942523a23f09a0a84364c4f60aafaaa86c662c1a03f694b504e87",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "1d21c9ac05017fc1fcf3dd8cbd128160127b6e8af5b46104c0a8e6d76b58d2c7",
+          "gallery_name": "player_eye_front.png",
+          "gallery_path": "player_eye_front.png",
+          "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/BANK__player_eye_front__fixed_2048.png",
+          "sha256": "44403b2cc560fbf3d6ffab24180be152369f195c9a1bb3ab31c31b7bf2fe488c"
+        },
+        {
+          "bytes": 2576139,
+          "camera": "upper_oblique",
+          "decoded_rgb8_sha256": "4601f393bfd388dab343fc97a381583240669b0f3f78c268520bc006b642b919",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "02bdddd80cc0372b5ced78c940a22a582b80d1160777bca885ab42aa15436e7e",
+          "gallery_name": "upper_oblique.png",
+          "gallery_path": "upper_oblique.png",
+          "path": "blender/openai_pass/window_bank_r1d/actual_attempts/BANK-2dedd6b8-22fe-4dec-a803-4a8d9b0efc56/BANK__upper_oblique__fixed_2048.png",
+          "sha256": "c7e64c60750f2e063d65e896bd079f1ce4acd113aef143f0f4dd273eed7bfcad"
+        }
+      ],
+      "status": "REJECTED_NOT_AAA"
+    }
+  ],
+  "scope": "Four genuine locked primary standalone RGB8 1920x1080 frames with verified 2048 maps; no original reference images, contact sheets, comparison boards, controls/native-only diagnostic duplicates or game assets.",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "Exact complete PNG CRC, bytes, file and independent decoded RGB8/BGR hashes checked, pre/post renderer query and per-frame original JSON equality verified. Copies preserve original bytes.",
+  "status": "REJECTED_NOT_AAA"
+}
