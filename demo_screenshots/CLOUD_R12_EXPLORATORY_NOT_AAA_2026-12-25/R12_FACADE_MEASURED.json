@@ -1,0 +1,114 @@
+{
+  "scope": "Actual decoded PNG measurements only; not matched-camera improvements or visual acceptance.",
+  "images": [
+    {
+      "path": "street_eye.png",
+      "sha256": "eef438477ef6926f25a3fbac1d44e65aee696d8798c296a591035921c3230915",
+      "bytes": 3539889,
+      "decoded_dimensions": [
+        1920,
+        1080
+      ],
+      "luma_percentiles": {
+        "p1": 0.0,
+        "p5": 1.0,
+        "p10": 3.1404,
+        "p25": 15.0734,
+        "p50": 38.779399999999995,
+        "p75": 72.94485,
+        "p90": 197.58399999999997,
+        "p95": 213.0814,
+        "p99": 213.7966
+      },
+      "dark_luma_le8_pct": 17.018229166666668,
+      "near_black_all_rgb_le8_pct": 16.362123842592595,
+      "clipped_any_channel_ge254_pct": 0.015383873456790124,
+      "chroma_gt48_pct": 0.12818287037037038,
+      "adjacent_luma_abs_mean_x": 6.8638831145658425,
+      "adjacent_luma_abs_mean_y": 7.420863544176707,
+      "tiles": [
+        {
+          "tile_xy": [
+            0,
+            0
+          ],
+          "luma_median": 45.7296,
+          "luma_p95": 133.78459999999998,
+          "dark_luma_le8_pct": 16.033854166666668
+        },
+        {
+          "tile_xy": [
+            1,
+            0
+          ],
+          "luma_median": 47.928999999999995,
+          "luma_p95": 213.0814,
+          "dark_luma_le8_pct": 8.52734375
+        },
+        {
+          "tile_xy": [
+            2,
+            0
+          ],
+          "luma_median": 75.0786,
+          "luma_p95": 213.0814,
+          "dark_luma_le8_pct": 6.894097222222221
+        },
+        {
+          "tile_xy": [
+            0,
+            1
+          ],
+          "luma_median": 5.2178,
+          "luma_p95": 37.5496,
+          "dark_luma_le8_pct": 59.49262152777778
+        },
+        {
+          "tile_xy": [
+            1,
+            1
+          ],
+          "luma_median": 33.631,
+          "luma_p95": 86.716,
+          "dark_luma_le8_pct": 18.764322916666668
+        },
+        {
+          "tile_xy": [
+            2,
+            1
+          ],
+          "luma_median": 64.219,
+          "luma_p95": 213.0814,
+          "dark_luma_le8_pct": 2.7977430555555554
+        },
+        {
+          "tile_xy": [
+            0,
+            2
+          ],
+          "luma_median": 24.0734,
+          "luma_p95": 54.562799999999996,
+          "dark_luma_le8_pct": 22.30642361111111
+        },
+        {
+          "tile_xy": [
+            1,
+            2
+          ],
+          "luma_median": 25.444799999999997,
+          "luma_p95": 80.925,
+          "dark_luma_le8_pct": 17.890625
+        },
+        {
+          "tile_xy": [
+            2,
+            2
+          ],
+          "luma_median": 70.4316,
+          "luma_p95": 213.0814,
+          "dark_luma_le8_pct": 0.45703125
+        }
+      ]
+    }
+  ]
+}

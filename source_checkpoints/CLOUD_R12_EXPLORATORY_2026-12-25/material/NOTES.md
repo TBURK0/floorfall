@@ -1,0 +1,5 @@
+# Cloud original concrete and steel material study: not queue-approved
+
+Built in Blender from scratch, player-scale metres (not a measured Roblox stud export). No external downloaded textures, copyrighted reference reconstruction, scan claim, paid asset source, neon or brick. Materials remain editable node graphs; no texture baking or engine-portable PBR claim. Existing Windows queue is untouched. Macro scene uses actual panel relief, recessed joints, thick metal cabinet casing, separately placed louver slats, pipe clamps, bolts, and a real curb drain cavity. Weather mask streaks use metric world coordinates; material variations are procedural. Overcast broad daylight only, no hidden local lamp. Reference mood from Thomas's supplied photos and documented goals, not actual local reference files (offline).
+
+Rebuild: `blender -b -t 2 --python-exit-code 41 --python build.py` from this folder. This produces original .blend and 1920×1080 CPU render. Review before adopting; shader quality/scale, runoff continuity and material response must be judged against live reference board after Windows reconnect. No official AAA score.
