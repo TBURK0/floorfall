@@ -1,0 +1,6 @@
+# Floorfall CC0 R12 source candidates
+These are exact original 2K bare-cast wall texture downloads from Poly Haven public delivery endpoints (no resize or re-encoding), licensed CC0 1.0: https://polyhaven.com/license.
+
+- Rough Concrete: https://polyhaven.com/a/rough_concrete (1.2m wide, 8K advertised maximum, Dimitrios Savva). Diffuse, GL normal, roughness. Provider category bare cast walls/floors, wall; visually continuous granular gray roughness without panel lines or masonry courses. No brick or fabricated wear.
+
+The official files API was not requested for this set; direct official public endpoints were verified. Original public image endpoints returned image payloads, whose exact URLs, lengths, hashes, image envelopes and independently decoded dimensions are in SOURCE_MANIFEST.json. No published MD5 was retrieved; computed local MD5 hashes are labeled as such. PNGs were checked for complete CRC envelopes, inflate/scanline shape, actual IHDR bit depth and full Pillow load; JPEGs likewise actual SOF precision/dimensions and full decode. No source map was upscaled or edited. Localized age/weathering, if needed, remains separate authored work. This is source acquisition only, not material/native/art approval.

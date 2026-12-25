@@ -1,0 +1,31 @@
+{
+  "state": "ACTUAL_RAW_SCALAR_SOURCE_DECODE_STATS_NOT_NATIVE_NOT_ART",
+  "source_manifest_sha256": "76cdc12188b7053ea0d6a25f7b74783e91fbec9ccfaaadbc06a2a506fa9b443a",
+  "source_maps": {
+    "rough_concrete/rough": {
+      "exact_source_file": "rough_concrete/rough_concrete_rough_2k.png",
+      "source_sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "bytes": 9879978,
+      "actual_decoded_dtype": "uint16 RGB channels exact equal",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "decoder": "FFmpeg lossless PNG to RGB48 big-endian, exact 16-bit channel codes; no gamma or authored conversion",
+      "actual_decoded_RGB48BE_sha256": "c23f74a748be18ff62b601284d9203ebbdcb2a3c2f85c30456e2b087ae4735aa",
+      "normalized_units": "dimensionless linear non-color PBR scalar = uint16 code / 65535",
+      "raw_code_min": 49623,
+      "raw_code_max": 62459,
+      "actual_min": 0.7571984435797665,
+      "actual_mean": 0.8414993732301344,
+      "actual_max": 0.9530632486457618,
+      "actual_std_population": 0.023895146386464197,
+      "actual_percentiles_05_50_95": [
+        0.8053559166857405,
+        0.8396887159533074,
+        0.8830090791180285
+      ]
+    }
+  },
+  "scope": "Original bare-cast source scalar decode only; source RGB16 channels exact equal; no artist wear authored, map conversion or native/art claim."
+}

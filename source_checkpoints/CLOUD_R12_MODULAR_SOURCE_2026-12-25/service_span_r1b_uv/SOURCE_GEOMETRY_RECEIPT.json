@@ -1,0 +1,160 @@
+{
+  "CC0_manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+  "R12CC_source_pins": {
+    "SOURCE_RECEIPT.json": "66a7138430a5b9c48075344efac96c764f430571f3f15db8c2c7b6d20b3e5770",
+    "build_facade_CC.py": "94d85bf60a285b6d0c9ed625cbb96555e9f014ef295646531446032525a7bdc8"
+  },
+  "T_route_prism_m": [
+    11,
+    -9.2,
+    -0.05,
+    14.1,
+    4.6,
+    3.1
+  ],
+  "actual_blender_tangent_gate_pending": true,
+  "clear_between_guard_posts_m": 1.114,
+  "exact_downward_rectangle_union_coverage_full_1p4m_span": 0.5294436224489785,
+  "exact_prior_geometry_roles_and_seat_graph": true,
+  "grate_bearing_bars": 60,
+  "integration_requires_actual_door_conversion_receiver_structure_collision_art_review": true,
+  "lowest_member_in_street_lane_z_m": 6.44,
+  "max_internal_guard_clear_gap_m": 0.07454545454545469,
+  "max_part_triangles": 12,
+  "min_seat_overlap_m": 0.004999999999999893,
+  "no_opaque_deck": true,
+  "nominal_grate_gap_m": 0.064,
+  "original_source_pins": {
+    "README.md": "87feb1429bee0114886a2cb4ce11e2b1fb7c4abdf46a9f37167b499d0dfa2930",
+    "SOURCE_GEOMETRY_RECEIPT.json": "e7eef660b148cf5674f16acbb50608cae8f66ecbf1f24ddb2c4d0cdf9b74b454",
+    "service_span.py": "ed8b1ef27b40250871cb66f0e482af6494824f80c171f154f511215ba2d4bf17"
+  },
+  "parts": 226,
+  "rail_top_z_m": 7.8,
+  "rooted_to_virtual_receivers_only": 226,
+  "route_positive_volume_hits": {
+    "T_route": [],
+    "main_street": []
+  },
+  "signed_metric_UV_source_proof": {
+    "all_signed_uv_determinants_positive": true,
+    "faces_by_world_normal": {
+      "(-1, 0, 0)": 226,
+      "(0, -1, 0)": 226,
+      "(0, 0, -1)": 226,
+      "(0, 0, 1)": 226,
+      "(0, 1, 0)": 226,
+      "(1, 0, 0)": 226
+    },
+    "max_metric_derivative_error_m": 0.0,
+    "min_signed_frame_dot": 1.0,
+    "triangles_checked": 2712
+  },
+  "source_positive_seats": 673,
+  "source_roles": {
+    "concrete_slab_wall_02": {
+      "files": {
+        "diff": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+          "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268"
+        },
+        "nor_gl": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+          "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca"
+        },
+        "rough": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+          "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43"
+        }
+      },
+      "license": "CC0 1.0",
+      "width_m": 2.1
+    },
+    "rusty_metal_04": {
+      "files": {
+        "diff": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+          "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+        },
+        "metal": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+          "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+        },
+        "nor_gl": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+          "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+        },
+        "rough": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+          "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+        }
+      },
+      "license": "CC0 1.0",
+      "width_m": 2.0
+    }
+  },
+  "source_sha256": "2810c6d66310cad4997aa4547ce4f08556cc6973d845a4ac4c6a97ed107958f6",
+  "state": "SOURCE_ONLY_NUMERIC_SANITY_NOT_NATIVE_NOT_RENDERED_NOT_AAA",
+  "street_clear_prism_m": [
+    -9,
+    -4.77,
+    -0.05,
+    11,
+    -0.97,
+    4.0
+  ],
+  "street_head_clearance_from_asphalt_m": 6.49,
+  "triangles": 2712,
+  "virtual_receiver_bounds_local_m": {
+    "north_receiver": [
+      -0.72,
+      -0.21,
+      6.19,
+      0.72,
+      0.01,
+      6.69
+    ],
+    "south_receiver": [
+      -0.72,
+      5.59,
+      6.19,
+      0.72,
+      5.81,
+      6.69
+    ]
+  },
+  "walking_surface_z_m": 6.72,
+  "world_origin_m": [
+    3.37,
+    0,
+    0
+  ]
+}

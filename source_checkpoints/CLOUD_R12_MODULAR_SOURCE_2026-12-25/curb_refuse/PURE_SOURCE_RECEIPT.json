@@ -1,0 +1,937 @@
+{
+  "state": "ORIGINAL_PURE_SOURCE_CURB_REFUSE_NOT_NATIVE_NOT_ART",
+  "source_units": "meters; 1 unit=1m source, origin at wall-side curb strip",
+  "clear_walkway_m": 0.823,
+  "reserved_walkway_y_m": [
+    0.445,
+    1.26
+  ],
+  "local_extent_m": [
+    [
+      0.01999999999999999,
+      0.07249615230902309,
+      0.0
+    ],
+    [
+      2.1945030316768874,
+      0.437,
+      0.435375
+    ]
+  ],
+  "assemblies": [
+    {
+      "assembly": "bag_A_heavy_creased",
+      "bounds_m": [
+        [
+          0.01999999999999999,
+          0.07249615230902309,
+          0.0
+        ],
+        [
+          0.48646722677076315,
+          0.397,
+          0.435375
+        ]
+      ]
+    },
+    {
+      "assembly": "bag_B_collapsed_black",
+      "bounds_m": [
+        [
+          0.5014672267707632,
+          0.11842010889745483,
+          0.0
+        ],
+        [
+          0.8684561344554045,
+          0.42299999999999993,
+          0.276275
+        ]
+      ]
+    },
+    {
+      "assembly": "bag_C_small_split_read",
+      "bounds_m": [
+        [
+          0.8964561344554044,
+          0.1623630636031521,
+          0.0
+        ],
+        [
+          1.1585030316768874,
+          0.361,
+          0.198875
+        ]
+      ]
+    },
+    {
+      "assembly": "crate_base",
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.07299999999999995,
+          0.0
+        ],
+        [
+          1.6535030316768875,
+          0.383,
+          0.205
+        ]
+      ]
+    },
+    {
+      "assembly": "crushed_carton_fold",
+      "bounds_m": [
+        [
+          1.6885030316768874,
+          0.211,
+          0.0
+        ],
+        [
+          1.9435030316768875,
+          0.431,
+          0.039
+        ]
+      ]
+    },
+    {
+      "assembly": "creased_paper_strip",
+      "bounds_m": [
+        [
+          1.9555030316768875,
+          0.352,
+          0.0
+        ],
+        [
+          2.1055030316768875,
+          0.437,
+          0.018
+        ]
+      ]
+    },
+    {
+      "assembly": "torn_packet_fold",
+      "bounds_m": [
+        [
+          2.1145030316768874,
+          0.338,
+          0.0
+        ],
+        [
+          2.1945030316768874,
+          0.393,
+          0.011
+        ]
+      ]
+    }
+  ],
+  "mesh_count": 28,
+  "total_triangles": 1840,
+  "max_triangles_per_chunk": 320,
+  "geometry": {
+    "bag_A_heavy_creased": {
+      "triangles": 320,
+      "vertices": 162,
+      "signed_volume_m3": 0.02874901549669947,
+      "min_triangle_area_m2": 6.052379869904354e-05,
+      "min_metric_UV_area": 0.00024209519479617418,
+      "ground_triangle_area_m2": 0.05501098837717162,
+      "bounds_m": [
+        [
+          0.01999999999999999,
+          0.07249615230902309,
+          0.0
+        ],
+        [
+          0.48646722677076315,
+          0.397,
+          0.435375
+        ]
+      ],
+      "geometry_UV_roles_sha256": "e97eb2bd8bcfe03bd23c8d15a85710fec7f69ef5885c611ef01a31154b470eaf"
+    },
+    "bag_A_heavy_creased_gathered_tie": {
+      "triangles": 160,
+      "vertices": 80,
+      "signed_volume_m3": 1.0078332655225205e-05,
+      "min_triangle_area_m2": 1.2167190903211039e-05,
+      "min_metric_UV_area": 4.866876361284418e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.21449092447842938,
+          0.2246324653674457,
+          0.41152050000000007
+        ],
+        [
+          0.2754609019981973,
+          0.2786662650424887,
+          0.4268295000000001
+        ]
+      ],
+      "geometry_UV_roles_sha256": "8f0fb98d2d987d486c03ab8143ff1b14c32772208f4842fc1181174505337499"
+    },
+    "bag_A_heavy_creased_tie_tail_3": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.8952700000021772e-06,
+      "min_triangle_area_m2": 9.100000000000164e-06,
+      "min_metric_UV_area": 3.640000000000065e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.2529211864772194,
+          0.26305861542970493,
+          0.37487500000000007
+        ],
+        [
+          0.2796898745682707,
+          0.3325642629241256,
+          0.4204750000000001
+        ]
+      ],
+      "geometry_UV_roles_sha256": "3fa5f3dd738fc3d5e0c6b64dbbcb22852d45f74d3dd1ef26984c2b005ed4a405"
+    },
+    "bag_A_heavy_creased_tie_tail_13": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.4602899999973458e-06,
+      "min_triangle_area_m2": 9.100000000000174e-06,
+      "min_metric_UV_area": 3.640000000000065e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.1737170175616299,
+          0.21018038790397706,
+          0.37487500000000007
+        ],
+        [
+          0.23131084273267535,
+          0.23494369017517755,
+          0.4204750000000001
+        ]
+      ],
+      "geometry_UV_roles_sha256": "90292bc2447baa035dbe56d9389b79391c93a4d0946832120cf3004cffda7ad3"
+    },
+    "bag_B_collapsed_black": {
+      "triangles": 320,
+      "vertices": 162,
+      "signed_volume_m3": 0.013644080121186076,
+      "min_triangle_area_m2": 4.232182984258052e-05,
+      "min_metric_UV_area": 0.00016928731937032091,
+      "ground_triangle_area_m2": 0.041159048240586665,
+      "bounds_m": [
+        [
+          0.5014672267707632,
+          0.11842010889745483,
+          0.0
+        ],
+        [
+          0.8684561344554045,
+          0.42299999999999993,
+          0.276275
+        ]
+      ],
+      "geometry_UV_roles_sha256": "5db609d301c360ca835ec54a9b09c8348802e1534c420c867920fbdbbf1ee231"
+    },
+    "bag_B_collapsed_black_gathered_tie": {
+      "triangles": 160,
+      "vertices": 80,
+      "signed_volume_m3": 5.565401093233602e-06,
+      "min_triangle_area_m2": 1.0126683001986578e-05,
+      "min_metric_UV_area": 4.050673200794629e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.7098266777667414,
+          0.24608101627329088,
+          0.26113770000000003
+        ],
+        [
+          0.7627462623260535,
+          0.2951199958211938,
+          0.27085230000000005
+        ]
+      ],
+      "geometry_UV_roles_sha256": "f1af31a72985b99bcbe5e87966e53d114eef2761de2c456c20a14ccafffe3718"
+    },
+    "bag_B_collapsed_black_tie_tail_3": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.89526999999782e-06,
+      "min_triangle_area_m2": 9.099999999999982e-06,
+      "min_metric_UV_area": 3.639999999999984e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.746789256373374,
+          0.2828472036578551,
+          0.221695
+        ],
+        [
+          0.7712757911139769,
+          0.3527827585015287,
+          0.267295
+        ]
+      ],
+      "geometry_UV_roles_sha256": "56de511970343a0d66dbd6139e9257a2c38603db92608c8c29efb46f815ca1d9"
+    },
+    "bag_B_collapsed_black_tie_tail_13": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.4602899999990254e-06,
+      "min_triangle_area_m2": 9.099999999999962e-06,
+      "min_metric_UV_area": 3.639999999999986e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.6746185220911056,
+          0.23079590838466146,
+          0.221695
+        ],
+        [
+          0.7313971291360508,
+          0.25803156361165497,
+          0.267295
+        ]
+      ],
+      "geometry_UV_roles_sha256": "51ab6ab8d3a6a33ab5488ad7755db24be714fe51aa19343085378e89785dbdbb"
+    },
+    "bag_C_small_split_read": {
+      "triangles": 320,
+      "vertices": 162,
+      "signed_volume_m3": 0.004711904809769576,
+      "min_triangle_area_m2": 2.0874870768993397e-05,
+      "min_metric_UV_area": 8.349948307597535e-05,
+      "ground_triangle_area_m2": 0.01976189556896787,
+      "bounds_m": [
+        [
+          0.8964561344554044,
+          0.1623630636031521,
+          0.0
+        ],
+        [
+          1.1585030316768874,
+          0.361,
+          0.198875
+        ]
+      ],
+      "geometry_UV_roles_sha256": "3434e7e2b517ec4d9d011213983a6a0459439dc02a8777c06bf97b21dd0cb67b"
+    },
+    "bag_C_small_split_read_gathered_tie": {
+      "triangles": 160,
+      "vertices": 80,
+      "signed_volume_m3": 2.812575524076695e-06,
+      "min_triangle_area_m2": 7.126831569182589e-06,
+      "min_metric_UV_area": 2.8507326276730548e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.0149317907404711,
+          0.24969024563953443,
+          0.1879785
+        ],
+        [
+          1.0524837980145654,
+          0.2852703579113044,
+          0.19497150000000002
+        ]
+      ],
+      "geometry_UV_roles_sha256": "03306f7897466a67bd75fa205848abef88577d3bef3d2c1395ae9832efe59566"
+    },
+    "bag_C_small_split_read_tie_tail_3": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.895269999995096e-06,
+      "min_triangle_area_m2": 9.099999999999962e-06,
+      "min_metric_UV_area": 3.6399999999999875e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.0397647805925847,
+          0.2773108331495599,
+          0.14717500000000003
+        ],
+        [
+          1.0637421044869517,
+          0.34732662227250316,
+          0.192775
+        ]
+      ],
+      "geometry_UV_roles_sha256": "3a2650240893bd6cb01163cb66773423f4476aafe591d4be385b615f4e62726c"
+    },
+    "bag_C_small_split_read_tie_tail_13": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.4602899999874605e-06,
+      "min_triangle_area_m2": 9.099999999999904e-06,
+      "min_metric_UV_area": 3.6399999999999875e-05,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          0.9749336910991829,
+          0.23406981210586758,
+          0.14717500000000003
+        ],
+        [
+          1.0316489467058279,
+          0.2614726821464044,
+          0.192775
+        ]
+      ],
+      "geometry_UV_roles_sha256": "dcf8ace722d5b465bfe2762a048fa495cf688ff6577a8ff0b6e37279e4c34b2b"
+    },
+    "crate_base": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.0042656,
+      "min_triangle_area_m2": 0.00496,
+      "min_metric_UV_area": 0.01984,
+      "ground_triangle_area_m2": 0.13329999999999997,
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.07299999999999995,
+          0.0
+        ],
+        [
+          1.6535030316768873,
+          0.38299999999999995,
+          0.032
+        ]
+      ],
+      "geometry_UV_roles_sha256": "8d5fdf0f35c1c96c147ce7eca7afb5eec976fc084cd3fda974fa763470cb3f8a"
+    },
+    "crate_corner_0": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00016625299999999967,
+      "min_triangle_area_m2": 0.0004804999999999987,
+      "min_metric_UV_area": 0.0019219999999999999,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.07299999999999995,
+          0.032
+        ],
+        [
+          1.2545030316768873,
+          0.10399999999999995,
+          0.205
+        ]
+      ],
+      "geometry_UV_roles_sha256": "e92e262dc694de0ba975dc04ca3a94d0a14c0f8a31b89a5d22b908e6fc0029bf"
+    },
+    "crate_corner_1": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.0001662530000000014,
+      "min_triangle_area_m2": 0.00048050000000000214,
+      "min_metric_UV_area": 0.0019220000000000016,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.6225030316768874,
+          0.07299999999999995,
+          0.032
+        ],
+        [
+          1.6535030316768875,
+          0.10399999999999995,
+          0.205
+        ]
+      ],
+      "geometry_UV_roles_sha256": "8dadc6b9b8a1fe78a56b7c16e5dc65991c6ba338717f7239f893f6ae188e7953"
+    },
+    "crate_corner_2": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00016625299999999967,
+      "min_triangle_area_m2": 0.00048049999999999916,
+      "min_metric_UV_area": 0.0019220000000000016,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.352,
+          0.032
+        ],
+        [
+          1.2545030316768873,
+          0.383,
+          0.205
+        ]
+      ],
+      "geometry_UV_roles_sha256": "5cadc209f4251df12510d6fd14886e2cd9f8b6d0af2ccf1391e608c2371e77bd"
+    },
+    "crate_corner_3": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00016625299999999685,
+      "min_triangle_area_m2": 0.00048050000000000257,
+      "min_metric_UV_area": 0.0019220000000000031,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.6225030316768874,
+          0.352,
+          0.032
+        ],
+        [
+          1.6535030316768875,
+          0.383,
+          0.205
+        ]
+      ],
+      "geometry_UV_roles_sha256": "6e1225e2218843b2ad43b156234c637ad0688f78b4cf956667d581884c83ee6b"
+    },
+    "crate_front_rail_0": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.0003992800000000013,
+      "min_triangle_area_m2": 0.0005425,
+      "min_metric_UV_area": 0.0021699999999999996,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2545030316768873,
+          0.07299999999999995,
+          0.061
+        ],
+        [
+          1.6225030316768874,
+          0.10399999999999995,
+          0.096
+        ]
+      ],
+      "geometry_UV_roles_sha256": "3225d0abc035cb0acc9593b2908ba2e55f50556b3b7578a2c761ff618c5cc505"
+    },
+    "crate_back_rail_0": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.000399280000000001,
+      "min_triangle_area_m2": 0.0005425000000000006,
+      "min_metric_UV_area": 0.0021700000000000022,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2545030316768873,
+          0.352,
+          0.061
+        ],
+        [
+          1.6225030316768874,
+          0.383,
+          0.096
+        ]
+      ],
+      "geometry_UV_roles_sha256": "375d413f9297862bd8c9317b2df26589ef18a43967e312f45ff2bb6f93a56f0d"
+    },
+    "crate_back_rail_1": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00039928000000000717,
+      "min_triangle_area_m2": 0.0005425000000000006,
+      "min_metric_UV_area": 0.0021700000000000022,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2545030316768873,
+          0.352,
+          0.145
+        ],
+        [
+          1.6225030316768874,
+          0.383,
+          0.18
+        ]
+      ],
+      "geometry_UV_roles_sha256": "8e3b125e1cd2c2d489f00904056f7569897468e1e593c2f2979d25fd4aa5dbcb"
+    },
+    "crate_left_rail_0": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.0002690800000000003,
+      "min_triangle_area_m2": 0.0005424999999999986,
+      "min_metric_UV_area": 0.0021699999999999996,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.10399999999999995,
+          0.06
+        ],
+        [
+          1.2545030316768873,
+          0.352,
+          0.095
+        ]
+      ],
+      "geometry_UV_roles_sha256": "2ae415bfd6d28fe976f428b3a4c6af4b080a8b4df432889c08eea5a3f2819d0f"
+    },
+    "crate_left_rail_1": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.0002690799999999962,
+      "min_triangle_area_m2": 0.0005424999999999986,
+      "min_metric_UV_area": 0.0021699999999999996,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2235030316768873,
+          0.10399999999999995,
+          0.145
+        ],
+        [
+          1.2545030316768873,
+          0.352,
+          0.18
+        ]
+      ],
+      "geometry_UV_roles_sha256": "312fde0260f4ec287f67901d396a19d21361edc9369169c336f5dbb4861a57e2"
+    },
+    "crate_right_rail_0": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00026908000000000574,
+      "min_triangle_area_m2": 0.0005425000000000025,
+      "min_metric_UV_area": 0.0021700000000000022,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.6225030316768874,
+          0.10399999999999995,
+          0.06
+        ],
+        [
+          1.6535030316768875,
+          0.352,
+          0.095
+        ]
+      ],
+      "geometry_UV_roles_sha256": "004aab7f5d4a5eb7336bedd64dfab5543751d44ac3c05fadb20d400947303f63"
+    },
+    "crate_right_rail_1": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 0.00026908000000000617,
+      "min_triangle_area_m2": 0.0005425000000000025,
+      "min_metric_UV_area": 0.0021700000000000022,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.6225030316768874,
+          0.10399999999999995,
+          0.145
+        ],
+        [
+          1.6535030316768875,
+          0.352,
+          0.18
+        ]
+      ],
+      "geometry_UV_roles_sha256": "136f9512e3cb827b529e6619b8a4742ecb8972f18ac54d1d88b873066694a66e"
+    },
+    "crate_old_repair_plate": {
+      "triangles": 12,
+      "vertices": 8,
+      "signed_volume_m3": 5.7499999999997766e-05,
+      "min_triangle_area_m2": 0.0002874999999999988,
+      "min_metric_UV_area": 0.0011499999999999998,
+      "ground_triangle_area_m2": 0.0,
+      "bounds_m": [
+        [
+          1.2275030316768873,
+          0.15299999999999997,
+          0.18
+        ],
+        [
+          1.2505030316768873,
+          0.25299999999999995,
+          0.205
+        ]
+      ],
+      "geometry_UV_roles_sha256": "cd48454682db765c12757a8f85a6de5c3fe3e21e67ec1524d63df429ddde5640"
+    },
+    "crushed_carton_fold": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 0.00014952000000000154,
+      "min_triangle_area_m2": 0.00011423358744257304,
+      "min_metric_UV_area": 0.0004569343497702924,
+      "ground_triangle_area_m2": 0.017127499999999993,
+      "bounds_m": [
+        [
+          1.6885030316768874,
+          0.211,
+          0.0
+        ],
+        [
+          1.9435030316768875,
+          0.431,
+          0.039
+        ]
+      ],
+      "geometry_UV_roles_sha256": "1c56c11e118a1faf9123508139fece03f7a38db63a14ed4da2bfa4b3cd2298e0"
+    },
+    "creased_paper_strip": {
+      "triangles": 28,
+      "vertices": 16,
+      "signed_volume_m3": 1.4460000000000956e-05,
+      "min_triangle_area_m2": 2.9999999999999977e-05,
+      "min_metric_UV_area": 0.00011999999999999995,
+      "ground_triangle_area_m2": 0.0035099999999999953,
+      "bounds_m": [
+        [
+          1.9555030316768875,
+          0.352,
+          0.0
+        ],
+        [
+          2.1055030316768875,
+          0.437,
+          0.018
+        ]
+      ],
+      "geometry_UV_roles_sha256": "cfe3fe24ca0f9e2ae626a7c84d83d7d441e77394abf49d7f1f6a1bf7205d4c70"
+    },
+    "torn_packet_fold": {
+      "triangles": 20,
+      "vertices": 12,
+      "signed_volume_m3": 6.539400000000597e-06,
+      "min_triangle_area_m2": 2.969999999999997e-05,
+      "min_metric_UV_area": 0.00011879999999999993,
+      "ground_triangle_area_m2": 0.0021715000000000068,
+      "bounds_m": [
+        [
+          2.1145030316768874,
+          0.338,
+          0.0
+        ],
+        [
+          2.1945030316768874,
+          0.393,
+          0.011
+        ]
+      ],
+      "geometry_UV_roles_sha256": "1f9ad24c8da14fb7fc61d8912429728d70e56d299f7c9a33540e617506783fb2"
+    }
+  },
+  "support_observations": [
+    {
+      "a": "bag_A_heavy_creased_gathered_tie",
+      "b": "bag_A_heavy_creased",
+      "type": "exact_source_neck_radial_interpolation",
+      "radial_inner_overlap_m": 0.0015,
+      "outer_projection_m": 0.0028,
+      "neck_interval_m": [
+        0.41152050000000007,
+        0.4268295000000001
+      ],
+      "paired_body_ring_indices": [
+        6,
+        7
+      ],
+      "anchor_count": 40
+    },
+    {
+      "a": "bag_A_heavy_creased_tie_tail_3",
+      "b": "bag_A_heavy_creased_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 3,
+      "root_center_m": [
+        0.25750407065196,
+        0.2669312337482218,
+        0.4191750000000001
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "bag_A_heavy_creased_tie_tail_13",
+      "b": "bag_A_heavy_creased_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 13,
+      "root_center_m": [
+        0.2267719609248528,
+        0.23101959130605898,
+        0.4191750000000001
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "bag_B_collapsed_black_gathered_tie",
+      "b": "bag_B_collapsed_black",
+      "type": "exact_source_neck_radial_interpolation",
+      "radial_inner_overlap_m": 0.0015,
+      "outer_projection_m": 0.0028,
+      "neck_interval_m": [
+        0.26113770000000003,
+        0.27085230000000005
+      ],
+      "paired_body_ring_indices": [
+        6,
+        7
+      ],
+      "anchor_count": 40
+    },
+    {
+      "a": "bag_B_collapsed_black_tie_tail_3",
+      "b": "bag_B_collapsed_black_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 3,
+      "root_center_m": [
+        0.7515215443336773,
+        0.28653576037570133,
+        0.265995
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "bag_B_collapsed_black_tie_tail_13",
+      "b": "bag_B_collapsed_black_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 13,
+      "root_center_m": [
+        0.7266376562417091,
+        0.25437815181334567,
+        0.265995
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "bag_C_small_split_read_gathered_tie",
+      "b": "bag_C_small_split_read",
+      "type": "exact_source_neck_radial_interpolation",
+      "radial_inner_overlap_m": 0.0015,
+      "outer_projection_m": 0.0028,
+      "neck_interval_m": [
+        0.1879785,
+        0.19497150000000002
+      ],
+      "paired_body_ring_indices": [
+        6,
+        7
+      ],
+      "anchor_count": 40
+    },
+    {
+      "a": "bag_C_small_split_read_tie_tail_3",
+      "b": "bag_C_small_split_read_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 3,
+      "root_center_m": [
+        1.0445290712594442,
+        0.2809579600244678,
+        0.191475
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "bag_C_small_split_read_tie_tail_13",
+      "b": "bag_C_small_split_read_gathered_tie",
+      "type": "tie_ribbon_root_on_neck_interpolated_ring",
+      "source_ring_index": 13,
+      "root_center_m": [
+        1.0268748453885403,
+        0.25783840689372006,
+        0.191475
+      ],
+      "collar_radial_inner_m": 0.0015,
+      "collar_radial_outer_m": 0.0028,
+      "root_half_thickness_m": 0.0013,
+      "analytic_anchor_only_not_triangle_intersection": true
+    },
+    {
+      "a": "crate_corner_0",
+      "b": "crate_base",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0009609999999999974
+    },
+    {
+      "a": "crate_corner_1",
+      "b": "crate_base",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0009609999999999974
+    },
+    {
+      "a": "crate_corner_2",
+      "b": "crate_base",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0009609999999999966
+    },
+    {
+      "a": "crate_corner_3",
+      "b": "crate_base",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0009609999999999966
+    },
+    {
+      "a": "crate_front_rail_0",
+      "b": "crate_corner_0",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.001085
+    },
+    {
+      "a": "crate_back_rail_0",
+      "b": "crate_corner_2",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0010850000000000011
+    },
+    {
+      "a": "crate_back_rail_1",
+      "b": "crate_corner_2",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0010850000000000011
+    },
+    {
+      "a": "crate_left_rail_0",
+      "b": "crate_corner_0",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0010849999999999972
+    },
+    {
+      "a": "crate_left_rail_1",
+      "b": "crate_corner_0",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0010849999999999972
+    },
+    {
+      "a": "crate_right_rail_0",
+      "b": "crate_corner_1",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.001085000000000005
+    },
+    {
+      "a": "crate_right_rail_1",
+      "b": "crate_corner_1",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.001085000000000005
+    },
+    {
+      "a": "crate_old_repair_plate",
+      "b": "crate_left_rail_1",
+      "type": "actual_axis_aligned_planar_face_seat",
+      "area_m2": 0.0022999999999999904
+    }
+  ],
+  "all_root_assemblies_actual_positive_ground_area": true,
+  "assembled_distinct_props_no_positive_x_AABB_overlap": true,
+  "no_native_Blend_or_render": true,
+  "material_source": "Original procedural role design only; no downloaded maps. Future texture bake+native check required."
+}

@@ -1,0 +1,81 @@
+{
+  "state": "ACTUAL_OFFICIAL_CC0_SOURCE_DOWNLOADS_NOT_NATIVE_NOT_ART",
+  "scope": "One unaltered public seam-free bare-cast wall source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+  "sets": {
+    "rough_concrete": {
+      "official_asset_page": "https://polyhaven.com/a/rough_concrete",
+      "license": "CC0 1.0",
+      "license_page": "https://polyhaven.com/license",
+      "provider": "Poly Haven",
+      "published_max_resolution": 8192,
+      "published_width_m": 1.2,
+      "author": "Dimitrios Savva",
+      "source_appearance": "Continuous dry gray rough bare-cast wall; official visually inspected preview has no panel bands or masonry courses. Clean source to be localized weathered later.",
+      "actual_2k_role_files": {
+        "diff": {
+          "file": "rough_concrete_diff_2k.jpg",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_diff_2k.jpg",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_diff_2k.jpg",
+          "bytes": 4355641,
+          "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+          "computed_md5_not_provider": "14cbcd4505759c8c40fc54624cb51906",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "sRGB diffuse",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 8,
+          "channels": 3,
+          "jpeg_sof_marker": "0xc0",
+          "pillow_full_decode_mode": "RGB"
+        },
+        "nor_gl": {
+          "file": "rough_concrete_nor_gl_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_concrete/rough_concrete_nor_gl_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_concrete/rough_concrete_nor_gl_2k.png",
+          "bytes": 23850159,
+          "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+          "computed_md5_not_provider": "84b6e060b93752b022dc5fe65e6fb631",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color normal GL",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 2935,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true,
+          "pillow_full_decode_mode": "RGB"
+        },
+        "rough": {
+          "file": "rough_concrete_rough_2k.png",
+          "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_concrete/rough_concrete_rough_2k.png",
+          "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_concrete/rough_concrete_rough_2k.png",
+          "bytes": 9879978,
+          "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+          "computed_md5_not_provider": "34bab94ea88fd016024d7fcb2ae0f4e0",
+          "provider_content_md5": null,
+          "provider_etag": null,
+          "actual_role": "Non-Color roughness",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "bit_depth": 16,
+          "png_color_type": 2,
+          "channels": 3,
+          "crc_chunks": 1236,
+          "decoded_zlib_scanline_bytes": 25167872,
+          "no_interlace": true,
+          "pillow_full_decode_mode": "RGB"
+        }
+      }
+    }
+  }
+}

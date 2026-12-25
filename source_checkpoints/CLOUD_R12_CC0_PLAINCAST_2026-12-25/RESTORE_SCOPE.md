@@ -1,0 +1,3 @@
+# Verified seam-free cast concrete CC0 source
+
+Three unmodified original 2048×2048 maps (38,085,778 bytes) verified and independently decoded. The source is Poly Haven Rough Concrete, continuous granular bare cast, 1.2m source width, not masonry. Diffuse sRGB, GL normal/roughness NonColor, dielectric. Actual roughness source standard deviation 0.0238951; no claim it passes stricter unrelated material variation gates. Local originals and private Library `Floorfall_CC0_RoughConcrete_Exact_Source_Backup.zip` SHA256 `73888e1e712d1af9ee2e5bffdc794aa8180ce21414465e66aaf029ba0fee4c90` preserve raw bytes. Exact restore helper and source manifest here. No native, bake, or art claim.
