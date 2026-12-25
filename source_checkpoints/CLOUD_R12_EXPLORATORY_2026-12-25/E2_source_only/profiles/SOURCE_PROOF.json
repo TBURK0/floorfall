@@ -1,0 +1,4209 @@
+{
+  "state": "SOURCE_ONLY_PARAMETER_PROFILE_TEST_NOT_NATIVE_NOT_ART",
+  "base_source_sha256": "4d03d7b5adc04477dfc9943bcdfc171e3ceadc36b5352859fc4539def4674981",
+  "helper_sha256": "9786d4cbf071e1517b98cbc880d03283aa08f6bcc02efa66aa1d7637a3d08e0e",
+  "source_bays_tested": 206,
+  "source_bays_preserved": 53,
+  "proposed_profile_bays": 153,
+  "variants": {
+    "offset_transom_pair": 40,
+    "gallery_sliding_door": 1,
+    "deep_pair": 56,
+    "folded_cassette": 3,
+    "asymmetric_covered_pair": 31,
+    "broad_three_leaf_band": 18,
+    "narrow_single_sash": 4
+  },
+  "positive_source_part_boxes": 1267,
+  "proposed_source_host_face_seats": 612,
+  "source_internal_seats": 655,
+  "min_internal_overlap_m": 0.0040000000000000036,
+  "source_projected_no_hole_arrangement_cells": 16745,
+  "outward_projection_m": 0,
+  "emissive_parts": 0,
+  "proposed_cut_changes": [
+    {
+      "bank": "Depth1North",
+      "level": 3,
+      "prior": [
+        [
+          14.42,
+          15.706
+        ],
+        [
+          15.998,
+          17.45
+        ]
+      ],
+      "proposed": [
+        [
+          14.42,
+          15.706
+        ],
+        [
+          16.078,
+          17.43
+        ]
+      ],
+      "property": "strict subsets of old openings; all prior solid pier regions retained"
+    },
+    {
+      "bank": "Depth1South",
+      "level": 4,
+      "prior": [
+        [
+          14.45,
+          16.106
+        ],
+        [
+          16.401,
+          17.994
+        ],
+        [
+          18.348,
+          19.65
+        ]
+      ],
+      "proposed": [
+        [
+          14.45,
+          16.106
+        ],
+        [
+          16.521,
+          17.914
+        ],
+        [
+          18.348,
+          19.65
+        ]
+      ],
+      "property": "strict subsets of old openings; all prior solid pier regions retained"
+    },
+    {
+      "bank": "Depth2North",
+      "level": 2,
+      "prior": [
+        [
+          23.35,
+          25.21
+        ],
+        [
+          25.535,
+          27.29
+        ],
+        [
+          27.68,
+          29.15
+        ]
+      ],
+      "proposed": [
+        [
+          23.35,
+          25.21
+        ],
+        [
+          25.625,
+          27.25
+        ],
+        [
+          27.72,
+          29.029999999999998
+        ]
+      ],
+      "property": "strict subsets of old openings; all prior solid pier regions retained"
+    },
+    {
+      "bank": "Depth2North",
+      "level": 4,
+      "prior": [
+        [
+          23.35,
+          25.21
+        ],
+        [
+          25.535,
+          27.29
+        ],
+        [
+          27.68,
+          29.15
+        ]
+      ],
+      "proposed": [
+        [
+          23.35,
+          25.21
+        ],
+        [
+          25.535,
+          27.189999999999998
+        ],
+        [
+          27.68,
+          29.15
+        ]
+      ],
+      "property": "strict subsets of old openings; all prior solid pier regions retained"
+    }
+  ],
+  "synthetic_boundary_cases": 528,
+  "spine_default": "HOLD actual clearance, source optional positive host penetration",
+  "source_bay_results": [
+    {
+      "bank": "G_shop",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        -3.94,
+        -1.38,
+        0.15,
+        2.64
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "G_shop",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        -0.96,
+        0.05,
+        0.15,
+        2.43
+      ],
+      "mode": "open",
+      "host_preserved": true
+    },
+    {
+      "bank": "G_shop",
+      "li": 0,
+      "bi": 2,
+      "opening": [
+        0.5,
+        2.26,
+        0.67,
+        2.57
+      ],
+      "mode": "mixed",
+      "host_preserved": true
+    },
+    {
+      "bank": "G_shop",
+      "li": 0,
+      "bi": 3,
+      "opening": [
+        2.77,
+        3.94,
+        0.85,
+        2.38
+      ],
+      "mode": "board",
+      "host_preserved": true
+    },
+    {
+      "bank": "L1_mixed",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        -3.88,
+        -2.09,
+        4.26,
+        5.82
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L1_mixed",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        -1.82,
+        -0.34,
+        3.6,
+        5.82
+      ],
+      "mode": "mixed",
+      "variant": "gallery_sliding_door",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000059,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L1_mixed",
+      "li": 1,
+      "bi": 2,
+      "opening": [
+        0.32,
+        2.02,
+        4.17,
+        5.84
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999893,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L1_mixed",
+      "li": 1,
+      "bi": 3,
+      "opening": [
+        2.81,
+        3.99,
+        4.26,
+        5.75
+      ],
+      "mode": "board",
+      "variant": "folded_cassette",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.0040000000000000036,
+      "projected_no_hole_arrangement_cells": 209,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L2_shifted",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        -3.95,
+        -2.58,
+        7.38,
+        8.96
+      ],
+      "mode": "mixed",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L2_shifted",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        -1.73,
+        0.54,
+        7.38,
+        8.96
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L2_shifted",
+      "li": 2,
+      "bi": 2,
+      "opening": [
+        1.18,
+        2.19,
+        7.38,
+        8.96
+      ],
+      "mode": "board",
+      "variant": "folded_cassette",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.0040000000000000036,
+      "projected_no_hole_arrangement_cells": 209,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "L2_shifted",
+      "li": 2,
+      "bi": 3,
+      "opening": [
+        2.72,
+        4.02,
+        7.38,
+        8.96
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Setback crown",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        -2.6,
+        -1.16,
+        10.35,
+        11.58
+      ],
+      "mode": "board",
+      "variant": "folded_cassette",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.0040000000000000036,
+      "projected_no_hole_arrangement_cells": 209,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Setback crown",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        -0.78,
+        0.76,
+        10.35,
+        11.58
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        8.32,
+        9.32,
+        0.18,
+        2.46
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        9.56,
+        10.7,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        8.32,
+        9.32,
+        3.9299999999999997,
+        5.359999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999893,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        9.56,
+        10.7,
+        3.9299999999999997,
+        5.359999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        8.32,
+        9.32,
+        6.83,
+        8.66
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "ApproachNorth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        9.56,
+        10.7,
+        6.83,
+        8.66
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        9.72,
+        10.104000000000001,
+        0.8300000000000001,
+        2.5599999999999996
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        10.232,
+        10.7,
+        0.8300000000000001,
+        2.5599999999999996
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        9.72,
+        10.104000000000001,
+        4.03,
+        5.56
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        10.232,
+        10.7,
+        4.03,
+        5.56
+      ],
+      "mode": "repair",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        9.72,
+        10.104000000000001,
+        7.03,
+        8.66
+      ],
+      "mode": "repair",
+      "host_preserved": true
+    },
+    {
+      "bank": "ApproachSouth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        10.232,
+        10.7,
+        7.03,
+        8.66
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1North",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        14.42,
+        15.706,
+        0.18,
+        2.51
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1North",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        15.998,
+        17.45,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1North",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        14.42,
+        15.706,
+        3.9799999999999995,
+        5.409999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1North",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        15.998,
+        17.45,
+        3.9799999999999995,
+        5.409999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1North",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        14.42,
+        15.706,
+        6.88,
+        8.66
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1North",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        15.998,
+        17.45,
+        6.88,
+        8.66
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1North",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        14.42,
+        15.706,
+        10.129999999999999,
+        11.66
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1North",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        16.078,
+        17.43,
+        10.129999999999999,
+        11.66
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        18.07,
+        18.74,
+        0.8300000000000001,
+        2.6599999999999993
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        18.92,
+        19.7,
+        0.8300000000000001,
+        2.6599999999999993
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        18.07,
+        18.74,
+        4.13,
+        5.659999999999999
+      ],
+      "mode": "pane",
+      "variant": "narrow_single_sash",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 63,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        18.92,
+        19.7,
+        4.13,
+        5.659999999999999
+      ],
+      "mode": "pane",
+      "variant": "narrow_single_sash",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 63,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        18.07,
+        18.74,
+        7.13,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "narrow_single_sash",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 63,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1NorthRear",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        18.92,
+        19.7,
+        7.13,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "narrow_single_sash",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 63,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        14.45,
+        16.106,
+        0.18,
+        2.5599999999999996
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1South",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        16.401,
+        17.994,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1South",
+      "li": 0,
+      "bi": 2,
+      "opening": [
+        18.348,
+        19.65,
+        0.8300000000000001,
+        2.5599999999999996
+      ],
+      "mode": "repair",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth1South",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        14.45,
+        16.106,
+        4.03,
+        5.579999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        16.401,
+        17.994,
+        4.03,
+        5.579999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 1,
+      "bi": 2,
+      "opening": [
+        18.348,
+        19.65,
+        4.03,
+        5.579999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        14.45,
+        16.106,
+        7.05,
+        8.43
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        16.401,
+        17.994,
+        7.05,
+        8.43
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 2,
+      "bi": 2,
+      "opening": [
+        18.348,
+        19.65,
+        7.05,
+        8.43
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        14.45,
+        16.106,
+        9.899999999999999,
+        11.58
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        16.401,
+        17.994,
+        9.899999999999999,
+        11.58
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 3,
+      "bi": 2,
+      "opening": [
+        18.348,
+        19.65,
+        9.899999999999999,
+        11.58
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        14.45,
+        16.106,
+        13.049999999999999,
+        14.48
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        16.521,
+        17.914,
+        13.049999999999999,
+        14.48
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth1South",
+      "li": 4,
+      "bi": 2,
+      "opening": [
+        18.348,
+        19.65,
+        13.049999999999999,
+        14.48
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        0.18,
+        2.6099999999999994
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        4.08,
+        5.659999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        4.08,
+        5.659999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        7.13,
+        8.459999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetNorth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        7.13,
+        8.459999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        0.18,
+        2.5599999999999996
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        4.03,
+        5.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        4.03,
+        5.56
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        7.03,
+        8.66
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        7.03,
+        8.66
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        20.32,
+        21.32,
+        10.129999999999999,
+        11.459999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "OffsetSouth",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        21.56,
+        22.7,
+        10.129999999999999,
+        11.459999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        23.35,
+        25.21,
+        0.18,
+        2.5599999999999996
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2North",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        25.535,
+        27.29,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2North",
+      "li": 0,
+      "bi": 2,
+      "opening": [
+        27.68,
+        29.15,
+        0.8300000000000001,
+        2.5599999999999996
+      ],
+      "mode": "repair",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2North",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        23.35,
+        25.21,
+        4.03,
+        5.409999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        25.535,
+        27.29,
+        4.03,
+        5.409999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 1,
+      "bi": 2,
+      "opening": [
+        27.68,
+        29.15,
+        4.03,
+        5.409999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        23.35,
+        25.21,
+        6.88,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        25.625,
+        27.25,
+        6.88,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 2,
+      "bi": 2,
+      "opening": [
+        27.72,
+        29.029999999999998,
+        6.88,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        23.35,
+        25.21,
+        10.03,
+        11.610000000000001
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        25.535,
+        27.29,
+        10.03,
+        11.610000000000001
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 3,
+      "bi": 2,
+      "opening": [
+        27.68,
+        29.15,
+        10.03,
+        11.610000000000001
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        23.35,
+        25.21,
+        13.08,
+        14.360000000000001
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        25.535,
+        27.189999999999998,
+        13.08,
+        14.360000000000001
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2North",
+      "li": 4,
+      "bi": 2,
+      "opening": [
+        27.68,
+        29.15,
+        13.08,
+        14.360000000000001
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        23.32,
+        24.496,
+        0.18,
+        2.6599999999999993
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        24.768,
+        26.099999999999998,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        23.32,
+        24.496,
+        4.13,
+        5.509999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        24.768,
+        26.099999999999998,
+        4.13,
+        5.509999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        23.32,
+        24.496,
+        6.9799999999999995,
+        8.51
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthA",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        24.768,
+        26.099999999999998,
+        6.9799999999999995,
+        8.51
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        26.72,
+        27.764,
+        0.18,
+        2.3599999999999994
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        28.012,
+        29.2,
+        0.8300000000000001,
+        2.3599999999999994
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        26.72,
+        27.764,
+        3.83,
+        5.659999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        28.012,
+        29.2,
+        3.83,
+        5.659999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        26.72,
+        27.764,
+        7.13,
+        8.51
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        28.012,
+        29.2,
+        7.13,
+        8.51
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        26.72,
+        27.764,
+        9.979999999999999,
+        11.51
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "Depth2SouthB",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        28.012,
+        29.2,
+        9.979999999999999,
+        11.51
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        0.18,
+        2.5599999999999996
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        4.03,
+        5.46
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        4.03,
+        5.46
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        6.930000000000001,
+        8.46
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        6.930000000000001,
+        8.46
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        9.93,
+        11.160000000000002
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtNorth",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        9.93,
+        11.160000000000002
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        0.8300000000000001,
+        2.46
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        0.8300000000000001,
+        2.46
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        3.9299999999999997,
+        5.609999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999893,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        3.9299999999999997,
+        5.609999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999893,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        32.92,
+        34.184000000000005,
+        7.08,
+        8.46
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtSouth",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        34.472,
+        35.900000000000006,
+        7.08,
+        8.46
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        36.52,
+        37.52,
+        0.18,
+        2.46
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        37.760000000000005,
+        38.900000000000006,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        36.52,
+        37.52,
+        3.9299999999999997,
+        5.46
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999449,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        37.760000000000005,
+        38.900000000000006,
+        3.9299999999999997,
+        5.46
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        36.52,
+        37.52,
+        6.930000000000001,
+        8.76
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        37.760000000000005,
+        38.900000000000006,
+        6.930000000000001,
+        8.76
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        36.52,
+        37.52,
+        10.229999999999999,
+        11.51
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "FarCourtReturn",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        37.760000000000005,
+        38.900000000000006,
+        10.229999999999999,
+        11.51
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        0.18,
+        2.46
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        3.9299999999999997,
+        5.71
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999449,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        3.9299999999999997,
+        5.71
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        7.180000000000001,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        7.180000000000001,
+        8.56
+      ],
+      "mode": "repair",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        10.03,
+        11.56
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        10.03,
+        11.56
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        13.03,
+        14.48
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3North",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        13.03,
+        14.48
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        0.18,
+        2.5599999999999996
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        4.03,
+        5.46
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        4.03,
+        5.46
+      ],
+      "mode": "repair",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        6.930000000000001,
+        8.610000000000001
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        6.930000000000001,
+        8.610000000000001
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        42.92,
+        44.756,
+        10.08,
+        11.660000000000002
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth3South",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        45.148,
+        47.2,
+        10.08,
+        11.660000000000002
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        50.92,
+        52.228,
+        0.18,
+        2.71
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        52.524,
+        54.0,
+        0.8300000000000001,
+        2.71
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        50.92,
+        52.228,
+        4.18,
+        5.71
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        52.524,
+        54.0,
+        4.18,
+        5.71
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        50.92,
+        52.228,
+        7.180000000000001,
+        8.81
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        52.524,
+        54.0,
+        7.180000000000001,
+        8.81
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        50.92,
+        52.228,
+        10.28,
+        11.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthA",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        52.524,
+        54.0,
+        10.28,
+        11.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        54.62,
+        56.016,
+        0.18,
+        2.3599999999999994
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        56.328,
+        57.900000000000006,
+        0.05,
+        2.3599999999999994
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        54.62,
+        56.016,
+        3.83,
+        5.359999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        56.328,
+        57.900000000000006,
+        3.83,
+        5.359999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999893,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        54.62,
+        56.016,
+        6.83,
+        8.26
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        56.328,
+        57.900000000000006,
+        6.83,
+        8.26
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        54.62,
+        56.016,
+        9.729999999999999,
+        11.36
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        56.328,
+        57.900000000000006,
+        9.729999999999999,
+        11.36
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        54.62,
+        56.016,
+        12.829999999999998,
+        14.159999999999998
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4NorthB",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        56.328,
+        57.900000000000006,
+        12.829999999999998,
+        14.159999999999998
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        0.18,
+        2.6599999999999993
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 0,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        0.8300000000000001,
+        2.6599999999999993
+      ],
+      "mode": "repair",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        4.13,
+        5.81
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        4.13,
+        5.81
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 1,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        4.13,
+        5.81
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        7.28,
+        8.81
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        7.28,
+        8.81
+      ],
+      "mode": "repair",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 2,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        7.28,
+        8.81
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        10.28,
+        11.71
+      ],
+      "mode": "repair",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        10.28,
+        11.71
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 3,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        10.28,
+        11.71
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        13.18,
+        14.71
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        13.18,
+        14.71
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 4,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        13.18,
+        14.71
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 5,
+      "bi": 0,
+      "opening": [
+        50.95,
+        53.184000000000005,
+        16.18,
+        17.51
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 5,
+      "bi": 1,
+      "opening": [
+        53.564,
+        55.616,
+        16.18,
+        17.51
+      ],
+      "mode": "pane",
+      "variant": "broad_three_leaf_band",
+      "parts": 11,
+      "base_triangles": 132,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 7,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 165,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth4South",
+      "li": 5,
+      "bi": 2,
+      "opening": [
+        56.072,
+        57.85,
+        16.18,
+        17.51
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        0.18,
+        2.3599999999999994
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        0.8300000000000001,
+        2.3599999999999994
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        3.83,
+        5.259999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.008000000000000007,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        3.83,
+        5.259999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        6.7299999999999995,
+        8.459999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        6.7299999999999995,
+        8.459999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        9.929999999999998,
+        11.559999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5North",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        9.929999999999998,
+        11.559999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        0.18,
+        2.71
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        0.05,
+        2.4
+      ],
+      "mode": "door",
+      "host_preserved": true
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        4.18,
+        5.759999999999999
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        4.18,
+        5.759999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        7.2299999999999995,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        7.2299999999999995,
+        8.56
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        10.03,
+        11.56
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        10.03,
+        11.56
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        61.62,
+        62.928,
+        13.03,
+        14.51
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999999119,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "LongDepth5South",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        63.224,
+        64.7,
+        13.03,
+        14.51
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 0,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        0.8300000000000001,
+        2.76
+      ],
+      "mode": "pane",
+      "host_preserved": true
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 0,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        0.18,
+        2.76
+      ],
+      "mode": "shutter",
+      "host_preserved": true
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 1,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        4.2299999999999995,
+        5.859999999999999
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 1,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        4.2299999999999995,
+        5.859999999999999
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 2,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        7.33,
+        9.110000000000001
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 2,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        7.33,
+        9.110000000000001
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 3,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        10.58,
+        12.110000000000001
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 3,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        10.58,
+        12.110000000000001
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 4,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        13.58,
+        15.21
+      ],
+      "mode": "repair",
+      "variant": "asymmetric_covered_pair",
+      "parts": 8,
+      "base_triangles": 96,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 4,
+      "min_internal_overlap_m": 0.004000000000000031,
+      "projected_no_hole_arrangement_cells": 117,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 4,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        13.58,
+        15.21
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000000782,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 5,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        16.68,
+        18.21
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 5,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        16.68,
+        18.21
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.004999999999999005,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 6,
+      "bi": 0,
+      "opening": [
+        65.32,
+        66.892,
+        19.68,
+        21.01
+      ],
+      "mode": "pane",
+      "variant": "deep_pair",
+      "parts": 7,
+      "base_triangles": 84,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 3,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 77,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    },
+    {
+      "bank": "DistalTallCompound",
+      "li": 6,
+      "bi": 1,
+      "opening": [
+        67.236,
+        69.0,
+        19.68,
+        21.01
+      ],
+      "mode": "pane",
+      "variant": "offset_transom_pair",
+      "parts": 9,
+      "base_triangles": 108,
+      "host_face_seats": 4,
+      "min_host_penetration_m": 0.007999999999995566,
+      "internal_seats": 5,
+      "min_internal_overlap_m": 0.005000000000002558,
+      "projected_no_hole_arrangement_cells": 121,
+      "outward_projection_m": 0.0,
+      "lit_parts": 0
+    }
+  ]
+}

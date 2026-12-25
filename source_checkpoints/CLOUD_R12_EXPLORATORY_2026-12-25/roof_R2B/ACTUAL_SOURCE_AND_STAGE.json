@@ -1,0 +1,1143 @@
+{
+  "state": "EXPLORATORY_ACTUAL_MODULE_SOURCE_VALIDATION_NOT_NATIVE_NOT_ART",
+  "source_sha256": "8017113f71e302ab94e36d4464514717c6d48d9931cb164d63fe54b17c8730ea",
+  "source_receipt_sha256": "1cd1dcc4643b6ae19efdca7ee2c6152122837703673c8b2fc22a8c7b23b281e9",
+  "prior_actual_R1C_pins": {
+    "ACTUAL_RENDER_RECEIPT.json": "ae13987b0bff9c16da057ec152dab0cd901342258d190b3f7262d21db328557b",
+    "ACTUAL_SOURCE_AND_STAGE.json": "dc87614397129a714ecb06123542ff52f4afa4657c5dcf69f94dd0519eb44615",
+    "roof_hero.png": "7abfdac276be84dd1929b9e30caaf20201e79be5c71f934c34a26ef23b5e9f2f",
+    "machinery_close.png": "0269b34d0b0c283f0b1d0083b028f24e2bb4f804ae8d7bb37d4a94b9788925fc"
+  },
+  "prior_independent_note_sha256": "d41a335458b4d5d5d8520b9ab92459abc16f7af96bb7ff36690152f4ce7ffd66",
+  "actual_editable_blend_sha256": "c8cc3b5fc91634b8f597feb5d97cb262a74403d5486f061b01eb0dbf0d5ac303",
+  "actual_editable_blend_bytes": 3021092,
+  "pure_source_replayed_equal": true,
+  "exact_source_triangle_topology_and_flat_faces": true,
+  "prior_actual_UV_proxy_observation_sha256": "9f91d5b0df2976c0d1c3703b810f95b74fb11ab83a18455cfa9a18bb382544a2",
+  "prior_actual_failed_log_sha256": "99964cb83b986d75c541ab9e97b84dcec76e6e6d8a17c3c93990628e8e4fcaed",
+  "actual_meshes": 111,
+  "actual_module_triangles": 10100,
+  "actual_tangent_loops": 30300,
+  "minimum_actual_GL_tangent_basis_dot": 0.9999995231628951,
+  "meshes": {
+    "Parapet_rear_west_cast": {
+      "actual_triangles": 12,
+      "role": "concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 8.583068833445395e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Parapet_rear_mid_repaired_cast": {
+      "actual_triangles": 12,
+      "role": "repair_concrete",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 4.7683715642676816e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Parapet_rear_east_cast": {
+      "actual_triangles": 12,
+      "role": "concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999999999999999,
+      "actual_UV_max_abs": 8.583068877854316e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Parapet_west_return": {
+      "actual_triangles": 12,
+      "role": "concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Parapet_east_return": {
+      "actual_triangles": 12,
+      "role": "concrete",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 7.629394538355427e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Repair_rail_plate_0": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 5.7220459037665705e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Repair_rail_post_0": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999785999878,
+      "actual_UV_max_abs": 5.8551532511330606e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Repair_rail_plate_1": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 5.7220459037665705e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Repair_rail_post_1": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999785999878,
+      "actual_UV_max_abs": 5.830874649781492e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Repair_rail_top": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.916534928651629e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_base_plinth_0": {
+      "actual_triangles": 12,
+      "role": "repair_concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 4.768371586472142e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_foot_0": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 3.814697269177714e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_web_0_0": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 3.337860099428269e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_web_0_1": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 8.583068877854316e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_saddle_0": {
+      "actual_triangles": 260,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997984986126,
+      "actual_UV_max_abs": 5.960204818578063e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_base_plinth_1": {
+      "actual_triangles": 12,
+      "role": "repair_concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 4.768371586472142e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_foot_1": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 3.814697269177714e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_web_1_0": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 3.337860099428269e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_web_1_1": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 8.583068877854316e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_cradle_saddle_1": {
+      "actual_triangles": 260,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997973804404,
+      "actual_UV_max_abs": 5.960204818578063e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_rolled_cylindrical_shell": {
+      "actual_triangles": 252,
+      "role": "tank_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999997581809746,
+      "actual_UV_max_abs": 5.9047497558140094e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_left_rounded_end": {
+      "actual_triangles": 1276,
+      "role": "tank_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999997203391138,
+      "actual_UV_max_abs": 5.953630632937745e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_right_rounded_end": {
+      "actual_triangles": 1276,
+      "role": "tank_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999995231628951,
+      "actual_UV_max_abs": 5.949744652511413e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_narrow_rolled_band_0": {
+      "actual_triangles": 388,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998181598575,
+      "actual_UV_max_abs": 1.1830288615399809e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_rolled_band_lower_0": {
+      "actual_triangles": 388,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998083118503,
+      "actual_UV_max_abs": 1.1592126458737084e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_lug_upper_0": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_lug_lower_0": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_visible_clamp_bolt_0": {
+      "actual_triangles": 60,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997765877031,
+      "actual_UV_max_abs": 5.9404880792257586e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_hex_nut_0_0": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_hex_nut_0_1": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_narrow_rolled_band_1": {
+      "actual_triangles": 388,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997393240512,
+      "actual_UV_max_abs": 1.183028865980873e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_rolled_band_lower_1": {
+      "actual_triangles": 388,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997393240512,
+      "actual_UV_max_abs": 1.1592126458737084e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_lug_upper_1": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_lug_lower_1": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_visible_clamp_bolt_1": {
+      "actual_triangles": 60,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999786167115,
+      "actual_UV_max_abs": 5.9404880792257586e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_hex_nut_1_0": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997431906942,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_band_hex_nut_1_1": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998176964938,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_end_weld_bead_0": {
+      "actual_triangles": 516,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997857541529,
+      "actual_UV_max_abs": 5.95630391675428e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_end_weld_bead_1": {
+      "actual_triangles": 516,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997687375566,
+      "actual_UV_max_abs": 5.95630393895874e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_port_neck": {
+      "actual_triangles": 124,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997552529882,
+      "actual_UV_max_abs": 5.818837101045915e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_weld_collar": {
+      "actual_triangles": 156,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997619600871,
+      "actual_UV_max_abs": 2.9676801238665007e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_port_rounded_lid": {
+      "actual_triangles": 156,
+      "role": "tank_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999996836563116,
+      "actual_UV_max_abs": 2.9635353282486676e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_0": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997779407144,
+      "actual_UV_max_abs": 2.9087066644173376e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_1": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997728190725,
+      "actual_UV_max_abs": 2.9598905770811257e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_2": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999783213087,
+      "actual_UV_max_abs": 2.7656555157129503e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_3": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998118249402,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_4": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997278566481,
+      "actual_UV_max_abs": 2.7656555157129503e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_inspection_hex_bolt_5": {
+      "actual_triangles": 20,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998032781219,
+      "actual_UV_max_abs": 2.4424805289413598e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_0_0": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.99999978276048,
+      "actual_UV_max_abs": 2.9568647419431215e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_0_0": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999786635047,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_0_1": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997923059933,
+      "actual_UV_max_abs": 2.7637073740649498e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_0_1": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998157104079,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_0_2": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998410523476,
+      "actual_UV_max_abs": 5.8631488775162666e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_0_2": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998097109866,
+      "actual_UV_max_abs": 9.3945523804706e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_0_3": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997763156602,
+      "actual_UV_max_abs": 5.8631488775162666e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_0_3": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999815710408,
+      "actual_UV_max_abs": 6.152059794928277e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_1_0": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.2282644436019154e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_1_0": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998097109866,
+      "actual_UV_max_abs": 9.244165211086397e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_1_1": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.5997731784884763e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_1_1": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998097109866,
+      "actual_UV_max_abs": 1.1532983501538752e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_1_2": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997763156602,
+      "actual_UV_max_abs": 5.8631488775162666e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_1_2": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998097109867,
+      "actual_UV_max_abs": 4.910562001469998e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_bolt_1_3": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.8631488775162666e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_foot_anchor_hex_1_3": {
+      "actual_triangles": 20,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999998097109867,
+      "actual_UV_max_abs": 8.153054675830163e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_front_capped_elbow_routing": {
+      "actual_triangles": 716,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999996663445325,
+      "actual_UV_max_abs": 1.186446709766642e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_front_elbow_collar": {
+      "actual_triangles": 92,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997801411324,
+      "actual_UV_max_abs": 4.67470939735648e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_elbow_dead_end_cap": {
+      "actual_triangles": 92,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999996324613268,
+      "actual_UV_max_abs": 5.904174305015886e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_pipe_bracket_root": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 4.768371586472142e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_pipe_bracket_actual_arm": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 1.907348634588857e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_top_dead_pipe": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997890717307,
+      "actual_UV_max_abs": 5.822808724076367e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Tank_pipe_top_capped": {
+      "actual_triangles": 76,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997916102694,
+      "actual_UV_max_abs": 1.072155733083946e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_cast_plinth": {
+      "actual_triangles": 12,
+      "role": "repair_concrete",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 4.7683715642676816e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_shell_left": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 3.493236322427151e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_shell_right": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.7220459037665705e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_shell_rear": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.9999999999999999,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_front_left": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 2.3841857821338408e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_front_mid": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 5.7220459037665705e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_front_right": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 6.675720198856538e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_below_louver": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_louver_header": {
+      "actual_triangles": 12,
+      "role": "roof_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_service_access_panel": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 1.9073486345888568e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_small_repair_patch": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 4.2915344167226976e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_hinge_leaf_0": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 1.1444091807533141e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_hinge_pin_0": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997865820354,
+      "actual_UV_max_abs": 5.5978579327486955e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_hinge_leaf_1": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 1.1444091807533141e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_hinge_pin_1": {
+      "actual_triangles": 60,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999996621534352,
+      "actual_UV_max_abs": 5.5978579327486955e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_pull_seat_0": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 1.3351440397713077e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_pull_seat_1": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 1.0,
+      "actual_UV_max_abs": 1.3351440397713077e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_access_curved_pull": {
+      "actual_triangles": 188,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997212378418,
+      "actual_UV_max_abs": 2.383154882323879e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_left_jamb": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953551,
+      "actual_UV_max_abs": 3.337860099428269e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_right_jamb": {
+      "actual_triangles": 12,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999999999999999,
+      "actual_UV_max_abs": 4.768371586472142e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_0": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_1": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998617815397,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_2": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998222617424,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_3": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998617815397,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_4": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998114195557,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_5": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998620164269,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_real_angled_slats_6": {
+      "actual_triangles": 12,
+      "role": "louver_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998620164269,
+      "actual_UV_max_abs": 5.245208734017126e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Louver_deep_receiver": {
+      "actual_triangles": 12,
+      "role": "dark",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 1.0490417468034252e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_sloping_metal_roof": {
+      "actual_triangles": 12,
+      "role": "roof_paint",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 5.674035130631694e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_vent_curled_riser": {
+      "actual_triangles": 76,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997711928141,
+      "actual_UV_max_abs": 1.1500469287994974e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_vent_rust_collar": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.999999769830049,
+      "actual_UV_max_abs": 5.7220459037665705e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_vent_weather_cap": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997841769876,
+      "actual_UV_max_abs": 1.0264992766906289e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Antenna_foot_patch": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 8.583068833445395e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Antenna_old_mast": {
+      "actual_triangles": 76,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.9999997670681762,
+      "actual_UV_max_abs": 2.0704830649975747e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Antenna_crosspiece": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999998211860728,
+      "actual_UV_max_abs": 6.675720198856538e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Antenna_short_upright": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997793827544,
+      "actual_UV_max_abs": 1.0149998397324111e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_routed_service_junction": {
+      "actual_triangles": 12,
+      "role": "paint",
+      "minimum_GL_tangent_basis_dot": 0.9999999403953552,
+      "actual_UV_max_abs": 4.7683715642676816e-08,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_riser_outer_bracket": {
+      "actual_triangles": 12,
+      "role": "galv",
+      "minimum_GL_tangent_basis_dot": 0.999999880790714,
+      "actual_UV_max_abs": 2.0980834936068504e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_cable_riser": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999997793827544,
+      "actual_UV_max_abs": 1.1673180999594024e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    },
+    "Shack_cable_to_roof": {
+      "actual_triangles": 76,
+      "role": "oxide",
+      "minimum_GL_tangent_basis_dot": 0.9999996022613623,
+      "actual_UV_max_abs": 1.1373684172255594e-07,
+      "fresh_named_legacy_modern_values_exact_equal_pre_calc_post_calc_post_free": true
+    }
+  },
+  "exact_CC0_graph_roles": {
+    "oxide/rusty_metal_04/diff": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "oxide/rusty_metal_04/rough": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "oxide/rusty_metal_04/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "oxide/rusty_metal_04/metal": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "repair_concrete/scuffed_cement/diff": {
+      "actual_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "repair_concrete/scuffed_cement/rough": {
+      "actual_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "repair_concrete/scuffed_cement/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "louver_paint/shared_mask": {
+      "shared_identical_four_channel_pointer": true,
+      "name": "R2_SHARED_PHYSICAL_EXPOSURE_MASK",
+      "source_role": "bounded physical exposure from actual local geometry coordinates, not visual pixel segmentation"
+    },
+    "louver_paint/rusty_metal_04/diff": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "louver_paint/rusty_metal_04/rough": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "louver_paint/rusty_metal_04/metal": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "louver_paint/rusty_metal_04/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "paint/shared_mask": {
+      "shared_identical_four_channel_pointer": true,
+      "name": "R2_SHARED_PHYSICAL_EXPOSURE_MASK",
+      "source_role": "bounded physical exposure from actual local geometry coordinates, not visual pixel segmentation"
+    },
+    "paint/rusty_metal_04/diff": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "paint/rusty_metal_04/rough": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "paint/rusty_metal_04/metal": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "paint/rusty_metal_04/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "roof_paint/shared_mask": {
+      "shared_identical_four_channel_pointer": true,
+      "name": "R2_SHARED_PHYSICAL_EXPOSURE_MASK",
+      "source_role": "bounded physical exposure from actual local geometry coordinates, not visual pixel segmentation"
+    },
+    "roof_paint/rusty_metal_04/diff": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "roof_paint/rusty_metal_04/rough": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "roof_paint/rusty_metal_04/metal": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "roof_paint/rusty_metal_04/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "tank_paint/shared_mask": {
+      "shared_identical_four_channel_pointer": true,
+      "name": "R2_SHARED_PHYSICAL_EXPOSURE_MASK",
+      "source_role": "bounded physical exposure from actual local geometry coordinates, not visual pixel segmentation"
+    },
+    "tank_paint/rusty_metal_04/diff": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "sRGB",
+      "named_UV": "ScanMetricPBR"
+    },
+    "tank_paint/rusty_metal_04/rough": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "tank_paint/rusty_metal_04/metal": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    },
+    "tank_paint/rusty_metal_04/nor_gl": {
+      "actual_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "color_space": "Non-Color",
+      "named_UV": "ScanMetricPBR"
+    }
+  },
+  "actual_sample_roof_box_m": [
+    [
+      0,
+      0,
+      -0.2
+    ],
+    [
+      4.6,
+      3.2,
+      0
+    ]
+  ],
+  "actual_module_vertex_bounds_m": [
+    [
+      0.0,
+      1.069000005722046,
+      -0.009999999776482582
+    ],
+    [
+      4.579999923706055,
+      3.1600000858306885,
+      2.7200000286102295
+    ]
+  ],
+  "source_module_bounds_match_actual": true,
+  "actual_source_root_witness_count": 10,
+  "camera_settings": {
+    "roof_hero": {
+      "eye": [
+        6.45,
+        -5.15,
+        3.75
+      ],
+      "target": [
+        2.3,
+        1.64,
+        0.7
+      ],
+      "lens_mm": 35.0,
+      "actual_camera_location": [
+        6.449999809265137,
+        -5.150000095367432,
+        3.75
+      ],
+      "actual_rotation_euler": [
+        1.2047935724258423,
+        -2.3337044297022658e-08,
+        0.5486089587211609
+      ],
+      "actual_sensor_width": 36.0
+    },
+    "machinery_close": {
+      "eye": [
+        2.12,
+        -1.8,
+        1.52
+      ],
+      "target": [
+        2.23,
+        1.62,
+        0.94
+      ],
+      "lens_mm": 32.0,
+      "actual_camera_location": [
+        2.119999885559082,
+        -1.7999999523162842,
+        1.5199999809265137
+      ],
+      "actual_rotation_euler": [
+        1.4028892517089844,
+        -3.4605154297651097e-09,
+        -0.0321526937186718
+      ],
+      "actual_sensor_width": 36.0
+    }
+  },
+  "render_settings": {
+    "engine": "Cycles CPU",
+    "threads": 4,
+    "samples": 32,
+    "seed": 179,
+    "denoise": false,
+    "natural_overcast_environment_only": true,
+    "no_light_objects": true,
+    "actual_resolution": [
+      1920,
+      1080
+    ]
+  },
+  "scope": "sample host, not actual D4E roof, not native/game ready"
+}

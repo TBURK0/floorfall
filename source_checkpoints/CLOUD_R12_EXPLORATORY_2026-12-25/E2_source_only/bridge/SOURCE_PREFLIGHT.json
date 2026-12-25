@@ -1,0 +1,109 @@
+{
+  "state": "SOURCE_CLEAR_FOR_EXPLORATORY_NOT_NATIVE_NOT_ART",
+  "exact_E1E_source_sha256": "4d03d7b5adc04477dfc9943bcdfc171e3ceadc36b5352859fc4539def4674981",
+  "exact_actual_E1E_street_png_sha256": "7eb7b864b676d68fd4a7255e1e959167dd13d44a763fc607995e8966e2fc3ccc",
+  "source_meshes": 52,
+  "triangles": 624,
+  "max_triangles_per_chunk": 12,
+  "source_host_boxes_tested": 3673,
+  "source_pipe_segments_tested": 541,
+  "host_positive_intentional_contacts": [
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1North_L2_head0",
+      "minimum_positive_SAT_projection_m": 0.03108839553233317
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.11649729219432942
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1South_L2_head1",
+      "minimum_positive_SAT_projection_m": 0.03649729219433201
+    },
+    {
+      "bridge": "Main seated lower chord 0",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.1110233472233671
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1North_L2_head1",
+      "minimum_positive_SAT_projection_m": 0.03108839553233317
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.11649729219432936
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1South_L2_head2",
+      "minimum_positive_SAT_projection_m": 0.036497292194331954
+    },
+    {
+      "bridge": "Main seated lower chord 1",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.1110233472233671
+    },
+    {
+      "bridge": "Continuous old service deck",
+      "host": "Depth1North_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.14178000244564365
+    },
+    {
+      "bridge": "Continuous old service deck",
+      "host": "Depth1South_L2_loadbearing_plate",
+      "minimum_positive_SAT_projection_m": 0.13026009895407825
+    },
+    {
+      "bridge": "South recessed pier bearing plate",
+      "host": "Depth1South_L2_pier2",
+      "minimum_positive_SAT_projection_m": 0.030000000000000193
+    },
+    {
+      "bridge": "North recessed pier bearing plate",
+      "host": "Depth1North_L2_pier1",
+      "minimum_positive_SAT_projection_m": 0.030000000000000054
+    },
+    {
+      "bridge": "South actual fan bracket 0",
+      "host": "Depth1South_L2_pier2",
+      "minimum_positive_SAT_projection_m": 0.031391317475002345
+    },
+    {
+      "bridge": "North actual fan bracket 0",
+      "host": "Depth1North_L2_pier1",
+      "minimum_positive_SAT_projection_m": 0.023859728345724918
+    },
+    {
+      "bridge": "South actual fan bracket 1",
+      "host": "Depth1South_L2_pier2",
+      "minimum_positive_SAT_projection_m": 0.024611200498156682
+    },
+    {
+      "bridge": "North actual fan bracket 1",
+      "host": "Depth1North_L2_pier1",
+      "minimum_positive_SAT_projection_m": 0.030834588036173227
+    }
+  ],
+  "unexpected_host_positive_OBB_overlaps": [],
+  "conservative_pipe_clearance_HOLD": [],
+  "internal_positive_contact_edges": 196,
+  "rooted_count": 52,
+  "unrooted": [],
+  "minimum_overhead_underside_m": 8.2,
+  "fixed_camera_projected_pixel_bounds": [
+    [
+      1166.6295958880535,
+      160.06592613213448
+    ],
+    [
+      1566.1260461049942,
+      352.81733394971025
+    ]
+  ],
+  "scope": "exact E1E bank source boxes and cylinders/deep-cable sweep, not all-scene actual collision/render/structural/game access; bridge is inert overhead service gantry"
+}

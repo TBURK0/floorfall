@@ -1,0 +1,3 @@
+# E2 source-only components — NOT rendered or approved
+
+Three bounded exploratory source designs: differentiated facade profiles preserving existing ground routes and L2 bridge hosts; rooted offset overhead service bridge (52 components, source seat and clearance tests, no actual E2 collision claim); widened physical wet-road candidate (4.10 m² water, 14.23 m² damp envelope includes water, exact existing east road footprint, path geometric clearance only). Actual scene integration, native validation and fixed camera matched renders are outstanding. Source peers found no blockers within those limited scopes. Do not treat these as game-ready or formal queue progress.

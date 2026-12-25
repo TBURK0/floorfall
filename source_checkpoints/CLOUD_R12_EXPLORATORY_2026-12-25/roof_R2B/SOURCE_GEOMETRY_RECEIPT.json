@@ -1,0 +1,2306 @@
+{
+  "actual_louver_blocked_rays": [
+    {
+      "first_hit": [
+        0.15599999999999992,
+        "Louver_real_angled_slats_0"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.638
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999992,
+        "Louver_real_angled_slats_1"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.738
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999992,
+        "Louver_real_angled_slats_2"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.8380000000000001
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999992,
+        "Louver_real_angled_slats_3"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.9380000000000001
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999997,
+        "Louver_real_angled_slats_4"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.038
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999997,
+        "Louver_real_angled_slats_5"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.138
+      ]
+    },
+    {
+      "first_hit": [
+        0.15599999999999997,
+        "Louver_real_angled_slats_6"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.238
+      ]
+    }
+  ],
+  "actual_louver_open_rays": [
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.6960000000000001
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.796
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.8960000000000001
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        0.9960000000000001
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.096
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.196
+      ]
+    },
+    {
+      "first_hit": [
+        1.4899999999999995,
+        "Louver_deep_receiver"
+      ],
+      "origin": [
+        3.17,
+        1.05,
+        1.296
+      ]
+    }
+  ],
+  "all_meshes_closed_positive_oriented_volumes": true,
+  "all_original_96_seat_and_14_ray_witnesses_preserved": true,
+  "clear_walkway_rect_xy_m": [
+    0,
+    0,
+    4.6,
+    0.82
+  ],
+  "clear_walkway_width_m": 0.82,
+  "exact_CC0_original_roles": {
+    "rusty_metal_04": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+      "physical_width_m": 2.0,
+      "roles": {
+        "diff": {
+          "bytes": 3463347,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+          "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+        },
+        "metal": {
+          "bytes": 7693556,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+          "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+        },
+        "nor_gl": {
+          "bytes": 21918173,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+          "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+        },
+        "rough": {
+          "bytes": 7396254,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+          "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+        }
+      },
+      "source_use": "weathered actual steel housing"
+    },
+    "scuffed_cement": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+      "physical_width_m": 1.6,
+      "roles": {
+        "diff": {
+          "bytes": 2354199,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+          "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92"
+        },
+        "nor_gl": {
+          "bytes": 21207947,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+          "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7"
+        },
+        "rough": {
+          "bytes": 9069878,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+          "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192"
+        }
+      },
+      "source_use": "localized worn floor-cast repair only"
+    }
+  },
+  "explicit_triangle_faces": 10100,
+  "full_rooted_to_virtual_host": 111,
+  "integration_requires_measured_host_roof_structure_walkway_collision_and_art": true,
+  "material_zone_contract": {
+    "concrete": "localized original procedural roof dirt around mounted foot/pipe and parapet",
+    "galv": "tarnished procedural supporting hardware, no scan claim",
+    "louver_paint": "protected slat body, corrosion at outer ends and lower guides",
+    "oxide": "exposed small seams/fasteners/feet/collar only",
+    "paint": "aged muted enclosure panel, localized source lower edges/joins with physical patches",
+    "repair_concrete": "exact scuffed floor proxy only on actual repairs/plinth",
+    "roof_paint": "sheltered roof/header with exposed drip edge, lid corners and localized wear",
+    "tank_paint": "muted coating, source rust mask localized at physical end seams/bottom/pipe runoff"
+  },
+  "max_mesh_triangles": 1276,
+  "min_verified_seat_intersection_ball_radius_m": 0.0009987954562050622,
+  "minimum_virtual_site_dimensions_m": [
+    4.6,
+    3.2
+  ],
+  "part_bounds_m": [
+    [
+      0.0,
+      1.069,
+      -0.01
+    ],
+    [
+      4.58,
+      3.16,
+      2.72
+    ]
+  ],
+  "parts": 111,
+  "positive_support_seats": 179,
+  "source_UV_proof": {
+    "actual_blender_tangent_gate_pending": true,
+    "body_cylindrical_chord_UV_continuous_except_manufactured_seam": true,
+    "max_metric_derivative_error_m": 9.93362143518352e-13,
+    "min_signed_tangent_bitangent_dot": 0.9999999999999996,
+    "triangles_checked": 10100
+  },
+  "source_contact_witnesses": [
+    {
+      "child": "Parapet_rear_west_cast",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        0.8,
+        3.05,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Parapet_rear_mid_repaired_cast",
+      "conservative_intersection_ball_radius_m": 0.003999999999999999,
+      "interior_witness": [
+        2.05,
+        3.05,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Parapet_rear_mid_repaired_cast",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        1.855,
+        3.05,
+        0.32
+      ],
+      "parent": "Parapet_rear_west_cast"
+    },
+    {
+      "child": "Parapet_rear_east_cast",
+      "conservative_intersection_ball_radius_m": 0.003999999999999999,
+      "interior_witness": [
+        3.4,
+        3.07,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Parapet_west_return",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        0.08,
+        2.0,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Parapet_west_return",
+      "conservative_intersection_ball_radius_m": 0.0349999999999997,
+      "interior_witness": [
+        0.08,
+        3.015,
+        0.3
+      ],
+      "parent": "Parapet_rear_west_cast"
+    },
+    {
+      "child": "Parapet_east_return",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        4.5,
+        2.0,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Parapet_east_return",
+      "conservative_intersection_ball_radius_m": 0.0349999999999997,
+      "interior_witness": [
+        4.5,
+        3.015,
+        0.3
+      ],
+      "parent": "Parapet_rear_east_cast"
+    },
+    {
+      "child": "Repair_rail_plate_0",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        2.39,
+        3.06,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Repair_rail_post_0",
+      "conservative_intersection_ball_radius_m": 0.015,
+      "interior_witness": [
+        2.39,
+        3.06,
+        0.055
+      ],
+      "parent": "Repair_rail_plate_0"
+    },
+    {
+      "child": "Repair_rail_plate_1",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        2.66,
+        3.06,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Repair_rail_post_1",
+      "conservative_intersection_ball_radius_m": 0.015,
+      "interior_witness": [
+        2.66,
+        3.06,
+        0.055
+      ],
+      "parent": "Repair_rail_plate_1"
+    },
+    {
+      "child": "Repair_rail_top",
+      "conservative_intersection_ball_radius_m": 0.009999999999999787,
+      "interior_witness": [
+        2.4,
+        3.06,
+        0.6
+      ],
+      "parent": "Repair_rail_post_0"
+    },
+    {
+      "child": "Repair_rail_top",
+      "conservative_intersection_ball_radius_m": 0.010000000000000231,
+      "interior_witness": [
+        2.65,
+        3.06,
+        0.6
+      ],
+      "parent": "Repair_rail_post_1"
+    },
+    {
+      "child": "Tank_base_plinth_0",
+      "conservative_intersection_ball_radius_m": 0.005,
+      "interior_witness": [
+        0.74,
+        1.37,
+        -0.005
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Tank_cradle_foot_0",
+      "conservative_intersection_ball_radius_m": 0.006999999999999992,
+      "interior_witness": [
+        0.74,
+        1.43,
+        0.102
+      ],
+      "parent": "Tank_base_plinth_0"
+    },
+    {
+      "child": "Tank_cradle_web_0_0",
+      "conservative_intersection_ball_radius_m": 0.007000000000000006,
+      "interior_witness": [
+        0.74,
+        1.54,
+        0.152
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_cradle_web_0_1",
+      "conservative_intersection_ball_radius_m": 0.007000000000000006,
+      "interior_witness": [
+        0.74,
+        2.14,
+        0.152
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_cradle_saddle_0",
+      "conservative_intersection_ball_radius_m": 0.01368523757298836,
+      "interior_witness": [
+        0.74,
+        1.54,
+        0.61
+      ],
+      "parent": "Tank_cradle_web_0_0"
+    },
+    {
+      "child": "Tank_cradle_saddle_0",
+      "conservative_intersection_ball_radius_m": 0.013685237572988198,
+      "interior_witness": [
+        0.74,
+        2.14,
+        0.61
+      ],
+      "parent": "Tank_cradle_web_0_1"
+    },
+    {
+      "child": "Tank_base_plinth_1",
+      "conservative_intersection_ball_radius_m": 0.005,
+      "interior_witness": [
+        1.69,
+        1.37,
+        -0.005
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Tank_cradle_foot_1",
+      "conservative_intersection_ball_radius_m": 0.006999999999999992,
+      "interior_witness": [
+        1.69,
+        1.43,
+        0.102
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_cradle_web_1_0",
+      "conservative_intersection_ball_radius_m": 0.007000000000000006,
+      "interior_witness": [
+        1.69,
+        1.54,
+        0.152
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_cradle_web_1_1",
+      "conservative_intersection_ball_radius_m": 0.007000000000000006,
+      "interior_witness": [
+        1.69,
+        2.14,
+        0.152
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_cradle_saddle_1",
+      "conservative_intersection_ball_radius_m": 0.01368523757298836,
+      "interior_witness": [
+        1.69,
+        1.54,
+        0.61
+      ],
+      "parent": "Tank_cradle_web_1_0"
+    },
+    {
+      "child": "Tank_cradle_saddle_1",
+      "conservative_intersection_ball_radius_m": 0.013685237572988198,
+      "interior_witness": [
+        1.69,
+        2.14,
+        0.61
+      ],
+      "parent": "Tank_cradle_web_1_1"
+    },
+    {
+      "child": "Tank_rolled_cylindrical_shell",
+      "conservative_intersection_ball_radius_m": 0.0019975909124103465,
+      "interior_witness": [
+        0.74,
+        1.84,
+        0.5820000000000001
+      ],
+      "parent": "Tank_cradle_saddle_0"
+    },
+    {
+      "child": "Tank_rolled_cylindrical_shell",
+      "conservative_intersection_ball_radius_m": 0.0019975909124103465,
+      "interior_witness": [
+        1.69,
+        1.84,
+        0.5820000000000001
+      ],
+      "parent": "Tank_cradle_saddle_1"
+    },
+    {
+      "child": "Tank_left_rounded_end",
+      "conservative_intersection_ball_radius_m": 0.007000000000000006,
+      "interior_witness": [
+        0.498,
+        1.84,
+        1.03
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_right_rounded_end",
+      "conservative_intersection_ball_radius_m": 0.006999999999999895,
+      "interior_witness": [
+        1.972,
+        1.84,
+        1.03
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_narrow_rolled_band_0",
+      "conservative_intersection_ball_radius_m": 0.0009987954562050625,
+      "interior_witness": [
+        0.93,
+        1.84,
+        1.479
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_rolled_band_lower_0",
+      "conservative_intersection_ball_radius_m": 0.0009987954562050622,
+      "interior_witness": [
+        0.93,
+        1.84,
+        0.581
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_band_lug_upper_0",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        0.93,
+        1.38,
+        1.055
+      ],
+      "parent": "Tank_narrow_rolled_band_0"
+    },
+    {
+      "child": "Tank_band_lug_lower_0",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        0.93,
+        1.38,
+        1.005
+      ],
+      "parent": "Tank_rolled_band_lower_0"
+    },
+    {
+      "child": "Tank_band_visible_clamp_bolt_0",
+      "conservative_intersection_ball_radius_m": 0.010788638084435507,
+      "interior_witness": [
+        0.93,
+        1.338,
+        1.055
+      ],
+      "parent": "Tank_band_lug_upper_0"
+    },
+    {
+      "child": "Tank_band_visible_clamp_bolt_0",
+      "conservative_intersection_ball_radius_m": 0.010788638084435507,
+      "interior_witness": [
+        0.93,
+        1.338,
+        1.005
+      ],
+      "parent": "Tank_band_lug_lower_0"
+    },
+    {
+      "child": "Tank_band_hex_nut_0_0",
+      "conservative_intersection_ball_radius_m": 0.008000000000000007,
+      "interior_witness": [
+        0.93,
+        1.338,
+        0.987
+      ],
+      "parent": "Tank_band_visible_clamp_bolt_0"
+    },
+    {
+      "child": "Tank_band_hex_nut_0_0",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.93,
+        1.338,
+        0.991
+      ],
+      "parent": "Tank_band_lug_lower_0"
+    },
+    {
+      "child": "Tank_band_hex_nut_0_1",
+      "conservative_intersection_ball_radius_m": 0.008000000000000007,
+      "interior_witness": [
+        0.93,
+        1.338,
+        1.073
+      ],
+      "parent": "Tank_band_visible_clamp_bolt_0"
+    },
+    {
+      "child": "Tank_band_hex_nut_0_1",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.93,
+        1.338,
+        1.069
+      ],
+      "parent": "Tank_band_lug_upper_0"
+    },
+    {
+      "child": "Tank_narrow_rolled_band_1",
+      "conservative_intersection_ball_radius_m": 0.0009987954562050625,
+      "interior_witness": [
+        1.5,
+        1.84,
+        1.479
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_rolled_band_lower_1",
+      "conservative_intersection_ball_radius_m": 0.0009987954562050622,
+      "interior_witness": [
+        1.5,
+        1.84,
+        0.581
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_band_lug_upper_1",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        1.5,
+        1.38,
+        1.055
+      ],
+      "parent": "Tank_narrow_rolled_band_1"
+    },
+    {
+      "child": "Tank_band_lug_lower_1",
+      "conservative_intersection_ball_radius_m": 0.010000000000000007,
+      "interior_witness": [
+        1.5,
+        1.38,
+        1.005
+      ],
+      "parent": "Tank_rolled_band_lower_1"
+    },
+    {
+      "child": "Tank_band_visible_clamp_bolt_1",
+      "conservative_intersection_ball_radius_m": 0.010788638084435523,
+      "interior_witness": [
+        1.5,
+        1.338,
+        1.055
+      ],
+      "parent": "Tank_band_lug_upper_1"
+    },
+    {
+      "child": "Tank_band_visible_clamp_bolt_1",
+      "conservative_intersection_ball_radius_m": 0.010788638084435523,
+      "interior_witness": [
+        1.5,
+        1.338,
+        1.005
+      ],
+      "parent": "Tank_band_lug_lower_1"
+    },
+    {
+      "child": "Tank_band_hex_nut_1_0",
+      "conservative_intersection_ball_radius_m": 0.008000000000000005,
+      "interior_witness": [
+        1.5,
+        1.338,
+        0.987
+      ],
+      "parent": "Tank_band_visible_clamp_bolt_1"
+    },
+    {
+      "child": "Tank_band_hex_nut_1_0",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.5,
+        1.338,
+        0.991
+      ],
+      "parent": "Tank_band_lug_lower_1"
+    },
+    {
+      "child": "Tank_band_hex_nut_1_1",
+      "conservative_intersection_ball_radius_m": 0.008000000000000007,
+      "interior_witness": [
+        1.5,
+        1.338,
+        1.073
+      ],
+      "parent": "Tank_band_visible_clamp_bolt_1"
+    },
+    {
+      "child": "Tank_band_hex_nut_1_1",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.5,
+        1.338,
+        1.069
+      ],
+      "parent": "Tank_band_lug_upper_1"
+    },
+    {
+      "child": "Tank_end_weld_bead_0",
+      "conservative_intersection_ball_radius_m": 0.0010097279529843336,
+      "interior_witness": [
+        0.502,
+        1.84,
+        1.478
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_end_weld_bead_0",
+      "conservative_intersection_ball_radius_m": 0.0010097279529843336,
+      "interior_witness": [
+        0.502,
+        1.84,
+        1.478
+      ],
+      "parent": "Tank_left_rounded_end"
+    },
+    {
+      "child": "Tank_end_weld_bead_1",
+      "conservative_intersection_ball_radius_m": 0.0010097279529843336,
+      "interior_witness": [
+        1.972,
+        1.84,
+        1.478
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_end_weld_bead_1",
+      "conservative_intersection_ball_radius_m": 0.0010097279529843336,
+      "interior_witness": [
+        1.972,
+        1.84,
+        1.478
+      ],
+      "parent": "Tank_right_rounded_end"
+    },
+    {
+      "child": "Tank_inspection_port_neck",
+      "conservative_intersection_ball_radius_m": 0.007999999999999795,
+      "interior_witness": [
+        1.23,
+        1.4429863210258467,
+        1.2196843132876511
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_inspection_weld_collar",
+      "conservative_intersection_ball_radius_m": 0.00800000000000009,
+      "interior_witness": [
+        1.23,
+        1.4420840172099962,
+        1.2201154139996686
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_inspection_weld_collar",
+      "conservative_intersection_ball_radius_m": 0.00800000000000009,
+      "interior_witness": [
+        1.23,
+        1.4420840172099962,
+        1.2201154139996686
+      ],
+      "parent": "Tank_inspection_port_neck"
+    },
+    {
+      "child": "Tank_inspection_port_rounded_lid",
+      "conservative_intersection_ball_radius_m": 0.004999999999999959,
+      "interior_witness": [
+        1.23,
+        1.3969688264174789,
+        1.241670449600538
+      ],
+      "parent": "Tank_inspection_port_neck"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_0",
+      "conservative_intersection_ball_radius_m": 0.004999999999999959,
+      "interior_witness": [
+        1.323,
+        1.377118142468771,
+        1.2511546652649206
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_1",
+      "conservative_intersection_ball_radius_m": 0.005000000000000272,
+      "interior_witness": [
+        1.2765,
+        1.4118391501110565,
+        1.3238265417255182
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_2",
+      "conservative_intersection_ball_radius_m": 0.0050000000000002265,
+      "interior_witness": [
+        1.1835,
+        1.4118391501110565,
+        1.3238265417255182
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_3",
+      "conservative_intersection_ball_radius_m": 0.004999999999999959,
+      "interior_witness": [
+        1.137,
+        1.377118142468771,
+        1.2511546652649206
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_4",
+      "conservative_intersection_ball_radius_m": 0.0049999999999996644,
+      "interior_witness": [
+        1.1835,
+        1.3423971348264856,
+        1.178482788804323
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_inspection_hex_bolt_5",
+      "conservative_intersection_ball_radius_m": 0.004999999999999647,
+      "interior_witness": [
+        1.2765,
+        1.3423971348264856,
+        1.178482788804323
+      ],
+      "parent": "Tank_inspection_port_rounded_lid"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_0",
+      "conservative_intersection_ball_radius_m": 0.010298245444233885,
+      "interior_witness": [
+        0.62,
+        1.43,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_0",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.62,
+        1.43,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_0",
+      "conservative_intersection_ball_radius_m": 0.010298245444233885,
+      "interior_witness": [
+        0.62,
+        1.43,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_0_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_0",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        0.62,
+        1.43,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_1",
+      "conservative_intersection_ball_radius_m": 0.010298245444233885,
+      "interior_witness": [
+        0.86,
+        1.43,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_1",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.86,
+        1.43,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_1",
+      "conservative_intersection_ball_radius_m": 0.010298245444233885,
+      "interior_witness": [
+        0.86,
+        1.43,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_0_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_1",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        0.86,
+        1.43,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_2",
+      "conservative_intersection_ball_radius_m": 0.010298245444233849,
+      "interior_witness": [
+        0.62,
+        2.24,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_2",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.62,
+        2.24,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_2",
+      "conservative_intersection_ball_radius_m": 0.010298245444233849,
+      "interior_witness": [
+        0.62,
+        2.24,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_0_2"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_2",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        0.62,
+        2.24,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_3",
+      "conservative_intersection_ball_radius_m": 0.010298245444233849,
+      "interior_witness": [
+        0.86,
+        2.24,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_0_3",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        0.86,
+        2.24,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_3",
+      "conservative_intersection_ball_radius_m": 0.010298245444233849,
+      "interior_witness": [
+        0.86,
+        2.24,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_0_3"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_0_3",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        0.86,
+        2.24,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_0"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_0",
+      "conservative_intersection_ball_radius_m": 0.010298245444233864,
+      "interior_witness": [
+        1.5699999999999998,
+        1.43,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_0",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.5699999999999998,
+        1.43,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_0",
+      "conservative_intersection_ball_radius_m": 0.010298245444233864,
+      "interior_witness": [
+        1.5699999999999998,
+        1.43,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_1_0"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_0",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        1.5699999999999998,
+        1.43,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_1",
+      "conservative_intersection_ball_radius_m": 0.010298245444233864,
+      "interior_witness": [
+        1.81,
+        1.43,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_1",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.81,
+        1.43,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_1",
+      "conservative_intersection_ball_radius_m": 0.010298245444233864,
+      "interior_witness": [
+        1.81,
+        1.43,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_1_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_1",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000022,
+      "interior_witness": [
+        1.81,
+        1.43,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_2",
+      "conservative_intersection_ball_radius_m": 0.010298245444233802,
+      "interior_witness": [
+        1.5699999999999998,
+        2.24,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_2",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.5699999999999998,
+        2.24,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_2",
+      "conservative_intersection_ball_radius_m": 0.010298245444233802,
+      "interior_witness": [
+        1.5699999999999998,
+        2.24,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_1_2"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_2",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000027,
+      "interior_witness": [
+        1.5699999999999998,
+        2.24,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_3",
+      "conservative_intersection_ball_radius_m": 0.010298245444233802,
+      "interior_witness": [
+        1.81,
+        2.24,
+        0.14
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_foot_anchor_bolt_1_3",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.81,
+        2.24,
+        0.106
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_3",
+      "conservative_intersection_ball_radius_m": 0.010298245444233802,
+      "interior_witness": [
+        1.81,
+        2.24,
+        0.165
+      ],
+      "parent": "Tank_foot_anchor_bolt_1_3"
+    },
+    {
+      "child": "Tank_foot_anchor_hex_1_3",
+      "conservative_intersection_ball_radius_m": 0.0030000000000000027,
+      "interior_witness": [
+        1.81,
+        2.24,
+        0.156
+      ],
+      "parent": "Tank_cradle_foot_1"
+    },
+    {
+      "child": "Tank_front_capped_elbow_routing",
+      "conservative_intersection_ball_radius_m": 0.0029999999999998916,
+      "interior_witness": [
+        1.82,
+        1.423,
+        0.88
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_front_elbow_collar",
+      "conservative_intersection_ball_radius_m": 0.0050000000000001155,
+      "interior_witness": [
+        1.82,
+        1.415,
+        0.88
+      ],
+      "parent": "Tank_front_capped_elbow_routing"
+    },
+    {
+      "child": "Tank_front_elbow_collar",
+      "conservative_intersection_ball_radius_m": 0.014999999999999902,
+      "interior_witness": [
+        1.82,
+        1.445,
+        0.88
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_elbow_dead_end_cap",
+      "conservative_intersection_ball_radius_m": 0.009000000000000008,
+      "interior_witness": [
+        1.82,
+        1.115,
+        0.329
+      ],
+      "parent": "Tank_front_capped_elbow_routing"
+    },
+    {
+      "child": "Tank_pipe_bracket_root",
+      "conservative_intersection_ball_radius_m": 0.009999999999999995,
+      "interior_witness": [
+        1.82,
+        1.275,
+        0.1
+      ],
+      "parent": "Tank_base_plinth_1"
+    },
+    {
+      "child": "Tank_pipe_bracket_actual_arm",
+      "conservative_intersection_ball_radius_m": 0.015000000000000124,
+      "interior_witness": [
+        1.82,
+        1.275,
+        0.35
+      ],
+      "parent": "Tank_pipe_bracket_root"
+    },
+    {
+      "child": "Tank_pipe_bracket_actual_arm",
+      "conservative_intersection_ball_radius_m": 0.014999999999999902,
+      "interior_witness": [
+        1.82,
+        1.115,
+        0.35
+      ],
+      "parent": "Tank_front_capped_elbow_routing"
+    },
+    {
+      "child": "Tank_pipe_bracket_actual_arm",
+      "conservative_intersection_ball_radius_m": 0.0040000000000000036,
+      "interior_witness": [
+        1.82,
+        1.115,
+        0.334
+      ],
+      "parent": "Tank_elbow_dead_end_cap"
+    },
+    {
+      "child": "Tank_top_dead_pipe",
+      "conservative_intersection_ball_radius_m": 0.009987954562051732,
+      "interior_witness": [
+        1.4,
+        1.84,
+        1.47
+      ],
+      "parent": "Tank_rolled_cylindrical_shell"
+    },
+    {
+      "child": "Tank_pipe_top_capped",
+      "conservative_intersection_ball_radius_m": 0.007000000000000117,
+      "interior_witness": [
+        1.4,
+        1.84,
+        1.803
+      ],
+      "parent": "Tank_top_dead_pipe"
+    },
+    {
+      "child": "Shack_cast_plinth",
+      "conservative_intersection_ball_radius_m": 0.004,
+      "interior_witness": [
+        3.6,
+        1.5,
+        -0.004
+      ],
+      "parent": "VIRTUAL_ROOF"
+    },
+    {
+      "child": "Shack_shell_left",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        2.49,
+        1.5,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_shell_right",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        4.19,
+        1.5,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_shell_rear",
+      "conservative_intersection_ball_radius_m": 0.0060000000000000045,
+      "interior_witness": [
+        3.3,
+        2.65,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_shell_rear",
+      "conservative_intersection_ball_radius_m": 0.009999999999999787,
+      "interior_witness": [
+        2.54,
+        2.65,
+        0.8
+      ],
+      "parent": "Shack_shell_left"
+    },
+    {
+      "child": "Shack_shell_rear",
+      "conservative_intersection_ball_radius_m": 0.009999999999999787,
+      "interior_witness": [
+        4.14,
+        2.65,
+        0.8
+      ],
+      "parent": "Shack_shell_right"
+    },
+    {
+      "child": "Shack_front_left",
+      "conservative_intersection_ball_radius_m": 0.0060000000000000045,
+      "interior_witness": [
+        2.62,
+        1.22,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_front_mid",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        3.695,
+        1.22,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_front_right",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        4.09,
+        1.22,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_below_louver",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        3.165,
+        1.22,
+        0.112
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_louver_header",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        2.695,
+        1.22,
+        1.4
+      ],
+      "parent": "Shack_front_left"
+    },
+    {
+      "child": "Shack_louver_header",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        3.635,
+        1.22,
+        1.4
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_service_access_panel",
+      "conservative_intersection_ball_radius_m": 0.0049999999999999906,
+      "interior_witness": [
+        3.9,
+        1.21,
+        0.115
+      ],
+      "parent": "Shack_cast_plinth"
+    },
+    {
+      "child": "Shack_service_access_panel",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        3.755,
+        1.21,
+        0.6
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_service_access_panel",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        4.045,
+        1.21,
+        0.6
+      ],
+      "parent": "Shack_front_right"
+    },
+    {
+      "child": "Shack_access_small_repair_patch",
+      "conservative_intersection_ball_radius_m": 0.0050000000000001155,
+      "interior_witness": [
+        3.88,
+        1.185,
+        0.45
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Shack_access_hinge_leaf_0",
+      "conservative_intersection_ball_radius_m": 0.007000000000000117,
+      "interior_witness": [
+        3.79,
+        1.188,
+        0.41
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Shack_access_hinge_leaf_0",
+      "conservative_intersection_ball_radius_m": 0.0024999999999999463,
+      "interior_witness": [
+        3.7575,
+        1.18,
+        0.41
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_access_hinge_pin_0",
+      "conservative_intersection_ball_radius_m": 0.005884711682419383,
+      "interior_witness": [
+        3.77,
+        1.153,
+        0.41
+      ],
+      "parent": "Shack_access_hinge_leaf_0"
+    },
+    {
+      "child": "Shack_access_hinge_leaf_1",
+      "conservative_intersection_ball_radius_m": 0.007000000000000117,
+      "interior_witness": [
+        3.79,
+        1.188,
+        1.16
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Shack_access_hinge_leaf_1",
+      "conservative_intersection_ball_radius_m": 0.0024999999999999467,
+      "interior_witness": [
+        3.7575,
+        1.18,
+        1.16
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_access_hinge_pin_1",
+      "conservative_intersection_ball_radius_m": 0.005884711682419384,
+      "interior_witness": [
+        3.77,
+        1.153,
+        1.16
+      ],
+      "parent": "Shack_access_hinge_leaf_1"
+    },
+    {
+      "child": "Shack_access_pull_seat_0",
+      "conservative_intersection_ball_radius_m": 0.0050000000000001155,
+      "interior_witness": [
+        3.98,
+        1.185,
+        0.79
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Shack_access_pull_seat_1",
+      "conservative_intersection_ball_radius_m": 0.0050000000000001155,
+      "interior_witness": [
+        3.98,
+        1.185,
+        0.96
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Shack_access_curved_pull",
+      "conservative_intersection_ball_radius_m": 0.0020000000000000018,
+      "interior_witness": [
+        3.985,
+        1.18,
+        0.79
+      ],
+      "parent": "Shack_access_pull_seat_0"
+    },
+    {
+      "child": "Shack_access_curved_pull",
+      "conservative_intersection_ball_radius_m": 0.0020000000000000018,
+      "interior_witness": [
+        3.985,
+        1.18,
+        0.96
+      ],
+      "parent": "Shack_access_pull_seat_1"
+    },
+    {
+      "child": "Shack_access_curved_pull",
+      "conservative_intersection_ball_radius_m": 0.0009999999999998899,
+      "interior_witness": [
+        3.985,
+        1.181,
+        0.79
+      ],
+      "parent": "Shack_service_access_panel"
+    },
+    {
+      "child": "Louver_left_jamb",
+      "conservative_intersection_ball_radius_m": 0.009999999999999787,
+      "interior_witness": [
+        2.69,
+        1.21,
+        0.8
+      ],
+      "parent": "Shack_front_left"
+    },
+    {
+      "child": "Louver_right_jamb",
+      "conservative_intersection_ball_radius_m": 0.009999999999999787,
+      "interior_witness": [
+        3.64,
+        1.21,
+        0.8
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Louver_real_angled_slats_0",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        2.73,
+        1.245,
+        0.638
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_0",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        3.6,
+        1.245,
+        0.638
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_1",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        2.73,
+        1.245,
+        0.738
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_1",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        3.6,
+        1.245,
+        0.738
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_2",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        2.73,
+        1.245,
+        0.8380000000000001
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_2",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        3.6,
+        1.245,
+        0.8380000000000001
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_3",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        2.73,
+        1.245,
+        0.9380000000000001
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_3",
+      "conservative_intersection_ball_radius_m": 0.00945888937641702,
+      "interior_witness": [
+        3.6,
+        1.245,
+        0.9380000000000001
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_4",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        2.73,
+        1.245,
+        1.038
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_4",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        3.6,
+        1.245,
+        1.038
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_5",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        2.73,
+        1.245,
+        1.138
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_5",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        3.6,
+        1.245,
+        1.138
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_6",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        2.73,
+        1.245,
+        1.238
+      ],
+      "parent": "Louver_left_jamb"
+    },
+    {
+      "child": "Louver_real_angled_slats_6",
+      "conservative_intersection_ball_radius_m": 0.00945888937641698,
+      "interior_witness": [
+        3.6,
+        1.245,
+        1.238
+      ],
+      "parent": "Louver_right_jamb"
+    },
+    {
+      "child": "Louver_deep_receiver",
+      "conservative_intersection_ball_radius_m": 0.02499999999999991,
+      "interior_witness": [
+        3.2,
+        2.635,
+        0.8
+      ],
+      "parent": "Shack_shell_rear"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.006470418938795616,
+      "interior_witness": [
+        2.48,
+        1.24,
+        1.609
+      ],
+      "parent": "Shack_shell_left"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.006470418938795602,
+      "interior_witness": [
+        4.2,
+        1.24,
+        1.609
+      ],
+      "parent": "Shack_shell_right"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.009000000000000117,
+      "interior_witness": [
+        3.2,
+        2.66,
+        1.511
+      ],
+      "parent": "Shack_shell_rear"
+    },
+    {
+      "child": "Shack_vent_curled_riser",
+      "conservative_intersection_ball_radius_m": 0.020000000000000014,
+      "interior_witness": [
+        3.36,
+        2.22,
+        1.55
+      ],
+      "parent": "Shack_sloping_metal_roof"
+    },
+    {
+      "child": "Shack_vent_rust_collar",
+      "conservative_intersection_ball_radius_m": 0.040000000000000036,
+      "interior_witness": [
+        3.36,
+        2.22,
+        1.58
+      ],
+      "parent": "Shack_vent_curled_riser"
+    },
+    {
+      "child": "Shack_vent_weather_cap",
+      "conservative_intersection_ball_radius_m": 0.020000000000000018,
+      "interior_witness": [
+        3.36,
+        2.22,
+        1.94
+      ],
+      "parent": "Shack_vent_curled_riser"
+    },
+    {
+      "child": "Antenna_foot_patch",
+      "conservative_intersection_ball_radius_m": 0.006046179523201509,
+      "interior_witness": [
+        3.94,
+        1.47,
+        1.64
+      ],
+      "parent": "Shack_sloping_metal_roof"
+    },
+    {
+      "child": "Antenna_old_mast",
+      "conservative_intersection_ball_radius_m": 0.014999999999999902,
+      "interior_witness": [
+        3.94,
+        1.5,
+        1.705
+      ],
+      "parent": "Antenna_foot_patch"
+    },
+    {
+      "child": "Antenna_crosspiece",
+      "conservative_intersection_ball_radius_m": 0.013827636768331831,
+      "interior_witness": [
+        3.94,
+        1.5,
+        2.48
+      ],
+      "parent": "Antenna_old_mast"
+    },
+    {
+      "child": "Antenna_short_upright",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        4.11,
+        1.5,
+        2.485
+      ],
+      "parent": "Antenna_crosspiece"
+    },
+    {
+      "child": "Shack_routed_service_junction",
+      "conservative_intersection_ball_radius_m": 0.04999999999999982,
+      "interior_witness": [
+        4.2,
+        1.35,
+        1.0
+      ],
+      "parent": "Shack_shell_right"
+    },
+    {
+      "child": "Shack_riser_outer_bracket",
+      "conservative_intersection_ball_radius_m": 0.01499999999999968,
+      "interior_witness": [
+        4.235,
+        1.34,
+        1.39
+      ],
+      "parent": "Shack_shell_right"
+    },
+    {
+      "child": "Shack_cable_riser",
+      "conservative_intersection_ball_radius_m": 0.016790701790117248,
+      "interior_witness": [
+        4.315,
+        1.34,
+        1.11
+      ],
+      "parent": "Shack_routed_service_junction"
+    },
+    {
+      "child": "Shack_cable_riser",
+      "conservative_intersection_ball_radius_m": 0.016790701790117248,
+      "interior_witness": [
+        4.315,
+        1.34,
+        1.39
+      ],
+      "parent": "Shack_riser_outer_bracket"
+    },
+    {
+      "child": "Shack_cable_to_roof",
+      "conservative_intersection_ball_radius_m": 0.0066986123585783056,
+      "interior_witness": [
+        4.309,
+        1.343,
+        1.713
+      ],
+      "parent": "Shack_cable_riser"
+    },
+    {
+      "child": "Shack_cable_to_roof",
+      "conservative_intersection_ball_radius_m": 0.006000000000000005,
+      "interior_witness": [
+        3.96,
+        1.494,
+        1.714
+      ],
+      "parent": "Antenna_foot_patch"
+    },
+    {
+      "child": "Shack_cable_to_roof",
+      "conservative_intersection_ball_radius_m": 0.003637884432299704,
+      "interior_witness": [
+        3.954,
+        1.498,
+        1.719
+      ],
+      "parent": "Antenna_old_mast"
+    },
+    {
+      "child": "Shack_front_left",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        2.545,
+        1.22,
+        0.8
+      ],
+      "parent": "Shack_shell_left"
+    },
+    {
+      "child": "Shack_front_right",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        4.135,
+        1.22,
+        0.8
+      ],
+      "parent": "Shack_shell_right"
+    },
+    {
+      "child": "Shack_below_louver",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        2.695,
+        1.22,
+        0.35
+      ],
+      "parent": "Shack_front_left"
+    },
+    {
+      "child": "Shack_below_louver",
+      "conservative_intersection_ball_radius_m": 0.004999999999999893,
+      "interior_witness": [
+        3.635,
+        1.22,
+        0.35
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.010000000000000007,
+      "interior_witness": [
+        2.62,
+        1.22,
+        1.61
+      ],
+      "parent": "Shack_front_left"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        3.7,
+        1.22,
+        1.61
+      ],
+      "parent": "Shack_front_mid"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        4.09,
+        1.22,
+        1.61
+      ],
+      "parent": "Shack_front_right"
+    },
+    {
+      "child": "Shack_sloping_metal_roof",
+      "conservative_intersection_ball_radius_m": 0.010000000000000009,
+      "interior_witness": [
+        3.16,
+        1.22,
+        1.61
+      ],
+      "parent": "Shack_louver_header"
+    },
+    {
+      "child": "Louver_left_jamb",
+      "conservative_intersection_ball_radius_m": 0.010000000000000007,
+      "interior_witness": [
+        2.715,
+        1.22,
+        1.33
+      ],
+      "parent": "Shack_louver_header"
+    },
+    {
+      "child": "Louver_right_jamb",
+      "conservative_intersection_ball_radius_m": 0.010000000000000007,
+      "interior_witness": [
+        3.615,
+        1.22,
+        1.33
+      ],
+      "parent": "Shack_louver_header"
+    },
+    {
+      "child": "Shack_routed_service_junction",
+      "conservative_intersection_ball_radius_m": 0.019999999999999574,
+      "interior_witness": [
+        4.12,
+        1.25,
+        1.02
+      ],
+      "parent": "Shack_front_right"
+    },
+    {
+      "child": "Shack_vent_rust_collar",
+      "conservative_intersection_ball_radius_m": 0.01200000000000001,
+      "interior_witness": [
+        3.39,
+        2.22,
+        1.552
+      ],
+      "parent": "Shack_sloping_metal_roof"
+    }
+  ],
+  "source_non_declared_AABB_candidates_proven_disjoint": [
+    {
+      "pair": [
+        "Tank_cradle_web_0_0",
+        "Tank_rolled_cylindrical_shell"
+      ],
+      "radial_separation_m": 0.00893899376714552
+    },
+    {
+      "pair": [
+        "Tank_cradle_web_0_1",
+        "Tank_rolled_cylindrical_shell"
+      ],
+      "radial_separation_m": 0.008938993767145409
+    },
+    {
+      "pair": [
+        "Tank_cradle_web_1_0",
+        "Tank_rolled_cylindrical_shell"
+      ],
+      "radial_separation_m": 0.00893899376714552
+    },
+    {
+      "pair": [
+        "Tank_cradle_web_1_1",
+        "Tank_rolled_cylindrical_shell"
+      ],
+      "radial_separation_m": 0.008938993767145409
+    },
+    {
+      "pair": [
+        "Tank_rolled_cylindrical_shell",
+        "Tank_inspection_port_rounded_lid"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.036458824054748484
+    },
+    {
+      "pair": [
+        "Tank_rolled_cylindrical_shell",
+        "Tank_inspection_hex_bolt_1"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05745882405474906
+    },
+    {
+      "pair": [
+        "Tank_rolled_cylindrical_shell",
+        "Tank_inspection_hex_bolt_2"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05745882405474906
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_0"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_1"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_2"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_3"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_4"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_port_neck",
+        "Tank_inspection_hex_bolt_5"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.010999999999999899
+    },
+    {
+      "pair": [
+        "Tank_inspection_weld_collar",
+        "Tank_inspection_port_rounded_lid"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.03599999999999837
+    },
+    {
+      "pair": [
+        "Tank_inspection_weld_collar",
+        "Tank_inspection_hex_bolt_0"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05699999999999894
+    },
+    {
+      "pair": [
+        "Tank_inspection_weld_collar",
+        "Tank_inspection_hex_bolt_1"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05699999999999894
+    },
+    {
+      "pair": [
+        "Tank_inspection_weld_collar",
+        "Tank_inspection_hex_bolt_2"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05699999999999894
+    },
+    {
+      "pair": [
+        "Tank_inspection_weld_collar",
+        "Tank_inspection_hex_bolt_3"
+      ],
+      "separating_actual_projection_axis": [
+        0.0,
+        -0.9023038158503488,
+        0.43110071201738887
+      ],
+      "separation_m": 0.05699999999999894
+    },
+    {
+      "pair": [
+        "Tank_front_capped_elbow_routing",
+        "Tank_pipe_bracket_root"
+      ],
+      "source_triangles_Y_separation_m": 0.10799999999999987
+    }
+  ],
+  "source_sha256": "8017113f71e302ab94e36d4464514717c6d48d9931cb164d63fe54b17c8730ea",
+  "source_total_surface_area_by_role_m2": {
+    "concrete": 11.871920000000005,
+    "dark": 1.840200000000001,
+    "galv": 4.6580577563849666,
+    "louver_paint": 2.1258188550187946,
+    "oxide": 5.88180815378991,
+    "paint": 19.91569338960822,
+    "repair_concrete": 11.180020000000003,
+    "roof_paint": 7.872509403716038,
+    "tank_paint": 8.630692990660986
+  },
+  "source_unmasked_raw_oxide_area_fraction": 0.07950890645226356,
+  "state": "SOURCE_ONLY_ROOF_R2_ART_REFINEMENT_EXPLICIT_TRIANGLES_NOT_NATIVE_NOT_RENDERED_NOT_AAA",
+  "triangles": 10100,
+  "unit": "metre",
+  "unresolved_non_declared_positive_AABB_candidates": [],
+  "virtual_roof_not_emitted": true,
+  "walkway_positive_AABB_hits": []
+}

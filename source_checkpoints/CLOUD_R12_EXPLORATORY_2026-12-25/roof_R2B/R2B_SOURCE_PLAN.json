@@ -1,0 +1,58 @@
+{
+  "actual_harness_adds_exclusive_candidate_local_output_and_true_vertex_bounds_readback_no_geometry_or_shader_change": true,
+  "future_actual_harness_sha256": "762c50ddfbc7ab4ed9eac2edaa9df0f0de289b65f53ddc486f0d3a6f716cf283",
+  "prior_R2_pins": {
+    "R2_SOURCE_PLAN.json": "5252f415fd134d0be92d0be64656326b001fcb0ba934cd754c8fb3aa039ff5f9",
+    "SOURCE_GEOMETRY_RECEIPT.json": "3f9030ed18bd54b723a319d483978c8fcf790f25a9db177665712a6530f851c1",
+    "review_roof_cluster_r2.py": "41334a9c434c317ca3cde5a1fd62fab0ca94186b601e5736edad99218b83e62c",
+    "roof_service_cluster_r2.py": "c6475a3ba9f84532b9ad1068493f0afe647be12bfe5dc673acc617c4e65a896c"
+  },
+  "prior_actual_and_source_pins": {
+    "floorfall_cloud_r12_review/ROOF_R1C_INDEPENDENT_CRITIQUE.md": "d41a335458b4d5d5d8520b9ab92459abc16f7af96bb7ff36690152f4ce7ffd66",
+    "floorfall_cloud_r12_roof_service_cluster/SOURCE_GEOMETRY_RECEIPT.json": "6bc1aa269db96b7828b12aff3daa7733371a3bfbd5b347f1e1dbc48e5686c36c",
+    "floorfall_cloud_r12_roof_service_cluster/roof_service_cluster.py": "0bd9a7088e8ca152fde1d890a99075bdcfcbd1e4b9724c2b475e558420550d14",
+    "floorfall_cloud_r12_roof_service_cluster_R1B/SOURCE_GEOMETRY_RECEIPT.json": "7614e406ee1941fe1e5c44685242023862b54d515cfdfcc67bcefc9943938086",
+    "floorfall_cloud_r12_roof_service_cluster_R1B/roof_service_cluster_r1b.py": "b76a6e1e81c4801c16a838eaac0ccf0ccf51273416f1923f8fb02433296da730",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4.log": "5220ce16dee4a1f8811c200ec454e2c652f1bb85bc30568689f467cc3a3a90dc",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/ACTUAL_RENDER_RECEIPT.json": "ae13987b0bff9c16da057ec152dab0cd901342258d190b3f7262d21db328557b",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/ACTUAL_SOURCE_AND_STAGE.json": "dc87614397129a714ecb06123542ff52f4afa4657c5dcf69f94dd0519eb44615",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/machinery_close.png": "0269b34d0b0c283f0b1d0083b028f24e2bb4f804ae8d7bb37d4a94b9788925fc",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/machinery_close_FRAME_RECEIPT.json": "e5d4992269fafea0cbfc378bb04b3ebceab5ed413dbc3ea17d36ead3a5514c4b",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/roof_hero.png": "7abfdac276be84dd1929b9e30caaf20201e79be5c71f934c34a26ef23b5e9f2f",
+    "floorfall_cloud_r12_roof_service_review_R1C/actual_20261225T090713_c568f816-489e-4096-a038-102261fe81f4/roof_hero_FRAME_RECEIPT.json": "7dd3b91d8379dd95e76529c6f9d8e0584fa9c43d38759f13aecbebfe94c9f8e7",
+    "floorfall_cloud_r12_roof_service_review_R1C/review_roof_cluster_r1c.py": "7316b58df85b914c8d6f5c0086e5074592217ef32eb7bb8732a78e8c647a6a49"
+  },
+  "prior_wrong_bounds_m": [
+    [
+      1.77,
+      1.255,
+      0.085
+    ],
+    [
+      1.87,
+      1.3,
+      0.42
+    ]
+  ],
+  "same_camera_and_render_Lighting_bytes_as_R2_and_R1C": true,
+  "source_delta": "only broad pair branch local lo,hi renamed root_lo,root_hi; source generate exact equality",
+  "source_geometry_receipt_sha256": "1cd1dcc4643b6ae19efdca7ee2c6152122837703673c8b2fc22a8c7b23b281e9",
+  "source_receipt_only_changed_fields": [
+    "source_sha256",
+    "part_bounds_m"
+  ],
+  "source_script_sha256": "8017113f71e302ab94e36d4464514717c6d48d9931cb164d63fe54b17c8730ea",
+  "state": "ROOF_R2B_SOURCE_ONLY_BOUNDS_RECEIPT_CORRECTION_NOT_RENDERED_NOT_NATIVE_NOT_AAA",
+  "true_source_module_vertex_bounds_m": [
+    [
+      0.0,
+      1.069,
+      -0.01
+    ],
+    [
+      4.58,
+      3.16,
+      2.72
+    ]
+  ]
+}
