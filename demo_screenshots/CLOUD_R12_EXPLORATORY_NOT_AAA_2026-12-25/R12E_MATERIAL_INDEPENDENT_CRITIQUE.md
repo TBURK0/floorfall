@@ -1,0 +1,32 @@
+# Independent R12E material critique — sensible calibration, not the final primary concrete
+
+**Art REJECT as a primary facade material solution; retain calibrated roughcast for repair/resurfacing and D selective metal.** Actual fixed-camera CPU exploratory comparison only, not native/FBX/runtime/queue/AAA. Exact D PNG `6d8dab604059eea0951ab5a21c1ac4b0e77857d4ccb9acbb4acba5760ad0cb52` (3,382,134 B,429 valid CRC chunks) and E `3ba9051ccd4b31bcd6b6fff41b5491ba2e3e166dd91fe994ebbb93ee3020a0b5` (3,041,939 B,387 valid CRC chunks); both 1920×1080 RGB8. Actual E material readback `463b5076e872a7b0c441fb8a55ed3b517e8f3993d3c8fb2a701ca418a63c235e`, source `8378052985fb64fdd4033324ea406b4f825a47f9cde6d570428531cf64c6ee5a`, blend `09096d8615f3bdb782fba414bd49c0a0a5aef5de9ec6b0209efe9fa8ade8f4a9`, log `ec12e6f765024658bc1115dff0434c870d2cfd5498e89d2abaf124f3a82e035a` reports natural Blender quit. Exact D camera/daylight, geometry unchanged and original source pixels unchanged per readback. Broad roughcast tone/saturation and scan normal strength calibrated jointly (1.0→0.34 and 0.4 broad, bounded local .52/.55, linear RGB multipliers .61/.64/.67 and .67/.69/.71, saturation .66). **Not an isolated normal-strength A/B**; no attribution of pixel changes uniquely to one shader input. Selected lower bracket lip and door mask added, same role mask across diffuse/rough/metal/normal. Metric source checks listed, not evaluated bevel or exported tangent evidence. User's close reference architectural materials require worn cement/concrete, metallic utilities and material history, no brick or decorative neon.
+
+## Actual D→E fixed-frame pixel checks
+
+Manual x0,y0,x1,y1 exclusive, RGB8 luma round(.299R+.587G+.114B); std luminance contrast; delta=max RGB channel absolute change. Whole median116→101, std39.53→37.73, >2 55.445%, >16 36.045%.
+
+| Region | Rectangle | Median D→E | std D→E | >16 delta % |
+|---|---|---:|---:|---:|
+| Broad upper roughcast |650,300,760,520|130→111|15.51→10.33|82.244|
+| Broad lower roughcast |650,920,760,1000|116→97|17.89→11.43|76.250|
+| Upper repair/roughcast |1120,50,1300,150|130→110|16.13→10.87|82.328|
+| Retained boardform |815,240,880,500|83→83|11.43→11.43|0|
+| Protected cabinet core |1120,570,1290,700|75→75|4.12→4.12|0|
+| Upper cabinet oxide edge |1010,541,1030,580|57→57|14.99→14.99|0|
+| Louver |1110,347,1300,364|98→98|34.94→34.94|0|
+| Below handle |1300,677,1360,705|71→70|4.93→5.27|1.012|
+| Lower bracket |552,780,580,807|59→57.5|19.80→20.24|4.101|
+| Middle bracket |552,468,580,491|66→63|19.62→21.64|7.453|
+| Below cabinet runoff |1460,785,1500,950|64→56|21.67→17.69|14.030|
+| Left joint chip |790,555,812,614|43→40|32.64→32.90|0.462|
+| Pipe |556,270,575,390|72→72|16.40→17.67|0|
+
+Retained boardform, protected center, upper oxide and louver rectangles are exactly unchanged at >2 RGB threshold (0% each), preserving the important separate materials and real exposure contrasts achieved by D. Broad upper RGB median [132,132,117]→[108,113,107]; upper-right [132,132,116]→[107,112,106], visibly cooler and darker. Near-handle ROI >2 only1.192%; below handle20.179%; lower and middle bracket42.857%/51.553% >2 but only small high-delta regions. Since wall behind bracket also changed, not all bracket rectangle change attributable to the new localized shader. The physical root locations are source/readback proof, not a measured spatial segmentation.
+
+## Visual judgment and next action
+
+1. **E moves roughcast into a more believable muted palette.** D's warm beige stucco look is toned down and the dense harsh relief becomes less visually noisy. Broad wall now reads cool gray rough mineral finish; still resembles continuous sprayed mortar/render, not a smoother formed or aged cast-concrete panel system. Aggregate texture everywhere is inherently baked in the original diffuse and source normal, giving a fine dirty granular field; another blind multiplier or aggressive smoothing would not generate actual cast character. This exact source is appropriate as rough resurfacing, damaged skim or spray repair, not all facades. Do not interpret visual improvement as proof that normal strength alone fixed it, since both normal and tone changed. If useful, separate fixed one-input diagnostic, but first choose a genuinely different smoother material with physically appropriate period, no bands/masonry. Verify actual original albedo, linear roughness and GL normal, inspect actual panel close and two-period wide under raking/neutral lighting. No raw pixel manipulation or fake enlarged tile.
+2. **Distinct history is still insufficient.** Middle separate boardform correctly retained and not a brick blanket. Both exterior roughcast fields remain largely same coarse surface; upper replacement panel now just another copy of old wall despite distinct material role, whereas user wants gradients, roughness variety and plausible age. Make a separate genuine smoother main cast, retain E rough finish on select repaired or chipped patches and D one historic boardform. Material distinction should follow physical construction seams/repair patches, not random color families. Use physically rooted drip marks, runoff and exposed chip aggregate, not excessive uniform noise.
+3. **Localized steel progress is subtle but physically sensible.** Cabinet core, oxide perimeter and louver untouched, source bounded mask on selected contact/clamp edge and door wear. Actual faint marks under handle and bracket lower edges suggest hardware history without ruining contrast. However pipe still reads factory-straight and clean, all slats look recently installed, wear geometry mostly unchanged. Do not chase bigger rust percentage; selected hardware damage/corrosion at actual exposed lip, fasteners, grip and outlet with gravity runoff, slight specific damaged edge/repair where supported. Existing notch still black cut rather than visible broken aggregate. Rooted, selective physical damage should now carry more story than shader parameter tuning.
+4. **No wet or world validation.** Fixed close specimen, no visible street ground/roof, no true wet optical A/B, no long-distance repeat or game engine. Use next smoother main cast sample at actual player scale, maintain E as material variant. Test dry/damp/raking in actual street and roof if useful. Real concrete surface choice is the key next decision; more small iterations with the same rough donor won't answer it.
