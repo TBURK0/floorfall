@@ -1,0 +1,243 @@
+{
+  "jobs": [
+    {
+      "compare_receipt": {
+        "bytes": 15799,
+        "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/COMPARE_RECEIPT.json",
+        "sha256": "f5d761e915b6ce5609e45458b4f12b0c25e6cff58a28980d95f095f46f6c1ead"
+      },
+      "job": "prop_game_station_forge_workbench",
+      "native": {
+        "bytes": 348925,
+        "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/NATIVE_RECEIPT.json",
+        "sha256": "b9b6410112b19043de915cff03a3d6e8f51948ec6fe7f99f454f77a7652af7e9"
+      },
+      "render": {
+        "bytes": 242507,
+        "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/RENDER_RECEIPT.json",
+        "sha256": "e326411cce62e0aff834bb79e010fe2ff3a684b715db9b9bc8c151a9ce321e62"
+      },
+      "review": {
+        "bytes": 7458,
+        "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/INDEPENDENT_REVIEW_R3.md",
+        "sha256": "00e70a26617b9668c2b899105844a40193906bbf7f7b4feac959861db124e11d"
+      },
+      "round": "R3C",
+      "score": 34,
+      "scores": [
+        6,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4
+      ],
+      "screenshots": [
+        {
+          "bytes": 1997353,
+          "camera": "hero_front_threequarter",
+          "decoded_rgb8_sha256": "d9fb8d7e567fcd81b46e11961b38470f8177f9b1e0412cfc3ca0a3ea2b037d7f",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "c95e484dd511ab8fce6e1fccfa1faf060bcacfe8f56b55ec5405c7a8e56d2931",
+          "gallery_name": "hero_front_threequarter.png",
+          "gallery_path": "prop_game_station_forge_workbench/hero_front_threequarter.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__hero_front_threequarter__fixed_2048.png",
+          "sha256": "1fa293a1c8f4e22793ab7c1a887d5fdce50dc84dd8bc2879f2a0600c60ed2536"
+        },
+        {
+          "bytes": 2067039,
+          "camera": "player_eye_front",
+          "decoded_rgb8_sha256": "68410765dd7ae2960e989790aa80e146157638c24529b68899ebe9b0e2a112a2",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "1bdd5eaa60413511798a69d4f6ba2f37b6481e751e13e9b91f5a004a2b5fa1c1",
+          "gallery_name": "player_eye_front.png",
+          "gallery_path": "prop_game_station_forge_workbench/player_eye_front.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__player_eye_front__fixed_2048.png",
+          "sha256": "d0d32308ef82695583136e6e5340ebe7de20069b6a4ee03be4949d4236387e3c"
+        },
+        {
+          "bytes": 1947971,
+          "camera": "player_eye_right",
+          "decoded_rgb8_sha256": "c354b7afb31fe10f4257714786b168ea07df45be00de9d3e4efc58d4e208f9fd",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "2ef655a08d700ab550715947524a86673a71607d21e5bc8b90a604e38b31772e",
+          "gallery_name": "player_eye_right.png",
+          "gallery_path": "prop_game_station_forge_workbench/player_eye_right.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__player_eye_right__fixed_2048.png",
+          "sha256": "7388990f40949257ec57fb9c5d20c3cb99debe05cd53d421b65e87a53258af94"
+        },
+        {
+          "bytes": 1751967,
+          "camera": "rear_threequarter",
+          "decoded_rgb8_sha256": "05e6b8eb3832d07d62469d1faee0b953e6c741041309cad75a6d7e493a9c7355",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "fbc813f4f443e7e08516c9d8e968d57e5800bd60e789c29ada60a40f7de895b0",
+          "gallery_name": "rear_threequarter.png",
+          "gallery_path": "prop_game_station_forge_workbench/rear_threequarter.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__rear_threequarter__fixed_2048.png",
+          "sha256": "44518e588db1ebc1a0061ac27e6e5af94983179e7c95a6b8820b12535adc40a4"
+        },
+        {
+          "bytes": 2358189,
+          "camera": "close_work_surface",
+          "decoded_rgb8_sha256": "84a4b867ea3d550036cc42bd21e61ab4f8380189c7e4c4f876f5adf0be28ecce",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "6152b22d1741b7c5fe6e162a0671ef3f815dd1f0a7e26cb867214c9a7d843347",
+          "gallery_name": "close_work_surface.png",
+          "gallery_path": "prop_game_station_forge_workbench/close_work_surface.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__close_work_surface__fixed_2048.png",
+          "sha256": "4ac330023b954ca84b423e04b1a3ad16d0b577adec973d06b0895a02a47c9da1"
+        },
+        {
+          "bytes": 1890110,
+          "camera": "close_relic_press",
+          "decoded_rgb8_sha256": "3be2f71c31d2a61aa1b0219884faa54ab2cf41761bf28f710877e21cc390abb1",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "a1c29d80630ab790a144464f56d195b04472ce12de44a0c8edb85e63853f8d6c",
+          "gallery_name": "close_relic_press.png",
+          "gallery_path": "prop_game_station_forge_workbench/close_relic_press.png",
+          "path": "blender/dot_queue_out/prop_game_station_forge_workbench/candidate_r3c/actual_attempts/b18549ad-bf93-4883-a510-0788a967928a/static__close_relic_press__fixed_2048.png",
+          "sha256": "97ea6842bd0919ac20c7e6b3dd46e5caad12189938f28968092b5484829d5b71"
+        }
+      ]
+    },
+    {
+      "compare_receipt": {
+        "bytes": 9219,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/ACTUAL_COMPARE.json",
+        "sha256": "3aba12b45a9f3852dc6e10d42b72ffc682e7d078878bb9a9732f19be195511c4"
+      },
+      "job": "bld_rowhouse",
+      "native": {
+        "bytes": 369876,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/ACTUAL_NATIVE.json",
+        "sha256": "e4771d2954e97e56b55b7da3030899d0898d33ef4af1d1f2db455ba89fd96c2a"
+      },
+      "render": {
+        "bytes": 284775,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/ACTUAL_REVIEW.json",
+        "sha256": "4787ac28d2d72c6e148d2a341f88e3f9c368fb10c1d1be02c78241d2330f3375"
+      },
+      "review": {
+        "bytes": 7576,
+        "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/INDEPENDENT_REVIEW_SPECIMEN_R2B.md",
+        "sha256": "5c3419cfe5488909b695b79bc905ac2f70973c0211be24207eecf11b8c5a22ed"
+      },
+      "round": "facade_specimen_R2B",
+      "scope": "facade specimen only, not whole rowhouse",
+      "score": 29,
+      "scores": [
+        5,
+        4,
+        5,
+        4,
+        2,
+        5,
+        4
+      ],
+      "screenshots": [
+        {
+          "bytes": 2045778,
+          "camera": "street",
+          "decoded_rgb8_sha256": "879dd7b931b84f437c3aca5c0e7d21b0704d69f97d894dfe8e640d28c27ce7db",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "f6d5d13f08f642308a46b3c33857353233dba0f22c0e9b2bfbaf53d2857cd6ae",
+          "gallery_name": "street.png",
+          "gallery_path": "bld_rowhouse_facade_specimen/street.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/preview_street_2048.png",
+          "sha256": "b007bd61f90c68865c7d6121d35843ad00bf4376a3b5f45f99e35ba1d59e3a31"
+        },
+        {
+          "bytes": 1985080,
+          "camera": "elevated",
+          "decoded_rgb8_sha256": "4cea16db4654d85c79b0e44fd05f5cc8ecf801d1b4538422bc9b37c19d54d56e",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "c50351b7f4d545f85ed658933ca9e0370bc0437224640df8a1e31aec70102425",
+          "gallery_name": "elevated.png",
+          "gallery_path": "bld_rowhouse_facade_specimen/elevated.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/preview_elevated_2048.png",
+          "sha256": "154048d4118a52ff96986c0881486d825efd445ffbd8cb193d7e6c25dea840a8"
+        },
+        {
+          "bytes": 1935939,
+          "camera": "portal",
+          "decoded_rgb8_sha256": "c63c1864647a0e2dd010c1e2903d8e79fc2a5af9eebdbf1bc3acb3bb93b009c3",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "74595116eb4978588f3ef7d90aaf0b967a4db421a71f0109391019b6f0828f39",
+          "gallery_name": "portal.png",
+          "gallery_path": "bld_rowhouse_facade_specimen/portal.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/preview_portal_2048.png",
+          "sha256": "b79d4c88261b49b4c75d57fbc42954ffc4eef231955708f253000f05a9ad0a42"
+        },
+        {
+          "bytes": 2313143,
+          "camera": "window",
+          "decoded_rgb8_sha256": "ac6e18e5a55533463f998d1a199def7dbbb2ca79a365b7c78915abe7630cd836",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "b431b1a8e08d739c4e266c1fed5f9e3d231692c71e2d28ed9b9f335574409a49",
+          "gallery_name": "window.png",
+          "gallery_path": "bld_rowhouse_facade_specimen/window.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/preview_window_2048.png",
+          "sha256": "73e2b8204af4e9951adf37aeaaed30cfb7464d7f94918c7b231e498f10528d2e"
+        },
+        {
+          "bytes": 2099651,
+          "camera": "material",
+          "decoded_rgb8_sha256": "fe562cb29653fcf20f04a8e9d84bb1de338c27f7c75a2034f0921213e78d08ce",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "frame_receipt_sha256": "cb91432ec0a3b4cdafeae5b6ce59d460cbddf622f03b0b66575cc3aad5af5975",
+          "gallery_name": "material.png",
+          "gallery_path": "bld_rowhouse_facade_specimen/material.png",
+          "path": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r2b_uv_f32/REVIEW/preview_material_2048.png",
+          "sha256": "74888477d6546c9b0ba6b8a6480a8142933fef5eae783d7a2b03639dbd9273b6"
+        }
+      ]
+    }
+  ],
+  "scope": "11 standalone actual 1920x1080 RGB8 fixed-camera 2048-map rendered frames only; no refs, comparison boards, controls, diagnostics or asset promotion",
+  "score_order": [
+    "silhouette",
+    "detail_density",
+    "materials",
+    "wear_and_story",
+    "lighting",
+    "theme_match",
+    "reference_match"
+  ],
+  "source_audit": "Verified exact complete PNG CRC and decoded pixels against frame receipts and separate comparator, note/native/render/comparator hashes, copied PNG bytes unchanged. No canonical promotion.",
+  "status": "REJECTED_NOT_AAA"
+}
