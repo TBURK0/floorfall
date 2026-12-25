@@ -1,0 +1,64 @@
+{
+  "state": "EARLY_ART_REJECTED_NOT_NATIVE_NOT_AAA",
+  "actual_early_art_receipt_sha256": "ed5bf85f845f10b538e8294ec71682751fd4f1bc276430d1e146b269790d8610",
+  "source_plan_sha256": "2ea1c35e2f30f4d41211ae81d1b7f2a724c60093118037140e7dc2be59ef62b0",
+  "source_draft_sha256": "410332cdb9b8a5bfc075361e5e4904a278b8f83baf9c7b7e5a23501d72ad9dca",
+  "source": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r8_vital_corner_overcast_B_source/OVERCAST_B_EARLY_ART_DIAGNOSTIC",
+  "source_parts": 3844,
+  "actual_chunks": 886,
+  "actual_triangles": 136412,
+  "files": [
+    {
+      "file": "preview_r6_street_canyon_forward_1024_overcast_B.png",
+      "sha256": "4f8c7ccb992395ff42e2a18d28922dc7b1fa68d1af9d38e4a77a597c07223a09",
+      "bytes": 2150780,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "3916ec51821b96317dc09c14f003d96aae7f7294d034de874105b92b7b3245a4"
+    },
+    {
+      "file": "preview_r6_street_canyon_reverse_1024_overcast_B.png",
+      "sha256": "1518e644daa67fe5d6596e04617038397b0dd7de13c06e521fc0d911d587954f",
+      "bytes": 2148890,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "0daf0fa7b964fe3922cdca6b107a0b3b201cf240d3cc091f55f346f26af94657"
+    },
+    {
+      "file": "preview_r6_T_corner_1024_overcast_B.png",
+      "sha256": "818b69928998b6217b7616ba95f4ed4c25c2a6715346460fa6ddf80660f561a6",
+      "bytes": 1978046,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "2950639dd974cbc0f98b63a443cd7c75b2801505706ac512aea15ad92b92d62b"
+    },
+    {
+      "file": "preview_r7_context_roof_fullfit_1024_overcast_B.png",
+      "sha256": "e97859283013763c7a1439d7673aca9338ff00dc61f5c9bfffabdfe03bd07917",
+      "bytes": 1954298,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "cc55a7b28967cc3fefb85c26843b680bdd458b9e0fe19431abbd33d0acb3a2a1"
+    },
+    {
+      "file": "preview_r8_context_roof_fullfit_1024_overcast_B.png",
+      "sha256": "bc9e84aabcc2b3b21ac4942c570128919a7ed2dc607e0c28f811e04db1c2c06d",
+      "bytes": 1898079,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "da6fd8d78d1de45011c6abbe21192becac26cd07c42c2f72e1f606efc8fb6f9e"
+    }
+  ],
+  "scope": "Five genuine 1920x1080 early-art diagnostic frames with exact 1K map bindings, mixed original native-1K cabinet and derived glyph textures; no new native FBX/AAA.",
+  "independent_critique_sha256": "3afb5e238212c89ade8301a738ac235786521e49e9f92d9456adaed46a65caf5"
+}
