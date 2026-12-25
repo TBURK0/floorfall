@@ -1,0 +1,73 @@
+{
+  "state": "ACTUAL_RAW_SCALAR_SOURCE_DECODE_STATS_NOT_NATIVE_NOT_ART",
+  "source_manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+  "source_maps": {
+    "concrete_slab_wall_02/rough": {
+      "exact_source_file": "concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "source_sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "bytes": 7106481,
+      "actual_decoded_dtype": "uint16",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "normalized_units": "dimensionless linear non-color PBR scalar = uint16 code / 65535; no sRGB gamma or author remap",
+      "raw_code_min": 47992,
+      "raw_code_max": 65208,
+      "actual_min": 0.7323109788662546,
+      "actual_mean": 0.8620206049726096,
+      "actual_max": 0.9950102998397803,
+      "actual_std_population": 0.031778524146502625,
+      "actual_percentiles_05_50_95": [
+        0.8032806897077898,
+        0.8650339513237202,
+        0.9092393377584497
+      ]
+    },
+    "rusty_metal_04/rough": {
+      "exact_source_file": "rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "source_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_decoded_dtype": "uint16",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "normalized_units": "dimensionless linear non-color PBR scalar = uint16 code / 65535; no sRGB gamma or author remap",
+      "raw_code_min": 29299,
+      "raw_code_max": 61027,
+      "actual_min": 0.4470740825513085,
+      "actual_mean": 0.7034511441814097,
+      "actual_max": 0.9312123292896926,
+      "actual_std_population": 0.10556470861517545,
+      "actual_percentiles_05_50_95": [
+        0.499320973525597,
+        0.7462272068360418,
+        0.8195925841153582
+      ]
+    },
+    "rusty_metal_04/metal": {
+      "exact_source_file": "rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "source_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_decoded_dtype": "uint16",
+      "actual_dimensions": [
+        2048,
+        2048
+      ],
+      "normalized_units": "dimensionless linear non-color PBR scalar = uint16 code / 65535; no sRGB gamma or author remap",
+      "raw_code_min": 0,
+      "raw_code_max": 59875,
+      "actual_min": 0.0,
+      "actual_mean": 0.21242719891324707,
+      "actual_max": 0.9136339360646982,
+      "actual_std_population": 0.22720871255721678,
+      "actual_percentiles_05_50_95": [
+        0.00019836728465705348,
+        0.10821698329137103,
+        0.6553139543755245
+      ]
+    }
+  },
+  "scope": "Actual source 16-bit scalar PNG decode only, no material authoring, upscaling, GPU or native/FBX/art claim."
+}

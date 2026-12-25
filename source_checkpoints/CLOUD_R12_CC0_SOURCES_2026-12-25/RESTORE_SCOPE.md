@@ -1,0 +1,3 @@
+# Verified public CC0 source set
+
+Seven exact original 2048×2048 images (70,922,900 bytes) were obtained and independently decoded. The original files remain on the cloud work computer. To avoid duplicating large public source assets in Git, this checkpoint records exact official URLs and file cryptographic hashes; the pinned helper restores only those exact bytes into a clean directory and verifies all seven. It does not overwrite an existing directory or silently convert data. This checkpoint is not a game admission, procedural derivative, or art pass. The current Blender study is separately archived; the material images are reproducible dependencies, not embedded in this text-only checkpoint.
