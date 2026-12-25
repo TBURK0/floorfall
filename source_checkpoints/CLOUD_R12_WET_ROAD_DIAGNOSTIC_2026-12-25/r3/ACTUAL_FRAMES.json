@@ -1,0 +1,498 @@
+{
+  "state": "ACTUAL_THREE_FRAME_DIAGNOSTIC_NOT_NATIVE_NOT_AAA",
+  "source_proof": {
+    "state": "SOURCE_ONLY_NUMERIC_WATER_DIAGNOSTIC_NOT_RENDERED_NOT_NATIVE_NOT_AAA",
+    "source_sha256": "626e46b23caf88b196cf7a9da497e1a058485c144a2c5f4e0eb1c4ad5df5bf42",
+    "manifest_sha256": "0c71fc43952cffc1dc9e07491c768b33efcee02602c9717d9f3157f640cc0635",
+    "exact_original_2k_roles": {
+      "diff": {
+        "file": "asphalt_04_diff_2k.jpg",
+        "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+        "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+        "bytes": 3999385,
+        "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+        "computed_md5_not_provider": "a9c6f84cfd568368607898351fce9b51",
+        "provider_content_md5": null,
+        "provider_etag": null,
+        "actual_role": "sRGB diffuse",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "bit_depth": 8,
+        "channels": 3,
+        "jpeg_sof_marker": "0xc0",
+        "pillow_full_decode_mode": "RGB"
+      },
+      "nor_gl": {
+        "file": "asphalt_04_nor_gl_2k.png",
+        "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+        "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_nor_gl_2k.png",
+        "bytes": 23448987,
+        "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+        "computed_md5_not_provider": "e6e6cbb986510d8bf08303a1ab90ccd3",
+        "provider_content_md5": null,
+        "provider_etag": null,
+        "actual_role": "Non-Color normal GL",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "bit_depth": 16,
+        "png_color_type": 2,
+        "channels": 3,
+        "crc_chunks": 2866,
+        "decoded_zlib_scanline_bytes": 25167872,
+        "no_interlace": true,
+        "pillow_full_decode_mode": "RGB"
+      },
+      "rough": {
+        "file": "asphalt_04_rough_2k.png",
+        "official_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+        "actual_final_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_04/asphalt_04_rough_2k.png",
+        "bytes": 9926232,
+        "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+        "computed_md5_not_provider": "bb67303909811dfa612bea296bf4596c",
+        "provider_content_md5": null,
+        "provider_etag": null,
+        "actual_role": "Non-Color roughness",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "bit_depth": 16,
+        "png_color_type": 2,
+        "channels": 3,
+        "crc_chunks": 1238,
+        "decoded_zlib_scanline_bytes": 25167872,
+        "no_interlace": true,
+        "pillow_full_decode_mode": "RGB"
+      }
+    },
+    "road_mesh": {
+      "closed_oriented_two_manifold": true,
+      "vertices": 3170,
+      "faces": 3300,
+      "triangles": 6336,
+      "signed_volume_m3": 7.517828563616734
+    },
+    "water_mesh": {
+      "closed_oriented_two_manifold": true,
+      "vertices": 1850,
+      "faces": 1980,
+      "triangles": 3696,
+      "signed_volume_m3": 0.0029190459985794885
+    },
+    "road_clear_width_m": 3.8,
+    "road_bounds_m": [
+      -1.9,
+      -4.0,
+      1.9,
+      5.0
+    ],
+    "no_positive_solid_intrusion_above_grade": true,
+    "water_top_m": -0.003,
+    "water_bottom_m": -0.01175,
+    "basin_floor_m": -0.012,
+    "max_water_depth_m": 0.00875,
+    "horizontal_basin_to_water_radius_factor_gap": 0.00035,
+    "conservative_radial_gap_min_m": 0.0001934350415214197,
+    "water_floor_gap_m": 0.00025,
+    "water_slope_levels": [
+      [
+        -0.003,
+        0.6737944866920152
+      ],
+      [
+        -0.0033810000000000008,
+        0.6496500000000001
+      ],
+      [
+        -0.004224000000000002,
+        0.59965
+      ],
+      [
+        -0.005102999999999999,
+        0.5496500000000001
+      ],
+      [
+        -0.006,
+        0.49965
+      ],
+      [
+        -0.006897,
+        0.44965
+      ],
+      [
+        -0.007775999999999999,
+        0.39965
+      ],
+      [
+        -0.008619000000000002,
+        0.34964999999999996
+      ],
+      [
+        -0.009408,
+        0.29964999999999997
+      ],
+      [
+        -0.010125,
+        0.24965
+      ],
+      [
+        -0.010752000000000001,
+        0.19965000000000002
+      ],
+      [
+        -0.011271,
+        0.14965
+      ],
+      [
+        -0.011664,
+        0.09965
+      ],
+      [
+        -0.01175,
+        0.08238092369477922
+      ]
+    ],
+    "roughness_R2_water": 0.1,
+    "shore_contour_vertices": 132,
+    "shore_profile_samples_t_z": [
+      [
+        0.0,
+        -0.012
+      ],
+      [
+        0.05,
+        -0.011913
+      ],
+      [
+        0.1,
+        -0.011664
+      ],
+      [
+        0.15,
+        -0.011271
+      ],
+      [
+        0.2,
+        -0.010752000000000001
+      ],
+      [
+        0.25,
+        -0.010125
+      ],
+      [
+        0.3,
+        -0.009408
+      ],
+      [
+        0.35,
+        -0.008619000000000002
+      ],
+      [
+        0.4,
+        -0.007775999999999999
+      ],
+      [
+        0.45,
+        -0.006897
+      ],
+      [
+        0.5,
+        -0.006
+      ],
+      [
+        0.55,
+        -0.005102999999999999
+      ],
+      [
+        0.6,
+        -0.004224000000000002
+      ],
+      [
+        0.65,
+        -0.0033810000000000008
+      ],
+      [
+        0.7,
+        -0.002592000000000001
+      ],
+      [
+        0.75,
+        -0.001875
+      ],
+      [
+        0.8,
+        -0.0012479999999999985
+      ],
+      [
+        0.85,
+        -0.0007289999999999983
+      ],
+      [
+        0.9,
+        -0.0003360000000000003
+      ],
+      [
+        0.95,
+        -8.700000000000241e-05
+      ],
+      [
+        1.0,
+        -0.0
+      ]
+    ],
+    "shore_max_radial_grade": 0.032460509484806596,
+    "actual_top_triangle_count": 5940,
+    "actual_top_triangle_max_grade": 0.03425321521236102,
+    "actual_shared_top_edge_max_normal_jump_rad": 0.006185925088930123,
+    "shore_rim_and_center_discrete_grades": [
+      0.0031483437292956318,
+      0.0031483437292957064
+    ],
+    "continuous_analytic_profile_zero_derivative_at_rim_and_center": true,
+    "shore_waterline_radius_factor": 0.6741444866920152,
+    "road_top_smooth_normal_future_gate": true,
+    "actual_rim_wetness_source_range": [
+      0.14,
+      0.30000000000000004
+    ],
+    "damp_halo_source_angle_variation_estimate_not_scan_or_simulation": true,
+    "water_side_smooth_normal_future_gate_top_flat": true,
+    "lip_plan_area_m2": 1.7119149798619344,
+    "damp_band_plan_area_m2": 1.0675501814419022,
+    "water_surface_plan_area_m2": 0.7772077065691674,
+    "camera_eye_m": [
+      0.0,
+      -3.2,
+      1.61
+    ],
+    "camera_target_m": [
+      0.18,
+      1.6,
+      0.45
+    ],
+    "camera_lens_mm": 27.0,
+    "image_dimensions": [
+      1920,
+      1080
+    ],
+    "visible_practical_lens_center_m": [
+      1.1,
+      4.35,
+      2.15
+    ],
+    "analytic_specular_point_m": [
+      0.47113648433351046,
+      0.03370950610727563,
+      -0.003
+    ],
+    "analytic_reflection_pixel": [
+      1102.3436204413022,
+      867.8240278174586
+    ],
+    "analytic_lens_pixel": [
+      1122.1975418064321,
+      81.8629453197006
+    ],
+    "analytic_reflection_alignment_dot": 0.9999999999999999,
+    "grade_crossing_points": [
+      [
+        0.47201274561869366,
+        0.039723844928305906
+      ],
+      [
+        0.47026022304832726,
+        0.02769516728624536
+      ]
+    ],
+    "guaranteed_inner_radius_m": 0.36567219705045795,
+    "controls": [
+      "dry empty recessed road, original scan only",
+      "bounded damp band and basin shader, no water volume",
+      "same bounded damp shader plus closed dielectric volume"
+    ],
+    "wetness_source_is_spatial_vertex_attribute_not_scan_claim": true,
+    "fixture_AABB_optical_segments_clear_except_owned_lens": true,
+    "fixture_parts": [
+      [
+        "cast_pier",
+        [
+          0.65,
+          5.0,
+          -0.08
+        ],
+        [
+          1.65,
+          5.35,
+          3.35
+        ],
+        "concrete"
+      ],
+      [
+        "backplate",
+        [
+          0.9,
+          4.96,
+          2.0
+        ],
+        [
+          1.3,
+          5.025,
+          2.3
+        ],
+        "steel"
+      ],
+      [
+        "steel_arm_left",
+        [
+          0.93,
+          4.39,
+          2.0
+        ],
+        [
+          1.01,
+          4.98,
+          2.07
+        ],
+        "steel"
+      ],
+      [
+        "steel_arm_right",
+        [
+          1.19,
+          4.39,
+          2.0
+        ],
+        [
+          1.27,
+          4.98,
+          2.07
+        ],
+        "steel"
+      ],
+      [
+        "steel_housing",
+        [
+          0.91,
+          4.36,
+          2.02
+        ],
+        [
+          1.29,
+          4.58,
+          2.28
+        ],
+        "steel"
+      ],
+      [
+        "pale_diffuser",
+        [
+          0.97,
+          4.344,
+          2.075
+        ],
+        [
+          1.23,
+          4.36,
+          2.225
+        ],
+        "lens"
+      ]
+    ],
+    "no_full_scene_BVH_or_actual_light_path_claim": true
+  },
+  "actual_road_tangent_min": 0.999999674866558,
+  "actual_road_smooth_faces": 3036,
+  "actual_water_smooth_side_faces": 1716,
+  "actual_map_source_sizes": {
+    "diff": [
+      2048,
+      2048
+    ],
+    "nor_gl": [
+      2048,
+      2048
+    ],
+    "rough": [
+      2048,
+      2048
+    ]
+  },
+  "actual_camera_matrix": [
+    [
+      0.9992976188659668,
+      0.00879688560962677,
+      -0.03642650693655014,
+      0.0
+    ],
+    [
+      -0.037473663687705994,
+      0.23458367586135864,
+      -0.9713733792304993,
+      -3.200000047683716
+    ],
+    [
+      3.1459368443620406e-09,
+      0.9720561504364014,
+      0.23474855720996857,
+      1.6100000143051147
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "fixed_lens_mm": 27.0,
+  "actual_water_IOR": 1.3329999446868896,
+  "actual_water_roughness": 0.10000000149011612,
+  "owned_area_count": 1,
+  "frames": [
+    {
+      "name": "01_dry_recess",
+      "wetness_toggle": 0.0,
+      "water_visible": false,
+      "sha256": "72f19e179e601e09cf32effd5d49bf53fc9586fc281cbd159df9d26b2cf87365",
+      "bytes": 2364438,
+      "png_integrity": {
+        "width_height": [
+          1920,
+          1080
+        ],
+        "all_chunk_CRCs_verified": 305
+      }
+    },
+    {
+      "name": "02_damp_no_water",
+      "wetness_toggle": 1.0,
+      "water_visible": false,
+      "sha256": "2ce59ad08d0dfc91954fcb00814b2503130fcf54f995a57b94270bf1b9bfa56e",
+      "bytes": 2398500,
+      "png_integrity": {
+        "width_height": [
+          1920,
+          1080
+        ],
+        "all_chunk_CRCs_verified": 309
+      }
+    },
+    {
+      "name": "03_damp_and_water",
+      "wetness_toggle": 1.0,
+      "water_visible": true,
+      "sha256": "883dd953b330275f50c771fbcb266917796d3070c721e1d538437ef916e002a7",
+      "bytes": 2462920,
+      "png_integrity": {
+        "width_height": [
+          1920,
+          1080
+        ],
+        "all_chunk_CRCs_verified": 317
+      }
+    }
+  ]
+}

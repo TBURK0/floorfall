@@ -1,0 +1,42 @@
+{
+  "R2_reject_reason": "new dark inner band luma44 vs dry87,damp96, old R1B80; two-stage deep shelf",
+  "actual_Bpy_new_scope_only_shallow_geometry_smooth_normal_and_signed_UV_corner_check": true,
+  "actual_pending_peer_and_root_slot": true,
+  "materials_lamp_camera_render_frame_state_PNG_integrity_unchanged_bytes": true,
+  "new_profile": "12mm deepest; water 3mm below grade, 8.75mm depth; C1 smoothstep height from center to perimeter, 20 radial levels x132 angular; true piecewise-linear intersection, .193mm radial gap min .25mm floor, actual measured normal jump max .00619rad, road/water smooth side/top as appropriate",
+  "prior_R1B_source_actual_pins_reverified": {
+    "RECOVERY_PLAN.json": "40d70376ae45ad894dd8d9cb69c407787e434e8013a232d71f3bc5b59aac5d62",
+    "SOURCE_RECEIPT.json": "2226a982fd8e71e14a338beba1500b246a62fb1f3b68566b55c019dd4d102533",
+    "actual_attempt_r1b_20261225T082426Z.log": "6e13ffd5ed21b0c1bd002d4fc2eb1aa53288e832536733489f54d513e7565320",
+    "actual_attempt_r1b_20261225T082426Z/01_dry_recess.blend": "0f47ad6e3f002b39c91d78ca7cb158869930a15399458c2058de37164037a0c7",
+    "actual_attempt_r1b_20261225T082426Z/01_dry_recess.png": "9997536d064d1640432a6d2e5dc8837d0540882e76d99a3b9b0df462e90054c5",
+    "actual_attempt_r1b_20261225T082426Z/02_damp_no_water.blend": "74c234c3a743b4577fbd4258a7b5e2a33c30f3c76d963fe8a8a057dbfbac5057",
+    "actual_attempt_r1b_20261225T082426Z/02_damp_no_water.png": "6feca81b837b986fb76f5d809663438177e151bd38b12e843b5d9c7d81eb633b",
+    "actual_attempt_r1b_20261225T082426Z/03_damp_and_water.blend": "65eb2a9670adee77f261b8b5ab1e4cab36970a8d7219b76ff38e7695730bdb06",
+    "actual_attempt_r1b_20261225T082426Z/03_damp_and_water.png": "85f50718d4912fbe625fd6734ee5d8f0fd4248d0260d76288cb88f140b1d4019",
+    "actual_attempt_r1b_20261225T082426Z/ACTUAL_FRAMES.json": "9d9d26df7ada4caced422be14b814188b69e67683fa2cb2f3473484155d98829",
+    "actual_attempt_r1b_20261225T082426Z/ACTUAL_SETUP.json": "d4a0a29b47193a5430be6f7990931ca05576442463ba8731ec41aa8ad8c8c1bf",
+    "road_wet_study.py": "62cfa657c46cc511d3468c606d84651296211ef7d56fc64bb7f9ce15ddf8e463"
+  },
+  "prior_R2_independent_note": {
+    "path": "floorfall_cloud_r12_review/WET_ROAD_R2_INDEPENDENT_CRITIQUE.md",
+    "sha256": "2576ad4eccee665ad2a88c4eca0969a7f4f66ec265a86ba9d7adba7637c67a30"
+  },
+  "prior_R2_source_actual_pins": {
+    "R2_SOURCE_PLAN.json": "e7546ce18ae32aa6b48142bb3dd3c4d37d6b16292519b6b09ec35cc41d563d52",
+    "SOURCE_RECEIPT.json": "584e78decd1d343be439d1823bc5acf5d03661fcea1b4ffae46dd92bc3f8d0e1",
+    "actual_attempt_r2_20261225T083157Z.log": "731383c6db7c5fb40bcf30123fcd8dbddc3972a8780442220e1bbb4511e3d5f7",
+    "actual_attempt_r2_20261225T083157Z/01_dry_recess.blend": "54f61d84e5b0c1a30399bb5de50dd79f9867f51b6b9e23d7283116642ffe209e",
+    "actual_attempt_r2_20261225T083157Z/01_dry_recess.png": "0a767c82213de2b91041e86a8154d661899b9dcfd41588c24579033e5a7ce332",
+    "actual_attempt_r2_20261225T083157Z/02_damp_no_water.blend": "1fc86d5136df0780ef2ff159acf4b847b57b7c70adef6ccd6aa3be379893de6d",
+    "actual_attempt_r2_20261225T083157Z/02_damp_no_water.png": "e3d2ed5a5ab5f3525903da77a9d2e86ce3de19cc3d918ea2f1a9ee31c86e36b7",
+    "actual_attempt_r2_20261225T083157Z/03_damp_and_water.blend": "bc2d5e97e06b911f52f5e2587bf505c484e72c06a5af022a60a78a207ac63831",
+    "actual_attempt_r2_20261225T083157Z/03_damp_and_water.png": "7818b4d1696fdaf331aad9a6cc03ceca1a6c6d5d5e7d296fbbada7c05d2c3c3c",
+    "actual_attempt_r2_20261225T083157Z/ACTUAL_FRAMES.json": "8fd5755611877dbe2a90338a403407f85989f4c594d917bfabdabafa1b87c1ff",
+    "actual_attempt_r2_20261225T083157Z/ACTUAL_SETUP.json": "c2d0e14008e6b135d1d4dec5d380f0838683331f488ef4b7b4eb3b51703ef5d4",
+    "road_wet_study.py": "400bb5ce16a6f7d6891740f831a0531ae86e937186903dbfc48132666b0a3f4d"
+  },
+  "source_receipt_sha256": "26c452d4682665a7ee266ee5d21fe8cfc705b91da2c1fa5b8887f9a5f5079d41",
+  "source_script_sha256": "626e46b23caf88b196cf7a9da497e1a058485c144a2c5f4e0eb1c4ad5df5bf42",
+  "state": "R3_SOURCE_ONLY_CONTINUOUS_SHALLOW_PROFILE_NOT_RENDERED_NOT_NATIVE_NOT_AAA"
+}
