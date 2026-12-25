@@ -1,0 +1,42 @@
+{
+  "state": "OVERCAST_DIAGNOSTIC_LIGHTING_IMPROVED_ART_REJECTED_NOT_AAA",
+  "actual_overcast_receipt_sha256": "3f3d870b62edd3cbee484036981ebe1f3d90dfbdbc1c04ea9ad26eb6818652df",
+  "exact_A_actual_receipt_sha256": "3b13c26d66e7662ca88234e15a1cec0f8424eab81b95c6698e726375befa5d28",
+  "exact_probe_run_receipt_sha256": "68aab4575d26162840e012cd3d05f2ad50cdbecdfddd0911570a07d3fd65f710",
+  "source_plan_sha256": "67f0a547cd6a6e26677370fe9025860b569fa6218b7bd582132360b577577a2d",
+  "source": "blender/dot_queue_out/bld_rowhouse/candidate_facade_alley_r7_overcast_B_source_r1b_negative/OVERCAST_B_DIAGNOSTIC",
+  "files": [
+    {
+      "file": "preview_r6_street_canyon_forward_1024_overcast_B.png",
+      "sha256": "9c6c12c9a19900d01c3b18340da779088331ae9db3e840b409a8b1a7105c7b06",
+      "bytes": 2145447,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "26b863cdec70b1d30a2fbbbeea4aa1d497830ad4ea1dfd6457a0fa8e3ab7b5da"
+    },
+    {
+      "file": "preview_r6_street_canyon_reverse_1024_overcast_B.png",
+      "sha256": "743849e0eed910b1d2a5ede753be11ca03d260cdef0bd6893121bba2396fde0e",
+      "bytes": 2145795,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "cfcedc0043e9ed7a4cf73fb216a4dcafe3ca2d7214f6aaecc702681a99380ac9"
+    },
+    {
+      "file": "preview_r6_T_corner_1024_overcast_B.png",
+      "sha256": "10c2d1c3fdd736df77b9012a99943b69271a7ed2c89e2cf8bfa99824adbce88d",
+      "bytes": 1956060,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "b657a6abc4e9024e4b4ded655a09e0f0831624022c9233bc88a4774fac1c34ef"
+    }
+  ],
+  "scope": "Three actual 1920x1080 true1K fixed-camera lighting-only diagnostic images, no native/full/AAA claim.",
+  "independent_critique_sha256": "eb38cb04b7d2bc7d549962c207c35733113b9cdc6b1bd4cda0985c6dc17200bc"
+}
