@@ -1,0 +1,77 @@
+{
+  "state": "REJECTED_NOT_AAA",
+  "scope": "Standalone painted-metal material coupon, not a building, not accepted canonical material",
+  "source_base_commit": "055c0c4976b1c2891ae146135bb74b68549ea595",
+  "job": "mat_painted_metal_panel_worn",
+  "round": "R2C",
+  "overall_score": 35,
+  "prior_score": 30,
+  "scores": {
+    "silhouette": 6,
+    "detail_density": 5,
+    "materials": 5,
+    "wear_and_story": 5,
+    "lighting": 4,
+    "theme_match": 6,
+    "reference_match": 4
+  },
+  "hard_fail": "Visible cloned damage in the continuous 4.4m material repeat (two 2.2m source periods in each axis) in both 2K and true1K actual diagnostic frames. The diagnostic was not copied; the fixed repeat alone cannot waive the failure.",
+  "actual_native_sha256": "e26303abc4208ef4badfe8b5cc42e57157004c5e48deaf27785df76d8ac0ee2e",
+  "actual_review_sha256": "579c556d04c8fe2629672ae748e624947f305321333deb72b5cfa59989ac6667",
+  "actual_compare_sha256": "93659437dbdc9d1148b9151c781e5956d59b7940cbebc1aaacc6937acbb72c69",
+  "independent_review_note_sha256": "5813d75cf5181e76bb81d77e5c3258ffd7c5b41797f09f663358e7696bab6430",
+  "independent_review_note_included": false,
+  "total_png_bytes": 9499970,
+  "files": [
+    {
+      "file": "preview_wide_2048.png",
+      "source_relative": "blender/dot_queue_out/mat_painted_metal_panel_worn/r2c_scan/REVIEW/preview_wide_2048.png",
+      "width": 1920,
+      "height": 1080,
+      "texture_resolution": 2048,
+      "bytes": 1869017,
+      "sha256": "8160a51bbc7a7fb74239148fa4192b60e44ff93d6688616277e2f3bf62929fac",
+      "actual_fixed_primary": true
+    },
+    {
+      "file": "preview_eye_2048.png",
+      "source_relative": "blender/dot_queue_out/mat_painted_metal_panel_worn/r2c_scan/REVIEW/preview_eye_2048.png",
+      "width": 1920,
+      "height": 1080,
+      "texture_resolution": 2048,
+      "bytes": 1922332,
+      "sha256": "37a33d475a0869a642dc7b8f38ccb4157e3fddd50729c2a637c7600aed4a8aea",
+      "actual_fixed_primary": true
+    },
+    {
+      "file": "preview_macro_2048.png",
+      "source_relative": "blender/dot_queue_out/mat_painted_metal_panel_worn/r2c_scan/REVIEW/preview_macro_2048.png",
+      "width": 1920,
+      "height": 1080,
+      "texture_resolution": 2048,
+      "bytes": 1699405,
+      "sha256": "cbdba1baf2c0721a02ae3bf990f4a403ae65b482f8dc5576116694da5c294ef3",
+      "actual_fixed_primary": true
+    },
+    {
+      "file": "preview_raking_2048.png",
+      "source_relative": "blender/dot_queue_out/mat_painted_metal_panel_worn/r2c_scan/REVIEW/preview_raking_2048.png",
+      "width": 1920,
+      "height": 1080,
+      "texture_resolution": 2048,
+      "bytes": 2098555,
+      "sha256": "47b75fddbf53bbc4293b077ff3a752dbb7964b35998bb0696472817136cfd355",
+      "actual_fixed_primary": true
+    },
+    {
+      "file": "preview_repeat_2048.png",
+      "source_relative": "blender/dot_queue_out/mat_painted_metal_panel_worn/r2c_scan/REVIEW/preview_repeat_2048.png",
+      "width": 1920,
+      "height": 1080,
+      "texture_resolution": 2048,
+      "bytes": 1910661,
+      "sha256": "52255a0df96acba4681f8f2d83c8bb2098ddaf76572e82cb9cc7136c33f3024c",
+      "actual_fixed_primary": true
+    }
+  ]
+}
