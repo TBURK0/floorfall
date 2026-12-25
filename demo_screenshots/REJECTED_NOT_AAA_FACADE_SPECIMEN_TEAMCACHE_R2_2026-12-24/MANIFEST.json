@@ -1,0 +1,182 @@
+{
+  "status": "REJECTED_NOT_AAA_INTERIM",
+  "source_evidence": [
+    {
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/INDEPENDENT_REVIEW_SPECIMEN_R1.md",
+      "sha256": "f1dcc76b591acb444d784d242e07439667591e409750e1e957a07364f6c4e0ba",
+      "bytes": 6788
+    },
+    {
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/ACTUAL_NATIVE.json",
+      "sha256": "0c1bb042b4aa0573fda654f9a85d114e581712530ee9a861438d0113084c3a0a",
+      "bytes": 78922
+    },
+    {
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/ACTUAL_PIXELS.json",
+      "sha256": "749cc98a35da78e86bbb7e006088868dece063dfeb812716ea8bdfffef903ae7",
+      "bytes": 10680
+    },
+    {
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/ACTUAL_REVIEW.json",
+      "sha256": "a423edb8f5f67fa81c4affde8e120124c077ee29c94f96bd40c891c0638b1630",
+      "bytes": 127585
+    },
+    {
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/ACTUAL_COMPARE.json",
+      "sha256": "de2127bad685f6a009c45a60559d973f85eb67ce16141d08053c0f46335e2d49",
+      "bytes": 3574
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/INDEPENDENT_REVIEW_R2.md",
+      "sha256": "f823917fbfb15adf080baa46fcbcfd63e88140c8bc69dfb91f56f6443374ccc7",
+      "bytes": 6571
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_ACTUAL_NATIVE_RECEIPT.json",
+      "sha256": "aec50451e3825b220ba813bf5c04cbeb9ea382572a9843eed1796e1772082d01",
+      "bytes": 636835
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_ACTUAL_REVIEW_RECEIPT.json",
+      "sha256": "3c30057351e3692eed3ac57a25cb3c5215f39dec99a81b8ec320b6d1014e3421",
+      "bytes": 163019
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_ACTUAL_COMPARE_RECEIPT.json",
+      "sha256": "e97701867118460542d8785731293159077af0fadcb4c92d53ad4c6332375f5c",
+      "bytes": 12811
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1_ACTUAL_MATERIAL_RECEIPT.json",
+      "sha256": "8cb9f8ddad4ef32f41d8f9075fab87897458431d2d7db68ec22130eae1a53a74",
+      "bytes": 13259
+    },
+    {
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_ACTUAL_MATERIAL_PIXEL_PROOF.json",
+      "sha256": "89dfba2c096a76ff6710b5ab7ea333eb24cf0f77b66a232c4c95d4b9c00c674b",
+      "bytes": 41853
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "facade_specimen/preview_street_2048.png",
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_street_2048.png",
+      "sha256": "41a3032590238c71f24b6dd18d2bb9ac86b90fd9c926b6b23ecb760a87b5f8eb",
+      "bytes": 2053704,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_street_2048.frame.json",
+      "frame_receipt_sha256": "3b136eb73ba60d217daca3fb5b01f537b4f33249f8c7c00e365f19791f45e84c"
+    },
+    {
+      "path": "facade_specimen/preview_elevated_2048.png",
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_elevated_2048.png",
+      "sha256": "0af436f91d600a289be816927868d5c06942816314d4082fa5b0e782435738e1",
+      "bytes": 1974211,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_elevated_2048.frame.json",
+      "frame_receipt_sha256": "87f545ccb9e03a7ec3b1d2607960e196075142093a35456494e9075340253c7b"
+    },
+    {
+      "path": "facade_specimen/preview_portal_2048.png",
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_portal_2048.png",
+      "sha256": "1e88c18f3d891311b2239a7e958e2f0b02024c15880d79c40098d2a48a84c894",
+      "bytes": 1942280,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_portal_2048.frame.json",
+      "frame_receipt_sha256": "2e8ca1c24acb7b95aee063aa7c0ac72813ba9d592ebb43927cc9a2c8a29ee518"
+    },
+    {
+      "path": "facade_specimen/preview_window_2048.png",
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_window_2048.png",
+      "sha256": "477181d70151728e50699f3f249c88ee587e521690c74268694e7f946d40c848",
+      "bytes": 2477502,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_window_2048.frame.json",
+      "frame_receipt_sha256": "842ce607c62cd2fdcb29ee78992b94a5bed371db27b513c03b822e4ba20ccd08"
+    },
+    {
+      "path": "facade_specimen/preview_material_2048.png",
+      "origin": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_material_2048.png",
+      "sha256": "76fada5ad65e2603fbdbccddf6f63865678ced45ac1c57e1ec6459c964807141",
+      "bytes": 2217263,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/bld_rowhouse/candidate_facade_specimen_r1b_strict/REVIEW/preview_material_2048.frame.json",
+      "frame_receipt_sha256": "0c58b50eaf91f0a7e42070353b42da1a2c1c28818c3b5b5e91bb60eaac8d3170"
+    },
+    {
+      "path": "team_cache/preview_r1_team_cache_eye_2k.png",
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_eye_2k.png",
+      "sha256": "8777c5ac2e9e4b01978b2fe3c570bfbc8e223111ef436dc1ca7aaa664b6b78fd",
+      "bytes": 1994879,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_eye_2k.frame.json",
+      "frame_receipt_sha256": "e187f162033fe3728347e78f1a993aac11d35ec2cde345c50dfe0f79566bbce5"
+    },
+    {
+      "path": "team_cache/preview_r1_team_cache_full_2k.png",
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_full_2k.png",
+      "sha256": "e3624ede031d588f22359a3059967adeb11fb382c58ac6ff73eff2aa3abaad3c",
+      "bytes": 1780716,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_full_2k.frame.json",
+      "frame_receipt_sha256": "8478793698e83bfb002c3c21f32f1fee0d7909313c8b1d52f433388ba594d903"
+    },
+    {
+      "path": "team_cache/preview_r1_team_cache_macro_2k.png",
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_macro_2k.png",
+      "sha256": "32f776bd4079b2f29ef6d40a440f2a10cff6e45488e346e830a801b3239543ad",
+      "bytes": 1708958,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_macro_2k.frame.json",
+      "frame_receipt_sha256": "f15e0dd3c1c97910b3821291ccc5e9127369966696430ea5fd272c71e9798431"
+    },
+    {
+      "path": "team_cache/preview_r1_team_cache_rear_2k.png",
+      "origin": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_rear_2k.png",
+      "sha256": "41f25ce63aef33f9f68f8c8db263c67ff39c89c345e24cfa3a24a4be887b126c",
+      "bytes": 1762670,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "texture_resolution": 2048,
+      "frame_receipt": "blender/dot_queue_out/prop_game_station_team_cache/candidate_team_cache_r2c_frames/R1B_QUALITY_1920/preview_r1_team_cache_rear_2k.frame.json",
+      "frame_receipt_sha256": "2d50198f22a0d2fe633b672d2ef99f22d387d28cb8b989cbb6244847efef67cd"
+    }
+  ],
+  "screenshot_count": 9,
+  "screenshot_bytes": 17912183,
+  "previous_private_main": "023d375e04c1e5d8eff9eb284e8bdd673ff5917c"
+}
