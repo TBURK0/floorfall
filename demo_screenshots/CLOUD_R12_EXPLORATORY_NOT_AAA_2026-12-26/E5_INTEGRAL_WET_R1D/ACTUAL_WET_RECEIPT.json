@@ -1,0 +1,93 @@
+{
+  "all_original_pinned_inputs_and_copy_preserved": true,
+  "dry_damp_diagnostic_controls_not_rendered": true,
+  "editable_sha256": "1bad8ae2aa27a20cb3ace0b70e751716956443a1fd283489edaf4e1960c56ef2",
+  "exact_E5_final_receipt_sha256": "305ab430df67ca3d42c47b641f4e1499439d0f7f0da4d03b5b3c24183ce50c82",
+  "exact_E5_independent_decoder_sha256": "1d162622c60446b15ea13c97d89172093f3d7261942108bde4331c36f0362578",
+  "exact_E5_original_model_sha256": "011e352559590311172990c73b650dbc9755368da2f58456e0c0a55148188dba",
+  "frames": {
+    "STREET_FIXED_WET.png": {
+      "bytes": 3976899,
+      "camera": "Street eye",
+      "condition": "water",
+      "crc_chunks": 501,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_seconds": 307.3056078660011,
+      "lens": 27.0,
+      "matrix": [
+        [
+          0.3183838725090027,
+          -0.13680382072925568,
+          -0.9380385875701904,
+          -6.849999904632568
+        ],
+        [
+          -0.9479618668556213,
+          -0.045947134494781494,
+          -0.31505101919174194,
+          -3.299999952316284
+        ],
+        [
+          -4.01105992864359e-09,
+          0.9895319938659668,
+          -0.14431363344192505,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mode": "RGB8",
+      "sha256": "aa01376f9995e79508dc3ba45e5a9fc14c4329f135bbec3c82e5934b722c3b62"
+    },
+    "WET_DETAIL.png": {
+      "bytes": 4124169,
+      "camera": "E7 actual measured gutter-rut lowpoint",
+      "condition": "water",
+      "crc_chunks": 519,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_seconds": 284.97346116300105,
+      "lens": 27.0,
+      "matrix": [
+        [
+          0.7511649131774902,
+          -0.38058963418006897,
+          0.5393540859222412,
+          5.599999904632568
+        ],
+        [
+          0.6601146459579468,
+          0.43308475613594055,
+          -0.6137477159500122,
+          -3.299999952316284
+        ],
+        [
+          -3.532895931357416e-08,
+          0.8170612454414368,
+          0.5765508413314819,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mode": "RGB8",
+      "sha256": "7909fa5c9147733efe10f62c9bd772a45d5609af7d7809b45a9b5626de77ec78"
+    }
+  },
+  "preflight_sha256": "e5e41847f3d2522c93eae430979bcfb3e5841f4f050b32e56cafc6f09567c977",
+  "source_run_plan_sha256": "366d264a9582d50b2dbc227a63d713bed3642575b924f00931e3ea839ad48e7f",
+  "state": "ACTUAL_E5_INTEGRAL_GUTTER_TWO_WATER_VIEWS_NOT_NATIVE_NOT_ART"
+}
