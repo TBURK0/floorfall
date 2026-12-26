@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_facade_E5_R1B/e5_actual.py", line 168, in <module>
+    ground_before=grounds()
+  File "/workspace/shared/floorfall_cloud_r12_facade_E5_R1B/e5_actual.py", line 162, in grounds
+    hit=first_clear((x,y,.28),(0,0,-1),.65);assert hit is not None,(label,x,y);z=hit[1][2];assert -.25<z<.25,(label,hit)
+                                                                                                  ^^^^^^^^^^
+AssertionError: ('Approach eye', ['E2 wide replacement east integral road', [8.0, -3.4000000953674316, -0.25]])
+
+Error: script failed, file: '/workspace/shared/floorfall_cloud_r12_facade_E5_R1B/e5_actual.py', exiting.
+Blender 4.3.2
+Read blend: "/workspace/shared/floorfall_cloud_r12_facade_E5_R1B/E4_EXACT_INPUT.blend"
+
+Blender quit
