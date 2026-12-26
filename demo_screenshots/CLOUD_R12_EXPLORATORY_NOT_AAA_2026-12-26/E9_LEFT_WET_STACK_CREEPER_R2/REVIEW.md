@@ -1,0 +1,2 @@
+# Actual corrected creeper + stack (not AAA)
+Genuine fixed image of the existing left facade, real wet road, grounded stack and corrected rooted right creeper. 91 inserted meshes/41 leaves; actual 9.408 mm clearance from old anchor, all previous 73 stack/51 left/2394 ground and 320 wet controls retained. The creeper is only 28×54 px projected and almost hidden by the architecture; technical success, not meaningful broad overgrowth or art approval. PNG SHA256 4691e97761f86c72f27ce31e17f06c5574784c623406a416bd2436c897c773f4.
