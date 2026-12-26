@@ -1,0 +1,40 @@
+{
+  "state": "INDEPENDENT_THREE_ACTUAL_RGB8_FRAME_DECODE_NOT_ART",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "450eccebc19c0f001e1d3b72433d2916da95786c1aea2953dcb57720e86bc59a",
+  "frames": {
+    "ROOF_FIXED.png": {
+      "sha256": "c167cc3d20ea9711e102b99f2b1080b25294ba83c7cce107bedaa639dd10f19e",
+      "decoded_rgb_sha256": "19993a672336bdbb03db4e061b44591ffed53aefb5223c683d442e4111db8664",
+      "bytes": 3256287,
+      "crc_chunks": 413,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "WHOLE_FIT.png": {
+      "sha256": "242e50820de578ff99c7f8845b696397301eda5840a4fee4aab472b0c7bd1e06",
+      "decoded_rgb_sha256": "4e2eb4c1e76840a0a2e2baf82d95c40d5d6c235478b9eb43c7f18b2ed125e52f",
+      "bytes": 2430809,
+      "crc_chunks": 313,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "STREET_FIXED.png": {
+      "sha256": "ac054f27910471b4951f8054792d2c5a0acbde4d88e25482db31b48e0522450f",
+      "decoded_rgb_sha256": "d003cc2606da54401b016e84253eb43d2cbd933938c54b0e492bd83aac65989c",
+      "bytes": 3976566,
+      "crc_chunks": 501,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    }
+  }
+}

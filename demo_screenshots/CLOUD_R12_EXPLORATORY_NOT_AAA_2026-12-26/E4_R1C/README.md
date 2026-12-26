@@ -1,0 +1,2 @@
+# E4 R1C exploratory model, NOT AAA
+Three genuine 1920×1080 Blender frames and independent RGB decode. Independent art verdict REJECT 33/70; roof now has locally distinct annexes and equipment, but street virtually unchanged. Editable private Library backup: Floorfall_E4_Roof_Signatures_Editable.zip, 19,713,252 bytes, SHA256 686d660afd75e1fbd59d5737af88a75b9847226bc85f2fc447e3450a6a75a684. This is not a Roblox-native or accepted queue model. E5 targets the eye-level street next.

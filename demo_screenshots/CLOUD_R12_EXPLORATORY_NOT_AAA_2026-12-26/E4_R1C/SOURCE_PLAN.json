@@ -1,0 +1,319 @@
+{
+  "state": "SOURCE_ONLY_E4_EXACT_CORRECTED_E3_COPY_NOT_LAUNCHED",
+  "inputs": {
+    "floorfall_cloud_r12_facade_E2H_R1B/facade_r12E2H.blend": {
+      "sha256": "e536a54c0415bf6557b6c2ac6693820b323a8f9ba6f97456a29e732a2c16e732",
+      "bytes": 53150736
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/ACTUAL_E2H_RECEIPT.json": {
+      "sha256": "cbf3ee11f4cfa5ca6c8d056d1c3847be1bdfce8efc51c92cb6af95a696c183d8",
+      "bytes": 3232
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/PREFLIGHT_ACTUAL.json": {
+      "sha256": "79f30332f22fceaddf1c3c96da579f51a24cb15b24a1a71fe31b915c581691ec",
+      "bytes": 261528
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/retrofit_exact.py": {
+      "sha256": "909a90c3c67a0ec446f948f735a6ec4468a6920f9af20b104305f3ced98f9752",
+      "bytes": 38262
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/SOURCE_PLAN.json": {
+      "sha256": "15e71c69fa754465a2baaff7ee1d246e08f978f47f061ad9e8f423dc0c834a3d",
+      "bytes": 7715
+    },
+    "floorfall_cloud_r12_facade_E2F/facade_r12E2F.blend": {
+      "sha256": "9e37075f0a1d1fe2c552ffe329b315d2de936853a3b54aa407f24aa82d620efa",
+      "bytes": 51991424
+    },
+    "floorfall_cloud_r12_facade_E2F/build_facade_E2F.py": {
+      "sha256": "099c8d18012634c23c7262a952af999ef9391b8911e3991e5a9a3f34f90dae77",
+      "bytes": 108083
+    },
+    "floorfall_cloud_r12_facade_E2F/SCAN_BINDING_RECEIPT.json": {
+      "sha256": "7d523d5bf81c63bc921d81f9e79c8eea86cd58a9f1c1cfe54cd7e54aaf61b322",
+      "bytes": 506186
+    },
+    "floorfall_cloud_r12_facade_E2F/IVY_BINDING_RECEIPT.json": {
+      "sha256": "f25b25b4526fa7812c521960f961f7c37e2a49bc65e54122c6bf1d50854cf30d",
+      "bytes": 2575
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1/macro_actual.py": {
+      "sha256": "40d157016538ca791a485de3f9261eb66fac09abf9751f74f14262eec7ad316b",
+      "bytes": 24447
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1/SOURCE_PLAN.json": {
+      "sha256": "ac4fdc3286284c97ba9b0ac3042a799458d74fd3bab3d01de655b465a1101598",
+      "bytes": 7311
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1/launch_exact.sh": {
+      "sha256": "6ca12f794dad881cccebaaa7fcaea7481b26d719f78065f9d62870f6a23f8490",
+      "bytes": 2152
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1/INTERRUPTED_KNOWN_EXTERNAL_BVH_COORDINATE_HOLD.json": {
+      "sha256": "aa5c1cad802a3825372ad4be773ea9f500c573969553cb876c5d22044c5a7cf1",
+      "bytes": 614
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1/render_actual.log": {
+      "sha256": "da4d2d4723ee8baa6e30e3a24a8b8cd1424d3881c34b78f951428d7c1a21f232",
+      "bytes": 56
+    },
+    "floorfall_cloud_r12_facade_E2F/WET_BINDING_RECEIPT.json": {
+      "sha256": "bde801b31303fe76e00c32aea7214201f93636575239323c55992bae5d23a7eb",
+      "bytes": 1030409
+    },
+    "floorfall_cloud_r12_facade_E2G/ACTUAL_EXPLORATORY_RECEIPT.json": {
+      "sha256": "a53f0eaab88c86f07140b925de0623c2893a57042f7fd55444893d835053bbff",
+      "bytes": 2600
+    },
+    "floorfall_cloud_r12_facade_E2G/recover_exact.py": {
+      "sha256": "1e0865834b674430797a10ee845d92876b774f74fdf5de6300d7d13a1616aece",
+      "bytes": 14141
+    },
+    "floorfall_cloud_r12_macro_art_peer_dec26/GROUPED_R4_INDEPENDENT_AUDIT.json": {
+      "sha256": "5e741ba57526a4db48f7e0680c2866b8cfd38535b644f6ac2ee769b9ce35362b",
+      "bytes": 4004
+    },
+    "floorfall_cloud_r12_macro_art_peer_dec26/GROUPED_R4_INDEPENDENT_SEATS_UV.json": {
+      "sha256": "896402213219c73c57881195b2a7d982883cfa9aa186ad747057a59a1eb6eea8",
+      "bytes": 888
+    },
+    "floorfall_cloud_r12_macro_megablock_source/megablock_r2.py": {
+      "sha256": "7e330e394a0f82b06916bb89c80a090995446cccfe75abdac42bb44981c7ae15",
+      "bytes": 40372
+    },
+    "floorfall_cloud_r12_macro_megablock_source/SOURCE_PREFLIGHT_R2.json": {
+      "sha256": "2c3ec28e6f3f7f62ed46c87923c310927c70e5a425db954608c2c66dfcef9767",
+      "bytes": 78163
+    },
+    "floorfall_cloud_r12_macro_megablock_source/grouped_macro_mesh_r4.py": {
+      "sha256": "185dfcba9c1cbfccb2de35b51599151eaf86f20e408b481d0a108c719cc0057a",
+      "bytes": 38371
+    },
+    "floorfall_cloud_r12_macro_megablock_source/GROUPED_PREFLIGHT_R4.json": {
+      "sha256": "7d94e01cf2d7211492a91fb05a3653b2b0351eaacd5293c1f70da72df7818fe6",
+      "bytes": 23294133
+    },
+    "floorfall_cloud_r12_macro_projection_peer/INDEPENDENT_PROJECTION_AND_ROUTE_AUDIT.json": {
+      "sha256": "7d5261c7fda0d85e8de7d982c9c6af02000707fa60f9ec9c43d08b2e94679cb9",
+      "bytes": 55572
+    },
+    "floorfall_cloud_r12_roof_signature_kits_R1/roof_kits.py": {
+      "sha256": "b1dd4f7b62b6af8854b3b3ca19146ca23f183a4a178b03c1853300387ef99ded",
+      "bytes": 26782
+    },
+    "floorfall_cloud_r12_roof_signature_kits_R1/SOURCE_PROOF.json": {
+      "sha256": "928571af287361ff6946b257be00ca2e99d1ef97681c4eb713ca0ec872273618",
+      "bytes": 171203
+    },
+    "floorfall_cloud_r12_roof_signature_kits_R1/FROZEN_WORLD.json": {
+      "sha256": "911e283608361bed80641a0d08711316b240f9a1a86365661905b49e2d6d158e",
+      "bytes": 354321
+    },
+    "floorfall_cloud_r12_wet_street_E2_adapter_R1B/wet_street_E2_adapter.py": {
+      "sha256": "5a12603d2aa225bcb89b7ef745722f6dd1224915430eba3865010474c918a596",
+      "bytes": 4384
+    },
+    "floorfall_cloud_r12_wet_street_E2_adapter_R1B/SOURCE_RECEIPT.json": {
+      "sha256": "e4fb67fdb21fe7c8b3d881170f37d0495a8da5f19aaa9e19be87cfcb53b98732",
+      "bytes": 40524
+    },
+    "floorfall_cloud_r12_macro_megablock_source/macro_material_adapter.py": {
+      "sha256": "222d6a0c1ee317f7e7f89494af4dcbb80c74650f731d809cf84b082cadfec41e",
+      "bytes": 21022
+    },
+    "floorfall_cloud_r12_macro_megablock_source/MACRO_MATERIAL_PLAN.json": {
+      "sha256": "ab62f1e55414474ef982e72e013accbad6c093f9e2efddca925aeb1847e83346",
+      "bytes": 491304
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/STREET_SHOPFRONTS.png": {
+      "sha256": "a57b1e9de7280799b5056d222c7e907909a9db62a373bd3e9a933796cc284ae7",
+      "bytes": 4005766
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/BAY0_CLOSE.png": {
+      "sha256": "367772e6728c7bd630a0a06e34203d9e696265d3abc61866b8c72a29278c1b87",
+      "bytes": 3549204
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/BAY2_CLOSE.png": {
+      "sha256": "68f3d6ddd0ff22f6d365f4daad357434a2b5eeadae79cee6cddacf5dd61d46c8",
+      "bytes": 3664055
+    },
+    "floorfall_cloud_r12_facade_E2F/street_eye.png": {
+      "sha256": "3d9cb26f9d7288d97b01ac1dbeb7de9986ae3ece90f2e57bf14ce723096dd870",
+      "bytes": 3986676
+    },
+    "floorfall_cloud_r12_facade_E2G/street_eye_dry.png": {
+      "sha256": "2bc1d5e2b5851e26965fc0679e6c417fbfec694fc81c0c67200cc9a9411b8430",
+      "bytes": 3974452
+    },
+    "floorfall_cloud_r12_facade_E2G/street_eye_damp.png": {
+      "sha256": "da021a78bf65d9d519ce317c3d64f2513edcea2f333ff3892d89855067fdd3f9",
+      "bytes": 3975022
+    },
+    "floorfall_cloud_r12_facade_E2G/roof_macro.png": {
+      "sha256": "d26148cdabf8aa113777d3d10c8eef3e7c7dcc4d28252e9564730ef53d8a740f",
+      "bytes": 2744534
+    },
+    "floorfall_cloud_r12_facade_E2G/secondary_court_macro.png": {
+      "sha256": "5e6eb9e5bfb5e99f1f724d7817012f4a2d43451954b7f6d32a30a87f1b748002",
+      "bytes": 2513106
+    },
+    "floorfall_cloud_r12_facade_E4_R1B/ACTUAL_R1B_SOURCE_PATH_DRIFT_FAILURE.json": {
+      "sha256": "0e7f5d0731221a39c82107f94da9b03d14b0e323b92373f8ef592648d0b134e5",
+      "bytes": 873
+    },
+    "floorfall_cloud_r12_facade_E4_R1B/render_actual.log": {
+      "sha256": "f3cf2ac5324ad0b8f910cfb411e70fd58f3a9e91639c3d4a86164c37a55e04a2",
+      "bytes": 705
+    },
+    "floorfall_cloud_r12_facade_E4_R1B/e4_actual.py": {
+      "sha256": "7c763baead3f9a842f87bc46f2815fd157b072bb6b22a11e12efced45f1a0c60",
+      "bytes": 18568
+    },
+    "floorfall_cloud_r12_facade_E4_R1B/SOURCE_PLAN.json": {
+      "sha256": "58bcfe2fa894dd937a88d7fcad2a168a2425e3e649af0ef3072ba8e1cbd51f53",
+      "bytes": 13472
+    },
+    "floorfall_cloud_r12_facade_E4_R1B/launch_exact.sh": {
+      "sha256": "3e39be2b0b8148b77e412b848e6953d68676bf04689e00cb37363ff8a6ff9fe6",
+      "bytes": 2039
+    },
+    "floorfall_cloud_r12_facade_E4_R1/ACTUAL_R1_POST_ROUTE_REPRESENTATION_FAILURE.json": {
+      "sha256": "585a170fb050f103c5be3d44c0b7bab2279060949a87fbb429cf02bd935c1dd2",
+      "bytes": 1012
+    },
+    "floorfall_cloud_r12_facade_E4_R1/render_actual.log": {
+      "sha256": "4cb5b8fc2acc3de88dd00e8239b22e0418797eaafc49eef570a2bce80d8e7004",
+      "bytes": 655
+    },
+    "floorfall_cloud_r12_facade_E4_R1/e4_actual.py": {
+      "sha256": "e904c77d227da207df07aa449a3fffd3eb595046c211def509d2cf34dfed1a75",
+      "bytes": 18445
+    },
+    "floorfall_cloud_r12_facade_E4_R1/SOURCE_PLAN.json": {
+      "sha256": "6a8786a212aae2029e30bfaebb0983ba2905f92f386dfe101323611e88913713",
+      "bytes": 12589
+    },
+    "floorfall_cloud_r12_facade_E4_R1/launch_exact.sh": {
+      "sha256": "dc1cb561c36efb22dda47dc4141b28034270119b9a557bf12fa4d2b15c94b186",
+      "bytes": 2037
+    },
+    "floorfall_cloud_r12_facade_E3_fullfit_clip_R1/facade_r12E3_fullfit_clip_corrected.blend": {
+      "sha256": "21192ab21e0135409a1e77d25daae08f6f725666dde2bb2a04f2e058e834f1eb",
+      "bytes": 128819080
+    },
+    "floorfall_cloud_r12_facade_E3_fullfit_clip_R1/ACTUAL_CLIP_PREFLIGHT.json": {
+      "sha256": "61b7e6902b72df5a9f4ba759fe99bd1c68360649ff991d1b183504e70652bdff",
+      "bytes": 360950
+    },
+    "floorfall_cloud_r12_facade_E3_fullfit_clip_R1/ACTUAL_CLIP_FINAL_RECEIPT.json": {
+      "sha256": "828a16fb9205a0d638dcbc3c1a7433dd8d7c94258260f724ea69c29daf505adf",
+      "bytes": 586
+    },
+    "floorfall_cloud_r12_facade_E3_fullfit_clip_R1/INDEPENDENT_DECODE_RECEIPT.json": {
+      "sha256": "ccb98ac7adfafeda9da2f3af16e14183fbc7b02c2a538d6fb20140fb24e3d02b",
+      "bytes": 507
+    },
+    "floorfall_cloud_r12_facade_E3_fullfit_clip_R1/WHOLE_FIT_CORRECTED.png": {
+      "sha256": "d71c631abeef5db7cce1f4e228518fb219ca29688804477d8927152177452f57",
+      "bytes": 2426352
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ACTUAL_MACRO_PREFLIGHT.json": {
+      "sha256": "3f31b0cd85810c1bcc6ad4e6b972c7a62a3504f3bee29d4038b7dbab1f7016c3",
+      "bytes": 2405520
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ACTUAL_E3_RECEIPT.json": {
+      "sha256": "f827c80195978a722ab5bd57a68f6a615dde73dddf7c63be5964b08732a8cfad",
+      "bytes": 2911
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/INDEPENDENT_FRAME_DECODE_RECEIPT.json": {
+      "sha256": "244ef66aa5449168a72e1e3f026c7753febe853e0662ca786579fa935fc0efea",
+      "bytes": 1227
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/architecture_r2.py": {
+      "sha256": "16156e435880fa42cf6df111bcf8cae0c7d1bb3b5d5e205d110f834ec22991c4",
+      "bytes": 8827
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/SOURCE_PROOF_R2.json": {
+      "sha256": "81bd96211153ef7f8833ba8ab7d5250d3a1c834fbebbd988401b37f5b286b95a",
+      "bytes": 62411
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/SAT_COPLANAR_R2.json": {
+      "sha256": "7760c0d47d80c31d79862f0edca328e8d1287320c849aa1603605ce05c67177a",
+      "bytes": 9288
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/adapter_r2b.py": {
+      "sha256": "0415847ab05d3f91885ce0746285cc7a5e61938e515afd6eaed106cad0011676",
+      "bytes": 14206
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/MATERIAL_PLAN_R2.json": {
+      "sha256": "85cf51753358a28de4a8920a465009d8796b60fd7e52994f8e331a18161f127f",
+      "bytes": 25269
+    },
+    "floorfall_cloud_r12_macro_next_story_R2_source/CROSS_ROUTE_R2.json": {
+      "sha256": "b9149bfc3aab6118cd085cb62d80a122b743a8c819cabe971d39feaf39690b0e",
+      "bytes": 795
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/roof_ensembles.py": {
+      "sha256": "b9e5c96482d8fd98253e2024fb92cd50eb9a9389db8cdd1e3bfabbad20c71c08",
+      "bytes": 23552
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/SOURCE_PROOF.json": {
+      "sha256": "0c2e8d2b1e5d36a14b72028e4f01bce2e9631fd3b6c4a82fecc8ad3527933afa",
+      "bytes": 359402
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/FROZEN_WORLD.json": {
+      "sha256": "739820dbb09a755f8a3a9d0079a579ad6fcaa7fb71a5e9968a52ede5a5640e92",
+      "bytes": 2129635
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/REPLACEMENT_FILTER.py": {
+      "sha256": "5807ec117637ea5a39408ffebe53b58f693e2f1493d3acdc7f3ba92702ec4e02",
+      "bytes": 5095
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/REPLACEMENT_PLAN.json": {
+      "sha256": "65018d8678f52ec062a8acbc823af7611d6bdc425457fb56b522e809459c552f",
+      "bytes": 859110
+    },
+    "floorfall_cloud_r12_roof_ensembles_E4_R1/RETAINED_FROZEN.json": {
+      "sha256": "04d18ba1c7911b48db1001f68ea15f39e7a290bc78af20222c178f179bd62beb",
+      "bytes": 4170456
+    },
+    "floorfall_cloud_r12_facade_E4_R1/selective_roof_slice.py": {
+      "sha256": "847d9cb65de5a8037e9aac54b78d90d6ddb225e60ded925312377c6c91688ed5",
+      "bytes": 15365
+    },
+    "floorfall_cloud_r12_facade_E4_R1/SELECTIVE_SLICE_SOURCE_PROOF.json": {
+      "sha256": "b504052c4e46b4845e0d1adb8a054c7e11a170965ca19e03b5db5b6114ae5437",
+      "bytes": 20317
+    },
+    "floorfall_cloud_r12_facade_E4_R1/roof_ensemble_adapter.py": {
+      "sha256": "f7e09c1498700ea56b0917db67fc6ff8022baa8befe75ccaf5e9a82170f22693",
+      "bytes": 23549
+    },
+    "floorfall_cloud_r12_facade_E4_R1/ROOF_ENSEMBLE_MATERIAL_PLAN.json": {
+      "sha256": "f71079fbf56e774e3e72d6993aa35042391ebc1c9caa46a68d00f2de53b14070",
+      "bytes": 239687
+    }
+  },
+  "driver": {
+    "sha256": "103a1586a689d11164a9854a5bb775f52f56f15ae241bb66eab70985c622db4b",
+    "bytes": 18662
+  },
+  "decoder": {
+    "sha256": "d14aa6dc94e9a8ae17137c5b59fd84db8a2df9d99c1be79edda882fca6cb962f",
+    "bytes": 1784
+  },
+  "planned_outputs": [
+    "ACTUAL_E4_PREFLIGHT.json",
+    "facade_r12E4.blend",
+    "ROOF_FIXED.png",
+    "ROOF_FIXED.png.frame.json",
+    "WHOLE_FIT.png",
+    "WHOLE_FIT.png.frame.json",
+    "STREET_FIXED.png",
+    "STREET_FIXED.png.frame.json",
+    "ACTUAL_E4_RECEIPT.json",
+    "INDEPENDENT_FRAME_DECODE_RECEIPT.json",
+    "decode.log"
+  ],
+  "scope": "Exact corrected E3 copy. Rear industrial architecture37 add first; exact70 roof patches remove via9 all-target and11 mixed retained slices; new roof167. Old scene/light/material/cameras and route/real wet optics verified. CPU4 root slot fresh\u22656GiB/disk\u22658GiB. Three genuine 1920 views. No art/native claim."
+}

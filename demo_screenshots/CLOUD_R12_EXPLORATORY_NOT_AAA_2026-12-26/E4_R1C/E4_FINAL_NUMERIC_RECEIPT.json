@@ -1,0 +1,485 @@
+{
+  "scope": "Independent literal matched rendered RGB, source projected masks are geometric coverage upper bounds (occlusion unknown), source arch conservative per part bbox union, not semantic visibility segmentation or art approval.",
+  "E4_preflight_sha256": "3f71f802ea92c2de02285de9b28f5cfb10e07a7c220101c307f1b6cbd735a1b3",
+  "E4_editable_sha256": "672f61bb668642decc339969287fc50b0cbc7c4cb18cdd34441eb91561997638",
+  "actual_architecture_visible_triangle_center_samples": {
+    "E4 lodging rear utility": 314,
+    "E4 workshop patch panels": 291
+  },
+  "frames": {
+    "roof": {
+      "old": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E3_macro_R1B/ROOF_FIXED.png",
+        "sha256": "41a93d39b5eeb234b6d41faea2b1858742e74a3addeed979e08331171e156196",
+        "bytes": 3246150,
+        "crc_chunks": 412,
+        "decoded_RGB_sha256": "c56054ac4eabf3300075e36160141db112f56e0d646b3f95a3dd8517e28ef70a"
+      },
+      "new": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E4_R1C/ROOF_FIXED.png",
+        "sha256": "c167cc3d20ea9711e102b99f2b1080b25294ba83c7cce107bedaa639dd10f19e",
+        "bytes": 3256287,
+        "crc_chunks": 413,
+        "decoded_RGB_sha256": "19993a672336bdbb03db4e061b44591ffed53aefb5223c683d442e4111db8664"
+      },
+      "source_projection_ROI": {
+        "annex_source_projected_triangles": {
+          "pixels": 33722,
+          "frame_pct": 1.6262538580246912,
+          "bbox_px": [
+            246,
+            785,
+            524,
+            1009
+          ],
+          "mean_abs_RGB": 50.93647075104284,
+          "max_channel_delta_gt2_pct": 99.97331119150704,
+          "max_channel_delta_gt16_pct": 91.47144297491252,
+          "changed_pixels_gt16": 30846,
+          "median_luma_before_after": [
+            158.0,
+            116.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.06820473281537276,
+            1.0319672617282485
+          ]
+        },
+        "plant_source_projected_triangles": {
+          "pixels": 13562,
+          "frame_pct": 0.6540316358024691,
+          "bbox_px": [
+            132,
+            598,
+            359,
+            752
+          ],
+          "mean_abs_RGB": 57.87708302610235,
+          "max_channel_delta_gt2_pct": 99.96313228137443,
+          "max_channel_delta_gt16_pct": 97.42663323993511,
+          "changed_pixels_gt16": 13213,
+          "median_luma_before_after": [
+            158.0,
+            98.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0073735437251142896
+          ]
+        },
+        "E4 lodging rear utility_conservative_source_bbox_union": {
+          "pixels": 11091,
+          "frame_pct": 0.5348668981481481,
+          "bbox_px": [
+            1422,
+            520,
+            1477,
+            763
+          ],
+          "mean_abs_RGB": 11.279115198509302,
+          "max_channel_delta_gt2_pct": 23.2260391308268,
+          "max_channel_delta_gt16_pct": 16.130195654133985,
+          "changed_pixels_gt16": 1789,
+          "median_luma_before_after": [
+            125.0,
+            90.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.19835902984401765,
+            0.23442430799747543
+          ]
+        },
+        "E4 workshop patch panels_conservative_source_bbox_union": {
+          "pixels": 5371,
+          "frame_pct": 0.2590181327160494,
+          "bbox_px": [
+            1340,
+            627,
+            1436,
+            751
+          ],
+          "mean_abs_RGB": 11.473840997951964,
+          "max_channel_delta_gt2_pct": 47.25377024762614,
+          "max_channel_delta_gt16_pct": 23.906162725749393,
+          "changed_pixels_gt16": 1284,
+          "median_luma_before_after": [
+            133.0,
+            122.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.05585552038726494,
+            0.05585552038726494
+          ]
+        },
+        "all_source_projection_union": {
+          "pixels": 63554,
+          "frame_pct": 3.064911265432099,
+          "bbox_px": [
+            132,
+            520,
+            1477,
+            1009
+          ],
+          "mean_abs_RGB": 42.278298769550304,
+          "max_channel_delta_gt2_pct": 82.24501998300657,
+          "max_channel_delta_gt16_pct": 74.07244233250464,
+          "changed_pixels_gt16": 47076,
+          "median_luma_before_after": [
+            153.0,
+            110.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.07552632407086887,
+            0.5947698020580924
+          ]
+        },
+        "outside_source_projection_union": {
+          "pixels": 2010046,
+          "frame_pct": 96.9350887345679,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 0.4763818008808422,
+          "max_channel_delta_gt2_pct": 4.288707820617041,
+          "max_channel_delta_gt16_pct": 0.6535671322944848,
+          "changed_pixels_gt16": 13137,
+          "median_luma_before_after": [
+            138.0,
+            138.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.45148220488486335,
+            0.4554124631973596
+          ]
+        },
+        "whole_frame": {
+          "pixels": 2073600,
+          "frame_pct": 100.0,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 1.7575734632201645,
+          "max_channel_delta_gt2_pct": 6.677999614197532,
+          "max_channel_delta_gt16_pct": 2.903790509259259,
+          "changed_pixels_gt16": 60213,
+          "median_luma_before_after": [
+            139.0,
+            136.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.43995949074074076,
+            0.45968364197530864
+          ]
+        },
+        "source_new_projection_outside_E3_manual_arch_envelope": {
+          "pixels": 722,
+          "frame_pct": 0.034818672839506175,
+          "bbox_px": [
+            437,
+            793,
+            504,
+            826
+          ],
+          "mean_abs_RGB": 15.153739612188366,
+          "max_channel_delta_gt2_pct": 100.0,
+          "max_channel_delta_gt16_pct": 55.54016620498615,
+          "changed_pixels_gt16": 401,
+          "median_luma_before_after": [
+            122.0,
+            127.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0
+          ]
+        },
+        "annex_source_projected_triangles_outside_E3_trace": {
+          "pixels": 722,
+          "frame_pct": 0.034818672839506175,
+          "bbox_px": [
+            437,
+            793,
+            504,
+            826
+          ],
+          "mean_abs_RGB": 15.153739612188366,
+          "max_channel_delta_gt2_pct": 100.0,
+          "max_channel_delta_gt16_pct": 55.54016620498615,
+          "changed_pixels_gt16": 401,
+          "median_luma_before_after": [
+            122.0,
+            127.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0
+          ]
+        },
+        "plant_source_projected_triangles_outside_E3_trace": {
+          "pixels": 0
+        },
+        "E4 lodging rear utility_conservative_source_bbox_union_outside_E3_trace": {
+          "pixels": 0
+        },
+        "E4 workshop patch panels_conservative_source_bbox_union_outside_E3_trace": {
+          "pixels": 0
+        }
+      }
+    },
+    "whole_fit": {
+      "old": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E3_fullfit_clip_R1/WHOLE_FIT_CORRECTED.png",
+        "sha256": "d71c631abeef5db7cce1f4e228518fb219ca29688804477d8927152177452f57",
+        "bytes": 2426352,
+        "crc_chunks": 312,
+        "decoded_RGB_sha256": "3ac8e8dd2386e2dc8f52e3e3d8e4b0fecd25bb569527698689e362ea1bf68fe9"
+      },
+      "new": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E4_R1C/WHOLE_FIT.png",
+        "sha256": "242e50820de578ff99c7f8845b696397301eda5840a4fee4aab472b0c7bd1e06",
+        "bytes": 2430809,
+        "crc_chunks": 313,
+        "decoded_RGB_sha256": "4e2eb4c1e76840a0a2e2baf82d95c40d5d6c235478b9eb43c7f18b2ed125e52f"
+      },
+      "source_projection_ROI": {
+        "annex_source_projected_triangles": {
+          "pixels": 6666,
+          "frame_pct": 0.32146990740740744,
+          "bbox_px": [
+            504,
+            691,
+            626,
+            782
+          ],
+          "mean_abs_RGB": 49.906240624062406,
+          "max_channel_delta_gt2_pct": 99.87998799879988,
+          "max_channel_delta_gt16_pct": 88.74887488748875,
+          "changed_pixels_gt16": 5916,
+          "median_luma_before_after": [
+            157.0,
+            113.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            1.5901590159015901
+          ]
+        },
+        "plant_source_projected_triangles": {
+          "pixels": 3082,
+          "frame_pct": 0.14863040123456792,
+          "bbox_px": [
+            451,
+            595,
+            557,
+            666
+          ],
+          "mean_abs_RGB": 56.2939649578196,
+          "max_channel_delta_gt2_pct": 99.9675535366645,
+          "max_channel_delta_gt16_pct": 97.04737183646982,
+          "changed_pixels_gt16": 2991,
+          "median_luma_before_after": [
+            158.0,
+            98.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0
+          ]
+        },
+        "E4 lodging rear utility_conservative_source_bbox_union": {
+          "pixels": 1495,
+          "frame_pct": 0.07209683641975309,
+          "bbox_px": [
+            1126,
+            594,
+            1141,
+            727
+          ],
+          "mean_abs_RGB": 28.3041248606466,
+          "max_channel_delta_gt2_pct": 58.46153846153847,
+          "max_channel_delta_gt16_pct": 46.62207357859532,
+          "changed_pixels_gt16": 697,
+          "median_luma_before_after": [
+            135.0,
+            93.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0
+          ]
+        },
+        "E4 workshop patch panels_conservative_source_bbox_union": {
+          "pixels": 1989,
+          "frame_pct": 0.0959201388888889,
+          "bbox_px": [
+            1060,
+            651,
+            1124,
+            713
+          ],
+          "mean_abs_RGB": 14.393665158371041,
+          "max_channel_delta_gt2_pct": 59.276018099547514,
+          "max_channel_delta_gt16_pct": 33.836098541980896,
+          "changed_pixels_gt16": 673,
+          "median_luma_before_after": [
+            131.0,
+            121.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.0
+          ]
+        },
+        "all_source_projection_union": {
+          "pixels": 13232,
+          "frame_pct": 0.6381172839506173,
+          "bbox_px": [
+            451,
+            594,
+            1141,
+            782
+          ],
+          "mean_abs_RGB": 43.615225715437326,
+          "max_channel_delta_gt2_pct": 89.11729141475212,
+          "max_channel_delta_gt16_pct": 77.66777509068923,
+          "changed_pixels_gt16": 10277,
+          "median_luma_before_after": [
+            151.0,
+            109.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.0,
+            0.8010882708585249
+          ]
+        },
+        "outside_source_projection_union": {
+          "pixels": 2060368,
+          "frame_pct": 99.3618827160494,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 0.09558017467429766,
+          "max_channel_delta_gt2_pct": 0.8873172171184953,
+          "max_channel_delta_gt16_pct": 0.126433724460873,
+          "changed_pixels_gt16": 2605,
+          "median_luma_before_after": [
+            212.0,
+            212.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.06639590597407842,
+            0.06722100129685571
+          ]
+        },
+        "whole_frame": {
+          "pixels": 2073600,
+          "frame_pct": 100.0,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 0.3732865547839506,
+          "max_channel_delta_gt2_pct": 1.4503279320987654,
+          "max_channel_delta_gt16_pct": 0.6212384259259259,
+          "changed_pixels_gt16": 12882,
+          "median_luma_before_after": [
+            212.0,
+            212.0
+          ],
+          "gray_le8_pct_before_after": [
+            0.06597222222222222,
+            0.07190393518518519
+          ]
+        }
+      }
+    },
+    "street": {
+      "old": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E3_macro_R1B/STREET_FIXED.png",
+        "sha256": "e531673beb8ea1952767ec1eda91252f2c5a4354f6c1ecd358adc3754351f1c3",
+        "bytes": 3976810,
+        "crc_chunks": 501,
+        "decoded_RGB_sha256": "9aeb79cf56d3b63a2c3eceb63f0ef11cd70822be3f9be7d55648d671333c3188"
+      },
+      "new": {
+        "path": "/workspace/shared/floorfall_cloud_r12_facade_E4_R1C/STREET_FIXED.png",
+        "sha256": "ac054f27910471b4951f8054792d2c5a0acbde4d88e25482db31b48e0522450f",
+        "bytes": 3976566,
+        "crc_chunks": 501,
+        "decoded_RGB_sha256": "d003cc2606da54401b016e84253eb43d2cbd933938c54b0e492bd83aac65989c"
+      },
+      "source_projection_ROI": {
+        "annex_source_projected_triangles": {
+          "pixels": 0
+        },
+        "plant_source_projected_triangles": {
+          "pixels": 0
+        },
+        "E4 lodging rear utility_conservative_source_bbox_union": {
+          "pixels": 0
+        },
+        "E4 workshop patch panels_conservative_source_bbox_union": {
+          "pixels": 0
+        },
+        "all_source_projection_union": {
+          "pixels": 0
+        },
+        "outside_source_projection_union": {
+          "pixels": 2073600,
+          "frame_pct": 100.0,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 0.06451871141975309,
+          "max_channel_delta_gt2_pct": 1.238184799382716,
+          "max_channel_delta_gt16_pct": 0.0033757716049382714,
+          "changed_pixels_gt16": 70,
+          "median_luma_before_after": [
+            27.0,
+            27.0
+          ],
+          "gray_le8_pct_before_after": [
+            24.788242669753085,
+            24.89554398148148
+          ]
+        },
+        "whole_frame": {
+          "pixels": 2073600,
+          "frame_pct": 100.0,
+          "bbox_px": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "mean_abs_RGB": 0.06451871141975309,
+          "max_channel_delta_gt2_pct": 1.238184799382716,
+          "max_channel_delta_gt16_pct": 0.0033757716049382714,
+          "changed_pixels_gt16": 70,
+          "median_luma_before_after": [
+            27.0,
+            27.0
+          ],
+          "gray_le8_pct_before_after": [
+            24.788242669753085,
+            24.89554398148148
+          ]
+        }
+      }
+    }
+  }
+}
