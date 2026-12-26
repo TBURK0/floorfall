@@ -1,0 +1,901 @@
+{
+  "state": "ACTUAL_FERN02_BC_STANDALONE_PRE_RENDER_NOT_ART_NOT_SITE",
+  "exact_source_manifest_sha256": "a8b6a0414d1b6d3d573951eb74cd02d6ccf1b67a72b2b2e4445d2e29f7fd4f65",
+  "exact_source_supplier_receipt_sha256": "5de111c5473e3e93899f73667d7c47a585e554154e8e1704fa73d56d0c74d1f3",
+  "actual_source_meshes": [
+    {
+      "name": "fern_02_b",
+      "triangles": 2384,
+      "source_translation_Zup": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "actual_source_COLOR_0": "NONE",
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_sha256": "2efad8897577efdfa9012d1ade1839217b5d1e5d6e1a4b9bcf09e43dcb1ba309",
+          "faces_sha256": "b7001b5b40277b54fed7baba5a6752c5a02221949c93dd083760e0debc1dc8d3",
+          "active_UV_sha256": "893544d86384a2784f0c5ffa662ea6cc613d953c52b4e4c16e732201b240f8b7",
+          "actual_min_source_corner_normal_dot": 0.9999994759305206,
+          "all_raw_atlas_faces": 2384
+        },
+        {
+          "phase": "after_calc",
+          "positions_sha256": "2efad8897577efdfa9012d1ade1839217b5d1e5d6e1a4b9bcf09e43dcb1ba309",
+          "faces_sha256": "b7001b5b40277b54fed7baba5a6752c5a02221949c93dd083760e0debc1dc8d3",
+          "active_UV_sha256": "893544d86384a2784f0c5ffa662ea6cc613d953c52b4e4c16e732201b240f8b7",
+          "actual_min_source_corner_normal_dot": 0.9999994759305206,
+          "all_raw_atlas_faces": 2384
+        },
+        {
+          "phase": "after_free",
+          "positions_sha256": "2efad8897577efdfa9012d1ade1839217b5d1e5d6e1a4b9bcf09e43dcb1ba309",
+          "faces_sha256": "b7001b5b40277b54fed7baba5a6752c5a02221949c93dd083760e0debc1dc8d3",
+          "active_UV_sha256": "893544d86384a2784f0c5ffa662ea6cc613d953c52b4e4c16e732201b240f8b7",
+          "actual_min_source_corner_normal_dot": 0.9999994759305206,
+          "all_raw_atlas_faces": 2384
+        }
+      ],
+      "actual_min_signed_tangent": 0.9999996693860953,
+      "actual_min_derivative_hemisphere_T_B": [
+        0.21556545939260502,
+        0.2155654379469312
+      ],
+      "actual_min_UV_det": 8.510405405459665e-05,
+      "actual_intentional_open_1um_edges": 756,
+      "actual_nonmanifold_edges": 0
+    },
+    {
+      "name": "fern_02_c",
+      "triangles": 2248,
+      "source_translation_Zup": [
+        1.0000009536743164,
+        -0.0,
+        0.0
+      ],
+      "actual_source_COLOR_0": "NONE",
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_sha256": "01be84f4436c8130dd6a46a99281546355f69a77b6c2cd9e3d9a04f269f4eda1",
+          "faces_sha256": "34f27559f8aaa5973c4349b756b6169179f374108b9b848bf86da5c67f6c9337",
+          "active_UV_sha256": "2d5db016faa2243a91dd912dde5363144e9626cfb33881a7560c3f9b59a247b4",
+          "actual_min_source_corner_normal_dot": 0.9999999827285235,
+          "all_raw_atlas_faces": 2248
+        },
+        {
+          "phase": "after_calc",
+          "positions_sha256": "01be84f4436c8130dd6a46a99281546355f69a77b6c2cd9e3d9a04f269f4eda1",
+          "faces_sha256": "34f27559f8aaa5973c4349b756b6169179f374108b9b848bf86da5c67f6c9337",
+          "active_UV_sha256": "2d5db016faa2243a91dd912dde5363144e9626cfb33881a7560c3f9b59a247b4",
+          "actual_min_source_corner_normal_dot": 0.9999999827285235,
+          "all_raw_atlas_faces": 2248
+        },
+        {
+          "phase": "after_free",
+          "positions_sha256": "01be84f4436c8130dd6a46a99281546355f69a77b6c2cd9e3d9a04f269f4eda1",
+          "faces_sha256": "34f27559f8aaa5973c4349b756b6169179f374108b9b848bf86da5c67f6c9337",
+          "active_UV_sha256": "2d5db016faa2243a91dd912dde5363144e9626cfb33881a7560c3f9b59a247b4",
+          "actual_min_source_corner_normal_dot": 0.9999999827285235,
+          "all_raw_atlas_faces": 2248
+        }
+      ],
+      "actual_min_signed_tangent": 0.9999996855161954,
+      "actual_min_derivative_hemisphere_T_B": [
+        0.09440005203725946,
+        0.09440005786418826
+      ],
+      "actual_min_UV_det": 8.510405405459665e-05,
+      "actual_intentional_open_1um_edges": 714,
+      "actual_nonmanifold_edges": 0
+    }
+  ],
+  "actual_total_selected_BC_triangles": 4632,
+  "actual_role_images": {
+    "diff": {
+      "sha256": "9ee18172170728050871772e2cd6d8d37b52f9138e61b49b04486623f9caf84b",
+      "bytes": 993703,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "decoded_RNA_float32_sha256": "99906849032f05d9e5cdbab353dcac3089a0494ec93feb0d6e50af0aa742a44e",
+      "channels": 4,
+      "min_max": [
+        0.0,
+        1.0
+      ]
+    },
+    "normal": {
+      "sha256": "2787b69707c37a4b90627085f36e818b13816c6587aa0d06c5c6d004ccde7557",
+      "bytes": 2895843,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "decoded_RNA_float32_sha256": "b84bc21a5168197b2f4fad0fd2cf6b2597836307222be96d9be718460442c2bb",
+      "channels": 4,
+      "min_max": [
+        0.004215240478515625,
+        1.0263671875
+      ]
+    },
+    "rough": {
+      "sha256": "877fd64af4d815a2522700c676b2c32c6f075ce8bca59c6a2d267309b2fca550",
+      "bytes": 901394,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "decoded_RNA_float32_sha256": "33660490132c8c2185873e7952daf6956b47620a9938f59e03b6a145fe7b5906",
+      "channels": 4,
+      "min_max": [
+        0.260986328125,
+        1.0
+      ]
+    },
+    "alpha": {
+      "sha256": "f51eb9b8f9f4b25a882f8fe12d1ef53ba69448bac7e71396ec1f05b684e9ea75",
+      "bytes": 230089,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "decoded_RNA_float32_sha256": "a3d50ca0342c0966bfc3e6f6bea832c5b0e74653a5adc06b9ce072520d77ba63",
+      "channels": 4,
+      "min_max": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "actual_mask_graph": {
+    "alpha_source_exact": true,
+    "alpha_source_RGBA_JPEG_loss_explicitly_recovered_from_author_png": true,
+    "threshold": 0.5,
+    "true_transparent_BSDF": true,
+    "double_sided": true,
+    "actual_alpha_witness_pixel_max_error": 2.9349841890180528e-08,
+    "actual_alpha_cutoff_pass_fraction": 0.1532752513885498
+  },
+  "actual_close_camera_mask_ray_witnesses": {
+    "transparent_to_ground": [
+      {
+        "pixel_XY_top": [
+          538,
+          672
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1041,
+            "source_UV": [
+              0.3652893430492242,
+              0.17776059860343923
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3662940561771393,
+              0.27843138575553894,
+              0.1810973882675171
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          540,
+          670
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1041,
+            "source_UV": [
+              0.3663691137589815,
+              0.1805496689189589
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3049803674221039,
+              0.38294821977615356,
+              0.1764424741268158
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          540,
+          672
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1041,
+            "source_UV": [
+              0.3633933836468194,
+              0.18120097693533507
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3434276580810547,
+              0.33124807476997375,
+              0.17996767163276672
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          576,
+          811
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1528,
+            "source_UV": [
+              0.16437694063561104,
+              0.1622292774841534
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3643423318862915,
+              0.4172487258911133,
+              0.17211581766605377
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          578,
+          809
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1528,
+            "source_UV": [
+              0.16558253237460185,
+              0.163449816756275
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.35764041543006897,
+              0.41638439893722534,
+              0.17436352372169495
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          578,
+          811
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1528,
+            "source_UV": [
+              0.1657201550962081,
+              0.1617614648959897
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3874984383583069,
+              0.4306356906890869,
+              0.16461828351020813
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          578,
+          813
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1528,
+            "source_UV": [
+              0.16585815131014764,
+              0.16007355521420946
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.39461550116539,
+              0.436360627412796,
+              0.1713218241930008
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          580,
+          811
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1529,
+            "source_UV": [
+              0.16788028075692674,
+              0.16180247327149405
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.40893274545669556,
+              0.4363837242126465,
+              0.16971701383590698
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          640,
+          534
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 907,
+            "source_UV": [
+              0.3493088604867295,
+              0.3215344195950506
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30588236451148987,
+              0.38431376218795776,
+              0.1764705777168274
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          642,
+          532
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 907,
+            "source_UV": [
+              0.35171310331204175,
+              0.3223738444659012
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30130672454833984,
+              0.3866015672683716,
+              0.1764705926179886
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          642,
+          534
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 907,
+            "source_UV": [
+              0.3496685389561382,
+              0.3234380596992007
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30588239431381226,
+              0.38431376218795776,
+              0.17647060751914978
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          644,
+          534
+        ],
+        "kind": "transparent_to_ground",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 907,
+            "source_UV": [
+              0.35002798220667786,
+              0.3253418258628328
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30588236451148987,
+              0.38431376218795776,
+              0.1764705926179886
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      }
+    ],
+    "opaque_leaf": [
+      {
+        "pixel_XY_top": [
+          771,
+          703
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 791,
+            "source_UV": [
+              0.7613701982009946,
+              0.3507465160240164
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.29902130365371704,
+              0.38670170307159424,
+              0.17577552795410156
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 32,
+            "source_UV": [
+              0.3577202517942757,
+              0.4304789122263766
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.28185027837753296,
+              0.3480958044528961,
+              0.17507299780845642
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          779,
+          464
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 2123,
+            "source_UV": [
+              0.5878838645918869,
+              0.07687609844846222
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.4654473662376404,
+              0.5085846185684204,
+              0.09726659953594208
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          843,
+          616
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1094,
+            "source_UV": [
+              0.41500336923464837,
+              0.5393490387060507
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.28547659516334534,
+              0.3560647964477539,
+              0.19135893881320953
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          845,
+          618
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1094,
+            "source_UV": [
+              0.4132401232927933,
+              0.5420411975346094
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.2905053496360779,
+              0.3610936105251312,
+              0.19894462823867798
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          848,
+          642
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1422,
+            "source_UV": [
+              0.21799736258393126,
+              0.707263859085011
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30588236451148987,
+              0.3844722807407379,
+              0.1761535257101059
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 1014,
+            "source_UV": [
+              0.38115226513167494,
+              0.5533408973248766
+            ],
+            "actual_author_alpha": 0.9999999403953552,
+            "source_diffuse_RGB_RNA": [
+              0.19688355922698975,
+              0.271393358707428,
+              0.0949227586388588
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          849,
+          664
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 755,
+            "source_UV": [
+              0.7749970079558544,
+              0.5715320054988939
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.1943560540676117,
+              0.24773743748664856,
+              0.0791158676147461
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          850,
+          640
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1436,
+            "source_UV": [
+              0.09453959119849213,
+              0.602891210443878
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.35243868827819824,
+              0.2986600995063782,
+              0.18279138207435608
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 1422,
+            "source_UV": [
+              0.21441362446077872,
+              0.7047296602290392
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.30429238080978394,
+              0.38272377848625183,
+              0.17488059401512146
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 1103,
+            "source_UV": [
+              0.38810085060648275,
+              0.5548767716663286
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.2605310082435608,
+              0.32065075635910034,
+              0.16186891496181488
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          850,
+          642
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 1422,
+            "source_UV": [
+              0.2160682082369084,
+              0.7080217674952833
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.3058823347091675,
+              0.38431376218795776,
+              0.18013957142829895
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 1014,
+            "source_UV": [
+              0.3837679948717907,
+              0.5555640510076812
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.2464962601661682,
+              0.2972237765789032,
+              0.09906876087188721
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          850,
+          644
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 763,
+            "source_UV": [
+              0.7496796572473096,
+              0.4961162672767742
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.3106662631034851,
+              0.3945198655128479,
+              0.1927124559879303
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          851,
+          662
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 755,
+            "source_UV": [
+              0.7703662768841032,
+              0.561855960080484
+            ],
+            "actual_author_alpha": 0.0,
+            "source_diffuse_RGB_RNA": [
+              0.2508312463760376,
+              0.32534104585647583,
+              0.14494888484477997
+            ]
+          },
+          {
+            "object": "fern_02_b",
+            "face": 742,
+            "source_UV": [
+              0.8157120911881652,
+              0.6536652233112169
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.26932427287101746,
+              0.3443218469619751,
+              0.12447012960910797
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          851,
+          664
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 755,
+            "source_UV": [
+              0.7724132188021275,
+              0.5691617613853566
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.18052347004413605,
+              0.25065964460372925,
+              0.09849131107330322
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      },
+      {
+        "pixel_XY_top": [
+          851,
+          666
+        ],
+        "kind": "opaque_leaf",
+        "layers": [
+          {
+            "object": "fern_02_b",
+            "face": 755,
+            "source_UV": [
+              0.7744723266758597,
+              0.576511115082678
+            ],
+            "actual_author_alpha": 1.0,
+            "source_diffuse_RGB_RNA": [
+              0.1856634020805359,
+              0.260646253824234,
+              0.07883497327566147
+            ]
+          }
+        ],
+        "four_neighbor_same_class": true
+      }
+    ]
+  },
+  "actual_bounds_Zup_m": [
+    [
+      -0.5281425714492798,
+      -0.4718152582645416,
+      -0.030510280281305313
+    ],
+    [
+      1.4443871974945068,
+      0.421874463558197,
+      0.39718443155288696
+    ]
+  ],
+  "sample_floor_z_m": -0.031510280281305314,
+  "broad_full_fit_normalized": [
+    [
+      0.2263544350862503,
+      0.1944122165441513
+    ],
+    [
+      0.8624881505966187,
+      0.7174997329711914
+    ]
+  ],
+  "cameras": [
+    {
+      "name": "Fern02 original B/C broad full asset scale",
+      "eye": [
+        2.1,
+        -2.8,
+        1.8
+      ],
+      "target": [
+        0.46,
+        0,
+        0.15
+      ],
+      "lens_mm": 46.0,
+      "output": "fern02_broad.png",
+      "source_projection_normalized_top_xy": [
+        0.226354461059337,
+        0.2825001452994843,
+        0.8624880967313358,
+        0.8055875231297717
+      ]
+    },
+    {
+      "name": "Fern02 larger B variant cutout detail close",
+      "eye": [
+        0.45,
+        -1.7,
+        1.1
+      ],
+      "target": [
+        0,
+        0,
+        0.2
+      ],
+      "lens_mm": 46.0,
+      "output": "fern02_close.png",
+      "source_projection_normalized_top_xy": [
+        0.2260488914702436,
+        0.23384379640875508,
+        0.8154385783859499,
+        1.0409712141470646
+      ]
+    }
+  ],
+  "scope": "Exact two larger original B/C mesh variants (A/D omitted), official atlas/normal/rough and actual 16-bit cutout mask graph. Intentional open leaf planes remain, no collision/site/native or AAA claim. Camera-ray mask witnesses independently checked against actual RGB PNG close."
+}

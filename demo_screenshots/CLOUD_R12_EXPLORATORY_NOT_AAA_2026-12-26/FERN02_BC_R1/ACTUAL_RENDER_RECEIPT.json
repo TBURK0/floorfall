@@ -1,0 +1,32 @@
+{
+  "state": "ACTUAL_FERN02_TWO_VIEW_EXPLORATORY_NOT_ART_NOT_SITE",
+  "stage_sha256": "ae9517f4a157c083dac7e00334c2e504417047f6c0b5c80be77ca9bebf63d50f",
+  "editable_sha256": "719046765e581c783d2c0fee33caec9fd752e79d8d4a6404c7840192973ecfb5",
+  "frames": {
+    "fern02_broad.png": {
+      "sha256": "939737c3bd3be66c5282461be7acdf7703d22e38fb781ddcda9fb9c17ea2e460",
+      "bytes": 2378927,
+      "crc_chunks": 306,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "camera": "Fern02 original B/C broad full asset scale",
+      "elapsed_seconds": 73.08375129999877
+    },
+    "fern02_close.png": {
+      "sha256": "934bad47607154f5692b7baf81f02349fc9114d314fe6a51a737c986e0d01680",
+      "bytes": 2627420,
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "camera": "Fern02 larger B variant cutout detail close",
+      "elapsed_seconds": 76.70619190400066
+    }
+  },
+  "official_source_unchanged": true
+}
