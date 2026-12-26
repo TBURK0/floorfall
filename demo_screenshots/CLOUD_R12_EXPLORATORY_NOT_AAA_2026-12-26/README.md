@@ -10,9 +10,10 @@
 | E9 foreground R1D | [Fixed street](E9_FOREGROUND_R1D/STREET_FIXED.png) · [Cleaner same-light view](E9_FOREGROUND_R1D/STREET_OIDN.png) | Rejected at 35–38/70: substantial near shutter and canopy improvement, still too sparse. |
 | Integral wet R1D | [Wet-road gallery](E5_INTEGRAL_WET_R1D/) | Conditional route/geometric solution, artistic review 32/70. |
 | **E9 left + wet R1B** | [Latest combined street](E9_LEFT_WET_COMPOSED_R1B/STREET_FIXED_MERGED.png) | **35/70 rejected.** Both genuine geometry and wet-optics gates passed. |
+| E9 right R1D | [Fixed diagnostic](E9_RIGHT_R1D_REJECTED/STREET_FIXED.png) | Rejected 33/70: retained geometry occludes service faces; only 0.907% meaningful change. Redesigning near-right mass. |
 | Weed Plant 02 R2 | [Broad and close actual CC0 render](WEED_PLANT02_R2/) | Conditional background donor, small natural foliage. |
 | Architectural Donors R1C | [Actual fire escape and roller shutter](ARCHITECTURE_DONORS_R1C/) | Conditional source donors; exploded catalog only, assembly not approved. |
 | Pipe isolated R1 | [Broad and close actual industrial pipe](PIPE_ISOLATED_R1/) | Conditional source donor; realistic flange/rust, repeating pattern. |
 | Fern02 B/C | [Larger real foliage](FERN02_BC_R1/) | Conditional source donor; controlled cutout and real shape, use naturally in shelter. |
 
-**Next priorities:** opposite foreground facade, linked composition, physically grounded curb clutter and foliage, then cleaner same-light full-scale view. Do not mistake a technical pass for a reference-quality result. [Editable E5 archive](../../blender/cloud_r12_diagnostics/E5_R1J_ACTUAL_FOUR_VIEW_NOT_ART/). Formal queue separate; experiments do not change the approval count.
+**Next priorities:** opposite foreground facade, linked composition, physically grounded curb clutter and foliage, then cleaner same-light full-scale view. Do not mistake a technical pass for a reference-quality result. [Editable E5 archive](../../blender/cloud_r12_diagnostics/E5_R1J_ACTUAL_FOUR_VIEW_NOT_ART/) · [Editable latest left + wet archive](../../blender/cloud_r12_diagnostics/E9_LEFT_WET_R1B_ACTUAL_NOT_ART/). Formal queue separate; experiments do not change the approval count.
