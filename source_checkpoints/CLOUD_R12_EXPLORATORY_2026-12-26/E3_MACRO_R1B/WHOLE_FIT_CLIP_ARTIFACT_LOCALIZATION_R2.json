@@ -1,0 +1,2069 @@
+{
+  "state": "SOURCE_CLIP_ARTIFACT_LOCALIZATION_AGAINST_ACTUAL_MATCHED_IMAGE_NOT_ACTUAL_BVH",
+  "actual_frame_sha256": "ebf7f057ae935c0709804d89b1669630899c47b93eb337f8e93cdf505ea6e04d",
+  "actual_camera_matrix": [
+    [
+      0.8120152950286865,
+      0.288409560918808,
+      -0.507396399974823,
+      -45.266868591308594
+    ],
+    [
+      -0.5836361646652222,
+      0.4012652337551117,
+      -0.705942690372467,
+      -93.58868408203125
+    ],
+    [
+      -7.101971277734265e-08,
+      0.8693711161613464,
+      0.4941597580909729,
+      74.51207733154297
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "actual_clip_end_m": 150.0,
+  "lens_mm": 28.0,
+  "samples": [
+    {
+      "pixel": [
+        1309,
+        314
+      ],
+      "actual_rgb8": [
+        120,
+        129,
+        123
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_backwall",
+          "component_name": "DistalTallCompound_L6_backwall",
+          "actual_chunk_object": "DistalTallCompound_L6_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.0,
+              0.20800000429153442,
+              18.91200065612793
+            ],
+            [
+              65.0,
+              -0.03799999877810478,
+              21.488000869750977
+            ],
+            [
+              65.0,
+              0.20800000429153442,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 148.80984935981428,
+          "component_minmax_camera_depth_m": [
+            148.1904165345997,
+            151.82360420488757
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.1927985649997,
+            149.63941611140456
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_backwall",
+          "component_name": "DistalTallCompound_L6_backwall",
+          "actual_chunk_object": "DistalTallCompound_L6_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              0.2199999988079071,
+              18.91200065612793
+            ],
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              18.91200065612793
+            ],
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 148.91656733573694,
+          "component_minmax_camera_depth_m": [
+            148.1904165345997,
+            151.82360420488757
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.82360420488757
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_siderear_pier",
+          "component_name": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              18.91200065612793
+            ],
+            [
+              65.23799896240234,
+              0.2199999988079071,
+              21.488000869750977
+            ],
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 148.91656733573697,
+          "component_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.67469255524497
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.38102106068467,
+            149.65397670309093
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_siderear_pier",
+          "component_name": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.25,
+              0.23199999332427979,
+              18.91200065612793
+            ],
+            [
+              65.25,
+              2.9079999923706055,
+              21.488000869750977
+            ],
+            [
+              65.25,
+              0.23199999332427979,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 149.14723503889655,
+          "component_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.67469255524497
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.5102521858187,
+            150.3993548245822
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_loadbearing_plate",
+          "component_name": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_object": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.01200103759766,
+              -0.03799999877810478,
+              18.899999618530273
+            ],
+            [
+              69.28800201416016,
+              -0.03799999877810478,
+              18.899999618530273
+            ],
+            [
+              69.28800201416016,
+              5.038000106811523,
+              18.899999618530273
+            ]
+          ],
+          "depth_camera_m": 153.2516167191944,
+          "component_minmax_camera_depth_m": [
+            149.47523209414322,
+            155.3321398635082
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.47777392051506,
+            155.23076659318258
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_loadbearing_plate",
+          "component_name": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_object": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              -0.03799999877810478,
+              18.700000762939453
+            ],
+            [
+              65.01200103759766,
+              5.038000106811523,
+              18.700000762939453
+            ],
+            [
+              69.28800201416016,
+              5.038000106811523,
+              18.700000762939453
+            ]
+          ],
+          "depth_camera_m": 153.80275865133825,
+          "component_minmax_camera_depth_m": [
+            149.47523209414322,
+            155.3321398635082
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.74623280840893,
+            155.3295979792798
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_sides",
+          "component_name": "DistalTallCompound_L5_sides",
+          "actual_chunk_object": "DistalTallCompound_L5_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.05000305175781,
+              4.728000164031982,
+              15.911999702453613
+            ],
+            [
+              69.05000305175781,
+              0.23199999332427979,
+              18.687999725341797
+            ],
+            [
+              69.05000305175781,
+              4.728000164031982,
+              18.687999725341797
+            ]
+          ],
+          "depth_camera_m": 154.2755014794245,
+          "component_minmax_camera_depth_m": [
+            151.819622046082,
+            156.4969447501756
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.82200794234964,
+            156.36771389854508
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_sides",
+          "component_name": "DistalTallCompound_L5_sides",
+          "actual_chunk_object": "DistalTallCompound_L5_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.30000305175781,
+              0.23199999332427979,
+              15.911999702453613
+            ],
+            [
+              69.30000305175781,
+              4.728000164031982,
+              18.687999725341797
+            ],
+            [
+              69.30000305175781,
+              0.23199999332427979,
+              18.687999725341797
+            ]
+          ],
+          "depth_camera_m": 154.61288715850677,
+          "component_minmax_camera_depth_m": [
+            151.819622046082,
+            156.4969447501756
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.94885704234335,
+            155.12277549876782
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1300,
+        304
+      ],
+      "actual_rgb8": [
+        126,
+        133,
+        126
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_siderear_pier",
+          "component_name": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.0,
+              2.9079999923706055,
+              18.91200065612793
+            ],
+            [
+              65.0,
+              0.23199999332427979,
+              21.488000869750977
+            ],
+            [
+              65.0,
+              2.9079999923706055,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 149.4071880071061,
+          "component_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.67469255524497
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.383403085825,
+            151.54546136699474
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_siderear_pier",
+          "component_name": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_siderear_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.25,
+              0.23199999332427979,
+              18.91200065612793
+            ],
+            [
+              65.25,
+              2.9079999923706055,
+              21.488000869750977
+            ],
+            [
+              65.25,
+              0.23199999332427979,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 149.74592798838023,
+          "component_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.67469255524497
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.5102521858187,
+            150.3993548245822
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_sill1",
+          "component_name": "DistalTallCompound_L6_sill1",
+          "actual_chunk_object": "DistalTallCompound_L6_sill1",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              67.24800109863281,
+              4.739999771118164,
+              18.91200065612793
+            ],
+            [
+              68.98799896240234,
+              4.739999771118164,
+              18.91200065612793
+            ],
+            [
+              68.98799896240234,
+              4.739999771118164,
+              19.667999267578125
+            ]
+          ],
+          "depth_camera_m": 154.56943543481424,
+          "component_minmax_camera_depth_m": [
+            153.60579179319996,
+            155.08108706643264
+          ],
+          "triangle_minmax_camera_depth_m": [
+            153.9793758841513,
+            154.86224453619184
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_sill1",
+          "component_name": "DistalTallCompound_L6_sill1",
+          "actual_chunk_object": "DistalTallCompound_L6_sill1",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.0,
+              4.751999855041504,
+              18.91200065612793
+            ],
+            [
+              69.0,
+              5.038000106811523,
+              18.91200065612793
+            ],
+            [
+              69.0,
+              5.038000106811523,
+              19.667999267578125
+            ]
+          ],
+          "depth_camera_m": 154.82702770749216,
+          "component_minmax_camera_depth_m": [
+            153.60579179319996,
+            155.08108706643264
+          ],
+          "triangle_minmax_camera_depth_m": [
+            154.70512088722478,
+            155.07870497817612
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_end_pier",
+          "component_name": "DistalTallCompound_L6_end_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_end_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.0,
+              5.038000106811523,
+              18.91200065612793
+            ],
+            [
+              69.0,
+              4.751999855041504,
+              18.91200065612793
+            ],
+            [
+              69.0,
+              4.751999855041504,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 154.82702770749216,
+          "component_minmax_camera_depth_m": [
+            153.6014674603316,
+            155.23330753487602
+          ],
+          "triangle_minmax_camera_depth_m": [
+            153.60384954858813,
+            155.07870497817612
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_end_pier",
+          "component_name": "DistalTallCompound_L6_end_pier",
+          "actual_chunk_object": "DistalTallCompound_L6_end_pier",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              5.050000190734863,
+              18.91200065612793
+            ],
+            [
+              69.01200103759766,
+              5.050000190734863,
+              18.91200065612793
+            ],
+            [
+              69.01200103759766,
+              5.050000190734863,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 155.05674583059124,
+          "component_minmax_camera_depth_m": [
+            153.6014674603316,
+            155.23330753487602
+          ],
+          "triangle_minmax_camera_depth_m": [
+            153.8203099905724,
+            155.23330753487602
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1320,
+        306
+      ],
+      "actual_rgb8": [
+        163,
+        167,
+        162
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_backwall",
+          "component_name": "DistalTallCompound_L6_backwall",
+          "actual_chunk_object": "DistalTallCompound_L6_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.01200103759766,
+              -0.05000000074505806,
+              18.91200065612793
+            ],
+            [
+              69.28800201416016,
+              -0.05000000074505806,
+              21.488000869750977
+            ],
+            [
+              65.01200103759766,
+              -0.05000000074505806,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 148.99635775734075,
+          "component_minmax_camera_depth_m": [
+            148.1904165345997,
+            151.82360420488757
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.1904165345997,
+            150.36004403639635
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_backwall",
+          "component_name": "DistalTallCompound_L6_backwall",
+          "actual_chunk_object": "DistalTallCompound_L6_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              0.2199999988079071,
+              18.91200065612793
+            ],
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              21.488000869750977
+            ],
+            [
+              69.28800201416016,
+              0.2199999988079071,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 149.4264366805477,
+          "component_minmax_camera_depth_m": [
+            148.1904165345997,
+            151.82360420488757
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.38102106068467,
+            151.82360420488757
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_sides",
+          "component_name": "DistalTallCompound_L6_sides",
+          "actual_chunk_object": "DistalTallCompound_L6_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.05000305175781,
+              4.728000164031982,
+              18.91200065612793
+            ],
+            [
+              69.05000305175781,
+              0.23199999332427979,
+              18.91200065612793
+            ],
+            [
+              69.05000305175781,
+              0.23199999332427979,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 152.7242481442821,
+          "component_minmax_camera_depth_m": [
+            150.43597415790632,
+            155.0144650046352
+          ],
+          "triangle_minmax_camera_depth_m": [
+            150.43836005417396,
+            154.8852341530047
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L6_sides",
+          "component_name": "DistalTallCompound_L6_sides",
+          "actual_chunk_object": "DistalTallCompound_L6_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.30000305175781,
+              0.23199999332427979,
+              18.91200065612793
+            ],
+            [
+              69.30000305175781,
+              4.728000164031982,
+              18.91200065612793
+            ],
+            [
+              69.30000305175781,
+              4.728000164031982,
+              21.488000869750977
+            ]
+          ],
+          "depth_camera_m": 153.05824138156453,
+          "component_minmax_camera_depth_m": [
+            150.43597415790632,
+            155.0144650046352
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.83816479657392,
+            155.0120832529984
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1310,
+        331
+      ],
+      "actual_rgb8": [
+        164,
+        170,
+        166
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_loadbearing_plate",
+          "component_name": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_object": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.01200103759766,
+              -0.05000000074505806,
+              18.711999893188477
+            ],
+            [
+              69.28800201416016,
+              -0.05000000074505806,
+              18.711999893188477
+            ],
+            [
+              69.28800201416016,
+              -0.05000000074505806,
+              18.88800048828125
+            ]
+          ],
+          "depth_camera_m": 149.66610498839822,
+          "component_minmax_camera_depth_m": [
+            149.47523209414322,
+            155.3321398635082
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.56220450563814,
+            151.73183200743478
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_backwall",
+          "component_name": "DistalTallCompound_L5_backwall",
+          "actual_chunk_object": "DistalTallCompound_L5_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              65.01200103759766,
+              -0.03799999877810478,
+              18.700000762939453
+            ],
+            [
+              69.28800201416016,
+              0.20800000429153442,
+              18.700000762939453
+            ],
+            [
+              65.01200103759766,
+              0.20800000429153442,
+              18.700000762939453
+            ]
+          ],
+          "depth_camera_m": 149.71945613811633,
+          "component_minmax_camera_depth_m": [
+            149.5740644227754,
+            153.30608395042796
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.5766053066123,
+            151.91989471240754
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_loadbearing_plate",
+          "component_name": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_object": "DistalTallCompound_L5_loadbearing_plate",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              -0.03799999877810478,
+              18.700000762939453
+            ],
+            [
+              65.01200103759766,
+              -0.03799999877810478,
+              18.700000762939453
+            ],
+            [
+              65.01200103759766,
+              5.038000106811523,
+              18.700000762939453
+            ]
+          ],
+          "depth_camera_m": 149.71945613811633,
+          "component_minmax_camera_depth_m": [
+            149.47523209414322,
+            155.3321398635082
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.5766053066123,
+            153.15997047748317
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_backwall",
+          "component_name": "DistalTallCompound_L5_backwall",
+          "actual_chunk_object": "DistalTallCompound_L5_backwall",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.28800201416016,
+              0.2199999988079071,
+              15.911999702453613
+            ],
+            [
+              65.01200103759766,
+              0.2199999988079071,
+              18.687999725341797
+            ],
+            [
+              69.28800201416016,
+              0.2199999988079071,
+              18.687999725341797
+            ]
+          ],
+          "depth_camera_m": 150.09811714119743,
+          "component_minmax_camera_depth_m": [
+            149.5740644227754,
+            153.30608395042796
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.76466894886036,
+            153.30608395042796
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_sides",
+          "component_name": "DistalTallCompound_L5_sides",
+          "actual_chunk_object": "DistalTallCompound_L5_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.05000305175781,
+              4.728000164031982,
+              15.911999702453613
+            ],
+            [
+              69.05000305175781,
+              0.23199999332427979,
+              15.911999702453613
+            ],
+            [
+              69.05000305175781,
+              0.23199999332427979,
+              18.687999725341797
+            ]
+          ],
+          "depth_camera_m": 154.84798013586146,
+          "component_minmax_camera_depth_m": [
+            151.819622046082,
+            156.4969447501756
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.82200794234964,
+            156.36771389854508
+          ]
+        },
+        {
+          "component_id": "retained_original_E2F_object:DistalTallCompound_L5_sides",
+          "component_name": "DistalTallCompound_L5_sides",
+          "actual_chunk_object": "DistalTallCompound_L5_sides",
+          "actual_chunk_triangle_index": null,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              69.30000305175781,
+              0.23199999332427979,
+              15.911999702453613
+            ],
+            [
+              69.30000305175781,
+              4.728000164031982,
+              15.911999702453613
+            ],
+            [
+              69.30000305175781,
+              4.728000164031982,
+              18.687999725341797
+            ]
+          ],
+          "depth_camera_m": 155.18661777068792,
+          "component_minmax_camera_depth_m": [
+            151.819622046082,
+            156.4969447501756
+          ],
+          "triangle_minmax_camera_depth_m": [
+            153.3206445421143,
+            156.49456299853878
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1341,
+        308
+      ],
+      "actual_rgb8": [
+        208,
+        214,
+        215
+      ],
+      "source_triangle_hits_before_clip150": [],
+      "source_triangle_hits_after_clip150": []
+    },
+    {
+      "pixel": [
+        950,
+        390
+      ],
+      "actual_rgb8": [
+        115,
+        129,
+        129
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "main:box:03674:C2:f98b55d340aa39f7",
+          "component_name": "North east inhabited stepped plant return -1 L4 structural pier 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 3312,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.54999923706055,
+              17.87700080871582,
+              13.208000183105469
+            ],
+            [
+              33.54999923706055,
+              17.416000366210938,
+              13.208000183105469
+            ],
+            [
+              33.54999923706055,
+              17.416000366210938,
+              15.842000007629395
+            ]
+          ],
+          "depth_camera_m": 148.40199696205525,
+          "component_minmax_camera_depth_m": [
+            147.3451435391093,
+            149.1022257582448
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.3467317943086,
+            148.9737884030518
+          ]
+        },
+        {
+          "component_id": "main:box:03677:SS:a7641fb1969d21e2",
+          "component_name": "North east inhabited stepped plant return -1 L4 metal aperture jamb 1.0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_SS_cb56662ddce552419514",
+          "actual_chunk_triangle_index": 8276,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.5880012512207,
+              17.858999252319336,
+              13.940999984741211
+            ],
+            [
+              33.75199890136719,
+              17.858999252319336,
+              13.940999984741211
+            ],
+            [
+              33.75199890136719,
+              17.858999252319336,
+              15.269000053405762
+            ]
+          ],
+          "depth_camera_m": 148.63122276733884,
+          "component_minmax_camera_depth_m": [
+            147.9618992237419,
+            148.7380642859215
+          ],
+          "triangle_minmax_camera_depth_m": [
+            148.04511104103057,
+            148.70135523370664
+          ]
+        },
+        {
+          "component_id": "main:box:03674:C2:f98b55d340aa39f7",
+          "component_name": "North east inhabited stepped plant return -1 L4 structural pier 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 3318,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.79199981689453,
+              17.885000228881836,
+              13.208000183105469
+            ],
+            [
+              33.55799865722656,
+              17.885000228881836,
+              13.208000183105469
+            ],
+            [
+              33.55799865722656,
+              17.885000228881836,
+              15.842000007629395
+            ]
+          ],
+          "depth_camera_m": 148.66589874106936,
+          "component_minmax_camera_depth_m": [
+            147.3451435391093,
+            149.1022257582448
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.68187769614093,
+            149.1022257582448
+          ]
+        },
+        {
+          "component_id": "main:box:03677:SS:a7641fb1969d21e2",
+          "component_name": "North east inhabited stepped plant return -1 L4 metal aperture jamb 1.0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_SS_cb56662ddce552419514",
+          "actual_chunk_triangle_index": 8278,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.75199890136719,
+              17.910999298095703,
+              13.940999984741211
+            ],
+            [
+              33.5880012512207,
+              17.910999298095703,
+              13.940999984741211
+            ],
+            [
+              33.5880012512207,
+              17.910999298095703,
+              15.269000053405762
+            ]
+          ],
+          "depth_camera_m": 148.70057217108112,
+          "component_minmax_camera_depth_m": [
+            147.9618992237419,
+            148.7380642859215
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.99860827595677,
+            148.7380642859215
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2883,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.55799865722656,
+              15.258000373840332,
+              13.199999809265137
+            ],
+            [
+              40.79199981689453,
+              23.691999435424805,
+              13.199999809265137
+            ],
+            [
+              33.55799865722656,
+              23.691999435424805,
+              13.199999809265137
+            ]
+          ],
+          "depth_camera_m": 150.5974441597964,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.13293652976483,
+            156.75736266372786
+          ]
+        },
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2880,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              15.258000373840332,
+              13.0
+            ],
+            [
+              33.55799865722656,
+              15.258000373840332,
+              13.0
+            ],
+            [
+              33.55799865722656,
+              23.691999435424805,
+              13.0
+            ]
+          ],
+          "depth_camera_m": 151.08869256182342,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.23176838712953,
+            153.18568837526334
+          ]
+        },
+        {
+          "component_id": "main:box:03576:SS:c3df063097a66de4",
+          "component_name": "North east inhabited stepped plant face 1 L3 pressed bottom frame 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_SS_cb56662ddce552419514",
+          "actual_chunk_triangle_index": 6341,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              37.13650131225586,
+              23.481000900268555,
+              10.904000282287598
+            ],
+            [
+              40.04100036621094,
+              23.481000900268555,
+              10.956999778747559
+            ],
+            [
+              37.13650131225586,
+              23.481000900268555,
+              10.956999778747559
+            ]
+          ],
+          "depth_camera_m": 156.1289558231962,
+          "component_minmax_camera_depth_m": [
+            155.8620233612666,
+            157.47983824335353
+          ],
+          "triangle_minmax_camera_depth_m": [
+            155.8620233612666,
+            157.3357557249737
+          ]
+        },
+        {
+          "component_id": "main:box:03571:C2:6c44609982dadb00",
+          "component_name": "North east inhabited stepped plant face 1 L3 structural sill 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2487,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              37.11050033569336,
+              23.45800018310547,
+              10.920000076293945
+            ],
+            [
+              40.06700134277344,
+              23.691999435424805,
+              10.920000076293945
+            ],
+            [
+              37.11050033569336,
+              23.691999435424805,
+              10.920000076293945
+            ]
+          ],
+          "depth_camera_m": 156.19768062781884,
+          "component_minmax_camera_depth_m": [
+            155.84918346583044,
+            157.87367533811516
+          ],
+          "triangle_minmax_camera_depth_m": [
+            155.85087713522228,
+            157.5161851644641
+          ]
+        },
+        {
+          "component_id": "main:box:03576:SS:c3df063097a66de4",
+          "component_name": "North east inhabited stepped plant face 1 L3 pressed bottom frame 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_SS_cb56662ddce552419514",
+          "actual_chunk_triangle_index": 6344,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.04100036621094,
+              23.483999252319336,
+              10.901000022888184
+            ],
+            [
+              37.13650131225586,
+              23.483999252319336,
+              10.901000022888184
+            ],
+            [
+              37.13650131225586,
+              23.645000457763672,
+              10.901000022888184
+            ]
+          ],
+          "depth_camera_m": 156.24434940169567,
+          "component_minmax_camera_depth_m": [
+            155.8620233612666,
+            157.47983824335353
+          ],
+          "triangle_minmax_camera_depth_m": [
+            155.89181285178864,
+            157.36554521549573
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        970,
+        380
+      ],
+      "actual_rgb8": [
+        141,
+        151,
+        149
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "main:box:03708:D:82bb416ba83b5624",
+          "component_name": "North east inhabited stepped plant continuous slab 4",
+          "actual_chunk_object": "MB_North_east_inhabited_s_D_a597a406c1a2ac8ff2d5",
+          "actual_chunk_triangle_index": 4,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.55799865722656,
+              15.25,
+              15.857999801635742
+            ],
+            [
+              40.79199981689453,
+              15.25,
+              15.857999801635742
+            ],
+            [
+              40.79199981689453,
+              15.25,
+              16.04199981689453
+            ]
+          ],
+          "depth_camera_m": 146.15156624491516,
+          "component_minmax_camera_depth_m": [
+            145.72288668806732,
+            155.44953450916444
+          ],
+          "triangle_minmax_camera_depth_m": [
+            145.81381209109634,
+            149.48431823692556
+          ]
+        },
+        {
+          "component_id": "main:box:03708:D:82bb416ba83b5624",
+          "component_name": "North east inhabited stepped plant continuous slab 4",
+          "actual_chunk_object": "MB_North_east_inhabited_s_D_a597a406c1a2ac8ff2d5",
+          "actual_chunk_triangle_index": 8,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              15.258000373840332,
+              15.850000381469727
+            ],
+            [
+              33.55799865722656,
+              15.258000373840332,
+              15.850000381469727
+            ],
+            [
+              33.55799865722656,
+              23.691999435424805,
+              15.850000381469727
+            ]
+          ],
+          "depth_camera_m": 146.17867279112505,
+          "component_minmax_camera_depth_m": [
+            145.72288668806732,
+            155.44953450916444
+          ],
+          "triangle_minmax_camera_depth_m": [
+            145.82341288806327,
+            151.77733287619708
+          ]
+        },
+        {
+          "component_id": "main:box:03622:C:f18ecf4ae03b3547",
+          "component_name": "North east inhabited stepped plant face -1 L4 structural aperture header 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C_09286789b6f9dc398062",
+          "actual_chunk_triangle_index": 2871,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              34.21049880981445,
+              15.258000373840332,
+              15.850000381469727
+            ],
+            [
+              36.2244987487793,
+              15.491999626159668,
+              15.850000381469727
+            ],
+            [
+              34.21049880981445,
+              15.491999626159668,
+              15.850000381469727
+            ]
+          ],
+          "depth_camera_m": 146.17867279112508,
+          "component_minmax_camera_depth_m": [
+            146.15279477383814,
+            147.619999511297
+          ],
+          "triangle_minmax_camera_depth_m": [
+            146.1544891164694,
+            147.34157549677712
+          ]
+        },
+        {
+          "component_id": "main:box:03622:C:f18ecf4ae03b3547",
+          "component_name": "North east inhabited stepped plant face -1 L4 structural aperture header 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C_09286789b6f9dc398062",
+          "actual_chunk_triangle_index": 2866,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              36.2244987487793,
+              15.5,
+              15.29800033569336
+            ],
+            [
+              34.21049880981445,
+              15.5,
+              15.29800033569336
+            ],
+            [
+              34.21049880981445,
+              15.5,
+              15.842000007629395
+            ]
+          ],
+          "depth_camera_m": 146.48727309280105,
+          "component_minmax_camera_depth_m": [
+            146.15279477383814,
+            147.619999511297
+          ],
+          "triangle_minmax_camera_depth_m": [
+            146.32928044643126,
+            147.619999511297
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2882,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.55799865722656,
+              15.258000373840332,
+              13.199999809265137
+            ],
+            [
+              40.79199981689453,
+              15.258000373840332,
+              13.199999809265137
+            ],
+            [
+              40.79199981689453,
+              23.691999435424805,
+              13.199999809265137
+            ]
+          ],
+          "depth_camera_m": 152.78214792669314,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.13293652976483,
+            156.75736266372786
+          ]
+        },
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2881,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              15.258000373840332,
+              13.0
+            ],
+            [
+              33.55799865722656,
+              23.691999435424805,
+              13.0
+            ],
+            [
+              40.79199981689453,
+              23.691999435424805,
+              13.0
+            ]
+          ],
+          "depth_camera_m": 153.28052282572267,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            150.90227453295876,
+            156.85619452109256
+          ]
+        },
+        {
+          "component_id": "main:box:03578:C2:d3dba5151241f8c5",
+          "component_name": "North east inhabited stepped plant face 1 L3 end structural pier",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2525,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.08300018310547,
+              23.450000762939453,
+              10.208000183105469
+            ],
+            [
+              40.79199981689453,
+              23.450000762939453,
+              12.991999626159668
+            ],
+            [
+              40.08300018310547,
+              23.450000762939453,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 157.16275188006892,
+          "component_minmax_camera_depth_m": [
+            156.32956692820522,
+            158.24153695387145
+          ],
+          "triangle_minmax_camera_depth_m": [
+            156.32956692820522,
+            157.7053074195103
+          ]
+        },
+        {
+          "component_id": "main:box:03578:C2:d3dba5151241f8c5",
+          "component_name": "North east inhabited stepped plant face 1 L3 end structural pier",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2526,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              23.700000762939453,
+              10.208000183105469
+            ],
+            [
+              40.08300018310547,
+              23.700000762939453,
+              10.208000183105469
+            ],
+            [
+              40.08300018310547,
+              23.700000762939453,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 157.49845872795484,
+          "component_minmax_camera_depth_m": [
+            156.32956692820522,
+            158.24153695387145
+          ],
+          "triangle_minmax_camera_depth_m": [
+            156.50605260079834,
+            158.24153695387145
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        991,
+        395
+      ],
+      "actual_rgb8": [
+        136,
+        145,
+        144
+      ],
+      "source_triangle_hits_before_clip150": [
+        {
+          "component_id": "main:box:03633:C2:5cd03c5600f115dd",
+          "component_name": "North east inhabited stepped plant face -1 L4 structural pier 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2964,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              36.240501403808594,
+              15.25,
+              13.208000183105469
+            ],
+            [
+              37.09450149536133,
+              15.25,
+              13.208000183105469
+            ],
+            [
+              37.09450149536133,
+              15.25,
+              15.842000007629395
+            ]
+          ],
+          "depth_camera_m": 148.59347017872997,
+          "component_minmax_camera_depth_m": [
+            147.18281078197032,
+            149.09422974269387
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.61612735400234,
+            148.91774407010075
+          ]
+        },
+        {
+          "component_id": "main:box:03633:C2:5cd03c5600f115dd",
+          "component_name": "North east inhabited stepped plant face -1 L4 structural pier 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2966,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              37.09450149536133,
+              15.5,
+              13.208000183105469
+            ],
+            [
+              36.240501403808594,
+              15.5,
+              13.208000183105469
+            ],
+            [
+              36.240501403808594,
+              15.5,
+              15.842000007629395
+            ]
+          ],
+          "depth_camera_m": 148.93478602481906,
+          "component_minmax_camera_depth_m": [
+            147.18281078197032,
+            149.09422974269387
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.35929645456343,
+            149.09422974269387
+          ]
+        },
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2882,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              33.55799865722656,
+              15.258000373840332,
+              13.199999809265137
+            ],
+            [
+              40.79199981689453,
+              15.258000373840332,
+              13.199999809265137
+            ],
+            [
+              40.79199981689453,
+              23.691999435424805,
+              13.199999809265137
+            ]
+          ],
+          "depth_camera_m": 149.52835514196659,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.13293652976483,
+            156.75736266372786
+          ]
+        }
+      ],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "main:box:03619:C2:8b6c43715e3bfa0c",
+          "component_name": "North east inhabited stepped plant continuous slab 3",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2880,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              15.258000373840332,
+              13.0
+            ],
+            [
+              33.55799865722656,
+              15.258000373840332,
+              13.0
+            ],
+            [
+              33.55799865722656,
+              23.691999435424805,
+              13.0
+            ]
+          ],
+          "depth_camera_m": 150.01611617888884,
+          "component_minmax_camera_depth_m": [
+            147.1312417158661,
+            156.85788953696323
+          ],
+          "triangle_minmax_camera_depth_m": [
+            147.23176838712953,
+            153.18568837526334
+          ]
+        },
+        {
+          "component_id": "main:box:03609:C2:7cd58afc8e39968a",
+          "component_name": "North east inhabited stepped plant return 1 L3 structural sill 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2784,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.54999923706055,
+              22.64699935913086,
+              10.208000183105469
+            ],
+            [
+              40.54999923706055,
+              19.403499603271484,
+              10.208000183105469
+            ],
+            [
+              40.54999923706055,
+              19.403499603271484,
+              11.041999816894531
+            ]
+          ],
+          "depth_camera_m": 155.34367261347012,
+          "component_minmax_camera_depth_m": [
+            154.67194583054697,
+            157.50382678857306
+          ],
+          "triangle_minmax_camera_depth_m": [
+            154.67353408574627,
+            157.37538808690124
+          ]
+        },
+        {
+          "component_id": "main:box:03609:C2:7cd58afc8e39968a",
+          "component_name": "North east inhabited stepped plant return 1 L3 structural sill 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2787,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79999923706055,
+              19.403499603271484,
+              10.208000183105469
+            ],
+            [
+              40.79999923706055,
+              22.64699935913086,
+              11.041999816894531
+            ],
+            [
+              40.79999923706055,
+              19.403499603271484,
+              11.041999816894531
+            ]
+          ],
+          "depth_camera_m": 155.79621672439058,
+          "component_minmax_camera_depth_m": [
+            154.67194583054697,
+            157.50382678857306
+          ],
+          "triangle_minmax_camera_depth_m": [
+            154.80038318573997,
+            157.09010812961378
+          ]
+        },
+        {
+          "component_id": "main:box:04144:C:2fae8c23f9c55150",
+          "component_name": "North east cross street tenement return -1 L3 structural pier 3",
+          "actual_chunk_object": "MB_North_east_cross_stree_C_b84b18cca20bb38cb4d6",
+          "actual_chunk_triangle_index": 3168,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              41.099998474121094,
+              21.21299934387207,
+              9.307999610900879
+            ],
+            [
+              41.099998474121094,
+              20.718000411987305,
+              9.307999610900879
+            ],
+            [
+              41.099998474121094,
+              20.718000411987305,
+              11.942000389099121
+            ]
+          ],
+          "depth_camera_m": 156.3392682764401,
+          "component_minmax_camera_depth_m": [
+            155.4342322248645,
+            157.2153166577229
+          ],
+          "triangle_minmax_camera_depth_m": [
+            155.43581989097896,
+            157.08687795605107
+          ]
+        },
+        {
+          "component_id": "main:box:04144:C:2fae8c23f9c55150",
+          "component_name": "North east cross street tenement return -1 L3 structural pier 3",
+          "actual_chunk_object": "MB_North_east_cross_stree_C_b84b18cca20bb38cb4d6",
+          "actual_chunk_triangle_index": 3175,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              41.34199905395508,
+              21.22100067138672,
+              9.307999610900879
+            ],
+            [
+              41.108001708984375,
+              21.22100067138672,
+              11.942000389099121
+            ],
+            [
+              41.34199905395508,
+              21.22100067138672,
+              11.942000389099121
+            ]
+          ],
+          "depth_camera_m": 156.7454587633417,
+          "component_minmax_camera_depth_m": [
+            155.4342322248645,
+            157.2153166577229
+          ],
+          "triangle_minmax_camera_depth_m": [
+            155.79497005991522,
+            157.2153166577229
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1008,
+        397
+      ],
+      "actual_rgb8": [
+        207,
+        212,
+        214
+      ],
+      "source_triangle_hits_before_clip150": [],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "main:box:03548:C:9a38f43aca4db281",
+          "component_name": "North east inhabited stepped plant face -1 L3 structural aperture header 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C_09286789b6f9dc398062",
+          "actual_chunk_triangle_index": 2293,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              37.11050033569336,
+              15.25,
+              12.447999954223633
+            ],
+            [
+              40.06700134277344,
+              15.25,
+              12.991999626159668
+            ],
+            [
+              37.11050033569336,
+              15.25,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 150.0647974933863,
+          "component_minmax_camera_depth_m": [
+            149.03260060705685,
+            150.97802699344982
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.03260060705685,
+            150.53271857457122
+          ]
+        },
+        {
+          "component_id": "main:box:03548:C:9a38f43aca4db281",
+          "component_name": "North east inhabited stepped plant face -1 L3 structural aperture header 1",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C_09286789b6f9dc398062",
+          "actual_chunk_triangle_index": 2295,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.06700134277344,
+              15.5,
+              12.447999954223633
+            ],
+            [
+              37.11050033569336,
+              15.5,
+              12.991999626159668
+            ],
+            [
+              40.06700134277344,
+              15.5,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 150.40949294509784,
+          "component_minmax_camera_depth_m": [
+            149.03260060705685,
+            150.97802699344982
+          ],
+          "triangle_minmax_camera_depth_m": [
+            149.20908627964997,
+            150.97802699344982
+          ]
+        },
+        {
+          "component_id": "main:box:03606:GL:1c924c975be4005f",
+          "component_name": "North east inhabited stepped plant return 1 L3 dark glass B 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_GL_97653572c42e8a078ebf",
+          "actual_chunk_triangle_index": 1232,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.57600021362305,
+              18.420499801635742,
+              10.95199966430664
+            ],
+            [
+              40.57600021362305,
+              17.106639862060547,
+              10.95199966430664
+            ],
+            [
+              40.57600021362305,
+              17.106639862060547,
+              12.413000106811523
+            ]
+          ],
+          "depth_camera_m": 152.93853325452102,
+          "component_minmax_camera_depth_m": [
+            152.3871857127674,
+            154.06322590772038
+          ],
+          "triangle_minmax_camera_depth_m": [
+            152.38778237092322,
+            154.03725981667856
+          ]
+        },
+        {
+          "component_id": "main:box:03606:GL:1c924c975be4005f",
+          "component_name": "North east inhabited stepped plant return 1 L3 dark glass B 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_GL_97653572c42e8a078ebf",
+          "actual_chunk_triangle_index": 1235,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.625999450683594,
+              17.106639862060547,
+              10.95199966430664
+            ],
+            [
+              40.625999450683594,
+              18.420499801635742,
+              12.413000106811523
+            ],
+            [
+              40.625999450683594,
+              17.106639862060547,
+              12.413000106811523
+            ]
+          ],
+          "depth_camera_m": 153.0276124067714,
+          "component_minmax_camera_depth_m": [
+            152.3871857127674,
+            154.06322590772038
+          ],
+          "triangle_minmax_camera_depth_m": [
+            152.41315180380923,
+            153.34066162432555
+          ]
+        },
+        {
+          "component_id": "main:box:04131:GL:e344b0df939f4513",
+          "component_name": "North east cross street tenement return -1 L3 dark glass A 1",
+          "actual_chunk_object": "MB_North_east_cross_stree_GL_5188c8157426de3627d7",
+          "actual_chunk_triangle_index": 2465,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              41.27399826049805,
+              18.396989822387695,
+              10.052000045776367
+            ],
+            [
+              41.27399826049805,
+              17.957000732421875,
+              11.463000297546387
+            ],
+            [
+              41.27399826049805,
+              18.396989822387695,
+              11.463000297546387
+            ]
+          ],
+          "depth_camera_m": 154.1820937155089,
+          "component_minmax_camera_depth_m": [
+            153.81110706104818,
+            154.84553449966813
+          ],
+          "triangle_minmax_camera_depth_m": [
+            153.81170178364033,
+            154.8195684086263
+          ]
+        }
+      ]
+    },
+    {
+      "pixel": [
+        1020,
+        406
+      ],
+      "actual_rgb8": [
+        209,
+        214,
+        215
+      ],
+      "source_triangle_hits_before_clip150": [],
+      "source_triangle_hits_after_clip150": [
+        {
+          "component_id": "main:box:03561:C2:d983acc4da50cc98",
+          "component_name": "North east inhabited stepped plant face -1 L3 end structural pier",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2392,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.08300018310547,
+              15.25,
+              10.208000183105469
+            ],
+            [
+              40.79199981689453,
+              15.25,
+              10.208000183105469
+            ],
+            [
+              40.79199981689453,
+              15.25,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 151.55010331291308,
+          "component_minmax_camera_depth_m": [
+            150.54083632855946,
+            152.4528063542257
+          ],
+          "triangle_minmax_camera_depth_m": [
+            150.9005801903275,
+            152.27632068163257
+          ]
+        },
+        {
+          "component_id": "main:box:03598:C2:f303984ed53348df",
+          "component_name": "North east inhabited stepped plant return 1 L3 structural pier 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2700,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.55799865722656,
+              15.5,
+              10.208000183105469
+            ],
+            [
+              40.79199981689453,
+              15.5,
+              10.208000183105469
+            ],
+            [
+              40.79199981689453,
+              15.5,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 151.89821047855716,
+          "component_minmax_camera_depth_m": [
+            150.95833451691516,
+            152.95790826301254
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.07706586292062,
+            152.4528063542257
+          ]
+        },
+        {
+          "component_id": "main:box:03561:C2:d983acc4da50cc98",
+          "component_name": "North east inhabited stepped plant face -1 L3 end structural pier",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2395,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79199981689453,
+              15.5,
+              10.208000183105469
+            ],
+            [
+              40.08300018310547,
+              15.5,
+              12.991999626159668
+            ],
+            [
+              40.79199981689453,
+              15.5,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 151.8982104785572,
+          "component_minmax_camera_depth_m": [
+            150.54083632855946,
+            152.4528063542257
+          ],
+          "triangle_minmax_camera_depth_m": [
+            150.71732200115258,
+            152.4528063542257
+          ]
+        },
+        {
+          "component_id": "main:box:03598:C2:f303984ed53348df",
+          "component_name": "North east inhabited stepped plant return 1 L3 structural pier 0",
+          "actual_chunk_object": "MB_North_east_inhabited_s_C2_fbdd294dc18cc54c711c",
+          "actual_chunk_triangle_index": 2699,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              40.79999923706055,
+              15.508000373840332,
+              10.208000183105469
+            ],
+            [
+              40.79999923706055,
+              16.207500457763672,
+              12.991999626159668
+            ],
+            [
+              40.79999923706055,
+              15.508000373840332,
+              12.991999626159668
+            ]
+          ],
+          "depth_camera_m": 152.04093688654993,
+          "component_minmax_camera_depth_m": [
+            150.95833451691516,
+            152.95790826301254
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.08677254534757,
+            152.46251303665264
+          ]
+        },
+        {
+          "component_id": "main:box:04114:C:45cf4033ff519c5f",
+          "component_name": "North east cross street tenement return -1 L3 structural pier 0",
+          "actual_chunk_object": "MB_North_east_cross_stree_C_b84b18cca20bb38cb4d6",
+          "actual_chunk_triangle_index": 2949,
+          "actual_source_F32_triangle_world_vertices": [
+            [
+              41.099998474121094,
+              16.249000549316406,
+              9.307999610900879
+            ],
+            [
+              41.099998474121094,
+              15.607999801635742,
+              11.942000389099121
+            ],
+            [
+              41.099998474121094,
+              16.249000549316406,
+              11.942000389099121
+            ]
+          ],
+          "depth_camera_m": 152.5708988361226,
+          "component_minmax_camera_depth_m": [
+            151.8268659926668,
+            153.71101664720976
+          ],
+          "triangle_minmax_camera_depth_m": [
+            151.82845231230243,
+            153.58257929201676
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Ray against exact emitted source F32 triangles whose actual chunk coordinate digest was verified, plus independently reconstructed original E2F DistalTallCompound source base boxes; actual old 2-segment bevel not exactly reproduced by convex proxy. Actual pixel RGB observed; no current Blender scene ray cast. Clipped surfaces localized source-evidence; corrected actual full-fit only required."
+}
