@@ -1,0 +1,49 @@
+{
+  "exact_E9_model_sha256": "4ff30bd710a0f661bfb8492ba5b6cd167b90a28c000a1f4abfa405f0be05290c",
+  "exact_input_preserved": true,
+  "frames": {
+    "STREET_FIXED_MERGED.png": {
+      "bytes": 4123321,
+      "camera": "Street eye",
+      "crc_chunks": 519,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_seconds": 328.4122298069997,
+      "lens": 27.0,
+      "matrix": [
+        [
+          0.3183838725090027,
+          -0.13680382072925568,
+          -0.9380385875701904,
+          -6.849999904632568
+        ],
+        [
+          -0.9479618668556213,
+          -0.045947134494781494,
+          -0.31505101919174194,
+          -3.299999952316284
+        ],
+        [
+          -4.01105992864359e-09,
+          0.9895319938659668,
+          -0.14431363344192505,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mode": "RGB8",
+      "sha256": "e1e32360e2a999c3e143de57029589e81f8cb81c54f432edb0be55c5d0b4e366"
+    }
+  },
+  "model_sha256": "5e47db9450540c3e3dd737353c49afe1913bb401e3ed12e6433b6b37f1d1e5f3",
+  "preflight_sha256": "ad6aebbae089a4e7e1e61e52ad1b193299254d2685058e94fec8a86d5ab0228e",
+  "selected_wet_variant": "R1D",
+  "state": "ACTUAL_E9_WET_COMPOSITION_ONE_FIXED_NOT_ART_NOT_NATIVE"
+}
