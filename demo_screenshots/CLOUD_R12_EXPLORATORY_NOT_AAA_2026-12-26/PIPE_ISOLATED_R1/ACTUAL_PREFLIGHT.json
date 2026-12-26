@@ -1,0 +1,115 @@
+{
+  "state": "ACTUAL_E6_PIPE_ISOLATED_PRE_RENDER_NOT_SITE_NOT_ART",
+  "actual_exact_pipe_meshes": {
+    "West tram industrial fascia exact vendor flanged pipe 0": {
+      "actual_object": "E6_Industrial_4f824c6bde2188c8dc7b",
+      "actual_triangle_count": 648,
+      "actual_geometry_UV_sha256_three_phases": [
+        "dab4baabb5090b11ba0d760192be1481cce10edc9dc81600a1a8ec292314cc33",
+        "dab4baabb5090b11ba0d760192be1481cce10edc9dc81600a1a8ec292314cc33",
+        "dab4baabb5090b11ba0d760192be1481cce10edc9dc81600a1a8ec292314cc33"
+      ],
+      "actual_min_corner_normal_dot": 0.9999998675401045,
+      "actual_signed_derivative_min": 0.9818326550696465,
+      "source_exact_integer_tiled_faces": {
+        "312": 1,
+        "313": 1,
+        "322": 1,
+        "324": 1,
+        "325": 1,
+        "334": 1
+      }
+    },
+    "West tram industrial fascia exact vendor flanged pipe 1": {
+      "actual_object": "E6_Industrial_2e99d89435e066d8cd57",
+      "actual_triangle_count": 648,
+      "actual_geometry_UV_sha256_three_phases": [
+        "f5f3d6970025115ccbd1c617c35e912637b041aef8a4f8414e9d06ad1eabf538",
+        "f5f3d6970025115ccbd1c617c35e912637b041aef8a4f8414e9d06ad1eabf538",
+        "f5f3d6970025115ccbd1c617c35e912637b041aef8a4f8414e9d06ad1eabf538"
+      ],
+      "actual_min_corner_normal_dot": 0.999999888644659,
+      "actual_signed_derivative_min": 0.9818367180222127,
+      "source_exact_integer_tiled_faces": {
+        "312": 1,
+        "313": 1,
+        "322": 1,
+        "324": 1,
+        "325": 1,
+        "334": 1
+      }
+    },
+    "West tram industrial fascia exact vendor flanged pipe 2": {
+      "actual_object": "E6_Industrial_3bf2b0715cc28a7bb24f",
+      "actual_triangle_count": 648,
+      "actual_geometry_UV_sha256_three_phases": [
+        "1caefaf689f70703f2bade0a794e5ed9ff9aa297a523b407e0c0d6bfd8d4388a",
+        "1caefaf689f70703f2bade0a794e5ed9ff9aa297a523b407e0c0d6bfd8d4388a",
+        "1caefaf689f70703f2bade0a794e5ed9ff9aa297a523b407e0c0d6bfd8d4388a"
+      ],
+      "actual_min_corner_normal_dot": 0.9999998689343117,
+      "actual_signed_derivative_min": 0.981835023564052,
+      "source_exact_integer_tiled_faces": {
+        "312": 1,
+        "313": 1,
+        "322": 1,
+        "324": 1,
+        "325": 1,
+        "334": 1
+      }
+    },
+    "West tram industrial fascia exact vendor flanged pipe 3": {
+      "actual_object": "E6_Industrial_9cb6ec40d1d460b5be59",
+      "actual_triangle_count": 648,
+      "actual_geometry_UV_sha256_three_phases": [
+        "c5ffd89f11b99ab3380c27eea534206f526c7b0f70a0aea4304f1a156bcbe6d6",
+        "c5ffd89f11b99ab3380c27eea534206f526c7b0f70a0aea4304f1a156bcbe6d6",
+        "c5ffd89f11b99ab3380c27eea534206f526c7b0f70a0aea4304f1a156bcbe6d6"
+      ],
+      "actual_min_corner_normal_dot": 0.9999998460381461,
+      "actual_signed_derivative_min": 0.9818486001583352,
+      "source_exact_integer_tiled_faces": {
+        "312": 1,
+        "313": 1,
+        "322": 1,
+        "324": 1,
+        "325": 1,
+        "334": 1
+      }
+    }
+  },
+  "raw_atlas_material": "E6 exact CC0 industrial pipe02 donor atlas",
+  "actual_camera_bounds": [
+    {
+      "camera": "E6 exact pipe broad",
+      "source_bounds_normalized": [
+        [
+          0.03727806359529495,
+          0.4783289134502411,
+          5.519172668457031
+        ],
+        [
+          0.9435061812400818,
+          0.520022451877594,
+          5.725430488586426
+        ]
+      ]
+    },
+    {
+      "camera": "E6 exact flange close",
+      "source_bounds_normalized": [
+        [
+          -1.107980489730835,
+          0.23906414210796356,
+          1.406759262084961
+        ],
+        [
+          2.343994140625,
+          0.7291296720504761,
+          1.8303276300430298
+        ]
+      ]
+    }
+  ],
+  "scope": "Exact actual vendor world F32 chart repair normal/UV/tangent, isolated not integrated, no collision or site claim."
+}
