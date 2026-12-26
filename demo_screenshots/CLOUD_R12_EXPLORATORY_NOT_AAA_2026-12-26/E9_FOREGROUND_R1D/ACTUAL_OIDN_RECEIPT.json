@@ -1,0 +1,57 @@
+{
+  "state": "ACTUAL_E9_EXACT_OFFICIAL_RENDER_ONLY_NOT_ART_NOT_NATIVE",
+  "baseline_sha256": "af8e6e79e5a8df6078638101dc79df384513d3cad843e23053d1b6d18be3ac46",
+  "exact_E9_model_sha256": "4ff30bd710a0f661bfb8492ba5b6cd167b90a28c000a1f4abfa405f0be05290c",
+  "exact_E9_final_sha256": "b6e796cef03df072448579d865dbe012319f1584ea13819d3fd8fc5e825bc7c2",
+  "source_inputs_unchanged": true,
+  "all_original_object_material_world_camera_digests_equal_after_render": true,
+  "actual_OIDN_official_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+  "actual_official_build_hash": "32f5fdce0a0a",
+  "actual_Cycles_samples": 40,
+  "actual_OIDN_input_passes": "RGB_ALBEDO_NORMAL",
+  "actual_OIDN_prefilter": "ACCURATE",
+  "no_saved_new_blend": true,
+  "frames": {
+    "STREET_OIDN.png": {
+      "sha256": "ee44950086cc5689a9106cacd0e15ca33443356964be7ea44bc5892126c0188b",
+      "bytes": 2556917,
+      "crc_chunks": 328,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "camera": "Street eye",
+      "matrix": [
+        [
+          0.3183838725090027,
+          -0.13680382072925568,
+          -0.9380385875701904,
+          -6.849999904632568
+        ],
+        [
+          -0.9479618668556213,
+          -0.045947134494781494,
+          -0.31505101919174194,
+          -3.299999952316284
+        ],
+        [
+          -4.01105992864359e-09,
+          0.9895319938659668,
+          -0.14431363344192505,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 27.0,
+      "elapsed_seconds": 396.07718115499847,
+      "actual_OIDN": true
+    }
+  },
+  "scope": "No lighting, geometry, surface material, route, camera change. Exact upstream actual proof plus targeted replays before render; all scene state checked after. Renderer-only diagnostic, independent RGB and art review required."
+}
