@@ -1,0 +1,438 @@
+{
+  "state": "OFFICIAL_CC0_GLTF_SOURCE_ARRAY_AUDIT_NOT_ACTUAL_NOT_ART",
+  "asset": "exterior_aircon_unit",
+  "source_receipt_sha256": "2897ffb29bf755b044b5555a07c99dd9cb5c105aba1ba25a063bbc8d660ebd39",
+  "supplier_polycount_rounded_website": 19000,
+  "actual_glTF_triangles_all_primitives": 18986,
+  "source_meshes": [
+    {
+      "node": "exterior_aircon_unit",
+      "mesh": "exterior_aircon_unit",
+      "primitive": 0,
+      "vertices": 6778,
+      "triangles": 9435,
+      "material": 0,
+      "transform": {
+        "translation": [
+          -0.5,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.392697811126709,
+          -0.32006561756134033,
+          -0.21596616506576538
+        ],
+        [
+          0.4072735011577606,
+          0.6078314781188965,
+          0.15819303691387177
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0009765677386894822,
+          0.0014273524284362793
+        ],
+        [
+          0.9990234375,
+          0.9990234375
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 184,
+      "welded_1um_open_edges": 1209,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999327553502,
+        1.000000123047489
+      ]
+    },
+    {
+      "node": "exterior_aircon_unit",
+      "mesh": "exterior_aircon_unit",
+      "primitive": 1,
+      "vertices": 63,
+      "triangles": 58,
+      "material": 1,
+      "transform": {
+        "translation": [
+          -0.5,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.37436529994010925,
+          0.12634438276290894,
+          -0.09422696381807327
+        ],
+        [
+          0.25292447209358215,
+          0.5876679420471191,
+          0.06807062774896622
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0009765625,
+          0.0009765625
+        ],
+        [
+          0.9533566832542419,
+          0.9990234375
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 62,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999419300566,
+        1.000000066046428
+      ]
+    },
+    {
+      "node": "exterior_aircon_unit_rusted",
+      "mesh": "exterior_aircon_unit_rusted",
+      "primitive": 0,
+      "vertices": 6778,
+      "triangles": 9435,
+      "material": 2,
+      "transform": {
+        "translation": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.392697811126709,
+          -0.32006561756134033,
+          -0.21596616506576538
+        ],
+        [
+          0.4072735011577606,
+          0.6078314781188965,
+          0.15819303691387177
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0009765677386894822,
+          0.0014273524284362793
+        ],
+        [
+          0.9990234375,
+          0.9990234375
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 184,
+      "welded_1um_open_edges": 1209,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999327553502,
+        1.000000123047489
+      ]
+    },
+    {
+      "node": "exterior_aircon_unit_rusted",
+      "mesh": "exterior_aircon_unit_rusted",
+      "primitive": 1,
+      "vertices": 63,
+      "triangles": 58,
+      "material": 3,
+      "transform": {
+        "translation": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.37436529994010925,
+          0.12634438276290894,
+          -0.09422696381807327
+        ],
+        [
+          0.25292447209358215,
+          0.5876679420471191,
+          0.06807062774896622
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0009765625,
+          0.0009765625
+        ],
+        [
+          0.9533566832542419,
+          0.9990234375
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 62,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999419300566,
+        1.000000066046428
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "exterior_aircon_unit_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "exterior_aircon_unit_02",
+      "normalTexture": {
+        "index": 3
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "exterior_aircon_unit_rusted_01",
+      "normalTexture": {
+        "index": 6
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 7
+        },
+        "metallicRoughnessTexture": {
+          "index": 8
+        }
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "exterior_aircon_unit_rusted_02",
+      "normalTexture": {
+        "index": 9
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 10
+        },
+        "metallicRoughnessTexture": {
+          "index": 11
+        }
+      }
+    }
+  ],
+  "glTF_images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_01_nor_gl",
+      "uri": "textures/exterior_aircon_unit_01_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_01_diff",
+      "uri": "textures/exterior_aircon_unit_01_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_01_metal-exterior_aircon_unit_01_rough",
+      "uri": "textures/exterior_aircon_unit_01_arm_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_02_nor_gl",
+      "uri": "textures/exterior_aircon_unit_02_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_02_diff-exterior_aircon_unit_01_opacity",
+      "uri": "textures/exterior_aircon_unit_01_opacity_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_02_metal-exterior_aircon_unit_02_rough",
+      "uri": "textures/exterior_aircon_unit_02_arm_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_01_nor_gl",
+      "uri": "textures/exterior_aircon_unit_rusted_01_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_01_diff",
+      "uri": "textures/exterior_aircon_unit_rusted_01_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_01_metal-exterior_aircon_unit_rusted_01_rough",
+      "uri": "textures/exterior_aircon_unit_rusted_01_arm_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_02_nor_gl",
+      "uri": "textures/exterior_aircon_unit_rusted_02_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_02_diff-exterior_aircon_unit_rusted_02_opacity",
+      "uri": "textures/exterior_aircon_unit_rusted_02_opacity_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "exterior_aircon_unit_rusted_02_metal-exterior_aircon_unit_rusted_02_rough",
+      "uri": "textures/exterior_aircon_unit_rusted_02_arm_2k.jpg"
+    }
+  ],
+  "texture_files": {
+    "exterior_aircon_unit_01_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "5552f303d11331efb8298a270665ef2decb4adf53676533290d3cd1d4052474c"
+    },
+    "exterior_aircon_unit_01_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "d368773ebd9246e289d3f1dc260cc88eaac531e50347f161347532745db7b0f0"
+    },
+    "exterior_aircon_unit_01_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "b41851f9896ea4d4d7cfa482674635e23fb527049c73ec03dc1fcf8ea6f0e8be"
+    },
+    "exterior_aircon_unit_01_opacity_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "L",
+      "decoded_sha256": "d7ef9993cde40eefd0a5bef2620d060e01099ba60152c8906401113fcf89e138"
+    },
+    "exterior_aircon_unit_02_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "190b856adb83f07dfbde220d89c312d7c5c7c4511e313fa7d514cd3375a05286"
+    },
+    "exterior_aircon_unit_02_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "302f95d134f07210c12bbf96d39245bc3cd2b05141a96a2cadeb4e666c6167f0"
+    },
+    "exterior_aircon_unit_rusted_01_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "e7aa8a51f64a7f3363dab5c3738290f21cbfd6d54cf83d4d4ecb42846bbef2f3"
+    },
+    "exterior_aircon_unit_rusted_01_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "7e1fe78d779992b60a835c7597053180694eb4570a9aa6d021a5742c901e6dc7"
+    },
+    "exterior_aircon_unit_rusted_01_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "0e289c10168a9007672af57c2d66f342fe85529064da9318e1464a7b56c0e853"
+    },
+    "exterior_aircon_unit_rusted_02_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "0dd3b8e5b6f4aebcd7f13eb3cfa7fc6c84c59696982edc8b5c5b3a30802d20c2"
+    },
+    "exterior_aircon_unit_rusted_02_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "fdb82247be97d3ffb5b12f5ab410ef1becb69ba46b39f2f4ade4581d55d27a68"
+    },
+    "exterior_aircon_unit_rusted_02_opacity_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "L",
+      "decoded_sha256": "7f98e3369be701be43e8e30cee17cfa4faa82542071917400a3a0b16ec1c9659"
+    }
+  },
+  "scope": "Actual exact downloaded source binary arrays and image file metadata; no Blender, no mesh modifications, no actual tangent or art claim. Intentional open leaf planes separately verify opacity, normals, placement."
+}

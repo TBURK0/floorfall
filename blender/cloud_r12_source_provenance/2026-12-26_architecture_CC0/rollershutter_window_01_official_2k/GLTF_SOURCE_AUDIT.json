@@ -1,0 +1,235 @@
+{
+  "state": "OFFICIAL_CC0_GLTF_SOURCE_ARRAY_AUDIT_NOT_ACTUAL_NOT_ART",
+  "asset": "rollershutter_window_01",
+  "source_receipt_sha256": "9b607a238aabf5508f397ab1ed4f9a6217c348e5d26e2da687b45420b5a69845",
+  "supplier_polycount": 1104,
+  "actual_glTF_triangles_all_primitives": 1104,
+  "source_meshes": [
+    {
+      "node": "rollershutter_window_01",
+      "mesh": "window_1",
+      "primitive": 0,
+      "vertices": 747,
+      "triangles": 552,
+      "material": 0,
+      "transform": {},
+      "local_bounds_Yup": [
+        [
+          -1.050000548362732,
+          2.2899255327502033e-06,
+          -0.0010004400974139571
+        ],
+        [
+          1.050000548362732,
+          1.850726842880249,
+          0.29908546805381775
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0014609999489039183,
+          0.00523298978805542
+        ],
+        [
+          0.9984170198440552,
+          0.9985389709472656
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 236,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999627745091,
+        1.0000001037813815
+      ]
+    },
+    {
+      "node": "rollershutter_window_01_graffiti",
+      "mesh": "window_1.001",
+      "primitive": 0,
+      "vertices": 747,
+      "triangles": 552,
+      "material": 1,
+      "transform": {
+        "translation": [
+          3,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -1.050000548362732,
+          2.2899255327502033e-06,
+          -0.0010004400974139571
+        ],
+        [
+          1.050000548362732,
+          1.850726842880249,
+          0.29908546805381775
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0014609999489039183,
+          0.00523298978805542
+        ],
+        [
+          0.9984170198440552,
+          0.9985389709472656
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 236,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999627745091,
+        1.0000001037813815
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "rollershutter_window_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "rollershutter_window_01_graffiti",
+      "normalTexture": {
+        "index": 3
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      }
+    }
+  ],
+  "glTF_images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "rollershutter_window_01_nor_gl",
+      "uri": "textures/rollershutter_window_01_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "rollershutter_window_01_diff",
+      "uri": "textures/rollershutter_window_01_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "rollershutter_window_01_metal-rollershutter_window_01_rough",
+      "uri": "textures/rollershutter_window_01_arm_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "rollershutter_window_01_graffiti_diff",
+      "uri": "textures/rollershutter_window_01_graffiti_diff_2k.jpg"
+    }
+  ],
+  "texture_files": {
+    "rollershutter_window_01_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "ee11e24d3d065d23e055428c7239744987a34b3d0007cafa95cd93264babb843"
+    },
+    "rollershutter_window_01_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "894d435cf48d1c1bf32134e68da59c90f8bad1b4235b4c518ec256ba71a43a84"
+    },
+    "rollershutter_window_01_graffiti_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "694b7321aef9c7ee28cbf97e1e9ca20e21e1b7631779289ccf4a3626a170c8b8"
+    },
+    "rollershutter_window_01_graffiti_diff_2k.png": {
+      "format": "PNG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "c28ec4bb301a4cdde0e49cc838ade6f9fa3b069843e3b0be6b105c558dc084dd",
+      "raw_png_bit_depth": 8,
+      "raw_png_color_type": 2
+    },
+    "rollershutter_window_01_metal_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "rollershutter_window_01_nor_gl_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "B": "HALF16",
+        "G": "HALF16",
+        "R": "HALF16"
+      }
+    },
+    "rollershutter_window_01_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "1bfa270b806a0f7b96a12ce4a370ba365d376c552d3d6a6e6a01eafb5bcd5829"
+    },
+    "rollershutter_window_01_rough_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    }
+  },
+  "scope": "Actual exact downloaded source binary arrays and image file metadata; no Blender, no mesh modifications, no actual tangent or art claim. Any source open seams/degenerate UV and corner normals must be reviewed before integration."
+}
