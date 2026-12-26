@@ -1,0 +1,45 @@
+{
+  "scope": "PARTIAL_VALIDATED_CONSTRUCTION_NOT_ART_NOT_RUNTIME",
+  "original_archive": "Floorfall_E5_R1J_VALIDATED_GEOMETRY_PARTIAL_NOT_ART_20261226.zip",
+  "bytes": 21765853,
+  "sha256": "48c4ac91891d52a30b15754579ce8c87322a71787b91a9b58b1fd2b5b2e22bed",
+  "model_sha256": "78741c217696e387475b7b3eba5bc6ffb5d6631764cb52a7a6b95273a931dee0",
+  "parts": [
+    {
+      "name": "checkpoint.zip.part00",
+      "bytes": 3600000,
+      "sha256": "2ea14945e3f38abca74206fb753afafda415807a235277cf7f949550c7276eb5"
+    },
+    {
+      "name": "checkpoint.zip.part01",
+      "bytes": 3600000,
+      "sha256": "1a7c905b3e598d24193599da33f5f18577feab1aa9fdf19df76885d6d3d453d0"
+    },
+    {
+      "name": "checkpoint.zip.part02",
+      "bytes": 3600000,
+      "sha256": "7bab534c288b52c44eee66d0f76d37c84afa205851c433ec1dd3c217a721dc0e"
+    },
+    {
+      "name": "checkpoint.zip.part03",
+      "bytes": 3600000,
+      "sha256": "ba2d3548be8a87fc1322c5d290adec217afe9d081059ce4c12c09b5554045eb3"
+    },
+    {
+      "name": "checkpoint.zip.part04",
+      "bytes": 3600000,
+      "sha256": "e57af6193c55a4d46f747197bee0fddfce6f488fb6723a8b4bce591dd1eefbe3"
+    },
+    {
+      "name": "checkpoint.zip.part05",
+      "bytes": 3600000,
+      "sha256": "edf248cd128ed7b4568182c4d2ea9c0674f195364816984289938bef2af12d86"
+    },
+    {
+      "name": "checkpoint.zip.part06",
+      "bytes": 165853,
+      "sha256": "5232c0d7922dc39db4ccd0fa3472fe586fdf3e29307b96ed034eb20e8aead2d1"
+    }
+  ],
+  "note": "Concatenate in numeric order, verify archive SHA, then extract. External exact texture sources retained separately; final camera/independent four-frame gate still pending."
+}
