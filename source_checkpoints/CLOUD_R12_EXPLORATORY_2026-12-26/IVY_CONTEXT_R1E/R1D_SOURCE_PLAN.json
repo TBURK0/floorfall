@@ -1,0 +1,57 @@
+{
+  "state": "SOURCE_ONLY_EXACT_E1E_COPY_CONTEXT_R1D",
+  "exact_source_inputs": {
+    "floorfall_cloud_r12_ivy_E1E_context_diagnostic_r1d/build_context.py": {
+      "sha256": "56acaa23064e1d823ab89208a093e67a2e808369832b71a4721d5c97fa26d7ec",
+      "bytes": 10330
+    },
+    "floorfall_cloud_r12_ivy_E1E_context_diagnostic_r1d/launch_context.sh": {
+      "sha256": "c6f7c0d0aacb21e00f7ef8319dcdf8d0e2b9a70200803f9848db9914767274d7",
+      "bytes": 2300
+    },
+    "floorfall_cloud_r12_ivy_E1E_context_diagnostic_r1d/CLOSE_SOURCE_PROJECTION.json": {
+      "sha256": "31a3d7d17d97995b2be362dee6179e9d44c3d5a63ebd41145e52b465de283717",
+      "bytes": 409
+    },
+    "floorfall_cloud_r12_ivy_E2_context_source_r1c/adapter_r1c.py": {
+      "sha256": "5bb7c663fdba0c94c73ab345e67b15697aa97d570dc332b85d7c359f66800ef4",
+      "bytes": 14210
+    },
+    "floorfall_cloud_r12_ivy_E2_context_source_r1c/CONTEXT_PROOF.json": {
+      "sha256": "191b0c046337088a78d5c862db0abad364080e19156700531bc6b3ca5ae9efb3",
+      "bytes": 6798
+    },
+    "floorfall_cloud_r12_ivy_E2_context_source_r1c/FROZEN_CONTEXT_HOST.json": {
+      "sha256": "cf5750698e0ab3f61ea840886229c33580a5bf6036bdcc0449c6e0a444a0b58f",
+      "bytes": 31280
+    },
+    "floorfall_cloud_r12_facade_E1E/facade_r12E1E.blend": {
+      "sha256": "aa9df5fe70b27d85e4d7d02ecb7b03dff54397ebec58086920717429a015c489",
+      "bytes": 38468600
+    },
+    "floorfall_cloud_r12_facade_E1E/ACTUAL_EXPLORATORY_RECEIPT.json": {
+      "sha256": "889cffead6420274ab783401343f0a17605302af06fd7803e7fee0bea89be781",
+      "bytes": 13164
+    },
+    "floorfall_cloud_r12_facade_E1E/SCAN_BINDING_RECEIPT.json": {
+      "sha256": "cc7f12593caf4c47aecb0639e197e3a6fdda863bc047e503f68264624517aa95",
+      "bytes": 249368
+    },
+    "floorfall_cloud_r12_facade_E1E/IVY_BINDING_RECEIPT.json": {
+      "sha256": "f25b25b4526fa7812c521960f961f7c37e2a49bc65e54122c6bf1d50854cf30d",
+      "bytes": 2575
+    },
+    "floorfall_cloud_r12_facade_E1E/build_facade_E1E.py": {
+      "sha256": "4d03d7b5adc04477dfc9943bcdfc171e3ceadc36b5352859fc4539def4674981",
+      "bytes": 87338
+    },
+    "floorfall_cloud_r12_ivy_cluster/PURE_SOURCE_IVY_R3_RECEIPT.json": {
+      "sha256": "c8b74aa1e09e66c208c6c1704a87f9b5ae37e1e2003b472a623aabe734842df8",
+      "bytes": 349147
+    }
+  },
+  "exclusive_original_copy_output_log_backup_guard": true,
+  "minimum_available_KiB": 4194304,
+  "minimum_disk_bytes": 4294967296,
+  "source_geometry_and_cameras_preserved_from_R1C": true
+}

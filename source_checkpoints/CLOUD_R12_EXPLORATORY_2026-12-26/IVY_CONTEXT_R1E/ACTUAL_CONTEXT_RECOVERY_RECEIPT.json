@@ -1,0 +1,91 @@
+{
+  "state": "ACTUAL_COPY_CONTEXT_DIAGNOSTIC_RECOVERED_NOT_NATIVE_NOT_ART",
+  "actual_frames": {
+    "prior_STREET_CONTEXT.png": {
+      "sha256": "64aef01ffbc4eb15e053b1136c77fe67d0ba953dd292a322fe02e0e367d80d03",
+      "bytes": 3958652,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "RGB8": true,
+      "all_chunk_crc": true,
+      "zlib_scanlines_verified": true,
+      "chunks": 499,
+      "camera": "Street eye",
+      "matrix": [
+        [
+          0.3183838725090027,
+          -0.13680382072925568,
+          -0.9380385875701904,
+          -6.849999904632568
+        ],
+        [
+          -0.9479618668556213,
+          -0.045947134494781494,
+          -0.31505101919174194,
+          -3.299999952316284
+        ],
+        [
+          -4.01105992864359e-09,
+          0.9895319938659668,
+          -0.14431363344192505,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 27.0
+    },
+    "CLOSE_CONTEXT.png": {
+      "sha256": "a5ba26c112bc4e1d22f6dd6461efba44e674b3307cec163c138ebfaec21cdf9a",
+      "bytes": 3602416,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "RGB8": true,
+      "all_chunk_crc": true,
+      "zlib_scanlines_verified": true,
+      "chunks": 456,
+      "camera": "R5 contextual close grazing",
+      "matrix": [
+        [
+          0.7727003693580627,
+          0.022580191493034363,
+          -0.6343691945075989,
+          0.05000000074505806
+        ],
+        [
+          -0.6347709894180298,
+          0.027486568316817284,
+          -0.7722113132476807,
+          -2.6500000953674316
+        ],
+        [
+          -4.568518363612384e-08,
+          0.9993671178817749,
+          0.03557213023304939,
+          5.199999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 35.0
+    }
+  },
+  "prior_street_path": "/workspace/shared/floorfall_cloud_r12_ivy_E1E_context_diagnostic_r1d/STREET_CONTEXT.png",
+  "original_unchanged": true,
+  "same_blend_sha256": "fa48f2f7c51e643324346619cb320ac27b741ebc10f5bfcc4306a510686c26e5",
+  "actual_samples": 40,
+  "threads": 4,
+  "actual_recovery_readback_sha256": "4b57ca7673fb66ead0fadba3cb6ef9d6a20fe056ffa87d19f5dcf351d82c8a1c"
+}

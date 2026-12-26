@@ -1,0 +1,7 @@
+# Independent root review: R1E, rejected for hero/final art
+
+Both 1920 x 1080 RGB images independently fully decoded with Pillow and passed every PNG chunk CRC (street 499, grazing close 456). Street SHA 64aef01ffbc4eb15e053b1136c77fe67d0ba953dd292a322fe02e0e367d80d03; close SHA a5ba26c112bc4e1d22f6dd6461efba44e674b3307cec163c138ebfaec21cdf9a. Exact copied model remained unchanged, not a canonical import. This is a two-view context diagnostic, not three revisions.
+
+Street [5,4,5,3,4,4,3] = 28/70 REJECT. Close foliage [4,4,4,3,5,5,3] = 28/70 REJECT (silhouette, detail, material, wear/story, lighting, theme, reference match). Conditional distant background only. The narrow street canyon, overhead cables, concrete, warm practical blade lights and haze are identifiable, but sterile road, uniform floor/facade rhythm and sparse debris do not match the reference. The added ivy is barely visible in the street. In close view identical angular star leaves are flat paper cuts, long drooping runners look like wires, and the root seat reads as an inexplicable dark diamond floating at the plaster head. The foliage fails the believable colonization test.
+
+R6: use coherent asymmetric curved leaves in layered clusters, multiple sizes/roll orientations, subdued hue and partial dead curls, shorter branch laterals, root entry into believable fractured slab seam/cast joint and near-moisture patches. Place only at measured real hosts, preserve route and utilities. Keep source PBR/no brick/no neon and actual close/street comparison. Do not add random holes to structure.

@@ -1,0 +1,27 @@
+{
+  "state": "ACTUAL_MATCHED_STREET_DIAGNOSTIC_NOT_ART_ACCEPTANCE",
+  "base_png_sha256": "7eb7b864b676d68fd4a7255e1e959167dd13d44a763fc607995e8966e2fc3ccc",
+  "r5_png_sha256": "64aef01ffbc4eb15e053b1136c77fe67d0ba953dd292a322fe02e0e367d80d03",
+  "full_frame": {
+    "pixels": 2073600,
+    "mean_absolute_rgb8": 0.0971630658436214,
+    "pixel_max_rgb_delta_over_10_count": 5873,
+    "green_proxy_before_pct": 4.248167438271605,
+    "green_proxy_after_pct": 4.281346450617284
+  },
+  "actual_visible_ivy_roi_xyxy": [
+    900,
+    150,
+    1000,
+    405
+  ],
+  "actual_visible_ivy_roi": {
+    "pixels": 25500,
+    "mean_absolute_rgb8": 6.230705882352941,
+    "pixel_max_rgb_delta_over_10_count": 5263,
+    "green_proxy_before_pct": 3.4235294117647057,
+    "green_proxy_after_pct": 6.2
+  },
+  "green_proxy": "RGB8 G>1.1R and G>1.08B and G>35, percentage pixels; not semantic vegetation area, may include paint/lighting",
+  "visual_scope": "matched actual unchanged street camera, exact root reconstruction on single L1 pier, R5 is muted/clustered compared with sparse bright R3, rail partly blocks it. Street composition still rejected."
+}
