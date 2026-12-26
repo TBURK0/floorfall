@@ -1,0 +1,16 @@
+# Trashbag R2 actual standalone review: conditional background donor only
+Official human-authored Benny Weimer donated Poly Haven Trashbag CC0, https://polyhaven.com/a/trashbag and https://polyhaven.com/license. Source original exact archive SHAe179a51fc457b7b4ce79a3da2b4d617b18f46ef9f26fffedeb330595c6e6dd68 saved private Library; official source ZIP includes 10 supplier originals, metadata and license.
+Actual R2 natural0, two 1920 RGB8 full independent decodes. Broad SHA90bc93a6ddc80accb15e66d1845b9606dd48195b69f2ef8c1df7539b0aec8c64; close SHAaabcbc5324edb988c2a50343fe43f3526d8cd127f9b9c882a9a185a7dcc28188; actual stage f0ca2d7d71abb034293d5b6c1ab89224c30bba063b7a3e29f72eba054d085e21 and independent receipt5bdad707e0d219e664b9d6c2a20f41c66bb822526a5f90a5c0d7818a031e7bc9. Exact source 4482 positive geometry, 4481 unchanged raw atlas, one visually tiny 1.02cm² neutral face3147, 11 corrected source corner normals, all actual signed tangent/role/UV/normal/readback gates passed. Virtual1µm seam weld closed; actual geometry not welded or collision-native.
+## Strict self-critique
+| Criterion | /10 | Both actual views evidence |
+|---|---:|---|
+| Silhouette | 8 | Tied asymmetric bag with believable compressed heavy contents and rumpled sides, natural shape drape vs earlier inflated scratch bags. |
+| Detail density | 8 | Strong nested crumples, folds, packet impressions, small scuffs and compressed bottom. Close reveals a few angular geometry edges but little generic primitive feel. |
+| Materials | 6 | Black polymer reads recognizable, dark colored packaging hints underneath. Very strong almost metallic white highlight patches in broad and close are too shiny for old dirty street litter. Exact diffuse JPEG quantiles (mean RGB 99th=53.33/255, 99.9th=80.67, no mean>220) confirm raw color not globally bright-white; actual rendered brightness plausibly glossy BRDF/normal/source roughness, cannot fully isolate without controlled material comparison. No blanket photo-baked-highlight claim. |
+| Wear/story | 7 | Some packaging tension and scuffs, not necessarily long-abandoned or stepped on; use limited repetitions to avoid same hero silhouette. |
+| Lighting | 6 | Soft overcast source diagnostic reveals creases but extreme specular; no actual city wet/practical context, neutral review floor only. |
+| Theme match | 8 | Utility refuse is a direct match for dense ruined city litter, dark palette and no neon; use small curb clusters not hero eye-level repeat. |
+| Reference match | 7 | Reference streets show bags and litter along edges; authentic bag improves close context, but no matched scene placement or multi-round art. |
+**50/70. No AAA PASS. Conditional donor for small contextual refuse only**, not close-up hero. Faint packaging under stretched black material has no obvious identifiable trademark in images, but inspect contextual close if legible branding emerges; no specific manufacturer claim.
+## Next improvement
+Keep exact licensed raw atlas/geometry. Do not globally darken/tint or fake weather to hide shine without contextual camera review and isolated source roughness study. Vary rotation and limited uniform sizes; real bag contact and clearance prove before eventual additive placement. Do not duplicate identical bags in a neat row. Source review two views only; no placement, Studio/native, gameplay or AAA claim.

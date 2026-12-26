@@ -1,0 +1,305 @@
+{
+  "state": "ACTUAL_TRASHBAG_STANDALONE_PRE_RENDER_NOT_ART_NOT_SITE",
+  "official_source_receipt_sha256": "58b5f9c9afc79f84a18060d6c6f091137f3a67b9f23a0264e5399e534cf6b382",
+  "exact_repair_source_sha256": "dca9e71069aa4500e1eb5b02233f6e2cc0ecac4afac295c9632cb93c23516e63",
+  "actual_role_images": {
+    "diff": {
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+      "bytes": 1142564,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "decoded_RNA_float32_sha256": "4712e978ae69911c5762323d354d29123e4c9aeb45eedf43b11db0c3b4e4b8e9",
+      "channels": 4,
+      "min_max": [
+        0.0,
+        1.0
+      ]
+    },
+    "normal": {
+      "sha256": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37",
+      "bytes": 3132429,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "decoded_RNA_float32_sha256": "cc011ad4063a3489d57a14c0424d949108f2387fc32ddfe952dd79d8c20eba35",
+      "channels": 4,
+      "min_max": [
+        0.06988525390625,
+        1.0263671875
+      ]
+    },
+    "rough": {
+      "sha256": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4",
+      "bytes": 2391380,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "decoded_RNA_float32_sha256": "ee4201ea54d0bfd87bf36294cca044879ae6bb89bd2a84c1f6181679f9196fe3",
+      "channels": 4,
+      "min_max": [
+        -1.4483928680419922e-05,
+        1.0
+      ]
+    }
+  },
+  "raw_atlas_only_faces": 4481,
+  "NO_SCAN_faces": 1,
+  "source_R2_face_isolation_sha256": "57d81183b4e87bfc374e26e73d9c232fd77c33c608ecc1ffdb90e41c1300983c",
+  "neutral_face_id": 3147,
+  "neutral_sampled_linear_RGB": [
+    0.0025799793601651187,
+    0.0025799793601651187,
+    0.0025799793601651187
+  ],
+  "neutral_sampled_actual_EXR_roughness": 0.70947265625,
+  "neutral_NO_SCAN_no_map_no_emission": true,
+  "actual_UV_normal_geometry_readbacks": [
+    {
+      "phase": "before_calc",
+      "positions_sha256": "ea4c29ad198610c6ec80c85db170ee6469467968597a8cd999078fe82800768b",
+      "faces_sha256": "5a2adbdfcf09a7e5237ffee7c638e37746a2c81bc6900fcbb6360b88c7f8d9cc",
+      "active_uv_sha256": "f38ebdf0a9a52dd18f07e6aa3d635d2f26c452c0a2c6c006d923f322c6b06d82",
+      "actual_min_custom_corner_normal_dot": 0.9999986028892405,
+      "all_source_atlas_faces": 4481,
+      "neutral_no_scan_faces": [
+        3147
+      ],
+      "exact_override_loop_ids": [
+        [
+          460,
+          2
+        ],
+        [
+          461,
+          0
+        ],
+        [
+          461,
+          1
+        ],
+        [
+          1911,
+          0
+        ],
+        [
+          3065,
+          0
+        ],
+        [
+          3398,
+          2
+        ],
+        [
+          3929,
+          1
+        ],
+        [
+          3982,
+          1
+        ],
+        [
+          4036,
+          1
+        ],
+        [
+          4070,
+          2
+        ],
+        [
+          4071,
+          0
+        ]
+      ]
+    },
+    {
+      "phase": "after_calc",
+      "positions_sha256": "ea4c29ad198610c6ec80c85db170ee6469467968597a8cd999078fe82800768b",
+      "faces_sha256": "5a2adbdfcf09a7e5237ffee7c638e37746a2c81bc6900fcbb6360b88c7f8d9cc",
+      "active_uv_sha256": "f38ebdf0a9a52dd18f07e6aa3d635d2f26c452c0a2c6c006d923f322c6b06d82",
+      "actual_min_custom_corner_normal_dot": 0.9999986028892405,
+      "all_source_atlas_faces": 4481,
+      "neutral_no_scan_faces": [
+        3147
+      ],
+      "exact_override_loop_ids": [
+        [
+          460,
+          2
+        ],
+        [
+          461,
+          0
+        ],
+        [
+          461,
+          1
+        ],
+        [
+          1911,
+          0
+        ],
+        [
+          3065,
+          0
+        ],
+        [
+          3398,
+          2
+        ],
+        [
+          3929,
+          1
+        ],
+        [
+          3982,
+          1
+        ],
+        [
+          4036,
+          1
+        ],
+        [
+          4070,
+          2
+        ],
+        [
+          4071,
+          0
+        ]
+      ]
+    },
+    {
+      "phase": "after_free",
+      "positions_sha256": "ea4c29ad198610c6ec80c85db170ee6469467968597a8cd999078fe82800768b",
+      "faces_sha256": "5a2adbdfcf09a7e5237ffee7c638e37746a2c81bc6900fcbb6360b88c7f8d9cc",
+      "active_uv_sha256": "f38ebdf0a9a52dd18f07e6aa3d635d2f26c452c0a2c6c006d923f322c6b06d82",
+      "actual_min_custom_corner_normal_dot": 0.9999986028892405,
+      "all_source_atlas_faces": 4481,
+      "neutral_no_scan_faces": [
+        3147
+      ],
+      "exact_override_loop_ids": [
+        [
+          460,
+          2
+        ],
+        [
+          461,
+          0
+        ],
+        [
+          461,
+          1
+        ],
+        [
+          1911,
+          0
+        ],
+        [
+          3065,
+          0
+        ],
+        [
+          3398,
+          2
+        ],
+        [
+          3929,
+          1
+        ],
+        [
+          3982,
+          1
+        ],
+        [
+          4036,
+          1
+        ],
+        [
+          4070,
+          2
+        ],
+        [
+          4071,
+          0
+        ]
+      ]
+    }
+  ],
+  "actual_min_signed_tangent": 0.999999681049693,
+  "actual_min_tangent_hemisphere_T_B": [
+    0.1400009753811539,
+    0.1400009914570681
+  ],
+  "actual_neutral_derivative_dot_T_B": [
+    0.9999999601500638,
+    0.9999999162275033
+  ],
+  "actual_min_UV_det": 1.0858733627827633e-06,
+  "actual_virtual_1um_weld_open_edges": 0,
+  "actual_virtual_1um_weld_nonmanifold_edges": 0,
+  "actual_positive_signed_volume_m3": 0.05908540664888134,
+  "actual_bounds_Zup_m": [
+    [
+      -0.2604704797267914,
+      -0.22307318449020386,
+      0.0
+    ],
+    [
+      0.26759958267211914,
+      0.23981982469558716,
+      0.5749993845820427
+    ]
+  ],
+  "actual_ground_shift_m": 0.0014541670680046082,
+  "broad_full_fit_normalized": [
+    [
+      0.3456438183784485,
+      0.10794331878423691
+    ],
+    [
+      0.6760188341140747,
+      0.8361732363700867
+    ]
+  ],
+  "cameras": [
+    {
+      "name": "Trashbag broad 3-4 view",
+      "eye": [
+        1.4,
+        -1.7,
+        1.25
+      ],
+      "target": [
+        0,
+        0,
+        0.28
+      ],
+      "lens_mm": 58,
+      "output": "trashbag_broad.png"
+    },
+    {
+      "name": "Trashbag raking close",
+      "eye": [
+        0.68,
+        -0.75,
+        0.62
+      ],
+      "target": [
+        0,
+        -0.04,
+        0.3
+      ],
+      "lens_mm": 60,
+      "output": "trashbag_close.png"
+    }
+  ],
+  "scope": "Exact 4481 official raw atlas faces, one proven neutral face3147, only11 corrected corner normals, virtual seam weld closed geometry\u2014not actual welded/native collision. Standalone sample floor, no site or AAA."
+}
