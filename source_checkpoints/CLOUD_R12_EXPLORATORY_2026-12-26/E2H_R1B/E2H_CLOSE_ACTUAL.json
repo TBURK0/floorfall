@@ -1,0 +1,150 @@
+{
+  "state": "ACTUAL_CLOSE_LUMA_DIAGNOSTIC_NOT_NATIVE_NOT_ART",
+  "actual_files": {
+    "bay0": {
+      "sha256": "367772e6728c7bd630a0a06e34203d9e696265d3abc61866b8c72a29278c1b87",
+      "bytes": 3549204,
+      "png_all_CRC_chunks": 449,
+      "decoded_RGB_SHA256": "5b03c3f156c033bcaf48d5f449b8bc1b2856956d8c17145fca560555af6dbeed"
+    },
+    "bay2": {
+      "sha256": "68f3d6ddd0ff22f6d365f4daad357434a2b5eeadae79cee6cddacf5dd61d46c8",
+      "bytes": 3664055,
+      "png_all_CRC_chunks": 463,
+      "decoded_RGB_SHA256": "02a83bd9873dad7d551d6997e9c9568b58a72a5fed3cfd179db4f253488add4c"
+    }
+  },
+  "bay0_hand_regions": {
+    "upper_slats": {
+      "region_xyxy": [
+        600,
+        170,
+        1300,
+        450
+      ],
+      "pixels": 196000,
+      "median_luma": 4.587,
+      "luma_p05_p95": [
+        0.0,
+        19.462
+      ],
+      "luma_dark_le8_pct": 70.4515306122449,
+      "luma_bright_ge100_pct": 0.009693877551020408
+    },
+    "middle_slats": {
+      "region_xyxy": [
+        600,
+        450,
+        1300,
+        800
+      ],
+      "pixels": 245000,
+      "median_luma": 22.173999999999996,
+      "luma_p05_p95": [
+        1.9999999999999998,
+        67.864
+      ],
+      "luma_dark_le8_pct": 21.34857142857143,
+      "luma_bright_ge100_pct": 0.8163265306122449
+    },
+    "lower_slats": {
+      "region_xyxy": [
+        600,
+        800,
+        1300,
+        1000
+      ],
+      "pixels": 140000,
+      "median_luma": 22.173999999999996,
+      "luma_p05_p95": [
+        0.0,
+        107.75
+      ],
+      "luma_dark_le8_pct": 25.874999999999996,
+      "luma_bright_ge100_pct": 7.126428571428571
+    }
+  },
+  "bay2_source_projected_middle_60pct_bbox_regions": {
+    "left_laminated_glass": {
+      "region_xyxy": [
+        678,
+        354,
+        930,
+        687
+      ],
+      "pixels": 83916,
+      "median_luma": 7.988999999999999,
+      "luma_p05_p95": [
+        1.587,
+        20.977999999999998
+      ],
+      "luma_dark_le8_pct": 50.06315839649172,
+      "luma_bright_ge100_pct": 0.04647504647504648
+    },
+    "right_sheet_backing": {
+      "region_xyxy": [
+        1083,
+        359,
+        1253,
+        681
+      ],
+      "pixels": 54740,
+      "median_luma": 8.277,
+      "luma_p05_p95": [
+        0.9999999999999999,
+        23.615
+      ],
+      "luma_dark_le8_pct": 48.326635001826816,
+      "luma_bright_ge100_pct": 0.07672634271099744
+    },
+    "transom_dirty_glass": {
+      "region_xyxy": [
+        736,
+        152,
+        1164,
+        226
+      ],
+      "pixels": 31672,
+      "median_luma": 1.886,
+      "luma_p05_p95": [
+        0.0,
+        10.245
+      ],
+      "luma_dark_le8_pct": 92.91487749431676,
+      "luma_bright_ge100_pct": 0.04736044455670624
+    },
+    "lower_kick_skin": {
+      "region_xyxy": [
+        735,
+        827,
+        1169,
+        907
+      ],
+      "pixels": 34720,
+      "median_luma": 11.007,
+      "luma_p05_p95": [
+        2.0709999999999997,
+        25.291
+      ],
+      "luma_dark_le8_pct": 34.87615207373272,
+      "luma_bright_ge100_pct": 0.051843317972350235
+    },
+    "lower_repaired_edge": {
+      "region_xyxy": [
+        1062,
+        876,
+        1229,
+        899
+      ],
+      "pixels": 3841,
+      "median_luma": 20.704,
+      "luma_p05_p95": [
+        10.892999999999999,
+        32.824
+      ],
+      "luma_dark_le8_pct": 1.5620932048945588,
+      "luma_bright_ge100_pct": 0.1041395469929706
+    }
+  },
+  "scope": "Actual image luma measurements, source-projected central bbox not material-ID/segmentation; actual occluded surfaces may affect pixels. No quality pass claimed."
+}

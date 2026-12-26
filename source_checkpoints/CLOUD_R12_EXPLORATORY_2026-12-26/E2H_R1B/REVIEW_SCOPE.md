@@ -1,0 +1,18 @@
+# E2H R1B — actual-copy adapter review scope (source-only; independent peer required)
+
+The original E2H is preserved HOLD. R1B corrects three narrow static issues without geometry changes: the retained central exterior awning brace can occlude two of the old y−.10 centerline source rays; the compact weather roughness computation had a .35 floor potentially affecting low source roughness even outside the mask; existing material-slot digest handles empty slots safely. Existing E2F/E2G source and screenshots remain unchanged. No Blender has run for E2H/R1B.
+
+**Pure verification:** prior sealed Bay0 54/1368 and new Bay2 30/360 original source proofs replay exactly; same 84 closed geometry, 36 exact removals, 7 old scan removal identities (1217 raw predecessor assignment entries minus preexisting removed asphalt and seven =1209 named retained entries), 3960 metric UV corners. Six additional cast contacts are intentional source exact positive overlaps and require actual midpoint inside each retained evaluated host: 
+
+- Bay0 rollcase/header at (−2.66,.0295,2.6865).
+- Bay0 left return/base slab at (−3.897,.4725,.1455).
+- Bay0 right return/base slab at (−1.423,.4735,.146).
+- Bay0 low interior partition/base slab at (−2.66,.747,.1465).
+- Bay2 left recess return/sill at (.546,.2955,.6655).
+- Bay2 right recess return/sill at (2.2145,.296,.665).
+
+The old canopy center brace source spans actual expected endpoints (−2.645,−.035,2.46)→(−2.645,−.99,2.80), radius .025, d=16. Pure finite cylindrical distance check for external y[−.1,+.005] and 73 Bay0 rays predicts exactly two potential occlusions: slat z2.4681667 (axis distance15mm) and seam z2.4979444 (20.48mm). R1B checks actual retained exact name `.002`, center, mesh cardinality and bounds, then checks 79 actual first hits from y+.005, and 79 actual exterior visibility traces from y−.10. Exterior may only hit the expected new part or the exact measured retained brace (Bay0), never a blanket waiver. Existing brace remains intact. No ray result is yet claimed actual.
+
+**Pre-render actual gate:** verify exact E2G final receipt and all five original PNG hashes/full CRC first; copy E2F original saved water-state to new `E2F_INPUT.blend`; old 36 actual source loc/dim/material/box shape; preserve original object digests, source raw file bindings and original shader graph identities; emit exact 84 world meshes with source faced loops; actual F32, closed volume, UV legacy+modern before/calc/free signed tangent; actual host 84 primary seven-sample inside intersection tests plus six secondary midpoint tests; evaluated new/old tree collision and same-facing positive area intersections with declared contacts only; 79+79 aperture/exterior first-hit controls, 28 untouched main route and Bay1 entry ray classifications; no light/world/retained scene changes. New local authored weather shader graphs retain old normal and source base/roughness ancestry and compact supports; mask numerical checks are mathematical, not shader raster/physical validation. Outside mask exact authored roughness retained (nonnegative floor only). Existing raw CC0 2K files remain unchanged, no new raw scan claim. Save editable new scene before any genuine 1920 rendered street/two eye-height views, with strict complete PNG CRC RGB8 and exact input preservation. Not a native FBX/game export or official quality gate.
+
+**Execution blocker:** no independent peer or root grant yet, and E2G final SHA must be supplied only from actual completed final receipt. Fresh physical≥4GiB, disk≥8GiB, single CPU4 slot. No third Blender. This file is explanatory and is not an execution authorization. Exact authoritative pins are in `SOURCE_PLAN.json` and `launch_exact.sh`.

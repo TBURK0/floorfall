@@ -1,0 +1,130 @@
+{
+  "state": "ACTUAL_MATCHED_IMAGE_DIAGNOSTIC_ONLY_NOT_NATIVE_NOT_AAA",
+  "files": {
+    "before": {
+      "sha256": "3d9cb26f9d7288d97b01ac1dbeb7de9986ae3ece90f2e57bf14ce723096dd870",
+      "bytes": 3986676,
+      "png_all_CRC_chunks": 502,
+      "decoded_RGB_SHA256": "ff38e987df4f324317f600b261930d8ec5eb41861e5ef7234d53f6bd54c0fde3"
+    },
+    "after": {
+      "sha256": "a57b1e9de7280799b5056d222c7e907909a9db62a373bd3e9a933796cc284ae7",
+      "bytes": 4005766,
+      "png_all_CRC_chunks": 505,
+      "decoded_RGB_SHA256": "5f9826841980cfeda1ac417bed5809b8e202b50ab9b037c602579a48a1516b11"
+    }
+  },
+  "whole": {
+    "rect": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "median_luma_before_after": [
+      32.473,
+      32.131
+    ],
+    "dark_luma_le_8_pct_before_after": [
+      18.449749228395063,
+      18.337818287037035
+    ],
+    "max_channel_delta_gt2_pct": 17.445408950617285,
+    "max_channel_delta_gt16_pct": 6.569492669753087,
+    "mean_abs_luma_delta": 2.3284399426118823
+  },
+  "near_previous_shutter_ROI": {
+    "rect": [
+      260,
+      570,
+      540,
+      840
+    ],
+    "median_luma_before_after": [
+      9.174,
+      7.957
+    ],
+    "dark_luma_le_8_pct_before_after": [
+      46.64417989417989,
+      50.308201058201064
+    ],
+    "max_channel_delta_gt2_pct": 89.20370370370371,
+    "max_channel_delta_gt16_pct": 27.54365079365079,
+    "mean_abs_luma_delta": 10.150572473544972
+  },
+  "sign_anchor_ROI": {
+    "rect": [
+      860,
+      480,
+      965,
+      630
+    ],
+    "median_luma_before_after": [
+      43.272,
+      43.311
+    ],
+    "dark_luma_le_8_pct_before_after": [
+      0.7936507936507936,
+      0.7746031746031746
+    ],
+    "max_channel_delta_gt2_pct": 0.38095238095238093,
+    "max_channel_delta_gt16_pct": 0.0,
+    "mean_abs_luma_delta": 0.16313307936507934
+  },
+  "far_road_ROI": {
+    "rect": [
+      1230,
+      810,
+      1435,
+      920
+    ],
+    "median_luma_before_after": [
+      84.98899999999999,
+      84.98899999999999
+    ],
+    "dark_luma_le_8_pct_before_after": [
+      0.41685144124168516,
+      0.41685144124168516
+    ],
+    "max_channel_delta_gt2_pct": 0.0,
+    "max_channel_delta_gt16_pct": 0.0,
+    "mean_abs_luma_delta": 0.0008895787139689573
+  },
+  "physical_projected_slats": {
+    "before": {
+      "z_sample_range_m": [
+        0.8,
+        2.28
+      ],
+      "pixels_bounds": [
+        296.5272902214914,
+        560.6381188065251,
+        461.1479778501357,
+        1032.9916060211935
+      ],
+      "frequency_peak_cycles_per_m": 9.434825450450326,
+      "old_8_11_band_energy": 2368849.5198453492,
+      "new_14_18_band_energy": 8751.435245804398,
+      "luma_detrended_RMS": 11.00383262713769,
+      "median_luma": 13.463387268081172
+    },
+    "after": {
+      "z_sample_range_m": [
+        0.8,
+        2.28
+      ],
+      "pixels_bounds": [
+        296.5272902214914,
+        560.6381188065251,
+        461.1479778501357,
+        1032.9916060211935
+      ],
+      "frequency_peak_cycles_per_m": 16.173986486486275,
+      "old_8_11_band_energy": 2229.1072654448735,
+      "new_14_18_band_energy": 311987.88970714255,
+      "luma_detrended_RMS": 5.519336819135152,
+      "median_luma": 11.317668294149428
+    }
+  },
+  "scope": "Matched same eye/seed source projection spectral proxy, not actual physical screen visibility proof or art verdict. Full close renders and independent critique required."
+}
