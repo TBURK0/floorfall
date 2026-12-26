@@ -13,6 +13,7 @@
 | E9 right R1D | [Fixed diagnostic](E9_RIGHT_R1D_REJECTED/STREET_FIXED.png) | Rejected 33/70: retained geometry occludes service faces; only 0.907% meaningful change. Redesigning near-right mass. |
 | E9 grounded stack R1D | [Actual street](E9_LEFT_WET_STACK_R1D/STREET_FIXED_STACK.png) | Technical pass, still rejected: real foreground clutter but too little city-wide density. |
 | E9 corrected creeper R2 | [Actual with stack and rooted foliage](E9_LEFT_WET_STACK_CREEPER_R2/STREET_FIXED_CREEPER.png) | Technical pass, visually too small; no art approval. |
+| E10 right R1C | [Actual fixed right-side architectural redesign](E10_RIGHT_R1C/STREET_FIXED.png) | 38/70 rejected. Real projecting service bay and visible side louvers; surface weather is too harsh, terminal unchanged. Close pending. |
 | Weed Plant 02 R2 | [Broad and close actual CC0 render](WEED_PLANT02_R2/) | Conditional background donor, small natural foliage. |
 | Architectural Donors R1C | [Actual fire escape and roller shutter](ARCHITECTURE_DONORS_R1C/) | Conditional source donors; exploded catalog only, assembly not approved. |
 | Pipe isolated R1 | [Broad and close actual industrial pipe](PIPE_ISOLATED_R1/) | Conditional source donor; realistic flange/rust, repeating pattern. |
