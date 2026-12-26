@@ -1,0 +1,5038 @@
+{
+  "state": "ACTUAL_EXPLORATORY_R3_STANDALONE_VAN_NOT_NATIVE_NOT_AAA",
+  "source_plan_sha256": "95cd5e575a19c25a45bb2e362b5858938d54646a641929aeaf07e3326257f49d",
+  "actual_module_meshes": 70,
+  "actual_module_triangles": 6028,
+  "actual_sample_ground_meshes": 5,
+  "actual_positive_seats": [
+    [
+      "Wheel_0_0_rounded_tread",
+      "GROUND",
+      0.0019949010225873915
+    ],
+    [
+      "Wheel_0_0_dished_steel_rim",
+      "Wheel_0_0_rounded_tread",
+      0.009999973773956228
+    ],
+    [
+      "Wheel_0_0_small_hub",
+      "Wheel_0_0_dished_steel_rim",
+      0.007000025272369426
+    ],
+    [
+      "Wheel_0_0_static_axle_stub",
+      "Wheel_0_0_rounded_tread",
+      0.03767489322120425
+    ],
+    [
+      "Wheel_0_0_static_mount",
+      "Wheel_0_0_static_axle_stub",
+      0.03000000953674309
+    ],
+    [
+      "Wheel_0_1_rounded_tread",
+      "GROUND",
+      0.0019949010225873915
+    ],
+    [
+      "Wheel_0_1_dished_steel_rim",
+      "Wheel_0_1_rounded_tread",
+      0.009999973773956228
+    ],
+    [
+      "Wheel_0_1_small_hub",
+      "Wheel_0_1_dished_steel_rim",
+      0.007000025272369426
+    ],
+    [
+      "Wheel_0_1_static_axle_stub",
+      "Wheel_0_1_rounded_tread",
+      0.03767489322120425
+    ],
+    [
+      "Wheel_0_1_static_mount",
+      "Wheel_0_1_static_axle_stub",
+      0.03000000953674309
+    ],
+    [
+      "Wheel_1_0_rounded_tread",
+      "GROUND",
+      0.0019949037439597776
+    ],
+    [
+      "Wheel_1_0_dished_steel_rim",
+      "Wheel_1_0_rounded_tread",
+      0.009999973773956228
+    ],
+    [
+      "Wheel_1_0_small_hub",
+      "Wheel_1_0_dished_steel_rim",
+      0.007000025272369426
+    ],
+    [
+      "Wheel_1_0_static_axle_stub",
+      "Wheel_1_0_rounded_tread",
+      0.037674851977496975
+    ],
+    [
+      "Wheel_1_0_static_mount",
+      "Wheel_1_0_static_axle_stub",
+      0.03000000953674309
+    ],
+    [
+      "Wheel_1_1_rounded_tread",
+      "GROUND",
+      0.0019949037439597776
+    ],
+    [
+      "Wheel_1_1_dished_steel_rim",
+      "Wheel_1_1_rounded_tread",
+      0.009999973773956228
+    ],
+    [
+      "Wheel_1_1_small_hub",
+      "Wheel_1_1_dished_steel_rim",
+      0.007000025272369426
+    ],
+    [
+      "Wheel_1_1_static_axle_stub",
+      "Wheel_1_1_rounded_tread",
+      0.037674851977496975
+    ],
+    [
+      "Wheel_1_1_static_mount",
+      "Wheel_1_1_static_axle_stub",
+      0.03000000953674309
+    ],
+    [
+      "Underbody_continuous_floor",
+      "Wheel_0_0_static_mount",
+      0.02899999499320982
+    ],
+    [
+      "Underbody_continuous_floor",
+      "Wheel_0_1_static_mount",
+      0.02899999499320982
+    ],
+    [
+      "Underbody_continuous_floor",
+      "Wheel_1_0_static_mount",
+      0.02899999499320982
+    ],
+    [
+      "Underbody_continuous_floor",
+      "Wheel_1_1_static_mount",
+      0.02899999499320982
+    ],
+    [
+      "Side_0_underbody_sill_seat",
+      "Underbody_continuous_floor",
+      0.009999976158142077
+    ],
+    [
+      "Side_0_formed_lower_skin",
+      "Side_0_underbody_sill_seat",
+      0.007567606494515711
+    ],
+    [
+      "Side_0_wheel_arch_lip_0",
+      "Side_0_formed_lower_skin",
+      0.0020116758535124223
+    ],
+    [
+      "Side_0_wheel_arch_lip_1",
+      "Side_0_formed_lower_skin",
+      0.002011675848341634
+    ],
+    [
+      "Side_0_cab_window_sill",
+      "Side_0_formed_lower_skin",
+      0.004819003133020258
+    ],
+    [
+      "Side_0_slanted_A_pillar",
+      "Side_0_cab_window_sill",
+      0.015983978714154894
+    ],
+    [
+      "Side_0_rear_B_pillar",
+      "Side_0_cab_window_sill",
+      0.018970004381792926
+    ],
+    [
+      "Side_0_cab_roof_side_rail",
+      "Side_0_slanted_A_pillar",
+      0.0093007638672132
+    ],
+    [
+      "Side_0_inset_glass",
+      "Side_0_cab_window_sill",
+      0.004999975204467821
+    ],
+    [
+      "Side_0_cargo_outer_side",
+      "Side_0_formed_lower_skin",
+      0.0060000524520873455
+    ],
+    [
+      "Side_0_cargo_pressed_repair_panel",
+      "Side_0_cargo_outer_side",
+      0.010084175372525922
+    ],
+    [
+      "Side_0_cargo_dull_handle",
+      "Side_0_cargo_pressed_repair_panel",
+      0.004704443502216325
+    ],
+    [
+      "Side_1_underbody_sill_seat",
+      "Underbody_continuous_floor",
+      0.009999976158142077
+    ],
+    [
+      "Side_1_formed_lower_skin",
+      "Side_1_underbody_sill_seat",
+      0.007567606494515711
+    ],
+    [
+      "Side_1_wheel_arch_lip_0",
+      "Side_1_formed_lower_skin",
+      0.0020116758535124223
+    ],
+    [
+      "Side_1_wheel_arch_lip_1",
+      "Side_1_formed_lower_skin",
+      0.002011675848341634
+    ],
+    [
+      "Side_1_cab_window_sill",
+      "Side_1_formed_lower_skin",
+      0.004819003133020256
+    ],
+    [
+      "Side_1_slanted_A_pillar",
+      "Side_1_cab_window_sill",
+      0.015983978714154894
+    ],
+    [
+      "Side_1_rear_B_pillar",
+      "Side_1_cab_window_sill",
+      0.018970004381792922
+    ],
+    [
+      "Side_1_cab_roof_side_rail",
+      "Side_1_slanted_A_pillar",
+      0.0093007638672132
+    ],
+    [
+      "Side_1_inset_glass",
+      "Side_1_cab_window_sill",
+      0.004999975204467821
+    ],
+    [
+      "Side_1_cargo_outer_side",
+      "Side_1_formed_lower_skin",
+      0.0060000524520873455
+    ],
+    [
+      "Side_1_cargo_pressed_repair_panel",
+      "Side_1_cargo_outer_side",
+      0.010084175372525919
+    ],
+    [
+      "Side_1_cargo_dull_handle",
+      "Side_1_cargo_pressed_repair_panel",
+      0.0047044435022163215
+    ],
+    [
+      "Cab_rounded_roof",
+      "Side_0_cab_roof_side_rail",
+      0.015778046556134163
+    ],
+    [
+      "Cab_rounded_roof",
+      "Side_1_cab_roof_side_rail",
+      0.01577804655613416
+    ],
+    [
+      "Cargo_rounded_service_roof",
+      "Side_0_cargo_outer_side",
+      0.012946333400086794
+    ],
+    [
+      "Cargo_rounded_service_roof",
+      "Side_1_cargo_outer_side",
+      0.012946333400086794
+    ],
+    [
+      "Bonnet_sloping_hood",
+      "Side_0_formed_lower_skin",
+      0.0014315996549754684
+    ],
+    [
+      "Bonnet_sloping_hood",
+      "Side_1_formed_lower_skin",
+      0.001431599654975465
+    ],
+    [
+      "Nose_rounded_fascia",
+      "Side_0_formed_lower_skin",
+      0.0021694663516405206
+    ],
+    [
+      "Nose_rounded_fascia",
+      "Side_1_formed_lower_skin",
+      0.0021694663516405206
+    ],
+    [
+      "Nose_scuffed_low_bumper",
+      "Nose_rounded_fascia",
+      0.019999952316284153
+    ],
+    [
+      "Nose_recessed_grille",
+      "Nose_rounded_fascia",
+      0.008000007629394457
+    ],
+    [
+      "Nose_grille_bar_0",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_1",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_2",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_3",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_4",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_5",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_grille_bar_6",
+      "Nose_recessed_grille",
+      0.003999979972839407
+    ],
+    [
+      "Nose_light_case_0",
+      "Nose_rounded_fascia",
+      0.012999952316284258
+    ],
+    [
+      "Nose_left_dead_clouded_lens",
+      "Nose_light_case_0",
+      0.004000036239623972
+    ],
+    [
+      "Nose_light_case_1",
+      "Nose_rounded_fascia",
+      0.012999952316284258
+    ],
+    [
+      "Nose_right_broken_dark_receiver",
+      "Nose_light_case_1",
+      0.004000036239623972
+    ],
+    [
+      "Nose_right_torn_lens_fragment",
+      "Nose_right_broken_dark_receiver",
+      0.001999952316284137
+    ],
+    [
+      "Windshield_dead_glazing_0",
+      "Bonnet_sloping_hood",
+      0.009966404774144037
+    ],
+    [
+      "Windshield_dead_glazing_1",
+      "Bonnet_sloping_hood",
+      0.009966404774144037
+    ],
+    [
+      "Rear_rounded_lower_end",
+      "Side_0_formed_lower_skin",
+      0.002645665291168079
+    ],
+    [
+      "Rear_rounded_lower_end",
+      "Side_1_formed_lower_skin",
+      0.002645665291168081
+    ],
+    [
+      "Rear_cargo_door_0",
+      "Rear_rounded_lower_end",
+      0.006277793277735715
+    ],
+    [
+      "Rear_dead_marker_0",
+      "Rear_rounded_lower_end",
+      0.003999990463256831
+    ],
+    [
+      "Rear_cargo_door_1",
+      "Rear_rounded_lower_end",
+      0.006277793277735715
+    ],
+    [
+      "Rear_dead_marker_1",
+      "Rear_rounded_lower_end",
+      0.003999990463256831
+    ]
+  ],
+  "actual_same_facing_zero": {
+    "triangles": 6088,
+    "candidate_same_plane_triangle_pairs": 96,
+    "positive_same_facing_pairs": 0,
+    "positive_same_facing_area_m2": 0,
+    "hits": [],
+    "plane_tolerance_m": 2e-06,
+    "positive_area_tolerance_m2": 1e-08
+  },
+  "actual_meshes": {
+    "Wheel_0_0_rounded_tread": {
+      "F32_source_max": 5.8286702353527176e-08,
+      "triangles": 524,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.82903687540437e-08,
+      "actual_signed_tangent_min": 0.9999996874922796,
+      "actual_source_projected_tangent_dot_min": 0.9971023758692196,
+      "actual_corner_face_normal_dot_min": 0.996912658214569,
+      "actual_coherent_edges": 697,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_0_dished_steel_rim": {
+      "F32_source_max": 5.956448889676835e-08,
+      "triangles": 316,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.9792028843900198e-08,
+      "actual_signed_tangent_min": 0.9999996968205854,
+      "actual_source_projected_tangent_dot_min": 0.9994680379761777,
+      "actual_corner_face_normal_dot_min": 0.9855197286991297,
+      "actual_coherent_edges": 393,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 80,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_0_small_hub": {
+      "F32_source_max": 5.699781358003975e-08,
+      "triangles": 60,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.8527954110124654e-08,
+      "actual_signed_tangent_min": 0.9999997548856956,
+      "actual_source_projected_tangent_dot_min": 0.9999999073676831,
+      "actual_corner_face_normal_dot_min": 0.9999999355912957,
+      "actual_coherent_edges": 57,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 32,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_0_static_axle_stub": {
+      "F32_source_max": 5.91278075390278e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "actual_signed_tangent_min": 0.9999997332918686,
+      "actual_source_projected_tangent_dot_min": 0.9999999027014577,
+      "actual_corner_face_normal_dot_min": 0.9999999403953551,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_0_static_mount": {
+      "F32_source_max": 3.814697269177714e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.907348634588857e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_1_rounded_tread": {
+      "F32_source_max": 5.8286702353527176e-08,
+      "triangles": 524,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.82903687540437e-08,
+      "actual_signed_tangent_min": 0.9999996956238715,
+      "actual_source_projected_tangent_dot_min": 0.9971023862552141,
+      "actual_corner_face_normal_dot_min": 0.996912658214569,
+      "actual_coherent_edges": 697,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_1_dished_steel_rim": {
+      "F32_source_max": 5.956448889676835e-08,
+      "triangles": 316,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.9792028843900198e-08,
+      "actual_signed_tangent_min": 0.999999782382985,
+      "actual_source_projected_tangent_dot_min": 0.9994680207059838,
+      "actual_corner_face_normal_dot_min": 0.9855197840554187,
+      "actual_coherent_edges": 393,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 80,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_1_small_hub": {
+      "F32_source_max": 5.699781358003975e-08,
+      "triangles": 60,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.8527954110124654e-08,
+      "actual_signed_tangent_min": 0.9999997548856956,
+      "actual_source_projected_tangent_dot_min": 0.9999999073676831,
+      "actual_corner_face_normal_dot_min": 0.9999999355912957,
+      "actual_coherent_edges": 57,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 32,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_1_static_axle_stub": {
+      "F32_source_max": 5.91278075390278e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.95639037695139e-08,
+      "actual_signed_tangent_min": 0.9999997332918686,
+      "actual_source_projected_tangent_dot_min": 0.9999999027014577,
+      "actual_corner_face_normal_dot_min": 0.9999999336733507,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_0_1_static_mount": {
+      "F32_source_max": 3.814697269177714e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.907348634588857e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_0_rounded_tread": {
+      "F32_source_max": 5.881815479114039e-08,
+      "triangles": 524,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.884760745367146e-08,
+      "actual_signed_tangent_min": 0.999999634827978,
+      "actual_source_projected_tangent_dot_min": 0.9971023820464302,
+      "actual_corner_face_normal_dot_min": 0.996912658214569,
+      "actual_coherent_edges": 697,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_0_dished_steel_rim": {
+      "F32_source_max": 5.810473946432637e-08,
+      "triangles": 316,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.904254148283769e-08,
+      "actual_signed_tangent_min": 0.9999996686594684,
+      "actual_source_projected_tangent_dot_min": 0.9994679894034127,
+      "actual_corner_face_normal_dot_min": 0.9855196352325122,
+      "actual_coherent_edges": 393,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 80,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_0_small_hub": {
+      "F32_source_max": 5.245208734017126e-08,
+      "triangles": 60,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.9999997548856956,
+      "actual_source_projected_tangent_dot_min": 0.9999999073676831,
+      "actual_corner_face_normal_dot_min": 0.9999999355912957,
+      "actual_coherent_edges": 57,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 32,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_0_static_axle_stub": {
+      "F32_source_max": 5.840716310601124e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.9231677300955994e-08,
+      "actual_signed_tangent_min": 0.9999997332918686,
+      "actual_source_projected_tangent_dot_min": 0.9999999027014577,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_0_static_mount": {
+      "F32_source_max": 4.2915344167226976e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.1457672083613488e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_1_rounded_tread": {
+      "F32_source_max": 5.881815479114039e-08,
+      "triangles": 524,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.884760745367146e-08,
+      "actual_signed_tangent_min": 0.9999996694687011,
+      "actual_source_projected_tangent_dot_min": 0.9971023786931222,
+      "actual_corner_face_normal_dot_min": 0.996912658214569,
+      "actual_coherent_edges": 697,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_1_dished_steel_rim": {
+      "F32_source_max": 5.810473946432637e-08,
+      "triangles": 316,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.904254148283769e-08,
+      "actual_signed_tangent_min": 0.9999997193066371,
+      "actual_source_projected_tangent_dot_min": 0.9994680493215276,
+      "actual_corner_face_normal_dot_min": 0.9855196455387276,
+      "actual_coherent_edges": 393,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 80,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_1_small_hub": {
+      "F32_source_max": 5.245208734017126e-08,
+      "triangles": 60,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.9999997548856956,
+      "actual_source_projected_tangent_dot_min": 0.9999999073676831,
+      "actual_corner_face_normal_dot_min": 0.9999999355912957,
+      "actual_coherent_edges": 57,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 32,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_1_static_axle_stub": {
+      "F32_source_max": 5.840716310601124e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.9231677300955994e-08,
+      "actual_signed_tangent_min": 0.9999997332918686,
+      "actual_source_projected_tangent_dot_min": 0.9999999027014577,
+      "actual_corner_face_normal_dot_min": 0.9999999336733507,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Wheel_1_1_static_mount": {
+      "F32_source_max": 4.2915344167226976e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.1457672083613488e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Underbody_continuous_floor": {
+      "F32_source_max": 3.337860099428269e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.6689300497141346e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_underbody_sill_seat": {
+      "F32_source_max": 2.384185793236071e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.1920928966180355e-08,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953551,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_formed_lower_skin": {
+      "F32_source_max": 5.700351279891436e-08,
+      "triangles": 196,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.1669575200888858e-07,
+      "actual_signed_tangent_min": 0.9999995486802277,
+      "actual_source_projected_tangent_dot_min": 0.9999998806403625,
+      "actual_corner_face_normal_dot_min": 0.9999998890876489,
+      "actual_coherent_edges": 193,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 100,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_wheel_arch_lip_0": {
+      "F32_source_max": 5.762943078302385e-08,
+      "triangles": 164,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4610110454782443e-08,
+      "actual_signed_tangent_min": 0.9999996670671853,
+      "actual_source_projected_tangent_dot_min": 0.9974986098233468,
+      "actual_corner_face_normal_dot_min": 0.9972618220539841,
+      "actual_coherent_edges": 158,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_wheel_arch_lip_1": {
+      "F32_source_max": 5.592298313317201e-08,
+      "triangles": 164,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.0687426771637263e-08,
+      "actual_signed_tangent_min": 0.9999997523703817,
+      "actual_source_projected_tangent_dot_min": 0.9974980914395201,
+      "actual_corner_face_normal_dot_min": 0.9972342069961854,
+      "actual_coherent_edges": 158,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_cab_window_sill": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.021452637559264e-08,
+      "actual_signed_tangent_min": 0.9999997763225905,
+      "actual_source_projected_tangent_dot_min": 0.9999999090954551,
+      "actual_corner_face_normal_dot_min": 0.9999999478168383,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_slanted_A_pillar": {
+      "F32_source_max": 5.245208734017126e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.9999997450395647,
+      "actual_source_projected_tangent_dot_min": 0.9999999184407244,
+      "actual_corner_face_normal_dot_min": 0.9999999281730794,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_rear_B_pillar": {
+      "F32_source_max": 3.814697269177714e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.199302973071582e-08,
+      "actual_signed_tangent_min": 0.9999998430662282,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999813238751,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_cab_roof_side_rail": {
+      "F32_source_max": 2.8610229518832853e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.422296151496141e-08,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_inset_glass": {
+      "F32_source_max": 3.814697269177714e-08,
+      "triangles": 24,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.0767792968380263e-07,
+      "actual_signed_tangent_min": 0.9999997542602201,
+      "actual_source_projected_tangent_dot_min": 0.9999999016905532,
+      "actual_corner_face_normal_dot_min": 0.9999999103784697,
+      "actual_coherent_edges": 21,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 14,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_cargo_outer_side": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 20,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 7.178251948403158e-08,
+      "actual_signed_tangent_min": 0.9999998438777545,
+      "actual_source_projected_tangent_dot_min": 0.9999998917321651,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 17,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_cargo_pressed_repair_panel": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 16,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 3.8518615630422914e-08,
+      "actual_signed_tangent_min": 0.9999997927730389,
+      "actual_source_projected_tangent_dot_min": 0.9999999378731157,
+      "actual_corner_face_normal_dot_min": 0.9999999488865913,
+      "actual_coherent_edges": 13,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 10,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_0_cargo_dull_handle": {
+      "F32_source_max": 5.340576159085231e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.6702880906448456e-08,
+      "actual_signed_tangent_min": 0.9999997537009807,
+      "actual_source_projected_tangent_dot_min": 0.9999999045731274,
+      "actual_corner_face_normal_dot_min": 0.9999999127829406,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_underbody_sill_seat": {
+      "F32_source_max": 2.384185793236071e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.1920928966180355e-08,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953551,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_formed_lower_skin": {
+      "F32_source_max": 5.700351279891436e-08,
+      "triangles": 196,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.1669575200888858e-07,
+      "actual_signed_tangent_min": 0.9999996493353909,
+      "actual_source_projected_tangent_dot_min": 0.9999998872943138,
+      "actual_corner_face_normal_dot_min": 0.999999908250055,
+      "actual_coherent_edges": 193,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 100,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_wheel_arch_lip_0": {
+      "F32_source_max": 5.762943078302385e-08,
+      "triangles": 164,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4610110454782443e-08,
+      "actual_signed_tangent_min": 0.9999997217146802,
+      "actual_source_projected_tangent_dot_min": 0.9974985920097019,
+      "actual_corner_face_normal_dot_min": 0.9972618293110781,
+      "actual_coherent_edges": 158,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_wheel_arch_lip_1": {
+      "F32_source_max": 5.592298313317201e-08,
+      "triangles": 164,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.0687426771637263e-08,
+      "actual_signed_tangent_min": 0.9999996446732291,
+      "actual_source_projected_tangent_dot_min": 0.9974980602866886,
+      "actual_corner_face_normal_dot_min": 0.9972342430353869,
+      "actual_coherent_edges": 158,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 88,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_cab_window_sill": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.021452637559264e-08,
+      "actual_signed_tangent_min": 0.9999997493167435,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999343143491,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_slanted_A_pillar": {
+      "F32_source_max": 5.245208734017126e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.9999998128491476,
+      "actual_source_projected_tangent_dot_min": 0.9999999184407244,
+      "actual_corner_face_normal_dot_min": 0.999999906424226,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_rear_B_pillar": {
+      "F32_source_max": 3.814697269177714e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.199302973071582e-08,
+      "actual_signed_tangent_min": 0.9999998430662282,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_cab_roof_side_rail": {
+      "F32_source_max": 2.8610229518832853e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.422296151496141e-08,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999396866381,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_inset_glass": {
+      "F32_source_max": 3.337860099428269e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 7.365393051017577e-08,
+      "actual_signed_tangent_min": 0.9999998324024446,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999162012031,
+      "actual_coherent_edges": 9,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 8,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_cargo_outer_side": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 20,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 7.178251948403158e-08,
+      "actual_signed_tangent_min": 0.9999997951396394,
+      "actual_source_projected_tangent_dot_min": 0.9999998850756414,
+      "actual_corner_face_normal_dot_min": 0.9999999269031584,
+      "actual_coherent_edges": 17,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_cargo_pressed_repair_panel": {
+      "F32_source_max": 5.7220459037665705e-08,
+      "triangles": 16,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 3.8518615630422914e-08,
+      "actual_signed_tangent_min": 0.9999998051868052,
+      "actual_source_projected_tangent_dot_min": 0.9999999379566458,
+      "actual_corner_face_normal_dot_min": 0.9999999519169,
+      "actual_coherent_edges": 13,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 10,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Side_1_cargo_dull_handle": {
+      "F32_source_max": 5.340576159085231e-08,
+      "triangles": 92,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.6702880906448456e-08,
+      "actual_signed_tangent_min": 0.9999996702720594,
+      "actual_source_projected_tangent_dot_min": 0.9999999045731274,
+      "actual_corner_face_normal_dot_min": 0.9999999127829406,
+      "actual_coherent_edges": 89,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 48,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Cab_rounded_roof": {
+      "F32_source_max": 5.5313110314259006e-08,
+      "triangles": 44,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.766419675090617e-08,
+      "actual_signed_tangent_min": 0.9999997229567469,
+      "actual_source_projected_tangent_dot_min": 0.9551172880580766,
+      "actual_corner_face_normal_dot_min": 0.9869905306621365,
+      "actual_coherent_edges": 48,
+      "actual_intentional_wrap_edges": 2,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Cargo_rounded_service_roof": {
+      "F32_source_max": 5.72204588156211e-08,
+      "triangles": 60,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.9233734100131414e-08,
+      "actual_signed_tangent_min": 0.9999997042250081,
+      "actual_source_projected_tangent_dot_min": 0.9674414037956464,
+      "actual_corner_face_normal_dot_min": 0.9877299446643302,
+      "actual_coherent_edges": 71,
+      "actual_intentional_wrap_edges": 3,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Bonnet_sloping_hood": {
+      "F32_source_max": 4.768371586472142e-08,
+      "triangles": 44,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.6463159259223517e-08,
+      "actual_signed_tangent_min": 0.9999997661865453,
+      "actual_source_projected_tangent_dot_min": 0.9716398920689033,
+      "actual_corner_face_normal_dot_min": 0.9880932009092702,
+      "actual_coherent_edges": 48,
+      "actual_intentional_wrap_edges": 2,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_rounded_fascia": {
+      "F32_source_max": 4.768371586472142e-08,
+      "triangles": 44,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.6431408657076076e-08,
+      "actual_signed_tangent_min": 0.9999996823073063,
+      "actual_source_projected_tangent_dot_min": 0.9982497353343077,
+      "actual_corner_face_normal_dot_min": 0.9807865615223532,
+      "actual_coherent_edges": 48,
+      "actual_intentional_wrap_edges": 2,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_scuffed_low_bumper": {
+      "F32_source_max": 4.768371586472142e-08,
+      "triangles": 44,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.660152591069334e-08,
+      "actual_signed_tangent_min": 0.9999997477843241,
+      "actual_source_projected_tangent_dot_min": 0.9966257563346623,
+      "actual_corner_face_normal_dot_min": 0.9839581062635807,
+      "actual_coherent_edges": 48,
+      "actual_intentional_wrap_edges": 2,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_recessed_grille": {
+      "F32_source_max": 2.0027160596569615e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.0027160596569615e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_0": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_1": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_2": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_3": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953551,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_4": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_5": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_grille_bar_6": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.811981198418522e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 0.9999999999999999,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_light_case_0": {
+      "F32_source_max": 5.340576181289691e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.6702880906448456e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_left_dead_clouded_lens": {
+      "F32_source_max": 3.623962396837044e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 3.623962396837044e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_light_case_1": {
+      "F32_source_max": 5.340576181289691e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.6702880906448456e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_right_broken_dark_receiver": {
+      "F32_source_max": 4.2915344167226976e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.2915344167226976e-08,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Nose_right_torn_lens_fragment": {
+      "F32_source_max": 4.768371586472142e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 4.768371586472142e-08,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Windshield_dead_glazing_0": {
+      "F32_source_max": 5.593436691597731e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.5903527806933084e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999589742634,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Windshield_dead_glazing_1": {
+      "F32_source_max": 5.593436691597731e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.5903527806933084e-08,
+      "actual_signed_tangent_min": 0.9999997747011262,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999223805514,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Rear_rounded_lower_end": {
+      "F32_source_max": 5.245208734017126e-08,
+      "triangles": 44,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.7611181603078876e-08,
+      "actual_signed_tangent_min": 0.9999997411762105,
+      "actual_source_projected_tangent_dot_min": 0.9700095264759381,
+      "actual_corner_face_normal_dot_min": 0.9999999205543456,
+      "actual_coherent_edges": 48,
+      "actual_intentional_wrap_edges": 2,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Rear_cargo_door_0": {
+      "F32_source_max": 5.054473883880917e-08,
+      "triangles": 28,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.888749998739229e-08,
+      "actual_signed_tangent_min": 0.9999997043683673,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999998903762723,
+      "actual_coherent_edges": 25,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Rear_dead_marker_0": {
+      "F32_source_max": 2.622604367008563e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Rear_cargo_door_1": {
+      "F32_source_max": 5.054473883880917e-08,
+      "triangles": 28,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 5.888749998739229e-08,
+      "actual_signed_tangent_min": 0.9999997875462125,
+      "actual_source_projected_tangent_dot_min": 0.9999999076842624,
+      "actual_corner_face_normal_dot_min": 0.9999999076639715,
+      "actual_coherent_edges": 25,
+      "actual_intentional_wrap_edges": 1,
+      "actual_sharp_chart_edges": 16,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Rear_dead_marker_1": {
+      "F32_source_max": 2.622604367008563e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 2.622604367008563e-08,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 6,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 12,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "GROUND": {
+      "F32_source_max": 9.536743172944284e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4901161277114383e-09,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 0,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 0,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Sample_floor_west": {
+      "F32_source_max": 3.5762786898541066e-09,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4901161277114383e-09,
+      "actual_signed_tangent_min": 0.999999880790714,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 0,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 0,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Sample_floor_east": {
+      "F32_source_max": 9.536743172944284e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4901161277114383e-09,
+      "actual_signed_tangent_min": 1.0,
+      "actual_source_projected_tangent_dot_min": 1.0,
+      "actual_corner_face_normal_dot_min": 1.0,
+      "actual_coherent_edges": 0,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 0,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Sample_floor_south": {
+      "F32_source_max": 9.536743172944284e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4901161277114383e-09,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 0,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 0,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    },
+    "Sample_floor_north": {
+      "F32_source_max": 9.536743172944284e-08,
+      "triangles": 12,
+      "fresh_named_UV_exact_before_calc_free": true,
+      "actual_UV_max_abs": 1.4901161277114383e-09,
+      "actual_signed_tangent_min": 0.9999997615814387,
+      "actual_source_projected_tangent_dot_min": 0.9999999403953552,
+      "actual_corner_face_normal_dot_min": 0.9999999403953552,
+      "actual_coherent_edges": 0,
+      "actual_intentional_wrap_edges": 0,
+      "actual_sharp_chart_edges": 0,
+      "actual_explicit_NO_SCAN_cut_edges": 0
+    }
+  },
+  "actual_signed_tangent_min": 0.9999995486802277,
+  "actual_UV_max_abs": 2.1669575200888858e-07,
+  "actual_coherent_edges": 6807,
+  "actual_intentional_wrap_edges": 49,
+  "actual_sharp_chart_edges": 2186,
+  "actual_explicit_NO_SCAN_cut_edges": 0,
+  "actual_scan_faces": 3436,
+  "actual_NO_SCAN_inner_faces": 296,
+  "actual_shader_readbacks": {
+    "Standalone actual scuffed cement sample floor/diff": {
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "bytes": 2354199,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Standalone actual scuffed cement sample floor/rough": {
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "bytes": 9069878,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Standalone actual scuffed cement sample floor/nor_gl": {
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "bytes": 21207947,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Bonnet_sloping_hood NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Bonnet_sloping_hood PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.87,
+          0.012,
+          0.085,
+          0.53,
+          "leading nose stone chips"
+        ],
+        [
+          "axis",
+          2,
+          0.9,
+          0.01,
+          0.075,
+          0.33,
+          "lower front splash"
+        ]
+      ]
+    },
+    "Vehicle Bonnet_sloping_hood PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Bonnet_sloping_hood PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Bonnet_sloping_hood PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Bonnet_sloping_hood PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cab_rounded_roof NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Cab_rounded_roof PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          1,
+          -0.774,
+          0.008,
+          0.055,
+          0.4,
+          "actual roof rainwater drip edge"
+        ],
+        [
+          "axis",
+          1,
+          0.774,
+          0.008,
+          0.055,
+          0.4,
+          "actual roof rainwater drip edge"
+        ],
+        [
+          "axis",
+          0,
+          -0.83,
+          0.008,
+          0.04,
+          0.28,
+          "actual roof cap seams"
+        ],
+        [
+          "axis",
+          0,
+          0.145,
+          0.008,
+          0.04,
+          0.28,
+          "actual roof cap seams"
+        ]
+      ]
+    },
+    "Vehicle Cab_rounded_roof PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Cab_rounded_roof PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cab_rounded_roof PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cab_rounded_roof PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cargo_rounded_service_roof NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Cargo_rounded_service_roof PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          1,
+          -0.79,
+          0.008,
+          0.055,
+          0.4,
+          "actual roof rainwater drip edge"
+        ],
+        [
+          "axis",
+          1,
+          0.79,
+          0.008,
+          0.055,
+          0.4,
+          "actual roof rainwater drip edge"
+        ],
+        [
+          "axis",
+          0,
+          0.135,
+          0.008,
+          0.04,
+          0.28,
+          "actual roof cap seams"
+        ],
+        [
+          "axis",
+          0,
+          1.7,
+          0.008,
+          0.04,
+          0.28,
+          "actual roof cap seams"
+        ]
+      ]
+    },
+    "Vehicle Cargo_rounded_service_roof PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Cargo_rounded_service_roof PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cargo_rounded_service_roof PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Cargo_rounded_service_roof PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_0 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_0 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_0 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_0 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_0 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_1 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_1 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_1 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_1 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_1 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_2 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_2 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_2 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_2 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_2 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_2 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_3 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_3 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_3 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_3 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_3 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_3 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_4 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_4 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_4 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_4 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_4 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_4 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_5 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_5 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_5 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_5 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_5 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_5 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_6 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_grille_bar_6 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.957,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ],
+        [
+          "axis",
+          0,
+          -1.937,
+          0.004,
+          0.025,
+          0.3,
+          "old grille bar seat"
+        ]
+      ]
+    },
+    "Vehicle Nose_grille_bar_6 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_grille_bar_6 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_6 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_grille_bar_6 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_left_dead_clouded_lens NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_light_case_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_light_case_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_recessed_grille NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_right_broken_dark_receiver NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_right_torn_lens_fragment NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_rounded_fascia NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Nose_rounded_fascia PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          0,
+          -1.925,
+          0.012,
+          0.085,
+          0.53,
+          "leading nose stone chips"
+        ],
+        [
+          "axis",
+          2,
+          0.425,
+          0.01,
+          0.075,
+          0.33,
+          "lower front splash"
+        ]
+      ]
+    },
+    "Vehicle Nose_rounded_fascia PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Nose_rounded_fascia PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_rounded_fascia PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_rounded_fascia PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Nose_scuffed_low_bumper NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_cargo_door_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_cargo_door_0 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.0,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          1.67,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.76,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Rear_cargo_door_0 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Rear_cargo_door_0 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_cargo_door_0 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_cargo_door_0 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_cargo_door_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_cargo_door_1 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.0,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          1.67,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.76,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Rear_cargo_door_1 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Rear_cargo_door_1 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_cargo_door_1 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_cargo_door_1 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_dead_marker_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_dead_marker_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_rounded_lower_end NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Rear_rounded_lower_end PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.42,
+          0.015,
+          0.07,
+          0.46,
+          "tail lower seam splash"
+        ],
+        [
+          "axis",
+          1,
+          -0.77,
+          0.008,
+          0.038,
+          0.34,
+          "tail door separation"
+        ],
+        [
+          "axis",
+          1,
+          0.77,
+          0.008,
+          0.038,
+          0.34,
+          "tail door separation"
+        ]
+      ]
+    },
+    "Vehicle Rear_rounded_lower_end PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Rear_rounded_lower_end PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_rounded_lower_end PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Rear_rounded_lower_end PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_roof_side_rail NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_cab_roof_side_rail PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.65,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_0_cab_roof_side_rail PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_cab_roof_side_rail PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_roof_side_rail PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_roof_side_rail PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_window_sill NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_cab_window_sill PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.045,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_0_cab_window_sill PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_cab_window_sill PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_window_sill PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cab_window_sill PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_dull_handle NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_cargo_dull_handle PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.258,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          1.302,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Side_0_cargo_dull_handle PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_cargo_dull_handle PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_dull_handle PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_dull_handle PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_outer_side NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_cargo_outer_side PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.055,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          0.115,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.76,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Side_0_cargo_outer_side PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_cargo_outer_side PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_outer_side PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_outer_side PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.185,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          0.28,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.56,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_formed_lower_skin NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_formed_lower_skin PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.35,
+          0.025,
+          0.19,
+          0.45,
+          "road splash and lower sill"
+        ],
+        [
+          "axis",
+          0,
+          -1.88,
+          0.012,
+          0.065,
+          0.38,
+          "actual fore/rear body folded edge"
+        ],
+        [
+          "axis",
+          0,
+          1.85,
+          0.012,
+          0.065,
+          0.38,
+          "actual fore/rear body folded edge"
+        ],
+        [
+          "arch",
+          -1.2,
+          0.286,
+          0.365,
+          0.012,
+          0.061,
+          0.62,
+          "actual steel tire arch lip"
+        ],
+        [
+          "arch",
+          1.26,
+          0.286,
+          0.365,
+          0.012,
+          0.061,
+          0.62,
+          "actual steel tire arch lip"
+        ]
+      ]
+    },
+    "Vehicle Side_0_formed_lower_skin PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_formed_lower_skin PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_formed_lower_skin PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_formed_lower_skin PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_inset_glass NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_rear_B_pillar NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_rear_B_pillar PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.13,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_0_rear_B_pillar PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_rear_B_pillar PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_rear_B_pillar PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_rear_B_pillar PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_slanted_A_pillar NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_slanted_A_pillar PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.13,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_0_slanted_A_pillar PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_slanted_A_pillar PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_slanted_A_pillar PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_slanted_A_pillar PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_underbody_sill_seat NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_underbody_sill_seat PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.373,
+          0.012,
+          0.075,
+          0.48,
+          "underbody splash"
+        ]
+      ]
+    },
+    "Vehicle Side_0_underbody_sill_seat PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_underbody_sill_seat PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_underbody_sill_seat PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_underbody_sill_seat PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.3507013698630137,
+          0.008,
+          0.05,
+          0.51,
+          "actual arch lip lower edge and stone chips"
+        ]
+      ]
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_0 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.3507013698630137,
+          0.008,
+          0.05,
+          0.51,
+          "actual arch lip lower edge and stone chips"
+        ]
+      ]
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_0_wheel_arch_lip_1 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_roof_side_rail NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_cab_roof_side_rail PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.65,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_1_cab_roof_side_rail PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_cab_roof_side_rail PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_roof_side_rail PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_roof_side_rail PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_window_sill NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_cab_window_sill PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.045,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_1_cab_window_sill PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_cab_window_sill PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_window_sill PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cab_window_sill PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_dull_handle NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_cargo_dull_handle PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.258,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          1.302,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Side_1_cargo_dull_handle PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_cargo_dull_handle PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_dull_handle PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_dull_handle PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_outer_side NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_cargo_outer_side PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.055,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          0.115,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.76,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Side_1_cargo_outer_side PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_cargo_outer_side PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_outer_side PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_outer_side PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.185,
+          0.008,
+          0.055,
+          0.48,
+          "actual repair panel and service door lower hem"
+        ],
+        [
+          "axis",
+          0,
+          0.28,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ],
+        [
+          "axis",
+          0,
+          1.56,
+          0.006,
+          0.037,
+          0.37,
+          "actual pressed door edge"
+        ]
+      ]
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_cargo_pressed_repair_panel PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_formed_lower_skin NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_formed_lower_skin PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.35,
+          0.025,
+          0.19,
+          0.45,
+          "road splash and lower sill"
+        ],
+        [
+          "axis",
+          0,
+          -1.88,
+          0.012,
+          0.065,
+          0.38,
+          "actual fore/rear body folded edge"
+        ],
+        [
+          "axis",
+          0,
+          1.85,
+          0.012,
+          0.065,
+          0.38,
+          "actual fore/rear body folded edge"
+        ],
+        [
+          "arch",
+          -1.2,
+          0.286,
+          0.365,
+          0.012,
+          0.061,
+          0.62,
+          "actual steel tire arch lip"
+        ],
+        [
+          "arch",
+          1.26,
+          0.286,
+          0.365,
+          0.012,
+          0.061,
+          0.62,
+          "actual steel tire arch lip"
+        ]
+      ]
+    },
+    "Vehicle Side_1_formed_lower_skin PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_formed_lower_skin PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_formed_lower_skin PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_formed_lower_skin PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_inset_glass NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_rear_B_pillar NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_rear_B_pillar PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.13,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_1_rear_B_pillar PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_rear_B_pillar PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_rear_B_pillar PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_rear_B_pillar PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_slanted_A_pillar NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_slanted_A_pillar PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          1.13,
+          0.006,
+          0.043,
+          0.42,
+          "rainwater at actual window lower seat"
+        ]
+      ]
+    },
+    "Vehicle Side_1_slanted_A_pillar PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_slanted_A_pillar PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_slanted_A_pillar PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_slanted_A_pillar PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_underbody_sill_seat NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_underbody_sill_seat PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.373,
+          0.012,
+          0.075,
+          0.48,
+          "underbody splash"
+        ]
+      ]
+    },
+    "Vehicle Side_1_underbody_sill_seat PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_underbody_sill_seat PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_underbody_sill_seat PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_underbody_sill_seat PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.3507013698630137,
+          0.008,
+          0.05,
+          0.51,
+          "actual arch lip lower edge and stone chips"
+        ]
+      ]
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_0 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.3507013698630137,
+          0.008,
+          0.05,
+          0.51,
+          "actual arch lip lower edge and stone chips"
+        ]
+      ]
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Side_1_wheel_arch_lip_1 PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Underbody_continuous_floor NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Underbody_continuous_floor PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.365,
+          0.012,
+          0.075,
+          0.48,
+          "underbody splash"
+        ]
+      ]
+    },
+    "Vehicle Underbody_continuous_floor PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Underbody_continuous_floor PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Underbody_continuous_floor PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Underbody_continuous_floor PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.11099999999999999,
+          0.012,
+          0.072,
+          0.56,
+          "water pools at rim lower sector"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_dished_steel_rim PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_rounded_tread NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_0_small_hub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_0_small_hub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.22599999999999998,
+          0.006,
+          0.055,
+          0.6,
+          "small exposed hub cap corrosion"
+        ],
+        [
+          "axis",
+          1,
+          -0.847,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ],
+        [
+          "axis",
+          1,
+          -0.82,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_0_small_hub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_0_small_hub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_small_hub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_small_hub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_axle_stub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_0_static_axle_stub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.24799999999999997,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.32399999999999995,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_0_static_axle_stub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_0_static_axle_stub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_axle_stub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_axle_stub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_mount NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_0_static_mount PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.255,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.424,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_0_static_mount PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_0_static_mount PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_mount PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_0_static_mount PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.11099999999999999,
+          0.012,
+          0.072,
+          0.56,
+          "water pools at rim lower sector"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_dished_steel_rim PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_rounded_tread NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_1_small_hub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_1_small_hub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.22599999999999998,
+          0.006,
+          0.055,
+          0.6,
+          "small exposed hub cap corrosion"
+        ],
+        [
+          "axis",
+          1,
+          0.82,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ],
+        [
+          "axis",
+          1,
+          0.847,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_1_small_hub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_1_small_hub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_small_hub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_small_hub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_axle_stub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_1_static_axle_stub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.24799999999999997,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.32399999999999995,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_1_static_axle_stub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_1_static_axle_stub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_axle_stub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_axle_stub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_mount NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_0_1_static_mount PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.255,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.424,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_0_1_static_mount PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_0_1_static_mount PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_mount PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_0_1_static_mount PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.11099999999999999,
+          0.012,
+          0.072,
+          0.56,
+          "water pools at rim lower sector"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_dished_steel_rim PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_rounded_tread NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_0_small_hub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_0_small_hub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.22599999999999998,
+          0.006,
+          0.055,
+          0.6,
+          "small exposed hub cap corrosion"
+        ],
+        [
+          "axis",
+          1,
+          -0.847,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ],
+        [
+          "axis",
+          1,
+          -0.82,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_0_small_hub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_0_small_hub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_small_hub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_small_hub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_axle_stub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_0_static_axle_stub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.24799999999999997,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.32399999999999995,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_0_static_axle_stub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_0_static_axle_stub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_axle_stub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_axle_stub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_mount NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_0_static_mount PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.255,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.424,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_0_static_mount PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_0_static_mount PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_mount PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_0_static_mount PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.11099999999999999,
+          0.012,
+          0.072,
+          0.56,
+          "water pools at rim lower sector"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_dished_steel_rim PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_rounded_tread NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_1_small_hub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_1_small_hub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.22599999999999998,
+          0.006,
+          0.055,
+          0.6,
+          "small exposed hub cap corrosion"
+        ],
+        [
+          "axis",
+          1,
+          0.82,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ],
+        [
+          "axis",
+          1,
+          0.847,
+          0.008,
+          0.035,
+          0.35,
+          "existing hub axial ends"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_1_small_hub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_1_small_hub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_small_hub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_small_hub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_axle_stub NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_1_static_axle_stub PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.24799999999999997,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.32399999999999995,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_1_static_axle_stub PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_1_static_axle_stub PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_axle_stub PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_axle_stub PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_mount NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Wheel_1_1_static_mount PHYSICAL_EXPOSURE/mask": {
+      "four_actual_shared_links": true,
+      "actual_causal_rules": [
+        [
+          "axis",
+          2,
+          0.255,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ],
+        [
+          "axis",
+          2,
+          0.424,
+          0.006,
+          0.035,
+          0.46,
+          "exposed steel seat end"
+        ]
+      ]
+    },
+    "Vehicle Wheel_1_1_static_mount PHYSICAL_EXPOSURE/diff": {
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB"
+    },
+    "Vehicle Wheel_1_1_static_mount PHYSICAL_EXPOSURE/rough": {
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_mount PHYSICAL_EXPOSURE/metal": {
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Wheel_1_1_static_mount PHYSICAL_EXPOSURE/nor_gl": {
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "actual_size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color"
+    },
+    "Vehicle Windshield_dead_glazing_0 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    },
+    "Vehicle Windshield_dead_glazing_1 NEUTRAL_NO_SCAN": {
+      "actual_scan_allowed": false,
+      "no_image_or_GL_normal": true,
+      "emission_zero": true
+    }
+  },
+  "camera_settings": {
+    "vehicle_broad": {
+      "eye": [
+        -6.0,
+        -5.1,
+        2.65
+      ],
+      "target": [
+        -0.1,
+        0.0,
+        0.82
+      ],
+      "lens_mm": 47.0,
+      "actual_projection_bounds": [
+        [
+          0.17774733901023865,
+          0.1222287118434906
+        ],
+        [
+          0.7724667191505432,
+          0.8444352746009827
+        ]
+      ],
+      "actual_matrix": [
+        [
+          0.6539536118507385,
+          0.17282932996749878,
+          -0.7365288138389587,
+          -6.0
+        ],
+        [
+          -0.7565346360206604,
+          0.1493949145078659,
+          -0.6366603970527649,
+          -5.099999904632568
+        ],
+        [
+          6.989301937210257e-08,
+          0.9735559225082397,
+          0.22844871878623962,
+          2.6500000953674316
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "vehicle_street_close": {
+      "eye": [
+        4.55,
+        5.1,
+        1.62
+      ],
+      "target": [
+        0.22,
+        0.03,
+        0.83
+      ],
+      "lens_mm": 49.0,
+      "actual_projection_bounds": [
+        [
+          0.1164439246058464,
+          0.0747605487704277
+        ],
+        [
+          0.8772658705711365,
+          0.8977352380752563
+        ]
+      ],
+      "actual_matrix": [
+        [
+          -0.7604199051856995,
+          -0.0764150619506836,
+          0.6449203491210938,
+          4.550000190734863
+        ],
+        [
+          0.6494317054748535,
+          -0.08947448432445526,
+          0.75513756275177,
+          5.099999904632568
+        ],
+        [
+          3.180797136792535e-08,
+          0.9930533766746521,
+          0.11766454577445984,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "render_controls": {
+    "engine": "Cycles CPU",
+    "threads": 4,
+    "samples": 40,
+    "seed": 179,
+    "denoise": false,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "view": "AgX Medium High Contrast exposure .25",
+    "practicals": 0,
+    "natural_cool_overcast_only": true
+  },
+  "editable_blend_sha256": "ae7e15364c7969cc558e6f5fcf60d876b92f9fa103adbf869e4e16319477658d",
+  "editable_blend_bytes": 12319648,
+  "scope": "Standalone sample geometry with exact existing external CC0 roles; not a site insertion or actual art approval; external raw maps are deliberately pinned, not embedded."
+}

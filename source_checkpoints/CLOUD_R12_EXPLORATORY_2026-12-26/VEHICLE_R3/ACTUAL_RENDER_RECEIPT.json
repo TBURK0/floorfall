@@ -1,0 +1,28 @@
+{
+  "state": "ACTUAL_EXPLORATORY_TWO_VIEWS_NOT_NATIVE_NOT_AAA",
+  "source_stage_sha256": "caaec3265f04539fa751d84bda831cadf2eefbc799b120757aa76dc0a66e63c5",
+  "actual_frames": {
+    "vehicle_broad": {
+      "path": "vehicle_broad.png",
+      "sha256": "b19bf3c9b03e5c99a119217074faf9f9ebf252d406cde98e00f2ec46ea293b1e",
+      "bytes": 2828822,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "CRC_chunks": 361,
+      "render_wall_sec": 59.41002280900011
+    },
+    "vehicle_street_close": {
+      "path": "vehicle_street_close.png",
+      "sha256": "af11a6ac9d623702b021c39e0f9ec6d67da7cb59a0d2ed17bd4253fa1b920f8f",
+      "bytes": 2942133,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "CRC_chunks": 375,
+      "render_wall_sec": 77.69990965399938
+    }
+  }
+}
