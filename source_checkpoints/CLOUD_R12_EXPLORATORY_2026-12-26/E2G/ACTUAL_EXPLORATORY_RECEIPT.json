@@ -1,0 +1,75 @@
+{
+  "state": "ACTUAL_FIVE_FRAME_EXPLORATORY_RECOVERY_NOT_NATIVE_NOT_AAA",
+  "frames": {
+    "street_eye.png": {
+      "origin": "exact E2F initial genuine water render",
+      "file": "/workspace/shared/floorfall_cloud_r12_facade_E2F/street_eye.png",
+      "sha256": "3d9cb26f9d7288d97b01ac1dbeb7de9986ae3ece90f2e57bf14ce723096dd870",
+      "bytes": 3986676,
+      "png_crc_chunks": 502,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "street_eye_dry.png": {
+      "origin": "exact saved model continuation",
+      "file": "/workspace/shared/floorfall_cloud_r12_facade_E2G/street_eye_dry.png",
+      "condition": "dry",
+      "camera": "Street eye",
+      "elapsed_seconds": 319.29985720199966,
+      "sha256": "2bc1d5e2b5851e26965fc0679e6c417fbfec694fc81c0c67200cc9a9411b8430",
+      "bytes": 3974452,
+      "png_crc_chunks": 501,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "street_eye_damp.png": {
+      "origin": "exact saved model continuation",
+      "file": "/workspace/shared/floorfall_cloud_r12_facade_E2G/street_eye_damp.png",
+      "condition": "damp",
+      "camera": "Street eye",
+      "elapsed_seconds": 289.89208202200007,
+      "sha256": "da021a78bf65d9d519ce317c3d64f2513edcea2f333ff3892d89855067fdd3f9",
+      "bytes": 3975022,
+      "png_crc_chunks": 501,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "roof_macro.png": {
+      "origin": "exact saved model continuation",
+      "file": "/workspace/shared/floorfall_cloud_r12_facade_E2G/roof_macro.png",
+      "condition": "water",
+      "camera": "Actual rooftop macro silhouette",
+      "elapsed_seconds": 99.10609666400023,
+      "sha256": "d26148cdabf8aa113777d3d10c8eef3e7c7dcc4d28252e9564730ef53d8a740f",
+      "bytes": 2744534,
+      "png_crc_chunks": 351,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "secondary_court_macro.png": {
+      "origin": "exact saved model continuation",
+      "file": "/workspace/shared/floorfall_cloud_r12_facade_E2G/secondary_court_macro.png",
+      "condition": "water",
+      "camera": "Actual secondary court full macro",
+      "elapsed_seconds": 80.03407857999991,
+      "sha256": "5e6eb9e5bfb5e99f1f724d7817012f4a2d43451954b7f6d32a30a87f1b748002",
+      "bytes": 2513106,
+      "png_crc_chunks": 323,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "binding_sha256": "7567fb4a91bb688f52783d39d5a6f1e61e8eceec070d9f8d44d3c4d41d01b069",
+  "prior_original_outputs_preserved": true,
+  "saved_model_copy_sha256": "9e37075f0a1d1fe2c552ffe329b315d2de936853a3b54aa407f24aa82d620efa"
+}

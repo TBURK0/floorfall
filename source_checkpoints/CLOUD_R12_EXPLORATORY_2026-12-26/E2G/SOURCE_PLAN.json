@@ -1,0 +1,85 @@
+{
+  "scope": "Distinct recovery from exact E2F saved model; no source rebuild, geometry/lighting/material edits, or native/AAA claims",
+  "prior": {
+    "APERTURE_PROFILE_BINDING_RECEIPT.json": {
+      "sha256": "6bb6991753f8c1a68e813e73e84af8efcc5b597dd1f4e0547cdb5508c471ba41",
+      "bytes": 14581
+    },
+    "BRIDGE_BINDING_RECEIPT.json": {
+      "sha256": "11fb8ebc9c13a3dfb733e4b9fa731a3412b508b6491be8bf77382d111b4195db",
+      "bytes": 3226
+    },
+    "COURT_BINDING_RECEIPT.json": {
+      "sha256": "7a7e3565e725634cc2f94d6a73d8cc7fd4a77187488832ee267bd207459f8ada",
+      "bytes": 2296
+    },
+    "IVY_BINDING_RECEIPT.json": {
+      "sha256": "f25b25b4526fa7812c521960f961f7c37e2a49bc65e54122c6bf1d50854cf30d",
+      "bytes": 2575
+    },
+    "PARENT_SOURCE_PREFLIGHT.json": {
+      "sha256": "01b4aa626acf258be9f6881968d6f74280aaea8833c3404d473dba9647640d34",
+      "bytes": 9447
+    },
+    "R5_IVY_CONTEXT_HOLD.json": {
+      "sha256": "1389cdd33307130d92263e5e9327bed20868d6f0ca4f72827e1450fd2d4d8eac",
+      "bytes": 272
+    },
+    "REFUSE_BINDING_RECEIPT.json": {
+      "sha256": "ce58e55fd44fa9d9fa96a2fc3ffb1a5a2c3bb5b3982e4aab94d94693607c3609",
+      "bytes": 901
+    },
+    "ROOF_BINDING_RECEIPT.json": {
+      "sha256": "16e25160e05ee8e89ad2b8f9b8a1cb4c8c5b2836d5f9e98844be5e16e86a7ae6",
+      "bytes": 1079
+    },
+    "SCAN_BINDING_RECEIPT.json": {
+      "sha256": "7d523d5bf81c63bc921d81f9e79c8eea86cd58a9f1c1cfe54cd7e54aaf61b322",
+      "bytes": 506186
+    },
+    "SKYLINE_BINDING_RECEIPT.json": {
+      "sha256": "c869602bbd4155d8595b2414a40b66c6c5b8488aaff936fb0e14d0c85504fce1",
+      "bytes": 732
+    },
+    "SOURCE_PREFLIGHT.json": {
+      "sha256": "5be09145921605ec3365443c8c519e5c08242a5e439da9993183828689b7fe3a",
+      "bytes": 1832
+    },
+    "SOURCE_RECEIPT.json": {
+      "sha256": "521cbe510cced99439e281b032d0349e5cb71ea4ee38f7fbcf7e1f413d7cf042",
+      "bytes": 7147
+    },
+    "WET_BINDING_RECEIPT.json": {
+      "sha256": "bde801b31303fe76e00c32aea7214201f93636575239323c55992bae5d23a7eb",
+      "bytes": 1030409
+    },
+    "build_facade_E2F.py": {
+      "sha256": "099c8d18012634c23c7262a952af999ef9391b8911e3991e5a9a3f34f90dae77",
+      "bytes": 108083
+    },
+    "facade_r12E2F.blend": {
+      "sha256": "9e37075f0a1d1fe2c552ffe329b315d2de936853a3b54aa407f24aa82d620efa",
+      "bytes": 51991424
+    },
+    "launch_exact.sh": {
+      "sha256": "0bf680572f71712e5ed29b624611c5350288dc2954dba3af5a9417381dc8a1fc",
+      "bytes": 1771
+    },
+    "render_actual.log": {
+      "sha256": "30668c6620771102f925c66d5d7ada11d5435c86386e25750aba66f17c454039",
+      "bytes": 1185867
+    },
+    "street_eye.png": {
+      "sha256": "3d9cb26f9d7288d97b01ac1dbeb7de9986ae3ece90f2e57bf14ce723096dd870",
+      "bytes": 3986676
+    }
+  },
+  "first_water_decoded_rgb_sha256": "ff38e987df4f324317f600b261930d8ec5eb41861e5ef7234d53f6bd54c0fde3",
+  "first_water_png_crc_chunks": 502,
+  "remaining": [
+    "street_eye_dry.png",
+    "street_eye_damp.png",
+    "roof_macro.png",
+    "secondary_court_macro.png"
+  ]
+}
