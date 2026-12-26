@@ -1,0 +1,2 @@
+# Grounded stack actual (not AAA)
+Genuine 1920×1080 matched street image with physical foreground crates and official source bag. All 73 new mesh pieces, 128 seats, 4 feet and exact route/320 wet proofs passed; corrected actual step 123.27 mm. Overall matched image 2.869% pixels >16; 84.26% of source stack mask changed. The stack is tangible but dark, partially clipped and too isolated: not enough environmental density or architecture. No claim of native Roblox performance or quality approval. PNG SHA256 d1ea26655e8f37555bb546e5612e25f1c2ddedf221023d7738aee5c41eef9790.
