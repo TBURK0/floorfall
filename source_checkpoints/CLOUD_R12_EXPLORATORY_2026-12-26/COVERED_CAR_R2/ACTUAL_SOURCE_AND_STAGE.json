@@ -1,0 +1,587 @@
+{
+  "state": "ACTUAL_STANDALONE_COVERED_CAR_PRE_RENDER_NOT_ART_NOT_SITE",
+  "exact_source_manifest_sha256": "e61b077d719d7a1db2ec84b894ad0e93aa2909a1fbbf7ce3d0d0598f26532093",
+  "exact_two_corner_normal_repair_sha256": "4140dfe6dc49cd83e7caf891d0fd1c7f289b546b48dc48fc63a52fd2aba6df32",
+  "source_supplier_receipt_sha256": "66174d2c3df58d556142f914339b6f4960c74669a57d921c9661c6a2d8f9e3fd",
+  "actual_role_images": {
+    "diff": {
+      "sha256": "a436fc2e1b11fe96dae5136bf3081d04ba133b3430e093cc5b9c1d6d7f7ced7f",
+      "bytes": 8216647,
+      "actual_path": "/workspace/shared/floorfall_cloud_r12_vehicle_CC0_source_review/covered_car_official_4k/textures/covered_car_diff_4k.jpg",
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "sRGB",
+      "actual_RNA_pixel_channels": 4,
+      "decoded_float32_sha256": "bb371aacf77b719ea21a4582b47d93c77433594c0a8c07de0a13ffc69480f5f8",
+      "actual_pixel_min_max": [
+        0.0,
+        1.0
+      ]
+    },
+    "normal": {
+      "sha256": "6f3a0bea2279fed3df0c72cdc14bbae7006343988a35425d3bfa0e03380b937f",
+      "bytes": 30619176,
+      "actual_path": "/workspace/shared/floorfall_cloud_r12_vehicle_CC0_source_review/covered_car_official_4k/textures/covered_car_nor_gl_4k.exr",
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "Non-Color",
+      "actual_RNA_pixel_channels": 4,
+      "decoded_float32_sha256": "a7912a0437f7783e8fb39fa575e4ee473854bf20b1c4e9eb4ddd05ceb18fde0e",
+      "actual_pixel_min_max": [
+        7.349252700805664e-05,
+        1.0283203125
+      ]
+    },
+    "rough": {
+      "sha256": "82c4718db86e59d2f70da4c43e28bac67c6fe93b046fd0cbd1aceac676fd28c0",
+      "bytes": 9750402,
+      "actual_path": "/workspace/shared/floorfall_cloud_r12_vehicle_CC0_source_review/covered_car_official_4k/textures/covered_car_rough_4k.exr",
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "Non-Color",
+      "actual_RNA_pixel_channels": 4,
+      "decoded_float32_sha256": "dfb3552f602fed143f61e14718e39050dc59a9ad1cfc1a07bdef6a2512f28976",
+      "actual_pixel_min_max": [
+        0.0,
+        1.0
+      ]
+    },
+    "metal": {
+      "sha256": "368cbc5546ed4b2bc6aca922ccace430c567e0a31e454a6dca13174578c17f30",
+      "bytes": 1448798,
+      "actual_path": "/workspace/shared/floorfall_cloud_r12_vehicle_CC0_source_review/covered_car_official_4k/textures/covered_car_metal_4k.exr",
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "Non-Color",
+      "actual_RNA_pixel_channels": 4,
+      "decoded_float32_sha256": "1039f0fd7bdaefdb54dc902c3b69d8bf7ae918b6e09542a1395f48d6d84d316f",
+      "actual_pixel_min_max": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "actual_neutral_exact_source_samples": {
+    "pixel_count": 179,
+    "linear_RGB": [
+      0.20155625379439707,
+      0.11697066775851084,
+      0.07227185068231748
+    ],
+    "raw_EXR_roughness_median": 0.478515625,
+    "raw_EXR_metallic_median": 0.0,
+    "no_image_no_normal_no_emission": true
+  },
+  "actual_mesh_receipts": [
+    {
+      "name": "covered_car_wheel_01",
+      "source_translation_Zup": [
+        0.7576000690460205,
+        -1.2806000709533691,
+        0.30000001192092896
+      ],
+      "triangles": 2016,
+      "raw_atlas_faces": 1982,
+      "neutral_no_scan_faces": 34,
+      "original_removed_zero_area_faces": [],
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_f32_sha256": "3c7d27399d8065ae089c7bbe6ffe64cf9efc30f5c5b6f0533a6f5dc4cb25de9a",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "68239e2d37a0c2049d48d3432c92b79766ed28fc7dcdd6ff06b370b746cc13a3",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989500789332,
+          "expected_corrected_corner_normals_f32_sha256": "afa279e032c8b2b993892dd933d1e6564679559e7b002136e59fbae7dfc65e7f",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_calc",
+          "positions_f32_sha256": "3c7d27399d8065ae089c7bbe6ffe64cf9efc30f5c5b6f0533a6f5dc4cb25de9a",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "68239e2d37a0c2049d48d3432c92b79766ed28fc7dcdd6ff06b370b746cc13a3",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989500789332,
+          "expected_corrected_corner_normals_f32_sha256": "afa279e032c8b2b993892dd933d1e6564679559e7b002136e59fbae7dfc65e7f",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_free",
+          "positions_f32_sha256": "3c7d27399d8065ae089c7bbe6ffe64cf9efc30f5c5b6f0533a6f5dc4cb25de9a",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "68239e2d37a0c2049d48d3432c92b79766ed28fc7dcdd6ff06b370b746cc13a3",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989500789332,
+          "expected_corrected_corner_normals_f32_sha256": "afa279e032c8b2b993892dd933d1e6564679559e7b002136e59fbae7dfc65e7f",
+          "exact_corner_normal_override_ids": []
+        }
+      ],
+      "actual_tangent_checks": {
+        "min_length_T": 0.9999998550906058,
+        "min_length_B": 0.9999998069111441,
+        "max_abs_normal_dot": 3.809496666902501e-07,
+        "min_signed_cross_normal": 0.9999996971835714,
+        "all_actual_signs_exact_expected": true,
+        "raw_min_derivative_hemisphere_T_B": [
+          0.1402796752913879,
+          0.14027968053469395
+        ],
+        "neutral_min_derivative_dot_T_B": [
+          0.9999999081536912,
+          0.9999998313271413
+        ],
+        "min_abs_UV_det_actual_f32": 2.3870683207860566e-11,
+        "min_geom_double_area_m2": 2.4571142763489014e-05
+      },
+      "actual_open_art_shell_topology": [
+        {
+          "weld_tolerance_m": 0,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-06,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-05,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        }
+      ]
+    },
+    {
+      "name": "covered_car_wheel_02",
+      "source_translation_Zup": [
+        -0.6823999881744385,
+        -1.2806000709533691,
+        0.30000001192092896
+      ],
+      "triangles": 2016,
+      "raw_atlas_faces": 1982,
+      "neutral_no_scan_faces": 34,
+      "original_removed_zero_area_faces": [],
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_f32_sha256": "0bdd03e2469509c9b7e9e4640cd3ffedc03d30bb51cb4cac8abe5940b3baac06",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "19cbdbd329fb30625d4cc545affb76c3bc67bd34c9403743c016bfbdf4f6f807",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974916105401,
+          "expected_corrected_corner_normals_f32_sha256": "9c0553acf2cb74c00c5336685d0dc2d9ec45e413c15a3f9ab2cfad57b9aa5a90",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_calc",
+          "positions_f32_sha256": "0bdd03e2469509c9b7e9e4640cd3ffedc03d30bb51cb4cac8abe5940b3baac06",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "19cbdbd329fb30625d4cc545affb76c3bc67bd34c9403743c016bfbdf4f6f807",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974916105401,
+          "expected_corrected_corner_normals_f32_sha256": "9c0553acf2cb74c00c5336685d0dc2d9ec45e413c15a3f9ab2cfad57b9aa5a90",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_free",
+          "positions_f32_sha256": "0bdd03e2469509c9b7e9e4640cd3ffedc03d30bb51cb4cac8abe5940b3baac06",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "19cbdbd329fb30625d4cc545affb76c3bc67bd34c9403743c016bfbdf4f6f807",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974916105401,
+          "expected_corrected_corner_normals_f32_sha256": "9c0553acf2cb74c00c5336685d0dc2d9ec45e413c15a3f9ab2cfad57b9aa5a90",
+          "exact_corner_normal_override_ids": []
+        }
+      ],
+      "actual_tangent_checks": {
+        "min_length_T": 0.9999998827983301,
+        "min_length_B": 0.9999997842236431,
+        "max_abs_normal_dot": 1.5008277167802038e-07,
+        "min_signed_cross_normal": 0.9999996690883417,
+        "all_actual_signs_exact_expected": true,
+        "raw_min_derivative_hemisphere_T_B": [
+          0.1402796008269256,
+          0.14027960372416526
+        ],
+        "neutral_min_derivative_dot_T_B": [
+          0.9999999004432526,
+          0.999999857319025
+        ],
+        "min_abs_UV_det_actual_f32": 2.3870683207860566e-11,
+        "min_geom_double_area_m2": 2.4571211078756188e-05
+      },
+      "actual_open_art_shell_topology": [
+        {
+          "weld_tolerance_m": 0,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-06,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-05,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        }
+      ]
+    },
+    {
+      "name": "covered_car_wheel_03",
+      "source_translation_Zup": [
+        -0.6724001169204712,
+        1.299399971961975,
+        0.30000001192092896
+      ],
+      "triangles": 2016,
+      "raw_atlas_faces": 1982,
+      "neutral_no_scan_faces": 34,
+      "original_removed_zero_area_faces": [],
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_f32_sha256": "bf370995dee34b2c4ebeec5dbd4a4b682ef6378669c02dfce2d9940b6413e6a9",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "f9a043128b6d48be4aa521856ad9adb1c142c79c0bc05923e1d49af8e26946ba",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974976280787,
+          "expected_corrected_corner_normals_f32_sha256": "f948aa916bd9c819eaffa3c078c947ff1502df47c5767b44003ec9c098216b1b",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_calc",
+          "positions_f32_sha256": "bf370995dee34b2c4ebeec5dbd4a4b682ef6378669c02dfce2d9940b6413e6a9",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "f9a043128b6d48be4aa521856ad9adb1c142c79c0bc05923e1d49af8e26946ba",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974976280787,
+          "expected_corrected_corner_normals_f32_sha256": "f948aa916bd9c819eaffa3c078c947ff1502df47c5767b44003ec9c098216b1b",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_free",
+          "positions_f32_sha256": "bf370995dee34b2c4ebeec5dbd4a4b682ef6378669c02dfce2d9940b6413e6a9",
+          "indices_i32_sha256": "3556e4c513b5c11769356b84b41f724eb277e2f18ca80e459a39e8ea1996263e",
+          "actual_Blender_UV_f32_sha256": "f9a043128b6d48be4aa521856ad9adb1c142c79c0bc05923e1d49af8e26946ba",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999974976280787,
+          "expected_corrected_corner_normals_f32_sha256": "f948aa916bd9c819eaffa3c078c947ff1502df47c5767b44003ec9c098216b1b",
+          "exact_corner_normal_override_ids": []
+        }
+      ],
+      "actual_tangent_checks": {
+        "min_length_T": 0.9999998582174717,
+        "min_length_B": 0.9999997816134695,
+        "max_abs_normal_dot": 1.221812956919699e-07,
+        "min_signed_cross_normal": 0.9999996930085823,
+        "all_actual_signs_exact_expected": true,
+        "raw_min_derivative_hemisphere_T_B": [
+          0.14028129044866347,
+          0.1402812923635754
+        ],
+        "neutral_min_derivative_dot_T_B": [
+          0.9999998994497403,
+          0.9999998098064636
+        ],
+        "min_abs_UV_det_actual_f32": 2.3870683207860566e-11,
+        "min_geom_double_area_m2": 2.457116970344309e-05
+      },
+      "actual_open_art_shell_topology": [
+        {
+          "weld_tolerance_m": 0,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-06,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-05,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        }
+      ]
+    },
+    {
+      "name": "covered_car_wheel_04",
+      "source_translation_Zup": [
+        0.7475999593734741,
+        1.2993998527526855,
+        0.30000001192092896
+      ],
+      "triangles": 2016,
+      "raw_atlas_faces": 1982,
+      "neutral_no_scan_faces": 34,
+      "original_removed_zero_area_faces": [],
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_f32_sha256": "aabbdb62c1fbb79dc9110e43eac12a4541536d0e6e082aa308cfb7555221f021",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "d3dbe872bbd28831b34087fc7d0f3d65023bf6e7206b1b3a835e11fbe430bf1e",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989447237276,
+          "expected_corrected_corner_normals_f32_sha256": "0ccd417e43ea3b9a43c5c0850d1f59529d36c3e79318b62d2d6cc3e6edefe9b7",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_calc",
+          "positions_f32_sha256": "aabbdb62c1fbb79dc9110e43eac12a4541536d0e6e082aa308cfb7555221f021",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "d3dbe872bbd28831b34087fc7d0f3d65023bf6e7206b1b3a835e11fbe430bf1e",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989447237276,
+          "expected_corrected_corner_normals_f32_sha256": "0ccd417e43ea3b9a43c5c0850d1f59529d36c3e79318b62d2d6cc3e6edefe9b7",
+          "exact_corner_normal_override_ids": []
+        },
+        {
+          "phase": "after_free",
+          "positions_f32_sha256": "aabbdb62c1fbb79dc9110e43eac12a4541536d0e6e082aa308cfb7555221f021",
+          "indices_i32_sha256": "8f777cb5059fe7a657954884624914723a8275c8a2287c591c3b42d1bc420d37",
+          "actual_Blender_UV_f32_sha256": "d3dbe872bbd28831b34087fc7d0f3d65023bf6e7206b1b3a835e11fbe430bf1e",
+          "roles_sha256": "5b26b5c80563a5bb58c2a22ab3fba4e661080cb16e89f194d87387916f953b87",
+          "source_custom_normal_min_dot": 0.9999989447237276,
+          "expected_corrected_corner_normals_f32_sha256": "0ccd417e43ea3b9a43c5c0850d1f59529d36c3e79318b62d2d6cc3e6edefe9b7",
+          "exact_corner_normal_override_ids": []
+        }
+      ],
+      "actual_tangent_checks": {
+        "min_length_T": 0.9999998311858658,
+        "min_length_B": 0.99999978711281,
+        "max_abs_normal_dot": 3.7283688664180303e-07,
+        "min_signed_cross_normal": 0.9999996399319556,
+        "all_actual_signs_exact_expected": true,
+        "raw_min_derivative_hemisphere_T_B": [
+          0.14027957010703318,
+          0.1402795844828244
+        ],
+        "neutral_min_derivative_dot_T_B": [
+          0.9999999250554483,
+          0.9999998744632476
+        ],
+        "min_abs_UV_det_actual_f32": 2.3870683207860566e-11,
+        "min_geom_double_area_m2": 2.4571185211525826e-05
+      },
+      "actual_open_art_shell_topology": [
+        {
+          "weld_tolerance_m": 0,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-06,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-05,
+          "welded_vertices": 1085,
+          "open_edges": 182,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        }
+      ]
+    },
+    {
+      "name": "covered_car",
+      "source_translation_Zup": [
+        0.037599992007017136,
+        -0.037599992007017136,
+        0.0
+      ],
+      "triangles": 4526,
+      "raw_atlas_faces": 4526,
+      "neutral_no_scan_faces": 0,
+      "original_removed_zero_area_faces": [
+        2942,
+        2943
+      ],
+      "readbacks": [
+        {
+          "phase": "before_calc",
+          "positions_f32_sha256": "6b97e3dbde9ac6c2c6e1ef2d53c1835408d1087bcb311352dfe07bb53f02cad4",
+          "indices_i32_sha256": "74bb0dd9607b855811086486dd6465e6f307a9b4e038217c32d8889f116e2af4",
+          "actual_Blender_UV_f32_sha256": "0c1e315f217c40ed9193cda6cef5561c278c044af11daa2bc6d82e41aa94aabe",
+          "roles_sha256": "35288a7d98275ae93a687beda15766792e117339b159a3954e3155ce5c182971",
+          "source_custom_normal_min_dot": 0.9999999220717464,
+          "expected_corrected_corner_normals_f32_sha256": "98b56ae76ed6791010bfd013bae48307a61b9327dc7a35d5b952be494b26ec27",
+          "exact_corner_normal_override_ids": [
+            [
+              2319,
+              2
+            ],
+            [
+              2320,
+              1
+            ]
+          ]
+        },
+        {
+          "phase": "after_calc",
+          "positions_f32_sha256": "6b97e3dbde9ac6c2c6e1ef2d53c1835408d1087bcb311352dfe07bb53f02cad4",
+          "indices_i32_sha256": "74bb0dd9607b855811086486dd6465e6f307a9b4e038217c32d8889f116e2af4",
+          "actual_Blender_UV_f32_sha256": "0c1e315f217c40ed9193cda6cef5561c278c044af11daa2bc6d82e41aa94aabe",
+          "roles_sha256": "35288a7d98275ae93a687beda15766792e117339b159a3954e3155ce5c182971",
+          "source_custom_normal_min_dot": 0.9999999220717464,
+          "expected_corrected_corner_normals_f32_sha256": "98b56ae76ed6791010bfd013bae48307a61b9327dc7a35d5b952be494b26ec27",
+          "exact_corner_normal_override_ids": [
+            [
+              2319,
+              2
+            ],
+            [
+              2320,
+              1
+            ]
+          ]
+        },
+        {
+          "phase": "after_free",
+          "positions_f32_sha256": "6b97e3dbde9ac6c2c6e1ef2d53c1835408d1087bcb311352dfe07bb53f02cad4",
+          "indices_i32_sha256": "74bb0dd9607b855811086486dd6465e6f307a9b4e038217c32d8889f116e2af4",
+          "actual_Blender_UV_f32_sha256": "0c1e315f217c40ed9193cda6cef5561c278c044af11daa2bc6d82e41aa94aabe",
+          "roles_sha256": "35288a7d98275ae93a687beda15766792e117339b159a3954e3155ce5c182971",
+          "source_custom_normal_min_dot": 0.9999999220717464,
+          "expected_corrected_corner_normals_f32_sha256": "98b56ae76ed6791010bfd013bae48307a61b9327dc7a35d5b952be494b26ec27",
+          "exact_corner_normal_override_ids": [
+            [
+              2319,
+              2
+            ],
+            [
+              2320,
+              1
+            ]
+          ]
+        }
+      ],
+      "actual_tangent_checks": {
+        "min_length_T": 0.9999998590296905,
+        "min_length_B": 0.9999997330637093,
+        "max_abs_normal_dot": 4.4164894824616496e-07,
+        "min_signed_cross_normal": 0.9999995920934373,
+        "all_actual_signs_exact_expected": true,
+        "raw_min_derivative_hemisphere_T_B": [
+          0.6611369689874073,
+          0.6611369594035614
+        ],
+        "neutral_min_derivative_dot_T_B": null,
+        "min_abs_UV_det_actual_f32": 4.514039653180646e-07,
+        "min_geom_double_area_m2": 3.640674740523764e-05
+      },
+      "actual_open_art_shell_topology": [
+        {
+          "weld_tolerance_m": 0,
+          "welded_vertices": 2576,
+          "open_edges": 524,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-06,
+          "welded_vertices": 2570,
+          "open_edges": 520,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        },
+        {
+          "weld_tolerance_m": 1e-05,
+          "welded_vertices": 2570,
+          "open_edges": 520,
+          "nonmanifold_edges": 0,
+          "self_edges": 0
+        }
+      ]
+    }
+  ],
+  "actual_world_bbox_Zup": [
+    [
+      -0.8466806896030903,
+      -2.2139384262263775,
+      5.960464477539063e-08
+    ],
+    [
+      0.9422822706401348,
+      2.1663158424198627,
+      1.4111131429672241
+    ]
+  ],
+  "broad_full_fit_normalized": [
+    [
+      0.2019139677286148,
+      0.18467651307582855
+    ],
+    [
+      0.7339149117469788,
+      0.7433790564537048
+    ]
+  ],
+  "camera_specs": [
+    {
+      "name": "Covered car fixed broad",
+      "eye": [
+        5.4,
+        -7.4,
+        3.4
+      ],
+      "target": [
+        0.05,
+        0,
+        0.65
+      ],
+      "lens_mm": 50,
+      "output": "covered_car_broad.png"
+    },
+    {
+      "name": "Covered car fixed wheel and cloth hem close",
+      "eye": [
+        2.9,
+        -2.4,
+        1.1
+      ],
+      "target": [
+        0.72,
+        -1.25,
+        0.43
+      ],
+      "lens_mm": 50,
+      "output": "covered_car_wheel_hem_close.png"
+    }
+  ],
+  "scope": "Original open art shell boundaries retained; no closed manifold, collision hull, site, runtime or AAA claim. Raw atlas signed tangent coverage with derivative hemisphere diagnostic; neutral charts signed derivative exact. Standalone review ground and soft daylight only."
+}
