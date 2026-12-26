@@ -1,0 +1,4955 @@
+{
+  "state": "ACTUAL_EXPLORATORY_R2_STANDALONE_NOT_ART_NOT_NATIVE",
+  "author_plan_sha256": "6f635b64daab21cf0a1120b9813a100018bf8f3ce4108fd4751f24cf9dc04a91",
+  "source_sha256": "e542987f9cdfbb12857dbfd0fb73103146f16c7de5dd467b396c5f988e08c9ff",
+  "actual_module_meshes": 89,
+  "actual_module_triangles": 9728,
+  "actual_seats": [
+    [
+      "Caster_0_rubber_tread",
+      "GROUND",
+      0.00199383402896396
+    ],
+    [
+      "Caster_0_static_axle",
+      "Caster_0_rubber_tread",
+      0.019828885119936655
+    ],
+    [
+      "Caster_0_fork_-1",
+      "Caster_0_static_axle",
+      0.010999991416931199
+    ],
+    [
+      "Caster_0_hub_cap_-1",
+      "Caster_0_rubber_tread",
+      0.0030000205039978356
+    ],
+    [
+      "Caster_0_hub_cap_-1",
+      "Caster_0_fork_-1",
+      0.004999981403350784
+    ],
+    [
+      "Caster_0_fork_1",
+      "Caster_0_static_axle",
+      0.011000000953674371
+    ],
+    [
+      "Caster_0_hub_cap_1",
+      "Caster_0_rubber_tread",
+      0.002999970436096233
+    ],
+    [
+      "Caster_0_hub_cap_1",
+      "Caster_0_fork_1",
+      0.004999971866607611
+    ],
+    [
+      "Caster_0_mount_plate",
+      "Caster_0_fork_-1",
+      0.010999991416931199
+    ],
+    [
+      "Caster_0_mount_plate",
+      "Caster_0_fork_1",
+      0.011000000953674371
+    ],
+    [
+      "Caster_1_rubber_tread",
+      "GROUND",
+      0.00199383402896396
+    ],
+    [
+      "Caster_1_static_axle",
+      "Caster_1_rubber_tread",
+      0.019828885119936655
+    ],
+    [
+      "Caster_1_fork_-1",
+      "Caster_1_static_axle",
+      0.011000000953674371
+    ],
+    [
+      "Caster_1_hub_cap_-1",
+      "Caster_1_rubber_tread",
+      0.002999970436096233
+    ],
+    [
+      "Caster_1_hub_cap_-1",
+      "Caster_1_fork_-1",
+      0.004999971866607611
+    ],
+    [
+      "Caster_1_fork_1",
+      "Caster_1_static_axle",
+      0.010999991416931199
+    ],
+    [
+      "Caster_1_hub_cap_1",
+      "Caster_1_rubber_tread",
+      0.0030000205039978356
+    ],
+    [
+      "Caster_1_hub_cap_1",
+      "Caster_1_fork_1",
+      0.004999981403350784
+    ],
+    [
+      "Caster_1_mount_plate",
+      "Caster_1_fork_-1",
+      0.011000000953674371
+    ],
+    [
+      "Caster_1_mount_plate",
+      "Caster_1_fork_1",
+      0.010999991416931199
+    ],
+    [
+      "Caster_2_rubber_tread",
+      "GROUND",
+      0.00199383402896396
+    ],
+    [
+      "Caster_2_static_axle",
+      "Caster_2_rubber_tread",
+      0.019828885119936655
+    ],
+    [
+      "Caster_2_fork_-1",
+      "Caster_2_static_axle",
+      0.010999991416931199
+    ],
+    [
+      "Caster_2_hub_cap_-1",
+      "Caster_2_rubber_tread",
+      0.0030000205039978356
+    ],
+    [
+      "Caster_2_hub_cap_-1",
+      "Caster_2_fork_-1",
+      0.004999981403350784
+    ],
+    [
+      "Caster_2_fork_1",
+      "Caster_2_static_axle",
+      0.011000000953674371
+    ],
+    [
+      "Caster_2_hub_cap_1",
+      "Caster_2_rubber_tread",
+      0.002999970436096233
+    ],
+    [
+      "Caster_2_hub_cap_1",
+      "Caster_2_fork_1",
+      0.004999971866607611
+    ],
+    [
+      "Caster_2_mount_plate",
+      "Caster_2_fork_-1",
+      0.010999991416931199
+    ],
+    [
+      "Caster_2_mount_plate",
+      "Caster_2_fork_1",
+      0.011000000953674371
+    ],
+    [
+      "Caster_3_rubber_tread",
+      "GROUND",
+      0.00199383402896396
+    ],
+    [
+      "Caster_3_static_axle",
+      "Caster_3_rubber_tread",
+      0.019828885119936655
+    ],
+    [
+      "Caster_3_fork_-1",
+      "Caster_3_static_axle",
+      0.011000000953674371
+    ],
+    [
+      "Caster_3_hub_cap_-1",
+      "Caster_3_rubber_tread",
+      0.002999970436096233
+    ],
+    [
+      "Caster_3_hub_cap_-1",
+      "Caster_3_fork_-1",
+      0.004999971866607611
+    ],
+    [
+      "Caster_3_fork_1",
+      "Caster_3_static_axle",
+      0.010999991416931199
+    ],
+    [
+      "Caster_3_hub_cap_1",
+      "Caster_3_rubber_tread",
+      0.0030000205039978356
+    ],
+    [
+      "Caster_3_hub_cap_1",
+      "Caster_3_fork_1",
+      0.004999981403350784
+    ],
+    [
+      "Caster_3_mount_plate",
+      "Caster_3_fork_-1",
+      0.011000000953674371
+    ],
+    [
+      "Caster_3_mount_plate",
+      "Caster_3_fork_1",
+      0.010999991416931199
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_0_mount_plate",
+      0.009999998569488522
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_1_mount_plate",
+      0.009999998569488522
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_2_mount_plate",
+      0.009999998569488522
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_3_mount_plate",
+      0.009999998569488522
+    ],
+    [
+      "Dumpster_rolled_open_rim",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.008999947547912557
+    ],
+    [
+      "Dumpster_rolled_open_rim",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0064465460314303835
+    ],
+    [
+      "Front_pressed_rib_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004975397436676458
+    ],
+    [
+      "Front_pressed_rib_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0049753986892352095
+    ],
+    [
+      "Front_pressed_rib_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004975397436676451
+    ],
+    [
+      "Front_pressed_rib_3",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0049753986892352095
+    ],
+    [
+      "Front_pressed_rib_4",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004975397436676458
+    ],
+    [
+      "Side_pressed_rib_-1_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004934760669866686
+    ],
+    [
+      "Side_pressed_rib_-1_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004934776807936872
+    ],
+    [
+      "Side_pressed_rib_-1_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0049347615009559045
+    ],
+    [
+      "Side_pressed_rib_1_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004934760669866686
+    ],
+    [
+      "Side_pressed_rib_1_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004934776807936879
+    ],
+    [
+      "Side_pressed_rib_1_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004934761500955918
+    ],
+    [
+      "Front_handle_mount_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004975406474555334
+    ],
+    [
+      "Front_handle_stem_0",
+      "Front_handle_mount_0",
+      0.007000008890184373
+    ],
+    [
+      "Front_handle_mount_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.004975406474555334
+    ],
+    [
+      "Front_handle_stem_1",
+      "Front_handle_mount_1",
+      0.007000008890184373
+    ],
+    [
+      "Front_handle_rounded_bar",
+      "Front_handle_stem_0",
+      0.007000014951673571
+    ],
+    [
+      "Front_handle_rounded_bar",
+      "Front_handle_stem_1",
+      0.007000014951673571
+    ],
+    [
+      "Front_faded_service_placard",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.003980320291292707
+    ],
+    [
+      "Placard_old_fastener_0",
+      "Front_faded_service_placard",
+      0.0019901602462702537
+    ],
+    [
+      "Placard_old_fastener_1",
+      "Front_faded_service_placard",
+      0.0019901602462702537
+    ],
+    [
+      "Lid_0_hinge_bracket_0",
+      "Dumpster_rolled_open_rim",
+      0.014999977111816332
+    ],
+    [
+      "Lid_0_hinge_pin_0",
+      "Lid_0_hinge_bracket_0",
+      0.01090589625394056
+    ],
+    [
+      "Lid_0_hinge_bracket_1",
+      "Dumpster_rolled_open_rim",
+      0.014999977111816332
+    ],
+    [
+      "Lid_0_hinge_pin_1",
+      "Lid_0_hinge_bracket_1",
+      0.01090589625394056
+    ],
+    [
+      "Lid_1_hinge_bracket_0",
+      "Dumpster_rolled_open_rim",
+      0.01499997711181633
+    ],
+    [
+      "Lid_1_hinge_pin_0",
+      "Lid_1_hinge_bracket_0",
+      0.01090589625394056
+    ],
+    [
+      "Lid_1_hinge_bracket_1",
+      "Dumpster_rolled_open_rim",
+      0.01499997711181633
+    ],
+    [
+      "Lid_1_hinge_pin_1",
+      "Lid_1_hinge_bracket_1",
+      0.01090589625394056
+    ],
+    [
+      "Refuse_crushed_carton",
+      "GROUND",
+      0.00039999997979030006
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Lid_0_hinge_pin_0",
+      0.003611742271156624
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Lid_0_hinge_pin_1",
+      0.0036117423200584114
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Dumpster_rolled_open_rim",
+      0.0019999771118164307
+    ],
+    [
+      "Lid_0_front_rolled_hem",
+      "Lid_0_formed_panel",
+      0.0009999980926513328
+    ],
+    [
+      "Lid_0_pressed_rib_0",
+      "Lid_0_formed_panel",
+      0.0008000472763924655
+    ],
+    [
+      "Lid_0_pressed_rib_1",
+      "Lid_0_formed_panel",
+      0.0008000278293988671
+    ],
+    [
+      "Lid_0_pressed_rib_2",
+      "Lid_0_formed_panel",
+      0.0008000474146175493
+    ],
+    [
+      "Lid_0_rolled_knuckle_0",
+      "Lid_0_hinge_pin_0",
+      0.0019828981732394673
+    ],
+    [
+      "Lid_0_rolled_knuckle_1",
+      "Lid_0_hinge_pin_1",
+      0.0019828981732394673
+    ],
+    [
+      "Lid_1_formed_panel",
+      "Lid_1_hinge_pin_0",
+      0.0036117065801639287
+    ],
+    [
+      "Lid_1_formed_panel",
+      "Lid_1_hinge_pin_1",
+      0.00361170651939
+    ],
+    [
+      "Lid_1_front_rolled_hem",
+      "Lid_1_formed_panel",
+      0.0010000125892850042
+    ],
+    [
+      "Lid_1_pressed_rib_0",
+      "Lid_1_formed_panel",
+      0.0007999670047415658
+    ],
+    [
+      "Lid_1_pressed_rib_1",
+      "Lid_1_formed_panel",
+      0.0008000216964188201
+    ],
+    [
+      "Lid_1_pressed_rib_2",
+      "Lid_1_formed_panel",
+      0.0007999668668356622
+    ],
+    [
+      "Lid_1_rolled_knuckle_0",
+      "Lid_1_hinge_pin_0",
+      0.0018308558358483135
+    ],
+    [
+      "Lid_1_rolled_knuckle_1",
+      "Lid_1_hinge_pin_1",
+      0.0018308558358483132
+    ],
+    [
+      "Placard_invented_glyph_00",
+      "Front_faded_service_placard",
+      0.00029851824122102775
+    ],
+    [
+      "Placard_invented_glyph_01",
+      "Front_faded_service_placard",
+      0.00029852253007922776
+    ],
+    [
+      "Placard_invented_glyph_02",
+      "Front_faded_service_placard",
+      0.0002985195867451825
+    ],
+    [
+      "Placard_invented_glyph_03",
+      "Front_faded_service_placard",
+      0.00029851395236283945
+    ],
+    [
+      "Placard_invented_glyph_04",
+      "Front_faded_service_placard",
+      0.0002985128634246329
+    ],
+    [
+      "Placard_invented_glyph_05",
+      "Front_faded_service_placard",
+      0.00029852113726379863
+    ],
+    [
+      "Placard_invented_glyph_06",
+      "Front_faded_service_placard",
+      0.0002985166806366345
+    ],
+    [
+      "Placard_invented_glyph_07",
+      "Front_faded_service_placard",
+      0.00029851378417233366
+    ],
+    [
+      "Placard_invented_glyph_08",
+      "Front_faded_service_placard",
+      0.00029851672750637846
+    ],
+    [
+      "Placard_invented_glyph_09",
+      "Front_faded_service_placard",
+      0.00029851887540065675
+    ],
+    [
+      "Placard_invented_glyph_10",
+      "Front_faded_service_placard",
+      0.0002985153819822237
+    ],
+    [
+      "Cavity_caked_residue_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0005000038146972807
+    ],
+    [
+      "Cavity_caked_residue_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      0.0005000038146972807
+    ],
+    [
+      "Refuse_R2_bag_A_tension_shell",
+      "GROUND",
+      0.0015
+    ],
+    [
+      "Refuse_R2_bag_A_gathered_tie",
+      "Refuse_R2_bag_A_tension_shell",
+      0.004999990463256831
+    ],
+    [
+      "Refuse_R2_bag_B_tension_shell",
+      "GROUND",
+      0.0015
+    ],
+    [
+      "Refuse_R2_bag_B_gathered_tie",
+      "Refuse_R2_bag_B_tension_shell",
+      0.005000004768371591
+    ]
+  ],
+  "actual_min_seat_m": 0.0002985128634246329,
+  "actual_coplanar": {
+    "triangles": 9740,
+    "candidate_same_plane_triangle_pairs": 20,
+    "positive_same_facing_pairs": 0,
+    "positive_same_facing_area_m2": 0,
+    "hits": [],
+    "plane_tolerance_m": 2e-06,
+    "positive_area_tolerance_m2": 1e-08
+  },
+  "mesh_readbacks": {
+    "Caster_0_rubber_tread": {
+      "vertices_F32_max_abs": 2.622604367008563e-08,
+      "actual_triangles": 476,
+      "closed_positive_volume": 0.0029423561610879287,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.94031805569972e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996960386379
+    },
+    "Caster_0_static_axle": {
+      "vertices_F32_max_abs": 2.4795532183041757e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.0001764109843100353,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 7.28823554285718e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998415267505,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.913482902155984e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_0_fork_-1": {
+      "vertices_F32_max_abs": 2.3365020695997885e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0002513281240644155,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.1682510347998942e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_0_hub_cap_-1": {
+      "vertices_F32_max_abs": 2.050399783293244e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446100691615754e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996601734771,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.1445003265109222e-06,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_0_fork_1": {
+      "vertices_F32_max_abs": 1.38282775230536e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00025132812406441596,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 6.9141387615268e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_0_hub_cap_1": {
+      "vertices_F32_max_abs": 2.95639037695139e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446076211988368e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249567,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.510521718068759e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_0_mount_plate": {
+      "vertices_F32_max_abs": 2.5272369419404583e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0009303837173051042,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.2636184709702292e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860728,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_1_rubber_tread": {
+      "vertices_F32_max_abs": 2.622604367008563e-08,
+      "actual_triangles": 476,
+      "closed_positive_volume": 0.0029423561610879222,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.94031805569972e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996930712997
+    },
+    "Caster_1_static_axle": {
+      "vertices_F32_max_abs": 2.4795532183041757e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00017641098431003542,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 7.28823554285718e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998415267505,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.913482902155984e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_1_fork_-1": {
+      "vertices_F32_max_abs": 1.38282775230536e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00025132812406441574,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 6.9141387615268e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_1_hub_cap_-1": {
+      "vertices_F32_max_abs": 2.95639037695139e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446076211988386e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249568,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.510521718068759e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_1_fork_1": {
+      "vertices_F32_max_abs": 2.3365020695997885e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0002513281240644153,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.1682510347998942e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_1_hub_cap_1": {
+      "vertices_F32_max_abs": 2.050399783293244e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446100691615755e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249568,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.415494411271538e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_1_mount_plate": {
+      "vertices_F32_max_abs": 2.5272369419404583e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0009303837173051043,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.2636184709702292e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860728,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_2_rubber_tread": {
+      "vertices_F32_max_abs": 2.622604367008563e-08,
+      "actual_triangles": 476,
+      "closed_positive_volume": 0.002942356161087928,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.9403180668019502e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997256426876
+    },
+    "Caster_2_static_axle": {
+      "vertices_F32_max_abs": 2.4795532183041757e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00017641098431003544,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 7.28823554285718e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998415267505,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 3.4660893838411866e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_2_fork_-1": {
+      "vertices_F32_max_abs": 2.3365020695997885e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0002513281240644155,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.1682510347998942e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_2_hub_cap_-1": {
+      "vertices_F32_max_abs": 2.050399783293244e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446100691615755e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249568,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.415494411271538e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_2_fork_1": {
+      "vertices_F32_max_abs": 1.38282775230536e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0002513281240644162,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 6.9141387615268e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_2_hub_cap_1": {
+      "vertices_F32_max_abs": 2.95639037695139e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446076211988386e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249568,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.510521718068759e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_2_mount_plate": {
+      "vertices_F32_max_abs": 2.5272369419404583e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0009303837173051041,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.2636184709702292e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860728,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_3_rubber_tread": {
+      "vertices_F32_max_abs": 2.622604367008563e-08,
+      "actual_triangles": 476,
+      "closed_positive_volume": 0.0029423561610879227,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.9403180668019502e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999719009222
+    },
+    "Caster_3_static_axle": {
+      "vertices_F32_max_abs": 2.4795532183041757e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00017641098431003555,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 7.28823554285718e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998415267505,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 3.4660893838411866e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_3_fork_-1": {
+      "vertices_F32_max_abs": 1.38282775230536e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00025132812406441574,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 6.9141387615268e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_3_hub_cap_-1": {
+      "vertices_F32_max_abs": 2.95639037695139e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446076211988368e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997619249567,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 2.510521718068759e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Caster_3_fork_1": {
+      "vertices_F32_max_abs": 2.3365020695997885e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00025132812406441574,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.1682510347998942e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999999999999,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_3_hub_cap_1": {
+      "vertices_F32_max_abs": 2.050399783293244e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 9.446100691615754e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.602836611329209e-09,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996601734771,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.1445003265109222e-06,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Caster_3_mount_plate": {
+      "vertices_F32_max_abs": 2.5272369419404583e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0009303837173051043,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.2636184709702292e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860728,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Dumpster_hollow_tapered_steel_tub": {
+      "vertices_F32_max_abs": 5.245208734017126e-08,
+      "actual_triangles": 60,
+      "closed_positive_volume": 0.14849294174370653,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.897159978587638e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860727,
+      "actual_rigid_smooth_edge_count": 42,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 5.09100737011714e-07,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999963
+    },
+    "Dumpster_rolled_open_rim": {
+      "vertices_F32_max_abs": 3.9100646942458184e-08,
+      "actual_triangles": 64,
+      "closed_positive_volume": 0.025051498339612743,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.9550323582251394e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999821529598,
+      "actual_rigid_smooth_edge_count": 48,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 4.2092935248483343e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_pressed_rib_0": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.002501329206782985,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8003408036880728e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999004530898,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.3676499821535515e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_pressed_rib_1": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.002440812271905829,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.800340814790303e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998492625215,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.2719247433068404e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_pressed_rib_2": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0025013287522378472,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.800340814790303e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953551,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.3676499821535515e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_pressed_rib_3": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.002440812271905829,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.800340814790303e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998367122719,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.2719247433068404e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_pressed_rib_4": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.002501329206782989,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8003408036880728e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999004530898,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.3676499821535515e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Side_pressed_rib_-1_0": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.001833720083353512,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.587465868757576e-07,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Side_pressed_rib_-1_1": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0018026399018478386,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998485228491,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.4451758234557133e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Side_pressed_rib_-1_2": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0017715597269582833,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999846123655,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.0063445476937716e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Side_pressed_rib_1_0": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0018337200833535051,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998977530657,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.587465868757576e-07,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Side_pressed_rib_1_1": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0018026399018478386,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998485228491,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.4451758234557133e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Side_pressed_rib_1_2": {
+      "vertices_F32_max_abs": 4.577636714131472e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0017715597269582876,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.288818357065736e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999846123655,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.0063445476937716e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_handle_mount_0": {
+      "vertices_F32_max_abs": 2.8133392282470027e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00022861611669589671,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4066696141235013e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 4.030375988506307e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_handle_stem_0": {
+      "vertices_F32_max_abs": 2.9662523659546025e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00010062880301864953,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4831261829773013e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997757827447,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 9.419868105098317e-06,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_handle_mount_1": {
+      "vertices_F32_max_abs": 2.8133392282470027e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00022861611669589704,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4066696141235013e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 4.030375988506307e-08,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_handle_stem_1": {
+      "vertices_F32_max_abs": 2.9662523659546025e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00010062880301864988,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4831261829773013e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997757827447,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 9.00594044295211e-06,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_handle_rounded_bar": {
+      "vertices_F32_max_abs": 2.9662523659546025e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.0004789931257119871,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4831261829773013e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999735742725,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 9.573412969032802e-06,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Front_faded_service_placard": {
+      "vertices_F32_max_abs": 1.6689300497141346e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0005433999916136253,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.1020595769295483e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 3.039886108391343e-07,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Placard_old_fastener_0": {
+      "vertices_F32_max_abs": 2.8610229518832853e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 1.4699999704586076e-06,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4305114759416426e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998003175073,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.2058424914140886e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Placard_old_fastener_1": {
+      "vertices_F32_max_abs": 2.8610229518832853e-08,
+      "actual_triangles": 44,
+      "closed_positive_volume": 1.4699999704586747e-06,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.4305114759416426e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998003175073,
+      "actual_rigid_smooth_edge_count": 30,
+      "actual_rigid_hidden_seams": [
+        [
+          9,
+          21
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.2058424914140886e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_0_hinge_bracket_0": {
+      "vertices_F32_max_abs": 5.7220459037665705e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0003283014417014365,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953552,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_0_hinge_pin_0": {
+      "vertices_F32_max_abs": 5.4987738806744346e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00016535432622365377,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.7493869403372173e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997169518665,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.886402089334993e-05,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Lid_0_hinge_bracket_1": {
+      "vertices_F32_max_abs": 5.7220459037665705e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00032830137898256004,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953552,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_0_hinge_pin_1": {
+      "vertices_F32_max_abs": 5.4987738806744346e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.0001653543878229639,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.7493869403372173e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997935736613,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.886402089334993e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_hinge_bracket_0": {
+      "vertices_F32_max_abs": 5.7220459037665705e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.00032830137898255993,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953552,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_hinge_pin_0": {
+      "vertices_F32_max_abs": 5.4987738806744346e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.0001653543878229639,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.7493869403372173e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997935736613,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.886402089334993e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_hinge_bracket_1": {
+      "vertices_F32_max_abs": 5.7220459037665705e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.0003283014417014364,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8610229518832853e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953552,
+      "actual_rigid_smooth_edge_count": 6,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_hinge_pin_1": {
+      "vertices_F32_max_abs": 5.4987738806744346e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.00016535432622365276,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.7493869403372173e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997169518665,
+      "actual_rigid_smooth_edge_count": 89,
+      "actual_rigid_hidden_seams": [
+        [
+          18,
+          42
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 1.886402089334993e-05,
+      "actual_rigid_derivative_orthogonality": 0.9999999999999999
+    },
+    "Refuse_crushed_carton": {
+      "vertices_F32_max_abs": 5.245208734017126e-08,
+      "actual_triangles": 28,
+      "closed_positive_volume": 0.0001495199917062448,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.1629734326420476e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998391160749
+    },
+    "Lid_0_formed_panel": {
+      "vertices_F32_max_abs": 5.817413328834675e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.006531891433086241,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.65393066306774e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997604759798,
+      "actual_rigid_smooth_edge_count": 98,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.00017878426698447747,
+      "actual_rigid_derivative_orthogonality": 0.9999993881105588
+    },
+    "Lid_0_front_rolled_hem": {
+      "vertices_F32_max_abs": 5.550221904293551e-08,
+      "actual_triangles": 124,
+      "closed_positive_volume": 0.0002156701122290761,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.7751109632490056e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.99999977644089,
+      "actual_rigid_smooth_edge_count": 121,
+      "actual_rigid_hidden_seams": [
+        [
+          24,
+          56
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 5.197052929184487e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_0_pressed_rib_0": {
+      "vertices_F32_max_abs": 5.9122990947457765e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.0002955687259215724,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.2693846268850848e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997478960069,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.811525100480775e-05,
+      "actual_rigid_derivative_orthogonality": 0.9999997538303985
+    },
+    "Lid_0_pressed_rib_1": {
+      "vertices_F32_max_abs": 5.895415888801381e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.0002955682024533053,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.895576187711413e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997620432606,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 8.514986375995903e-06,
+      "actual_rigid_derivative_orthogonality": 0.9999999979398408
+    },
+    "Lid_0_pressed_rib_2": {
+      "vertices_F32_max_abs": 5.9122990947457765e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.0002955685565249872,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.2693846268850848e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997313775296,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.811525100480775e-05,
+      "actual_rigid_derivative_orthogonality": 0.9999997538303985
+    },
+    "Lid_0_rolled_knuckle_0": {
+      "vertices_F32_max_abs": 5.817413328834675e-08,
+      "actual_triangles": 256,
+      "closed_positive_volume": 7.100655207410981e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.953219450738345e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997382280165,
+      "actual_rigid_smooth_edge_count": 254,
+      "actual_rigid_hidden_seams": [
+        [
+          24,
+          56
+        ],
+        [
+          88,
+          120
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.51603175089166e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_0_rolled_knuckle_1": {
+      "vertices_F32_max_abs": 5.817413328834675e-08,
+      "actual_triangles": 256,
+      "closed_positive_volume": 7.100661219233474e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.953219450738345e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997857163856,
+      "actual_rigid_smooth_edge_count": 254,
+      "actual_rigid_hidden_seams": [
+        [
+          24,
+          56
+        ],
+        [
+          88,
+          120
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 6.51603175089166e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_formed_panel": {
+      "vertices_F32_max_abs": 5.87767989834731e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 0.006531878205238799,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.7620638632395185e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998047993169,
+      "actual_rigid_smooth_edge_count": 98,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.0001609222773814034,
+      "actual_rigid_derivative_orthogonality": 0.9999993881566688
+    },
+    "Lid_1_front_rolled_hem": {
+      "vertices_F32_max_abs": 5.676691228195807e-08,
+      "actual_triangles": 124,
+      "closed_positive_volume": 0.0002156693754958437,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.8383456140979035e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.99999977644089,
+      "actual_rigid_smooth_edge_count": 121,
+      "actual_rigid_hidden_seams": [
+        [
+          24,
+          56
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 5.504885990936792e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_pressed_rib_0": {
+      "vertices_F32_max_abs": 5.0802424267359925e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.0002955681377782969,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.6628331951126256e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997679131045,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.00013178261088253596,
+      "actual_rigid_derivative_orthogonality": 0.9999997540112968
+    },
+    "Lid_1_pressed_rib_1": {
+      "vertices_F32_max_abs": 5.8292573434926e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.0002955680042856588,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.63418608376287e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998053145953,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.00013178261088253596,
+      "actual_rigid_derivative_orthogonality": 0.9999999943698038
+    },
+    "Lid_1_pressed_rib_2": {
+      "vertices_F32_max_abs": 5.0802424267359925e-08,
+      "actual_triangles": 56,
+      "closed_positive_volume": 0.000295568311003577,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 4.6628331951126256e-07,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997897994892,
+      "actual_rigid_smooth_edge_count": 56,
+      "actual_rigid_hidden_seams": [],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 0.00013178261088253596,
+      "actual_rigid_derivative_orthogonality": 0.9999997540112968
+    },
+    "Lid_1_rolled_knuckle_0": {
+      "vertices_F32_max_abs": 5.839591854517323e-08,
+      "actual_triangles": 256,
+      "closed_positive_volume": 7.100672106498893e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.9532194285338846e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996882552815,
+      "actual_rigid_smooth_edge_count": 254,
+      "actual_rigid_hidden_seams": [
+        [
+          26,
+          58
+        ],
+        [
+          90,
+          122
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 7.436383528758306e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Lid_1_rolled_knuckle_1": {
+      "vertices_F32_max_abs": 5.839591854517323e-08,
+      "actual_triangles": 256,
+      "closed_positive_volume": 7.100666094666401e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.9532194285338846e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997747396985,
+      "actual_rigid_smooth_edge_count": 254,
+      "actual_rigid_hidden_seams": [
+        [
+          26,
+          58
+        ],
+        [
+          90,
+          122
+        ]
+      ],
+      "actual_rigid_max_unplanned_UV_gap": 0.0,
+      "actual_rigid_world_metric_stretch": 7.436383528758306e-05,
+      "actual_rigid_derivative_orthogonality": 1.0
+    },
+    "Placard_invented_glyph_00": {
+      "vertices_F32_max_abs": 2.1934509319976314e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 8.7839904613396e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.637147811235252e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999829434828
+    },
+    "Placard_invented_glyph_01": {
+      "vertices_F32_max_abs": 2.2411346445316838e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 3.600006508781381e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.957052902541335e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998807907139
+    },
+    "Placard_invented_glyph_02": {
+      "vertices_F32_max_abs": 1.2940875593336898e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 4.17601465986409e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.9570528359279535e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714
+    },
+    "Placard_invented_glyph_03": {
+      "vertices_F32_max_abs": 2.1457672083613488e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 2.3039875431253242e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.1457672083613488e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860727
+    },
+    "Placard_invented_glyph_04": {
+      "vertices_F32_max_abs": 2.4318695057701234e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 8.207957633805988e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.4318695057701234e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999265431582
+    },
+    "Placard_invented_glyph_05": {
+      "vertices_F32_max_abs": 1.1241233943692919e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 2.879986038225881e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.5851149221267633e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998211860728
+    },
+    "Placard_invented_glyph_06": {
+      "vertices_F32_max_abs": 2.0980834958272965e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 2.879999628056216e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.276978294801779e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997806209806
+    },
+    "Placard_invented_glyph_07": {
+      "vertices_F32_max_abs": 1.1757672835344124e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 1.5839915700091903e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.519442749398081e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998807907139
+    },
+    "Placard_invented_glyph_08": {
+      "vertices_F32_max_abs": 2.9087066644173376e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 5.616019123052038e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.93961022190814e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714
+    },
+    "Placard_invented_glyph_09": {
+      "vertices_F32_max_abs": 1.6212463371800823e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 2.2463889810708869e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.9031490161580678e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714
+    },
+    "Placard_invented_glyph_10": {
+      "vertices_F32_max_abs": 1.6689300497141346e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 3.023997463697195e-07,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.271304222478676e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999880790714
+    },
+    "Cavity_caked_residue_0": {
+      "vertices_F32_max_abs": 1.377391634083125e-08,
+      "actual_triangles": 52,
+      "closed_positive_volume": 0.0001479261655753998,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 1.430496521237501e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999997946824655
+    },
+    "Cavity_caked_residue_1": {
+      "vertices_F32_max_abs": 2.749203753538154e-08,
+      "actual_triangles": 52,
+      "closed_positive_volume": 5.695157317791767e-05,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.749203753538154e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999998200470126
+    },
+    "Refuse_R2_bag_A_tension_shell": {
+      "vertices_F32_max_abs": 5.920814483140191e-08,
+      "actual_triangles": 1824,
+      "closed_positive_volume": 0.019748280171583497,
+      "named_UV": "ContinuousGatheredFilm",
+      "actual_UV_max_abs": 5.950310599800446e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996866440509,
+      "actual_continuous_body_shared_edges": 2544,
+      "actual_modulo_U_wrap_edges": 18,
+      "actual_cap_triangles": 96
+    },
+    "Refuse_R2_bag_A_gathered_tie": {
+      "vertices_F32_max_abs": 5.925398527395487e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 9.982237256554447e-06,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.494312760312425e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.999999765484105
+    },
+    "Refuse_R2_bag_B_tension_shell": {
+      "vertices_F32_max_abs": 5.9537130558950935e-08,
+      "actual_triangles": 1824,
+      "closed_positive_volume": 0.009917652451344712,
+      "named_UV": "ContinuousGatheredFilm",
+      "actual_UV_max_abs": 5.67730451539461e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996554265078,
+      "actual_continuous_body_shared_edges": 2544,
+      "actual_modulo_U_wrap_edges": 18,
+      "actual_cap_triangles": 96
+    },
+    "Refuse_R2_bag_B_gathered_tie": {
+      "vertices_F32_max_abs": 5.760690191536355e-08,
+      "actual_triangles": 92,
+      "closed_positive_volume": 9.982222870674744e-06,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 5.9557309750601917e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999996966347879
+    },
+    "GROUND": {
+      "vertices_F32_max_abs": 3.337860099428269e-08,
+      "actual_triangles": 12,
+      "closed_positive_volume": 0.9727999805450436,
+      "named_UV": "ScanMetricPBR",
+      "actual_UV_max_abs": 2.384185793236071e-08,
+      "fresh_readback_exact_same": true,
+      "signed_tangent_min": 0.9999999403953552
+    }
+  },
+  "shader_readbacks": {
+    "Caster_0_rubber_tread/procedural": {
+      "role": "rubber",
+      "actual_roughness_range": [
+        0.68,
+        0.84
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Caster_0_static_axle/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_static_axle/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_static_axle/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_static_axle/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_static_axle/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_fork_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_hub_cap_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_fork_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_fork_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_hub_cap_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_hub_cap_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_mount_plate/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_0_mount_plate/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_mount_plate/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_mount_plate/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_0_mount_plate/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_rubber_tread/procedural": {
+      "role": "rubber",
+      "actual_roughness_range": [
+        0.68,
+        0.84
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Caster_1_static_axle/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_static_axle/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_static_axle/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_static_axle/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_static_axle/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_fork_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_hub_cap_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_fork_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_fork_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_hub_cap_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_hub_cap_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_mount_plate/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_1_mount_plate/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_mount_plate/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_mount_plate/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_1_mount_plate/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_rubber_tread/procedural": {
+      "role": "rubber",
+      "actual_roughness_range": [
+        0.68,
+        0.84
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Caster_2_static_axle/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_static_axle/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_static_axle/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_static_axle/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_static_axle/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_fork_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_hub_cap_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_fork_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_fork_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_hub_cap_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_hub_cap_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_mount_plate/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_2_mount_plate/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_mount_plate/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_mount_plate/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_2_mount_plate/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_rubber_tread/procedural": {
+      "role": "rubber",
+      "actual_roughness_range": [
+        0.68,
+        0.84
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Caster_3_static_axle/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_static_axle/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_static_axle/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_static_axle/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_static_axle/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_fork_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_-1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_hub_cap_-1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_-1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_-1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_-1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_fork_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_fork_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_hub_cap_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_hub_cap_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_mount_plate/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Caster_3_mount_plate/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_mount_plate/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_mount_plate/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Caster_3_mount_plate/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_hollow_tapered_steel_tub/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 7,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Dumpster_hollow_tapered_steel_tub/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_hollow_tapered_steel_tub/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_hollow_tapered_steel_tub/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_hollow_tapered_steel_tub/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_rolled_open_rim/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Dumpster_rolled_open_rim/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_rolled_open_rim/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_rolled_open_rim/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Dumpster_rolled_open_rim/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_pressed_rib_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_pressed_rib_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_2/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_pressed_rib_2/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_2/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_2/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_2/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_3/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_pressed_rib_3/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_3/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_3/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_3/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_4/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_pressed_rib_4/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_4/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_4/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_pressed_rib_4/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_-1_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_-1_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_2/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_-1_2/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_2/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_2/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_-1_2/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_1_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_1_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_2/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Side_pressed_rib_1_2/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_2/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_2/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Side_pressed_rib_1_2/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_handle_mount_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_handle_stem_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_handle_mount_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_mount_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_handle_stem_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_stem_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_rounded_bar/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_handle_rounded_bar/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_rounded_bar/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_rounded_bar/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_handle_rounded_bar/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_faded_service_placard/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Front_faded_service_placard/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_faded_service_placard/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_faded_service_placard/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Front_faded_service_placard/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Placard_old_fastener_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Placard_old_fastener_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_old_fastener_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_hinge_bracket_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_hinge_pin_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_hinge_bracket_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_bracket_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_hinge_pin_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_hinge_pin_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_hinge_bracket_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_hinge_pin_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_hinge_bracket_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_bracket_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_hinge_pin_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_hinge_pin_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_formed_panel/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_formed_panel/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_formed_panel/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_formed_panel/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_formed_panel/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_front_rolled_hem/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_front_rolled_hem/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_front_rolled_hem/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_front_rolled_hem/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_front_rolled_hem/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_pressed_rib_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_pressed_rib_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_2/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_pressed_rib_2/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_2/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_2/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_pressed_rib_2/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_rolled_knuckle_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_0_rolled_knuckle_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_0_rolled_knuckle_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_formed_panel/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_formed_panel/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_formed_panel/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_formed_panel/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_formed_panel/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_front_rolled_hem/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_front_rolled_hem/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_front_rolled_hem/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_front_rolled_hem/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_front_rolled_hem/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_pressed_rib_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_pressed_rib_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_2/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 2,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_pressed_rib_2/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_2/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_2/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_pressed_rib_2/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_0/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_rolled_knuckle_0/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_0/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_0/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_0/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_1/mask": {
+      "shared_actual_four_channel_node": "Shared physical four-channel mask",
+      "bounded_rule_count": 1,
+      "all_actual_mask_nodes_inputs_and_support_pinned": true
+    },
+    "Lid_1_rolled_knuckle_1/diff": {
+      "actual_sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_1/rough": {
+      "actual_sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_1/metal": {
+      "actual_sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Lid_1_rolled_knuckle_1/nor_gl": {
+      "actual_sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "Placard_invented_glyph_00/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_01/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_02/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_03/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_04/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_05/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_06/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_07/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_08/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_09/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Placard_invented_glyph_10/procedural": {
+      "role": "paint_stencil",
+      "actual_roughness_range": [
+        0.65,
+        0.79
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Cavity_caked_residue_0/procedural": {
+      "role": "cavity_grime",
+      "actual_roughness_range": [
+        0.76,
+        0.93
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Cavity_caked_residue_1/procedural": {
+      "role": "cavity_grime",
+      "actual_roughness_range": [
+        0.76,
+        0.93
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Refuse_R2_bag_A_tension_shell/procedural": {
+      "role": "bag_film",
+      "actual_roughness_range": [
+        0.27,
+        0.49
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Refuse_R2_bag_A_gathered_tie/procedural": {
+      "role": "bag_tie_film",
+      "actual_roughness_range": [
+        0.34,
+        0.55
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Refuse_R2_bag_B_tension_shell/procedural": {
+      "role": "bag_film",
+      "actual_roughness_range": [
+        0.27,
+        0.49
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "Refuse_R2_bag_B_gathered_tie/procedural": {
+      "role": "bag_tie_film",
+      "actual_roughness_range": [
+        0.34,
+        0.55
+      ],
+      "actual_base_and_bump": true,
+      "no_GL_claim": true
+    },
+    "GROUND/diff": {
+      "actual_sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "sRGB",
+      "UV": "ScanMetricPBR"
+    },
+    "GROUND/rough": {
+      "actual_sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "GROUND/nor_gl": {
+      "actual_sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "size": [
+        2048,
+        2048
+      ],
+      "actual_colorspace": "Non-Color",
+      "UV": "ScanMetricPBR"
+    },
+    "donor/cardboard_damp": {
+      "actual_original_donor_roles": true,
+      "no_GL_claim": true
+    },
+    "donor/paper_exposed_edge": {
+      "actual_original_donor_roles": true,
+      "no_GL_claim": true
+    },
+    "donor/paper_grime_underside": {
+      "actual_original_donor_roles": true,
+      "no_GL_claim": true
+    }
+  },
+  "cameras": {
+    "cavity_detail": {
+      "eye": [
+        0.5,
+        -0.65,
+        1.85
+      ],
+      "lens_mm": 42.0,
+      "scope": "intentional diagnostic crop through real lid opening; no full prop or lighting claim",
+      "source_target_first_hit": [
+        1.7806797157265537,
+        "Cavity_caked_residue_1"
+      ],
+      "target": [
+        0.56,
+        0.17,
+        0.2705
+      ],
+      "actual_target_center": [
+        0.4999999701976776,
+        0.4999999403953552,
+        1.780679702758789
+      ],
+      "actual_ray_hit": [
+        1.7806797108884098,
+        "Cavity_caked_residue_1"
+      ]
+    },
+    "dumpster_hero": {
+      "eye": [
+        3.8,
+        -4.4,
+        2.4
+      ],
+      "lens_mm": 48.0,
+      "source_full_prop_bounds_NDC": [
+        [
+          0.2286183097938127,
+          0.04628433144127442
+        ],
+        [
+          0.7730105625794781,
+          0.8533426134776871
+        ]
+      ],
+      "target": [
+        0.35,
+        -0.06,
+        0.66
+      ],
+      "actual_prop_projection_bounds": [
+        [
+          0.22861827909946442,
+          0.04628395289182663
+        ],
+        [
+          0.7730105519294739,
+          0.8533422946929932
+        ]
+      ]
+    },
+    "dumpster_street_close": {
+      "eye": [
+        2.65,
+        -3.65,
+        1.56
+      ],
+      "lens_mm": 40.0,
+      "source_full_prop_bounds_NDC": [
+        [
+          0.19637651724701793,
+          0.0647053388013803
+        ],
+        [
+          0.8281530961814945,
+          0.9633412866511186
+        ]
+      ],
+      "target": [
+        0.34,
+        -0.1,
+        0.55
+      ],
+      "actual_prop_projection_bounds": [
+        [
+          0.19637656211853027,
+          0.06470492482185364
+        ],
+        [
+          0.828153133392334,
+          0.9633408188819885
+        ]
+      ]
+    }
+  },
+  "render_controls": {
+    "engine": "Cycles CPU",
+    "threads": 4,
+    "samples": 32,
+    "seed": 179,
+    "denoise": false,
+    "natural_cool_overcast_only": true,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "view": "AgX Medium High Contrast exposure .35"
+  },
+  "editable_blend_sha256": "46087acdcfcea67b4c37f7a2f5ffad8cce1454e364b4c28aac064cb6bd916489",
+  "editable_blend_bytes": 10103448
+}
