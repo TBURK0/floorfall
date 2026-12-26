@@ -1,0 +1,2 @@
+# Wet road R1D actual fixed view, partial
+Actual geometry/UV/Mikk, prior scene/route/optics and all 320/104 sampled wet/damp visibility gates passed; five exact road/water/gutter removals and three integrated surfaces. Genuine matched street shows the previous isolated bean puddle replaced by curb-adjacent water and narrow runoff. Better causal shape and small practical reflection, but road still too dry and empty overall; dark line needs contextual weathering. Rejected as final art. Actual close and final independent decode pending; no AAA or native queue claims.
