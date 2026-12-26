@@ -1,0 +1,2 @@
+# Broad damp R2 actual fixed diagnostic — reject, retain R1D
+Natural exit0 and genuine 1920×1080 independently decoded. All geometry, water and lighting unchanged; only moisture weights expanded and roughness scalars adjusted. Full matched mean difference0.199/255, >16 only0.2235%; foreground road mean change1.555, curb ruts3.616. Looks almost identical and still not convincing wet pavement. Retain simpler validated R1D for integration with foreground architecture. No AAA or native claim.
