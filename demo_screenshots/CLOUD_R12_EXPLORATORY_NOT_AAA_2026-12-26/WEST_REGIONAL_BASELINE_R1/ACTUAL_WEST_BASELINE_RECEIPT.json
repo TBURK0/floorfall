@@ -1,0 +1,145 @@
+{
+  "actual_OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+  "actual_samples": 40,
+  "all_original_geometry_material_world_camera_route_optics_unchanged": true,
+  "baseline_sha256": "b8244db784321d95bb2c8ec4e97bffd6ec5f8e7c53df6dccde9b4231acdbdcc1",
+  "exact_terminal_final_sha256": "3e632ef6ceb0112e9ebe5873b4e3d0fbf5c134340024cc6df943fdfc099427bc",
+  "exact_terminal_model_sha256": "778cd01505f4d7b811805c02c172c15200b09893c50dcf3e7b25bbfd5a029b06",
+  "frames": {
+    "WEST_ROOF_OIDN.png": {
+      "actual_projected_old_envelopes_px": {
+        "corner_eligible_old_L0L1_front_and_return": [
+          996.2350845336914,
+          706.5704262256622,
+          1099.5089721679688,
+          999.6024316549301
+        ],
+        "retained_existing_ground_door": [
+          873.7504005432129,
+          779.607857465744,
+          1009.1360092163086,
+          966.7023566365242
+        ],
+        "retained_existing_side_aperture": [
+          1061.5333557128906,
+          805.4359209537506,
+          1139.0214157104492,
+          940.114152431488
+        ],
+        "whole_measured_building_footprint_roof": [
+          567.0794677734375,
+          38.26081037521362,
+          1469.0945434570312,
+          999.6024316549301
+        ]
+      },
+      "bytes": 2663358,
+      "crc_chunks": 341,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_seconds": 223.83181749600044,
+      "lens_mm": 20.0,
+      "matrix_world": [
+        [
+          0.7310552597045898,
+          -0.4195779263973236,
+          0.5380637049674988,
+          -7.5
+        ],
+        [
+          0.6823182702064514,
+          0.44954779744148254,
+          -0.5764968395233154,
+          -8.0
+        ],
+        [
+          -1.557161510845617e-08,
+          0.7885817289352417,
+          0.6149299740791321,
+          18.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mode": "RGB8",
+      "sha256": "968210cf615e99f93827ea2a32cb8072326c31b7e3378ae0c0b15fc08fff9674",
+      "source_camera": "roof_aerial_fullfit"
+    },
+    "WEST_STREET_OIDN.png": {
+      "actual_projected_old_envelopes_px": {
+        "corner_eligible_old_L0L1_front_and_return": [
+          1128.999366760254,
+          -627.7596044540405,
+          1440.5763244628906,
+          1072.407205235213
+        ],
+        "retained_existing_ground_door": [
+          551.385383605957,
+          366.8053650856018,
+          1162.6073455810547,
+          1024.9531611800194
+        ],
+        "retained_existing_side_aperture": [
+          1362.3528671264648,
+          330.48359870910645,
+          1472.0154190063477,
+          812.3695707321167
+        ],
+        "whole_measured_building_footprint_roof": [
+          -43.69665026664734,
+          -2248.8638591766357,
+          1535.1496124267578,
+          1072.407205235213
+        ]
+      },
+      "bytes": 2460412,
+      "crc_chunks": 316,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_seconds": 233.44478724299915,
+      "lens_mm": 22.0,
+      "matrix_world": [
+        [
+          0.8796049952507019,
+          0.023880228400230408,
+          0.47510501742362976,
+          -12.649999618530273
+        ],
+        [
+          0.47570478916168213,
+          -0.044155869632959366,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -8.706695808768927e-09,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mode": "RGB8",
+      "sha256": "3c229ac47948209f02aa1caeaeb7bc81c86af0b4238bb6731dbb8197b9b1b835",
+      "source_camera": "street_primary_front_corner"
+    }
+  },
+  "no_new_saved_blend": true,
+  "official_binary_sha256": "23fa8e83d8152f11246d7172819baa5a00e8e1e706dbc204cc85912db3f368c4",
+  "official_build_hash": "32f5fdce0a0a",
+  "state": "ACTUAL_WEST_REGIONAL_EXACT_OFFICIAL_RENDER_ONLY_NOT_ART_NOT_NATIVE",
+  "temporary_cameras_removed": true
+}

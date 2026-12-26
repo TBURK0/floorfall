@@ -19,6 +19,8 @@
 | CC0 corner R2 | [Street eye](CC0_CORNER_SPECIMEN_R2/STREET_EYE.png) · [High view](CC0_CORNER_SPECIMEN_R2/THREE_QUARTER.png) | Technical shell pass, art rejected: still bare and blocky. Building-specific refinement underway. |
 | CC0 corner R3F | [Street eye](CC0_CORNER_SPECIMEN_R3F/STREET_EYE.png) · [High view](CC0_CORNER_SPECIMEN_R3F/THREE_QUARTER.png) | 39/70 (+7), still rejected. Real visible glazing, shutter and pale-yellow practical; needs taller, stepped massing. |
 | **E10 combined** | [Actual terminal, right bay, improved material and grounded stack](E10_COMBINED_TERMINAL_STACK_R3/STREET_FIXED_MERGED.png) | Genuine merged construction/route/optics pass, overall art remains rejected. Clean view pending. |
+| West baseline | [Clean street](WEST_REGIONAL_BASELINE_R1/WEST_STREET_OIDN.png) · [Clean rooftop](WEST_REGIONAL_BASELINE_R1/WEST_ROOF_OIDN.png) | 26/70 rejected; exposed void and huge green panel show why large connected mass is needed. |
+| CC0 corner R4C | [Full-fit street](CC0_CORNER_SPECIMEN_R4C/FULL_FIT_STREET.png) · [Aerial](CC0_CORNER_SPECIMEN_R4C/FULL_FIT_AERIAL.png) | Real stepped vertical structure and ladder, still isolated, not art-approved. |
 | Weed Plant 02 R2 | [Broad and close actual CC0 render](WEED_PLANT02_R2/) | Conditional background donor, small natural foliage. |
 | Architectural Donors R1C | [Actual fire escape and roller shutter](ARCHITECTURE_DONORS_R1C/) | Conditional source donors; exploded catalog only, assembly not approved. |
 | Pipe isolated R1 | [Broad and close actual industrial pipe](PIPE_ISOLATED_R1/) | Conditional source donor; realistic flange/rust, repeating pattern. |
