@@ -1,0 +1,41 @@
+{
+  "state": "INDEPENDENT_THREE_ACTUAL_RGB8_AND_CRC_NOT_ART",
+  "actual_receipt_sha256": "56f34497f090b7eb6cd5a3d1c7938f2232a461f074c88faa86c022d9f6190753",
+  "natural_exit_acknowledged": true,
+  "originals_unchanged": true,
+  "frames": {
+    "street_context.png": {
+      "sha256": "ceddcc70b07589e2cb9210fb66b9760d1f9ede87e73a0ab0b997491eb480ab50",
+      "bytes": 3992817,
+      "crc_chunks": 503,
+      "decoded_rgb_sha256": "7be90d982c74b17e033078bb7002020a5a288e76e55157741b56cadf16a07486",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "lower_context.png": {
+      "sha256": "770a7648bfbd7e6005093d11d83dc3f69ed4afa1f0d2fa480b10343bb3e5ad93",
+      "bytes": 3684544,
+      "crc_chunks": 466,
+      "decoded_rgb_sha256": "500147c4da7917d08ab05daa575d7d55fa42e103016d51983204045a0846fa7b",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "upper_context.png": {
+      "sha256": "cdaa01c2d4db1f38304b6de16a0434ea2df2a8fd9278845558a934e6e0a81478",
+      "bytes": 3581124,
+      "crc_chunks": 453,
+      "decoded_rgb_sha256": "f5e07495c86a08efa6d2fe25e3d619046cc702c9c7fad12ecbd5aea0b8e5b284",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    }
+  }
+}
