@@ -1,0 +1,84 @@
+{
+  "verdict": "40/70 rejected; exact technical foundation only",
+  "archives": [
+    {
+      "folder": "model",
+      "filename": "Floorfall_E10_Combined_Validated_Checkpoint_NOT_ART.zip",
+      "bytes": 22017931,
+      "sha256": "fb388c99bc7995e234057bea53087dd5eef87c733857a720043bd6102c1afb0b",
+      "parts": [
+        {
+          "name": "archive.part00",
+          "offset": 0,
+          "bytes": 3600000,
+          "sha256": "780a06a38be082156f26daa108c1b453692b32a3b1a597ab8c8d6a7e7cb66c12",
+          "gitsha": "ddc4f187b5ac0723368344bb85aeadc7f2f606ea"
+        },
+        {
+          "name": "archive.part01",
+          "offset": 3600000,
+          "bytes": 3600000,
+          "sha256": "a591f9aaed6531fca8f93f9fc595bfb85c8d0bc38fc96d9d510cb2434d120f1f",
+          "gitsha": "4600377a3e452e6522091e1edd313f6e680500a8"
+        },
+        {
+          "name": "archive.part02",
+          "offset": 7200000,
+          "bytes": 3600000,
+          "sha256": "5e62767119f0a3ca8b966a7a67abb01a6ed729562760013be5a3c09a97156070",
+          "gitsha": "76781e53fe768ea3de6281c07bd71b9335fba83c"
+        },
+        {
+          "name": "archive.part03",
+          "offset": 10800000,
+          "bytes": 3600000,
+          "sha256": "9c54a4d7257db6c3f01f2ec974435222ee55f298d8405a26f8acfd54d6a968d8",
+          "gitsha": "19f97e49ced785e1ca2dd81f97355e73028f84dc"
+        },
+        {
+          "name": "archive.part04",
+          "offset": 14400000,
+          "bytes": 3600000,
+          "sha256": "0f74a20efebdb683b646de68daaf860bd9ae0928b4d124b6fe6af805c431a558",
+          "gitsha": "0d54f44e56884caa723d18290368e7eb53a30cd9"
+        },
+        {
+          "name": "archive.part05",
+          "offset": 18000000,
+          "bytes": 3600000,
+          "sha256": "32dce2dea30916c25ea752c6089097315003015a5c26d9e653b842936ab36093",
+          "gitsha": "8e41a1a0bb5bb7ac6f99e90696d0ead359132ed9"
+        },
+        {
+          "name": "archive.part06",
+          "offset": 21600000,
+          "bytes": 417931,
+          "sha256": "aa2077ec3a81a7c8bdc1bfece4e07f3255cd9666f502d3ca2cdfd0b018233113",
+          "gitsha": "74947edbf9523c4a5bd01d04e9e19e8f878c94d9"
+        }
+      ]
+    },
+    {
+      "folder": "final_review",
+      "filename": "Floorfall_E10_Combined_Final_Actual_Screenshot_Review_NOT_AAA.zip",
+      "bytes": 5625187,
+      "sha256": "145bf538dfeead6956de90e9e2f492baf709b626432e5f603a208206fe760054",
+      "parts": [
+        {
+          "name": "archive.part00",
+          "offset": 0,
+          "bytes": 3600000,
+          "sha256": "f03d14abed2a86402b50469562b563493a7b12458dcc51222e3654df55588758",
+          "gitsha": "5c9cb5fb769a3675986a8f759136da81307104e7"
+        },
+        {
+          "name": "archive.part01",
+          "offset": 3600000,
+          "bytes": 2025187,
+          "sha256": "8859799a7b8a065886a67bb3f4c96820883ae4d4131f881e63d472e8e5e8e7b6",
+          "gitsha": "06f3f480968ba4b2b38756af40d483f362d57fd5"
+        }
+      ]
+    }
+  ]
+}

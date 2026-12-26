@@ -1,0 +1,2 @@
+# E10 combined actual: terminal + stack + albedo R3
+One exact merged editable model (in model archive), one genuine final screenshot / source receipts / independent 40/70 critique (in final_review archive). Concatenate numbered parts from each directory separately and verify the two SHA256 values in MANIFEST.json. No duplicate raw model. Source texture dependencies may be separate. No native or art approval.
