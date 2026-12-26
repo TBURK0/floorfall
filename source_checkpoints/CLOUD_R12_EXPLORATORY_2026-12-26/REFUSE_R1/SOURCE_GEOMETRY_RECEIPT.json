@@ -1,0 +1,3424 @@
+{
+  "all_parts_rooted_ground": true,
+  "all_source_meshes_closed_positive_signed_volume": true,
+  "bounds_m": [
+    [
+      -0.924,
+      -0.74,
+      -0.00399999999999999
+    ],
+    [
+      1.6069889076846413,
+      0.489,
+      1.47865013930879
+    ]
+  ],
+  "exact_pins": {
+    "floorfall_cloud_r12_curb_refuse_source/MANIFEST.json": "dd929a9656a8d80162b7a4b0bed0a6b0327088cf8cf151c9a82fa2e43200de20",
+    "floorfall_cloud_r12_curb_refuse_source/PURE_SOURCE_RECEIPT.json": "a08d654e988b7480b9f46fa32f206850132cf8aef05138b2ae040e696ade8e0a",
+    "floorfall_cloud_r12_curb_refuse_source/curb_refuse_source.py": "0433bfa2273b67e22cfeef247127294b014ae95eecd445870aa5349f929b91d7",
+    "floorfall_cloud_r12_roof_service_cluster_R2B/roof_service_cluster_r2b.py": "8017113f71e302ab94e36d4464514717c6d48d9931cb164d63fe54b17c8730ea"
+  },
+  "ground_sample_bounds_m": [
+    [
+      -1.34,
+      -1.12,
+      -0.16
+    ],
+    [
+      1.86,
+      0.78,
+      0
+    ]
+  ],
+  "max_mesh_triangles": 476,
+  "metric_derivative_max_error_m": 1.2692427773982986e-13,
+  "metric_signed_UV_min_dot": 0.9999999999999996,
+  "minimum_exact_positive_seat_radius_m": 0.00016792083565332692,
+  "no_function_or_game_site_claim": true,
+  "part_records": {
+    "Caster_0_fork_-1": {
+      "bounds": [
+        [
+          -0.6880000000000001,
+          -0.30400000000000005,
+          0.081
+        ],
+        [
+          -0.666,
+          -0.23600000000000002,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0002513279999999977
+    },
+    "Caster_0_fork_1": {
+      "bounds": [
+        [
+          -0.574,
+          -0.30400000000000005,
+          0.081
+        ],
+        [
+          -0.5519999999999999,
+          -0.23600000000000002,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0002513280000000014
+    },
+    "Caster_0_hub_cap_-1": {
+      "bounds": [
+        [
+          -0.6819999999999999,
+          -0.307,
+          0.064
+        ],
+        [
+          -0.659,
+          -0.233,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999969e-05
+    },
+    "Caster_0_hub_cap_1": {
+      "bounds": [
+        [
+          -0.581,
+          -0.307,
+          0.064
+        ],
+        [
+          -0.558,
+          -0.233,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446100000000079e-05
+    },
+    "Caster_0_mount_plate": {
+      "bounds": [
+        [
+          -0.711,
+          -0.341,
+          0.222
+        ],
+        [
+          -0.529,
+          -0.199,
+          0.258
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0009303839999999989
+    },
+    "Caster_0_rubber_tread": {
+      "bounds": [
+        [
+          -0.665,
+          -0.375,
+          -0.00399999999999999
+        ],
+        [
+          -0.575,
+          -0.16500000000000004,
+          0.20600000000000002
+        ]
+      ],
+      "meta": {},
+      "role": "rubber",
+      "triangles": 476,
+      "uv_mode": "planar",
+      "volume": 0.0029423549950130306
+    },
+    "Caster_0_static_axle": {
+      "bounds": [
+        [
+          -0.691,
+          -0.29000000000000004,
+          0.081
+        ],
+        [
+          -0.549,
+          -0.25,
+          0.12100000000000001
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00017641106114187763
+    },
+    "Caster_1_fork_-1": {
+      "bounds": [
+        [
+          0.5519999999999999,
+          -0.30400000000000005,
+          0.081
+        ],
+        [
+          0.574,
+          -0.23600000000000002,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0002513280000000003
+    },
+    "Caster_1_fork_1": {
+      "bounds": [
+        [
+          0.666,
+          -0.30400000000000005,
+          0.081
+        ],
+        [
+          0.6880000000000001,
+          -0.23600000000000002,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00025132800000000053
+    },
+    "Caster_1_hub_cap_-1": {
+      "bounds": [
+        [
+          0.558,
+          -0.307,
+          0.064
+        ],
+        [
+          0.581,
+          -0.233,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999759e-05
+    },
+    "Caster_1_hub_cap_1": {
+      "bounds": [
+        [
+          0.659,
+          -0.307,
+          0.064
+        ],
+        [
+          0.6819999999999999,
+          -0.233,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999928e-05
+    },
+    "Caster_1_mount_plate": {
+      "bounds": [
+        [
+          0.529,
+          -0.341,
+          0.222
+        ],
+        [
+          0.711,
+          -0.199,
+          0.258
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0009303839999999974
+    },
+    "Caster_1_rubber_tread": {
+      "bounds": [
+        [
+          0.575,
+          -0.375,
+          -0.00399999999999999
+        ],
+        [
+          0.665,
+          -0.16500000000000004,
+          0.20600000000000002
+        ]
+      ],
+      "meta": {},
+      "role": "rubber",
+      "triangles": 476,
+      "uv_mode": "planar",
+      "volume": 0.002942354995013019
+    },
+    "Caster_1_static_axle": {
+      "bounds": [
+        [
+          0.549,
+          -0.29000000000000004,
+          0.081
+        ],
+        [
+          0.691,
+          -0.25,
+          0.12100000000000001
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.0001764110611418755
+    },
+    "Caster_2_fork_-1": {
+      "bounds": [
+        [
+          -0.6880000000000001,
+          0.23600000000000002,
+          0.081
+        ],
+        [
+          -0.666,
+          0.30400000000000005,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0002513280000000016
+    },
+    "Caster_2_fork_1": {
+      "bounds": [
+        [
+          -0.574,
+          0.23600000000000002,
+          0.081
+        ],
+        [
+          -0.5519999999999999,
+          0.30400000000000005,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00025132799999999923
+    },
+    "Caster_2_hub_cap_-1": {
+      "bounds": [
+        [
+          -0.6819999999999999,
+          0.233,
+          0.064
+        ],
+        [
+          -0.659,
+          0.307,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999928e-05
+    },
+    "Caster_2_hub_cap_1": {
+      "bounds": [
+        [
+          -0.581,
+          0.233,
+          0.064
+        ],
+        [
+          -0.558,
+          0.307,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999759e-05
+    },
+    "Caster_2_mount_plate": {
+      "bounds": [
+        [
+          -0.711,
+          0.199,
+          0.222
+        ],
+        [
+          -0.529,
+          0.341,
+          0.258
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0009303840000000005
+    },
+    "Caster_2_rubber_tread": {
+      "bounds": [
+        [
+          -0.665,
+          0.16500000000000004,
+          -0.00399999999999999
+        ],
+        [
+          -0.575,
+          0.375,
+          0.20600000000000002
+        ]
+      ],
+      "meta": {},
+      "role": "rubber",
+      "triangles": 476,
+      "uv_mode": "planar",
+      "volume": 0.0029423549950130415
+    },
+    "Caster_2_static_axle": {
+      "bounds": [
+        [
+          -0.691,
+          0.25,
+          0.081
+        ],
+        [
+          -0.549,
+          0.29000000000000004,
+          0.12100000000000001
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00017641106114188172
+    },
+    "Caster_3_fork_-1": {
+      "bounds": [
+        [
+          0.5519999999999999,
+          0.23600000000000002,
+          0.081
+        ],
+        [
+          0.574,
+          0.30400000000000005,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0002513280000000003
+    },
+    "Caster_3_fork_1": {
+      "bounds": [
+        [
+          0.666,
+          0.23600000000000002,
+          0.081
+        ],
+        [
+          0.6880000000000001,
+          0.30400000000000005,
+          0.249
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00025132799999999945
+    },
+    "Caster_3_hub_cap_-1": {
+      "bounds": [
+        [
+          0.558,
+          0.233,
+          0.064
+        ],
+        [
+          0.581,
+          0.307,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446100000000079e-05
+    },
+    "Caster_3_hub_cap_1": {
+      "bounds": [
+        [
+          0.659,
+          0.233,
+          0.064
+        ],
+        [
+          0.6819999999999999,
+          0.307,
+          0.138
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 9.446099999999969e-05
+    },
+    "Caster_3_mount_plate": {
+      "bounds": [
+        [
+          0.529,
+          0.199,
+          0.222
+        ],
+        [
+          0.711,
+          0.341,
+          0.258
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0009303839999999985
+    },
+    "Caster_3_rubber_tread": {
+      "bounds": [
+        [
+          0.575,
+          0.16500000000000004,
+          -0.00399999999999999
+        ],
+        [
+          0.665,
+          0.375,
+          0.20600000000000002
+        ]
+      ],
+      "meta": {},
+      "role": "rubber",
+      "triangles": 476,
+      "uv_mode": "planar",
+      "volume": 0.0029423549950130324
+    },
+    "Caster_3_static_axle": {
+      "bounds": [
+        [
+          0.549,
+          0.25,
+          0.081
+        ],
+        [
+          0.691,
+          0.29000000000000004,
+          0.12100000000000001
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00017641106114187934
+    },
+    "Dumpster_hollow_tapered_steel_tub": {
+      "bounds": [
+        [
+          -0.9,
+          -0.465,
+          0.236
+        ],
+        [
+          0.9,
+          0.465,
+          1.18
+        ]
+      ],
+      "meta": {},
+      "role": "body",
+      "triangles": 60,
+      "uv_mode": "planar",
+      "volume": 0.1484930026666669
+    },
+    "Dumpster_rolled_open_rim": {
+      "bounds": [
+        [
+          -0.924,
+          -0.489,
+          1.159
+        ],
+        [
+          0.924,
+          0.489,
+          1.224
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 64,
+      "uv_mode": "planar",
+      "volume": 0.025051520000000015
+    },
+    "Front_faded_service_placard": {
+      "bounds": [
+        [
+          0.055,
+          -0.4277139830508475,
+          0.545
+        ],
+        [
+          0.245,
+          -0.3927690677966102,
+          0.675
+        ]
+      ],
+      "meta": {},
+      "role": "label",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0005433999999999998
+    },
+    "Front_handle_mount_0": {
+      "bounds": [
+        [
+          -0.261,
+          -0.4704046610169492,
+          0.865
+        ],
+        [
+          -0.179,
+          -0.4226334745762712,
+          0.933
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00022861600000000234
+    },
+    "Front_handle_mount_1": {
+      "bounds": [
+        [
+          0.179,
+          -0.4704046610169492,
+          0.865
+        ],
+        [
+          0.261,
+          -0.4226334745762712,
+          0.933
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00022861599999999735
+    },
+    "Front_handle_rounded_bar": {
+      "bounds": [
+        [
+          -0.238,
+          -0.5631186440677967,
+          0.882
+        ],
+        [
+          0.238,
+          -0.5271186440677966,
+          0.918
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.0004789933009427176
+    },
+    "Front_handle_stem_0": {
+      "bounds": [
+        [
+          -0.238,
+          -0.5521186440677966,
+          0.882
+        ],
+        [
+          -0.202,
+          -0.45211864406779667,
+          0.918
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00010062884473586362
+    },
+    "Front_handle_stem_1": {
+      "bounds": [
+        [
+          0.202,
+          -0.5521186440677966,
+          0.882
+        ],
+        [
+          0.238,
+          -0.45211864406779667,
+          0.918
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00010062884473585497
+    },
+    "Front_pressed_rib_0": {
+      "bounds": [
+        [
+          -0.671,
+          -0.4860381355932204,
+          0.346
+        ],
+        [
+          -0.589,
+          -0.37095338983050846,
+          1.09
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0025013280000000036
+    },
+    "Front_pressed_rib_1": {
+      "bounds": [
+        [
+          -0.371,
+          -0.4860381355932204,
+          0.364
+        ],
+        [
+          -0.28900000000000003,
+          -0.3727457627118644,
+          1.09
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.002440811999999997
+    },
+    "Front_pressed_rib_2": {
+      "bounds": [
+        [
+          -0.041,
+          -0.4860381355932204,
+          0.346
+        ],
+        [
+          0.041,
+          -0.37095338983050846,
+          1.09
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.002501327999999998
+    },
+    "Front_pressed_rib_3": {
+      "bounds": [
+        [
+          0.28900000000000003,
+          -0.4860381355932204,
+          0.364
+        ],
+        [
+          0.371,
+          -0.3727457627118644,
+          1.09
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.002440812000000005
+    },
+    "Front_pressed_rib_4": {
+      "bounds": [
+        [
+          0.589,
+          -0.4860381355932204,
+          0.346
+        ],
+        [
+          0.671,
+          -0.37095338983050846,
+          1.09
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0025013280000000006
+    },
+    "Lid_0_formed_panel": {
+      "bounds": [
+        [
+          -0.897,
+          -0.48800000000000004,
+          1.213
+        ],
+        [
+          -0.02,
+          0.455,
+          1.286
+        ]
+      ],
+      "meta": {
+        "fixed_angle_deg": 0.0
+      },
+      "role": "lid",
+      "triangles": 20,
+      "uv_mode": "planar",
+      "volume": 0.047027370999999936
+    },
+    "Lid_0_hinge_bracket_0": {
+      "bounds": [
+        [
+          -0.8510000000000001,
+          0.419,
+          1.19
+        ],
+        [
+          -0.773,
+          0.48,
+          1.259
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00032830200000000796
+    },
+    "Lid_0_hinge_bracket_1": {
+      "bounds": [
+        [
+          -0.14400000000000002,
+          0.419,
+          1.19
+        ],
+        [
+          -0.066,
+          0.48,
+          1.259
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00032830200000000346
+    },
+    "Lid_0_hinge_pin_0": {
+      "bounds": [
+        [
+          -0.8670000000000001,
+          0.411,
+          1.224
+        ],
+        [
+          -0.757,
+          0.455,
+          1.268
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00016535431153501113
+    },
+    "Lid_0_hinge_pin_1": {
+      "bounds": [
+        [
+          -0.16,
+          0.411,
+          1.224
+        ],
+        [
+          -0.05000000000000001,
+          0.455,
+          1.268
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.0001653543115350807
+    },
+    "Lid_0_pressed_rib_0": {
+      "bounds": [
+        [
+          -0.797,
+          -0.35799999999999993,
+          1.274
+        ],
+        [
+          -0.757,
+          0.37,
+          1.304
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999831
+    },
+    "Lid_0_pressed_rib_1": {
+      "bounds": [
+        [
+          -0.5846666666666667,
+          -0.35799999999999993,
+          1.274
+        ],
+        [
+          -0.5446666666666666,
+          0.37,
+          1.304
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999701
+    },
+    "Lid_0_pressed_rib_2": {
+      "bounds": [
+        [
+          -0.37233333333333335,
+          -0.35799999999999993,
+          1.274
+        ],
+        [
+          -0.3323333333333333,
+          0.37,
+          1.304
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999926
+    },
+    "Lid_0_pressed_rib_3": {
+      "bounds": [
+        [
+          -0.16,
+          -0.35799999999999993,
+          1.274
+        ],
+        [
+          -0.12000000000000001,
+          0.37,
+          1.304
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999954
+    },
+    "Lid_1_formed_panel": {
+      "bounds": [
+        [
+          0.02,
+          -0.4688951042661934,
+          1.2325837701473505
+        ],
+        [
+          0.897,
+          0.45646070091436997,
+          1.4678600097729717
+        ]
+      ],
+      "meta": {
+        "fixed_angle_deg": 13.0
+      },
+      "role": "lid",
+      "triangles": 20,
+      "uv_mode": "planar",
+      "volume": 0.04702737099999983
+    },
+    "Lid_1_hinge_bracket_0": {
+      "bounds": [
+        [
+          0.066,
+          0.419,
+          1.19
+        ],
+        [
+          0.14400000000000002,
+          0.48,
+          1.259
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0003283020000000001
+    },
+    "Lid_1_hinge_bracket_1": {
+      "bounds": [
+        [
+          0.773,
+          0.419,
+          1.19
+        ],
+        [
+          0.8510000000000001,
+          0.48,
+          1.259
+        ]
+      ],
+      "meta": {},
+      "role": "hardware",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.00032830200000001034
+    },
+    "Lid_1_hinge_pin_0": {
+      "bounds": [
+        [
+          0.05000000000000001,
+          0.411,
+          1.224
+        ],
+        [
+          0.16,
+          0.455,
+          1.268
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00016535431153509334
+    },
+    "Lid_1_hinge_pin_1": {
+      "bounds": [
+        [
+          0.757,
+          0.411,
+          1.224
+        ],
+        [
+          0.8670000000000001,
+          0.455,
+          1.268
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 92,
+      "uv_mode": "planar",
+      "volume": 0.00016535431153511096
+    },
+    "Lid_1_pressed_rib_0": {
+      "bounds": [
+        [
+          0.11999999999999998,
+          -0.33030333645177345,
+          1.2897037887810887
+        ],
+        [
+          0.15999999999999998,
+          0.3817374833640041,
+          1.47865013930879
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999986
+    },
+    "Lid_1_pressed_rib_1": {
+      "bounds": [
+        [
+          0.3323333333333333,
+          -0.33030333645177345,
+          1.2897037887810887
+        ],
+        [
+          0.37233333333333335,
+          0.3817374833640041,
+          1.47865013930879
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999921
+    },
+    "Lid_1_pressed_rib_2": {
+      "bounds": [
+        [
+          0.5446666666666666,
+          -0.33030333645177345,
+          1.2897037887810887
+        ],
+        [
+          0.5846666666666667,
+          0.3817374833640041,
+          1.47865013930879
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006072000000000127
+    },
+    "Lid_1_pressed_rib_3": {
+      "bounds": [
+        [
+          0.757,
+          -0.33030333645177345,
+          1.2897037887810887
+        ],
+        [
+          0.797,
+          0.3817374833640041,
+          1.47865013930879
+        ]
+      ],
+      "meta": {},
+      "role": "lidrib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0006071999999999986
+    },
+    "Placard_old_fastener_0": {
+      "bounds": [
+        [
+          0.06699999999999999,
+          -0.4317224576271187,
+          0.648
+        ],
+        [
+          0.081,
+          -0.4217224576271187,
+          0.662
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 1.4699999999990093e-06
+    },
+    "Placard_old_fastener_1": {
+      "bounds": [
+        [
+          0.219,
+          -0.4317224576271187,
+          0.648
+        ],
+        [
+          0.233,
+          -0.4217224576271187,
+          0.662
+        ]
+      ],
+      "meta": {},
+      "role": "oxide",
+      "triangles": 44,
+      "uv_mode": "planar",
+      "volume": 1.4699999999978866e-06
+    },
+    "Refuse_bag_A_heavy_creased": {
+      "bounds": [
+        [
+          1.04,
+          -0.33000000000000007,
+          -0.003
+        ],
+        [
+          1.5064672267707633,
+          -0.005496152309023117,
+          0.432375
+        ]
+      ],
+      "meta": {
+        "exact_source_mesh": "bag_A_heavy_creased",
+        "rigid_translation": [
+          1.02,
+          -0.40249615230902314,
+          -0.003
+        ],
+        "source_role_assignments": [
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green",
+          "plastic_dark_green"
+        ]
+      },
+      "role": "bag_green",
+      "triangles": 320,
+      "uv_mode": "planar",
+      "volume": 0.028749015496699497
+    },
+    "Refuse_bag_A_heavy_creased_gathered_tie": {
+      "bounds": [
+        [
+          1.2344909244784295,
+          -0.17786368694157745,
+          0.40852050000000006
+        ],
+        [
+          1.2954609019981973,
+          -0.12382988726653443,
+          0.4238295000000001
+        ]
+      ],
+      "meta": {
+        "exact_source_mesh": "bag_A_heavy_creased_gathered_tie",
+        "rigid_translation": [
+          1.02,
+          -0.40249615230902314,
+          -0.003
+        ],
+        "source_role_assignments": [
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark"
+        ]
+      },
+      "role": "bag_tie",
+      "triangles": 160,
+      "uv_mode": "planar",
+      "volume": 1.0078332655205115e-05
+    },
+    "Refuse_bag_B_collapsed_black": {
+      "bounds": [
+        [
+          1.24,
+          0.13,
+          -0.003
+        ],
+        [
+          1.6069889076846413,
+          0.43457989110254513,
+          0.273275
+        ]
+      ],
+      "meta": {
+        "exact_source_mesh": "bag_B_collapsed_black",
+        "rigid_translation": [
+          0.7385327732292368,
+          0.011579891102545176,
+          -0.003
+        ],
+        "source_role_assignments": [
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_grimed_hem",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_fold_dark",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_damp_fold",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal",
+          "plastic_charcoal"
+        ]
+      },
+      "role": "bag_black",
+      "triangles": 320,
+      "uv_mode": "planar",
+      "volume": 0.013644080121186083
+    },
+    "Refuse_bag_B_collapsed_black_gathered_tie": {
+      "bounds": [
+        [
+          1.4483594509959783,
+          0.257660907375836,
+          0.2581377
+        ],
+        [
+          1.5012790355552903,
+          0.30669988692373895,
+          0.26785230000000004
+        ]
+      ],
+      "meta": {
+        "exact_source_mesh": "bag_B_collapsed_black_gathered_tie",
+        "rigid_translation": [
+          0.7385327732292368,
+          0.011579891102545176,
+          -0.003
+        ],
+        "source_role_assignments": [
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark",
+          "tie_dark"
+        ]
+      },
+      "role": "bag_tie",
+      "triangles": 160,
+      "uv_mode": "planar",
+      "volume": 5.565401093251169e-06
+    },
+    "Refuse_crushed_carton": {
+      "bounds": [
+        [
+          1.03,
+          -0.74,
+          -0.0008
+        ],
+        [
+          1.2850000000000001,
+          -0.52,
+          0.0382
+        ]
+      ],
+      "meta": {
+        "exact_source_mesh": "crushed_carton_fold",
+        "rigid_translation": [
+          -0.6585030316768874,
+          -0.951,
+          -0.0008
+        ],
+        "source_role_assignments": [
+          "cardboard_damp",
+          "cardboard_damp",
+          "paper_grime_underside",
+          "paper_grime_underside",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "cardboard_damp",
+          "cardboard_damp",
+          "paper_grime_underside",
+          "paper_grime_underside",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "cardboard_damp",
+          "cardboard_damp",
+          "paper_grime_underside",
+          "paper_grime_underside",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge",
+          "paper_exposed_edge"
+        ]
+      },
+      "role": "cardboard",
+      "triangles": 28,
+      "uv_mode": "planar",
+      "volume": 0.00014952000000000314
+    },
+    "Side_pressed_rib_-1_0": {
+      "bounds": [
+        [
+          -0.9085444915254237,
+          -0.28,
+          0.365
+        ],
+        [
+          -0.7560444915254237,
+          -0.21,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0018337200000000022
+    },
+    "Side_pressed_rib_-1_1": {
+      "bounds": [
+        [
+          -0.9085444915254237,
+          -0.020000000000000004,
+          0.377
+        ],
+        [
+          -0.7580021186440677,
+          0.05,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0018026400000000003
+    },
+    "Side_pressed_rib_-1_2": {
+      "bounds": [
+        [
+          -0.9085444915254237,
+          0.22,
+          0.389
+        ],
+        [
+          -0.7599597457627119,
+          0.29000000000000004,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.001771560000000014
+    },
+    "Side_pressed_rib_1_0": {
+      "bounds": [
+        [
+          0.7560444915254237,
+          -0.28,
+          0.365
+        ],
+        [
+          0.9085444915254237,
+          -0.21,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0018337199999999953
+    },
+    "Side_pressed_rib_1_1": {
+      "bounds": [
+        [
+          0.7580021186440677,
+          -0.020000000000000004,
+          0.377
+        ],
+        [
+          0.9085444915254237,
+          0.05,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0018026400000000012
+    },
+    "Side_pressed_rib_1_2": {
+      "bounds": [
+        [
+          0.7599597457627119,
+          0.22,
+          0.389
+        ],
+        [
+          0.9085444915254237,
+          0.29000000000000004,
+          1.073
+        ]
+      ],
+      "meta": {},
+      "role": "rib",
+      "triangles": 12,
+      "uv_mode": "planar",
+      "volume": 0.0017715600000000192
+    }
+  },
+  "parts": 72,
+  "same_facing_F32": {
+    "candidate_same_plane_triangle_pairs": 0,
+    "hits": [],
+    "plane_tolerance_m": 2e-06,
+    "positive_area_tolerance_m2": 1e-08,
+    "positive_same_facing_area_m2": 0,
+    "positive_same_facing_pairs": 0,
+    "triangles": 4976
+  },
+  "same_facing_source": {
+    "candidate_same_plane_triangle_pairs": 0,
+    "hits": [],
+    "plane_tolerance_m": 2e-06,
+    "positive_area_tolerance_m2": 1e-08,
+    "positive_same_facing_area_m2": 0,
+    "positive_same_facing_pairs": 0,
+    "triangles": 4976
+  },
+  "source_ajar_lid_front_ray_observations": [
+    [
+      0.2,
+      [
+        1.1134170695864427,
+        "Lid_1_formed_panel"
+      ]
+    ],
+    [
+      0.45,
+      [
+        1.1134170695864427,
+        "Lid_1_formed_panel"
+      ]
+    ],
+    [
+      0.68,
+      [
+        1.1134170695864427,
+        "Lid_1_formed_panel"
+      ]
+    ],
+    [
+      -0.2,
+      [
+        0.23297499999999996,
+        "Lid_0_formed_panel"
+      ]
+    ],
+    [
+      -0.45,
+      [
+        0.23297499999999996,
+        "Lid_0_formed_panel"
+      ]
+    ],
+    [
+      -0.68,
+      [
+        0.23297499999999996,
+        "Lid_0_formed_panel"
+      ]
+    ]
+  ],
+  "source_maps": {
+    "rusty_metal_04": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+      "physical_width_m": 2.0,
+      "roles": {
+        "diff": {
+          "bytes": 3463347,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+          "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+        },
+        "metal": {
+          "bytes": 7693556,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+          "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+        },
+        "nor_gl": {
+          "bytes": 21918173,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+          "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+        },
+        "rough": {
+          "bytes": 7396254,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+          "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+        }
+      },
+      "source_use": "weathered actual steel housing"
+    },
+    "scuffed_cement": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+      "physical_width_m": 1.6,
+      "roles": {
+        "diff": {
+          "bytes": 2354199,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+          "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92"
+        },
+        "nor_gl": {
+          "bytes": 21207947,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+          "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7"
+        },
+        "rough": {
+          "bytes": 9069878,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+          "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192"
+        }
+      },
+      "source_use": "localized worn floor-cast repair only"
+    }
+  },
+  "source_seat_count": 92,
+  "source_seats": [
+    [
+      "Caster_0_rubber_tread",
+      "GROUND",
+      [
+        -0.62,
+        -0.27,
+        -0.002
+      ]
+    ],
+    [
+      "Caster_0_static_axle",
+      "Caster_0_rubber_tread",
+      [
+        -0.62,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_fork_-1",
+      "Caster_0_static_axle",
+      [
+        -0.677,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_hub_cap_-1",
+      "Caster_0_rubber_tread",
+      [
+        -0.662,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_hub_cap_-1",
+      "Caster_0_fork_-1",
+      [
+        -0.677,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_fork_1",
+      "Caster_0_static_axle",
+      [
+        -0.563,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_hub_cap_1",
+      "Caster_0_rubber_tread",
+      [
+        -0.578,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_hub_cap_1",
+      "Caster_0_fork_1",
+      [
+        -0.563,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_0_mount_plate",
+      "Caster_0_fork_-1",
+      [
+        -0.677,
+        -0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_0_mount_plate",
+      "Caster_0_fork_1",
+      [
+        -0.563,
+        -0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_1_rubber_tread",
+      "GROUND",
+      [
+        0.62,
+        -0.27,
+        -0.002
+      ]
+    ],
+    [
+      "Caster_1_static_axle",
+      "Caster_1_rubber_tread",
+      [
+        0.62,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_fork_-1",
+      "Caster_1_static_axle",
+      [
+        0.563,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_hub_cap_-1",
+      "Caster_1_rubber_tread",
+      [
+        0.578,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_hub_cap_-1",
+      "Caster_1_fork_-1",
+      [
+        0.563,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_fork_1",
+      "Caster_1_static_axle",
+      [
+        0.677,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_hub_cap_1",
+      "Caster_1_rubber_tread",
+      [
+        0.662,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_hub_cap_1",
+      "Caster_1_fork_1",
+      [
+        0.677,
+        -0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_1_mount_plate",
+      "Caster_1_fork_-1",
+      [
+        0.563,
+        -0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_1_mount_plate",
+      "Caster_1_fork_1",
+      [
+        0.677,
+        -0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_2_rubber_tread",
+      "GROUND",
+      [
+        -0.62,
+        0.27,
+        -0.002
+      ]
+    ],
+    [
+      "Caster_2_static_axle",
+      "Caster_2_rubber_tread",
+      [
+        -0.62,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_fork_-1",
+      "Caster_2_static_axle",
+      [
+        -0.677,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_hub_cap_-1",
+      "Caster_2_rubber_tread",
+      [
+        -0.662,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_hub_cap_-1",
+      "Caster_2_fork_-1",
+      [
+        -0.677,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_fork_1",
+      "Caster_2_static_axle",
+      [
+        -0.563,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_hub_cap_1",
+      "Caster_2_rubber_tread",
+      [
+        -0.578,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_hub_cap_1",
+      "Caster_2_fork_1",
+      [
+        -0.563,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_2_mount_plate",
+      "Caster_2_fork_-1",
+      [
+        -0.677,
+        0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_2_mount_plate",
+      "Caster_2_fork_1",
+      [
+        -0.563,
+        0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_3_rubber_tread",
+      "GROUND",
+      [
+        0.62,
+        0.27,
+        -0.002
+      ]
+    ],
+    [
+      "Caster_3_static_axle",
+      "Caster_3_rubber_tread",
+      [
+        0.62,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_fork_-1",
+      "Caster_3_static_axle",
+      [
+        0.563,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_hub_cap_-1",
+      "Caster_3_rubber_tread",
+      [
+        0.578,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_hub_cap_-1",
+      "Caster_3_fork_-1",
+      [
+        0.563,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_fork_1",
+      "Caster_3_static_axle",
+      [
+        0.677,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_hub_cap_1",
+      "Caster_3_rubber_tread",
+      [
+        0.662,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_hub_cap_1",
+      "Caster_3_fork_1",
+      [
+        0.677,
+        0.27,
+        0.101
+      ]
+    ],
+    [
+      "Caster_3_mount_plate",
+      "Caster_3_fork_-1",
+      [
+        0.563,
+        0.27,
+        0.234
+      ]
+    ],
+    [
+      "Caster_3_mount_plate",
+      "Caster_3_fork_1",
+      [
+        0.677,
+        0.27,
+        0.234
+      ]
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_0_mount_plate",
+      [
+        -0.62,
+        -0.27,
+        0.246
+      ]
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_1_mount_plate",
+      [
+        0.62,
+        -0.27,
+        0.246
+      ]
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_2_mount_plate",
+      [
+        -0.62,
+        0.27,
+        0.246
+      ]
+    ],
+    [
+      "Dumpster_hollow_tapered_steel_tub",
+      "Caster_3_mount_plate",
+      [
+        0.62,
+        0.27,
+        0.246
+      ]
+    ],
+    [
+      "Dumpster_rolled_open_rim",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0,
+        -0.455,
+        1.171
+      ]
+    ],
+    [
+      "Dumpster_rolled_open_rim",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.892,
+        0,
+        1.171
+      ]
+    ],
+    [
+      "Front_pressed_rib_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.63,
+        -0.4131949152542373,
+        0.72
+      ]
+    ],
+    [
+      "Front_pressed_rib_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.33,
+        -0.4131949152542373,
+        0.72
+      ]
+    ],
+    [
+      "Front_pressed_rib_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0,
+        -0.4131949152542373,
+        0.72
+      ]
+    ],
+    [
+      "Front_pressed_rib_3",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.33,
+        -0.4131949152542373,
+        0.72
+      ]
+    ],
+    [
+      "Front_pressed_rib_4",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.63,
+        -0.4131949152542373,
+        0.72
+      ]
+    ],
+    [
+      "Side_pressed_rib_-1_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.8156949152542373,
+        -0.245,
+        0.7
+      ]
+    ],
+    [
+      "Side_pressed_rib_-1_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.8156949152542373,
+        0.015,
+        0.7
+      ]
+    ],
+    [
+      "Side_pressed_rib_-1_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.8156949152542373,
+        0.255,
+        0.7
+      ]
+    ],
+    [
+      "Side_pressed_rib_1_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.8156949152542373,
+        -0.245,
+        0.7
+      ]
+    ],
+    [
+      "Side_pressed_rib_1_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.8156949152542373,
+        0.015,
+        0.7
+      ]
+    ],
+    [
+      "Side_pressed_rib_1_2",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.8156949152542373,
+        0.255,
+        0.7
+      ]
+    ],
+    [
+      "Front_handle_mount_0",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        -0.22,
+        -0.43111864406779665,
+        0.9
+      ]
+    ],
+    [
+      "Front_handle_stem_0",
+      "Front_handle_mount_0",
+      [
+        -0.22,
+        -0.4591186440677967,
+        0.9
+      ]
+    ],
+    [
+      "Front_handle_mount_1",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.22,
+        -0.43111864406779665,
+        0.9
+      ]
+    ],
+    [
+      "Front_handle_stem_1",
+      "Front_handle_mount_1",
+      [
+        0.22,
+        -0.4591186440677967,
+        0.9
+      ]
+    ],
+    [
+      "Front_handle_rounded_bar",
+      "Front_handle_stem_0",
+      [
+        -0.22,
+        -0.5451186440677966,
+        0.9
+      ]
+    ],
+    [
+      "Front_handle_rounded_bar",
+      "Front_handle_stem_1",
+      [
+        0.22,
+        -0.5451186440677966,
+        0.9
+      ]
+    ],
+    [
+      "Front_faded_service_placard",
+      "Dumpster_hollow_tapered_steel_tub",
+      [
+        0.15,
+        -0.4032415254237288,
+        0.61
+      ]
+    ],
+    [
+      "Placard_old_fastener_0",
+      "Front_faded_service_placard",
+      [
+        0.074,
+        -0.4237224576271187,
+        0.655
+      ]
+    ],
+    [
+      "Placard_old_fastener_1",
+      "Front_faded_service_placard",
+      [
+        0.226,
+        -0.4237224576271187,
+        0.655
+      ]
+    ],
+    [
+      "Lid_0_hinge_bracket_0",
+      "Dumpster_rolled_open_rim",
+      [
+        -0.812,
+        0.455,
+        1.209
+      ]
+    ],
+    [
+      "Lid_0_hinge_pin_0",
+      "Lid_0_hinge_bracket_0",
+      [
+        -0.812,
+        0.444,
+        1.246
+      ]
+    ],
+    [
+      "Lid_0_hinge_bracket_1",
+      "Dumpster_rolled_open_rim",
+      [
+        -0.10500000000000001,
+        0.455,
+        1.209
+      ]
+    ],
+    [
+      "Lid_0_hinge_pin_1",
+      "Lid_0_hinge_bracket_1",
+      [
+        -0.10500000000000001,
+        0.444,
+        1.246
+      ]
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Lid_0_hinge_pin_0",
+      [
+        -0.812,
+        0.427,
+        1.246
+      ]
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Lid_0_hinge_pin_1",
+      [
+        -0.10500000000000001,
+        0.427,
+        1.246
+      ]
+    ],
+    [
+      "Lid_0_formed_panel",
+      "Dumpster_rolled_open_rim",
+      [
+        -0.4585,
+        -0.459,
+        1.218
+      ]
+    ],
+    [
+      "Lid_0_pressed_rib_0",
+      "Lid_0_formed_panel",
+      [
+        -0.777,
+        0.0,
+        1.28
+      ]
+    ],
+    [
+      "Lid_0_pressed_rib_1",
+      "Lid_0_formed_panel",
+      [
+        -0.5646666666666667,
+        0.0,
+        1.28
+      ]
+    ],
+    [
+      "Lid_0_pressed_rib_2",
+      "Lid_0_formed_panel",
+      [
+        -0.35233333333333333,
+        0.0,
+        1.28
+      ]
+    ],
+    [
+      "Lid_0_pressed_rib_3",
+      "Lid_0_formed_panel",
+      [
+        -0.14,
+        0.0,
+        1.28
+      ]
+    ],
+    [
+      "Lid_1_hinge_bracket_0",
+      "Dumpster_rolled_open_rim",
+      [
+        0.10500000000000001,
+        0.455,
+        1.209
+      ]
+    ],
+    [
+      "Lid_1_hinge_pin_0",
+      "Lid_1_hinge_bracket_0",
+      [
+        0.10500000000000001,
+        0.444,
+        1.246
+      ]
+    ],
+    [
+      "Lid_1_hinge_bracket_1",
+      "Dumpster_rolled_open_rim",
+      [
+        0.812,
+        0.455,
+        1.209
+      ]
+    ],
+    [
+      "Lid_1_hinge_pin_1",
+      "Lid_1_hinge_bracket_1",
+      [
+        0.812,
+        0.444,
+        1.246
+      ]
+    ],
+    [
+      "Lid_1_formed_panel",
+      "Lid_1_hinge_pin_0",
+      [
+        0.10500000000000001,
+        0.4271537796112886,
+        1.2473497063260632
+      ]
+    ],
+    [
+      "Lid_1_formed_panel",
+      "Lid_1_hinge_pin_1",
+      [
+        0.812,
+        0.4271537796112886,
+        1.2473497063260632
+      ]
+    ],
+    [
+      "Lid_1_pressed_rib_0",
+      "Lid_1_formed_panel",
+      [
+        0.13999999999999999,
+        0.01874609779568453,
+        1.3765323887335916
+      ]
+    ],
+    [
+      "Lid_1_pressed_rib_1",
+      "Lid_1_formed_panel",
+      [
+        0.35233333333333333,
+        0.01874609779568453,
+        1.3765323887335916
+      ]
+    ],
+    [
+      "Lid_1_pressed_rib_2",
+      "Lid_1_formed_panel",
+      [
+        0.5646666666666667,
+        0.01874609779568453,
+        1.3765323887335916
+      ]
+    ],
+    [
+      "Lid_1_pressed_rib_3",
+      "Lid_1_formed_panel",
+      [
+        0.777,
+        0.01874609779568453,
+        1.3765323887335916
+      ]
+    ],
+    [
+      "Refuse_bag_A_heavy_creased",
+      "GROUND",
+      [
+        1.2738119561449062,
+        -0.1575081249061547,
+        -0.0015
+      ]
+    ],
+    [
+      "Refuse_bag_A_heavy_creased_gathered_tie",
+      "Refuse_bag_A_heavy_creased",
+      [
+        1.2885775768639562,
+        -0.14931742282364607,
+        0.4233795000000001
+      ]
+    ],
+    [
+      "Refuse_bag_B_collapsed_black",
+      "GROUND",
+      [
+        1.421530662892076,
+        0.2765892362704803,
+        -0.0015
+      ]
+    ],
+    [
+      "Refuse_bag_B_collapsed_black_gathered_tie",
+      "Refuse_bag_B_collapsed_black",
+      [
+        1.4944644812174757,
+        0.28478545054094984,
+        0.2646201773454685
+      ]
+    ],
+    [
+      "Refuse_crushed_carton",
+      "GROUND",
+      [
+        1.0583333333333331,
+        -0.6643333333333332,
+        -0.0004
+      ]
+    ]
+  ],
+  "source_sha256": "09da10d18f8e36f27533ce68b37d30f144dabbc85850bf16524e53fab951643b",
+  "state": "SOURCE_ONLY_STATIC_DUMPSTER_AND_REFUSE_NOT_RENDERED_NOT_NATIVE_NOT_AAA",
+  "triangles": 4964
+}

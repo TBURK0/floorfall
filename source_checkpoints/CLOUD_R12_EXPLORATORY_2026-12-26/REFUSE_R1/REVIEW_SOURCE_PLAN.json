@@ -1,0 +1,2821 @@
+{
+  "CC0_exact_source_roles": {
+    "rusty_metal_04": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "b0bbb7aa55e51d455563c5d00f21324fee4346cda58381ec17aadb18837889f6",
+      "physical_width_m": 2.0,
+      "roles": {
+        "diff": {
+          "bytes": 3463347,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+          "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+        },
+        "metal": {
+          "bytes": 7693556,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+          "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+        },
+        "nor_gl": {
+          "bytes": 21918173,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+          "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+        },
+        "rough": {
+          "bytes": 7396254,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+          "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+        }
+      },
+      "source_use": "weathered actual steel housing"
+    },
+    "scuffed_cement": {
+      "license": "CC0 1.0",
+      "manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+      "physical_width_m": 1.6,
+      "roles": {
+        "diff": {
+          "bytes": 2354199,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+          "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92"
+        },
+        "nor_gl": {
+          "bytes": 21207947,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+          "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7"
+        },
+        "rough": {
+          "bytes": 9069878,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "relative_path": "floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+          "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192"
+        }
+      },
+      "source_use": "localized worn floor-cast repair only"
+    }
+  },
+  "actual_required": [
+    "F32 geometry/face sequence, actual 92 positive seats and zero same-facing coplanar overlap",
+    "actual fresh metric UV before/calc/free and signed tangent frame; smooth bag actual corner normal only (no GL map)",
+    "actual raw CC0 role links, one shared causal mask for four channels, original donor per-face procedural roles",
+    "two genuine 1920 RGB CRC plus editable blend; no actual game site"
+  ],
+  "camera_source_projection": {
+    "dumpster_hero": {
+      "eye": [
+        3.8,
+        -4.4,
+        2.4
+      ],
+      "lens_mm": 48.0,
+      "source_prop_projection_bounds": [
+        [
+          0.2263532015593558,
+          0.04628433144127442
+        ],
+        [
+          0.7908215777869528,
+          0.8285288925690784
+        ]
+      ],
+      "target": [
+        0.35,
+        -0.06,
+        0.66
+      ]
+    },
+    "dumpster_street_close": {
+      "eye": [
+        2.65,
+        -3.65,
+        1.56
+      ],
+      "lens_mm": 40.0,
+      "source_prop_projection_bounds": [
+        [
+          0.19385356726499287,
+          0.0647053388013803
+        ],
+        [
+          0.8431344387839179,
+          0.9305416570919373
+        ]
+      ],
+      "target": [
+        0.34,
+        -0.1,
+        0.55
+      ]
+    }
+  },
+  "controls": {
+    "denoise": false,
+    "engine": "Cycles CPU",
+    "natural_cool_overcast_only": true,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 32,
+    "seed": 179,
+    "threads": 4,
+    "view": "AgX Medium High Contrast exposure .35"
+  },
+  "exact_pins": {
+    "floorfall_cloud_r12_curb_refuse_source/build_blender.py": "044967f5fe72b5e31a7fa3d248980027937a65a5b1a44b81081978be115dc451",
+    "floorfall_cloud_r12_industrial_refuse_module/SOURCE_GEOMETRY_RECEIPT.json": "c0157c082b92c1c5b6d68086218210ce19c453b45fb99ff14897276458bc80fb",
+    "floorfall_cloud_r12_industrial_refuse_module/dumpster_source.py": "09da10d18f8e36f27533ce68b37d30f144dabbc85850bf16524e53fab951643b"
+  },
+  "geometry_receipt_sha256": "c0157c082b92c1c5b6d68086218210ce19c453b45fb99ff14897276458bc80fb",
+  "material_plans": {
+    "Caster_0_fork_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_0_fork_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_0_hub_cap_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_0_hub_cap_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_0_mount_plate": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.222,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.258,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.222,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_0_static_axle": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          -0.691,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          -0.549,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.081,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.12100000000000001,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Caster_1_fork_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_1_fork_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_1_hub_cap_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_1_hub_cap_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_1_mount_plate": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.222,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.258,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.222,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_1_static_axle": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.549,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.691,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.081,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.12100000000000001,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Caster_2_fork_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_2_fork_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_2_hub_cap_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_2_hub_cap_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_2_mount_plate": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.222,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.258,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.222,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_2_static_axle": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          -0.691,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          -0.549,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.081,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.12100000000000001,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Caster_3_fork_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_3_fork_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.081,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.249,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.081,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_3_hub_cap_-1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_3_hub_cap_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.064,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.138,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.064,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_3_mount_plate": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.222,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.258,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.222,
+          0.015,
+          0.06,
+          0.9,
+          "ground splash"
+        ]
+      ]
+    },
+    "Caster_3_static_axle": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.549,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.691,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.081,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.12100000000000001,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Dumpster_hollow_tapered_steel_tub": {
+      "base": [
+        0.105,
+        0.145,
+        0.112
+      ],
+      "metal": 0.25,
+      "rough": 0.7,
+      "rules": [
+        [
+          2,
+          0.236,
+          0.07,
+          0.23,
+          0.92,
+          "floor-level splash and lower seam"
+        ],
+        [
+          2,
+          1.18,
+          0.025,
+          0.12,
+          0.75,
+          "rim runoff"
+        ],
+        [
+          0,
+          -0.9,
+          0.015,
+          0.09,
+          0.66,
+          "corner folds"
+        ],
+        [
+          0,
+          0.9,
+          0.015,
+          0.09,
+          0.66,
+          "corner folds"
+        ],
+        [
+          0,
+          -0.63,
+          0.006,
+          0.04,
+          0.27,
+          "pressed rib water streak"
+        ],
+        [
+          0,
+          -0.33,
+          0.006,
+          0.04,
+          0.27,
+          "pressed rib water streak"
+        ],
+        [
+          0,
+          0.0,
+          0.006,
+          0.04,
+          0.27,
+          "pressed rib water streak"
+        ],
+        [
+          0,
+          0.33,
+          0.006,
+          0.04,
+          0.27,
+          "pressed rib water streak"
+        ],
+        [
+          0,
+          0.63,
+          0.006,
+          0.04,
+          0.27,
+          "pressed rib water streak"
+        ]
+      ]
+    },
+    "Dumpster_rolled_open_rim": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          1.159,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          1.224,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          0,
+          -0.924,
+          0.02,
+          0.13,
+          0.55,
+          "rim corner seam"
+        ],
+        [
+          0,
+          0.924,
+          0.02,
+          0.13,
+          0.55,
+          "rim corner seam"
+        ]
+      ]
+    },
+    "Front_faded_service_placard": {
+      "base": [
+        0.35,
+        0.33,
+        0.24
+      ],
+      "metal": 0.15,
+      "rough": 0.84,
+      "rules": [
+        [
+          0,
+          0.055,
+          0.003,
+          0.018,
+          0.55,
+          "placard worn corners"
+        ],
+        [
+          0,
+          0.245,
+          0.003,
+          0.018,
+          0.55,
+          "placard worn corners"
+        ],
+        [
+          2,
+          0.545,
+          0.003,
+          0.018,
+          0.55,
+          "placard worn edges"
+        ],
+        [
+          2,
+          0.675,
+          0.003,
+          0.018,
+          0.55,
+          "placard worn edges"
+        ]
+      ]
+    },
+    "Front_handle_mount_0": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.865,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.933,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          -0.4704046610169492,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          -0.4226334745762712,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Front_handle_mount_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.865,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.933,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          -0.4704046610169492,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          -0.4226334745762712,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Front_handle_rounded_bar": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.882,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.918,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          -0.5631186440677967,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          -0.5271186440677966,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Front_handle_stem_0": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.882,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.918,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          -0.5521186440677966,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          -0.45211864406779667,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Front_handle_stem_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          0.882,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          0.918,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          -0.5521186440677966,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          -0.45211864406779667,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Front_pressed_rib_0": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.346,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.09,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.4860381355932204,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.37095338983050846,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Front_pressed_rib_1": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.364,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.09,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.4860381355932204,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.3727457627118644,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Front_pressed_rib_2": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.346,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.09,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.4860381355932204,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.37095338983050846,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Front_pressed_rib_3": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.364,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.09,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.4860381355932204,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.3727457627118644,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Front_pressed_rib_4": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.346,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.09,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.4860381355932204,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.37095338983050846,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Lid_0_formed_panel": {
+      "base": [
+        0.09,
+        0.115,
+        0.1
+      ],
+      "metal": 0.25,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.48800000000000004,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.455,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          -0.897,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          -0.02,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_0_hinge_bracket_0": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          1.19,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          1.259,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          0.419,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          0.48,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Lid_0_hinge_bracket_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          1.19,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          1.259,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          0.419,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          0.48,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Lid_0_hinge_pin_0": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          -0.8670000000000001,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          -0.757,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          1.224,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          1.268,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Lid_0_hinge_pin_1": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          -0.16,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          -0.05000000000000001,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          1.224,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          1.268,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Lid_0_pressed_rib_0": {
+      "base": [
+        0.087,
+        0.11,
+        0.096
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.35799999999999993,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.37,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          -0.797,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          -0.757,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_0_pressed_rib_1": {
+      "base": [
+        0.087,
+        0.11,
+        0.096
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.35799999999999993,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.37,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          -0.5846666666666667,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          -0.5446666666666666,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_0_pressed_rib_2": {
+      "base": [
+        0.087,
+        0.11,
+        0.096
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.35799999999999993,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.37,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          -0.37233333333333335,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          -0.3323333333333333,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_0_pressed_rib_3": {
+      "base": [
+        0.087,
+        0.11,
+        0.096
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.35799999999999993,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.37,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          -0.16,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          -0.12000000000000001,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_1_formed_panel": {
+      "base": [
+        0.155,
+        0.157,
+        0.125
+      ],
+      "metal": 0.25,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.4688951042661934,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.45646070091436997,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          0.02,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          0.897,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_1_hinge_bracket_0": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          1.19,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          1.259,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          0.419,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          0.48,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Lid_1_hinge_bracket_1": {
+      "base": [
+        0.142,
+        0.146,
+        0.132
+      ],
+      "metal": 0.68,
+      "rough": 0.68,
+      "rules": [
+        [
+          2,
+          1.19,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          2,
+          1.259,
+          0.008,
+          0.055,
+          0.65,
+          "seated joint and water runoff"
+        ],
+        [
+          1,
+          0.419,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ],
+        [
+          1,
+          0.48,
+          0.008,
+          0.035,
+          0.4,
+          "exposed end seat"
+        ]
+      ]
+    },
+    "Lid_1_hinge_pin_0": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.05000000000000001,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.16,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          1.224,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          1.268,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Lid_1_hinge_pin_1": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.757,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.8670000000000001,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          1.224,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          1.268,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Lid_1_pressed_rib_0": {
+      "base": [
+        0.155,
+        0.157,
+        0.125
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.33030333645177345,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.3817374833640041,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          0.11999999999999998,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          0.15999999999999998,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_1_pressed_rib_1": {
+      "base": [
+        0.155,
+        0.157,
+        0.125
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.33030333645177345,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.3817374833640041,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          0.3323333333333333,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          0.37233333333333335,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_1_pressed_rib_2": {
+      "base": [
+        0.155,
+        0.157,
+        0.125
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.33030333645177345,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.3817374833640041,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          0.5446666666666666,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          0.5846666666666667,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Lid_1_pressed_rib_3": {
+      "base": [
+        0.155,
+        0.157,
+        0.125
+      ],
+      "metal": 0.3,
+      "rough": 0.73,
+      "rules": [
+        [
+          1,
+          -0.33030333645177345,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          1,
+          0.3817374833640041,
+          0.025,
+          0.13,
+          0.75,
+          "hinge and drip edge"
+        ],
+        [
+          0,
+          0.757,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ],
+        [
+          0,
+          0.797,
+          0.004,
+          0.035,
+          0.4,
+          "seam edge"
+        ]
+      ]
+    },
+    "Placard_old_fastener_0": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.06699999999999999,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.081,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.648,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.662,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Placard_old_fastener_1": {
+      "base": [
+        0.095,
+        0.085,
+        0.065
+      ],
+      "metal": 0.57,
+      "rough": 0.78,
+      "rules": [
+        [
+          0,
+          0.219,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          0,
+          0.233,
+          0.014,
+          0.065,
+          0.85,
+          "small exposed pin ends"
+        ],
+        [
+          2,
+          0.648,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ],
+        [
+          2,
+          0.662,
+          0.008,
+          0.04,
+          0.75,
+          "small exposed metal"
+        ]
+      ]
+    },
+    "Side_pressed_rib_-1_0": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.365,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.28,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.21,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Side_pressed_rib_-1_1": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.377,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.020000000000000004,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          0.05,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Side_pressed_rib_-1_2": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.389,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          0.22,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          0.29000000000000004,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Side_pressed_rib_1_0": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.365,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.28,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          -0.21,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Side_pressed_rib_1_1": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.377,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          -0.020000000000000004,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          0.05,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    },
+    "Side_pressed_rib_1_2": {
+      "base": [
+        0.095,
+        0.127,
+        0.102
+      ],
+      "metal": 0.3,
+      "rough": 0.72,
+      "rules": [
+        [
+          2,
+          0.389,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          2,
+          1.073,
+          0.025,
+          0.105,
+          0.9,
+          "weld end and water pooling"
+        ],
+        [
+          1,
+          0.22,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ],
+        [
+          1,
+          0.29000000000000004,
+          0.002,
+          0.013,
+          0.3,
+          "folded exposed edge"
+        ]
+      ]
+    }
+  },
+  "original_refuse_material_role_graph_reused": true,
+  "same_facing_zero": true,
+  "scope_mask": "triangle centroid area-weighted estimate, actual visible pixel fraction not claimed",
+  "source_mask_centroid_weighted_area_fraction": 0.23110792796247132,
+  "source_mask_per_part_centroid_fraction": {
+    "Caster_0_fork_-1": 0.07890723800353074,
+    "Caster_0_fork_1": 0.07890723800353074,
+    "Caster_0_hub_cap_-1": 0.6571611458451164,
+    "Caster_0_hub_cap_1": 0.6571611458451163,
+    "Caster_0_mount_plate": 0.7993181401301054,
+    "Caster_0_static_axle": 0.7333800544853704,
+    "Caster_1_fork_-1": 0.07890723800353074,
+    "Caster_1_fork_1": 0.07890723800353074,
+    "Caster_1_hub_cap_-1": 0.6571611458451164,
+    "Caster_1_hub_cap_1": 0.6571611458451163,
+    "Caster_1_mount_plate": 0.7993181401301054,
+    "Caster_1_static_axle": 0.7333800544853704,
+    "Caster_2_fork_-1": 0.07890723800353074,
+    "Caster_2_fork_1": 0.07890723800353074,
+    "Caster_2_hub_cap_-1": 0.6571611458451163,
+    "Caster_2_hub_cap_1": 0.6571611458451164,
+    "Caster_2_mount_plate": 0.7993181401301054,
+    "Caster_2_static_axle": 0.7333800544853704,
+    "Caster_3_fork_-1": 0.07890723800353074,
+    "Caster_3_fork_1": 0.07890723800353074,
+    "Caster_3_hub_cap_-1": 0.6571611458451163,
+    "Caster_3_hub_cap_1": 0.6571611458451164,
+    "Caster_3_mount_plate": 0.7993181401301054,
+    "Caster_3_static_axle": 0.7333800544853704,
+    "Dumpster_hollow_tapered_steel_tub": 0.21308682339929005,
+    "Dumpster_rolled_open_rim": 0.5904317891546591,
+    "Front_faded_service_placard": 0.12152348690392632,
+    "Front_handle_mount_0": 0.5426308063284899,
+    "Front_handle_mount_1": 0.5426308063284899,
+    "Front_handle_rounded_bar": 0.6405301445906053,
+    "Front_handle_stem_0": 0.6398403767006031,
+    "Front_handle_stem_1": 0.6398403767006031,
+    "Front_pressed_rib_0": 0.031791723564206495,
+    "Front_pressed_rib_1": 0.03255143940015026,
+    "Front_pressed_rib_2": 0.03179172356420649,
+    "Front_pressed_rib_3": 0.03255143940015026,
+    "Front_pressed_rib_4": 0.031791723564206495,
+    "Lid_0_formed_panel": 0.10689928358719523,
+    "Lid_0_hinge_bracket_0": 0.5454876687687776,
+    "Lid_0_hinge_bracket_1": 0.5454876687687775,
+    "Lid_0_hinge_pin_0": 0.7281868949810152,
+    "Lid_0_hinge_pin_1": 0.7281868949810157,
+    "Lid_0_pressed_rib_0": 0.3514312644075801,
+    "Lid_0_pressed_rib_1": 0.3514312644075801,
+    "Lid_0_pressed_rib_2": 0.35143126440758043,
+    "Lid_0_pressed_rib_3": 0.3514312644075805,
+    "Lid_1_formed_panel": 0.10359081845243459,
+    "Lid_1_hinge_bracket_0": 0.5454876687687775,
+    "Lid_1_hinge_bracket_1": 0.5454876687687776,
+    "Lid_1_hinge_pin_0": 0.7281868949810157,
+    "Lid_1_hinge_pin_1": 0.7281868949810152,
+    "Lid_1_pressed_rib_0": 0.35143126440758077,
+    "Lid_1_pressed_rib_1": 0.35143126440758066,
+    "Lid_1_pressed_rib_2": 0.35143126440758043,
+    "Lid_1_pressed_rib_3": 0.35143126440758043,
+    "Placard_old_fastener_0": 0.8500000000000004,
+    "Placard_old_fastener_1": 0.8500000000000004,
+    "Side_pressed_rib_-1_0": 0.12898294007856456,
+    "Side_pressed_rib_-1_1": 0.12941850907155944,
+    "Side_pressed_rib_-1_2": 0.12986884315541794,
+    "Side_pressed_rib_1_0": 0.12898294007856456,
+    "Side_pressed_rib_1_1": 0.12941850907155944,
+    "Side_pressed_rib_1_2": 0.12986884315541794
+  },
+  "source_parts": 72,
+  "source_seats": 92,
+  "source_sha256": "60b217980badf227659ce9b26eadaf66ea7082fe7ef1f6f0278b927a1311246c",
+  "source_triangles": 4964,
+  "state": "SOURCE_ONLY_EDITABLE_DUMPSTER_REVIEW_PLAN_NOT_RENDERED_NOT_NATIVE_NOT_ART"
+}
