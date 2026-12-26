@@ -1,0 +1,30 @@
+{
+  "state": "INDEPENDENT_ACTUAL_TWO_FRAME_RGB_DECODE_NOT_ART_NOT_NATIVE",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "9a4d19adc8d6bb22357fbe1618d33ba971f8e65dc043dfd388000560dfcb11ab",
+  "model_sha256": "1afab8420dcaba9d5e60162ec2b6f2308f9148d448e41d7a330b34e0ae15c38b",
+  "actual_part_count": 71,
+  "actual_triangle_count": 42516,
+  "frames": {
+    "STREET_EYE": {
+      "sha256": "4f249c7ff36c47dde7074bad19c96410211c2b5ce2a379cf837bc6ba5df2e78c",
+      "bytes": 2180134,
+      "crc_chunks": 282,
+      "decoded_RGB_sha256": "021cbb39ae36423210076fc3593472ab6ae80980b94d4046d444db9cf584c018",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "THREE_QUARTER": {
+      "sha256": "c17083e20c4732d6a5331de7add4eda6b765ad8069be60fe02a7643afe2543a3",
+      "bytes": 2429675,
+      "crc_chunks": 313,
+      "decoded_RGB_sha256": "32b2091ffa526668f59ea5bea0af83691c0f5879c2b329fb5603583f1d328bbc",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  }
+}
