@@ -1,0 +1,38 @@
+{
+  "state": "INDEPENDENT_E9_ACTUAL_RGB8_DECODE_NOT_ART",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "b6e796cef03df072448579d865dbe012319f1584ea13819d3fd8fc5e825bc7c2",
+  "frames": {
+    "STREET_FIXED.png": {
+      "sha256": "dae6dc40db8e097be452c39b8490cb5d814449166462e8fa2fba60b2094d18d7",
+      "decoded_rgb_sha256": "4b8edac9bdb72daf2f5017ea0599a9f3d6976af95a8f1ebec4b93c53bae8648e",
+      "bytes": 4122668,
+      "crc_chunks": 519,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "BAY0_CLOSE.png": {
+      "sha256": "97df43e827ac7d324feb5119917b10dd4bb74f5a874f161bec814a5e883a622c",
+      "decoded_rgb_sha256": "13d6405e8377492b5800396c7a2f44e6679a684a09e4256c11dcff3fd8416fbb",
+      "bytes": 3961391,
+      "crc_chunks": 499,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    }
+  },
+  "fixed_matched_RGB_delta": {
+    "exact_E5_fixed_sha256": "7d179f3b257079b99d8d6e62fdef6acab351e09844fd2691cceeedae5d8b7136",
+    "actual_E9_fixed_sha256": "dae6dc40db8e097be452c39b8490cb5d814449166462e8fa2fba60b2094d18d7",
+    "changed_any_fraction": 0.3733420138888889,
+    "max_RGB_delta_gt_2_fraction": 0.2629470486111111,
+    "max_RGB_delta_gt_16_fraction": 0.1616599151234568,
+    "max_RGB_delta_gt_32_fraction": 0.10719762731481482,
+    "very_large_changes_do_not_alone_establish_art_quality": true
+  }
+}
