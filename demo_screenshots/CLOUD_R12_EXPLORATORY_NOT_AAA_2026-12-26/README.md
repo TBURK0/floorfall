@@ -17,6 +17,7 @@
 | E10 formed albedo R3 | [Actual material correction](E10_FORMED_ALBEDO_R3/STREET_FIXED_R3.png) | 39/70 still rejected. Less harsh oxidation and better local enamel; selected local correction for future combined. |
 | E10 terminal R1 | [Actual terminal material and architecture pass](E10_TERMINAL_R1/STREET_FIXED.png) | Technical pass, still rejected. Distant core and cast variation are visible but insufficient. |
 | CC0 corner R2 | [Street eye](CC0_CORNER_SPECIMEN_R2/STREET_EYE.png) · [High view](CC0_CORNER_SPECIMEN_R2/THREE_QUARTER.png) | Technical shell pass, art rejected: still bare and blocky. Building-specific refinement underway. |
+| CC0 corner R3F | [Street eye](CC0_CORNER_SPECIMEN_R3F/STREET_EYE.png) · [High view](CC0_CORNER_SPECIMEN_R3F/THREE_QUARTER.png) | 39/70 (+7), still rejected. Real visible glazing, shutter and pale-yellow practical; needs taller, stepped massing. |
 | Weed Plant 02 R2 | [Broad and close actual CC0 render](WEED_PLANT02_R2/) | Conditional background donor, small natural foliage. |
 | Architectural Donors R1C | [Actual fire escape and roller shutter](ARCHITECTURE_DONORS_R1C/) | Conditional source donors; exploded catalog only, assembly not approved. |
 | Pipe isolated R1 | [Broad and close actual industrial pipe](PIPE_ISOLATED_R1/) | Conditional source donor; realistic flange/rust, repeating pattern. |
