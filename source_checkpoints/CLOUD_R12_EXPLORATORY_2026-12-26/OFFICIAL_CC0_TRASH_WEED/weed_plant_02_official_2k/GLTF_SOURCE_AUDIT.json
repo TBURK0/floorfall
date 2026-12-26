@@ -1,0 +1,361 @@
+{
+  "state": "OFFICIAL_CC0_GLTF_SOURCE_ARRAY_AUDIT_NOT_ACTUAL_NOT_ART",
+  "asset": "weed_plant_02",
+  "source_receipt_sha256": "9eb1dca75882b3a3cae54c4b29ff6c2d65e46da2e179d2ea554c900731e4465e",
+  "supplier_polycount": 17062,
+  "actual_glTF_triangles_all_primitives": 11116,
+  "source_meshes": [
+    {
+      "node": "weed_plant_02_a_LOD0",
+      "mesh": "Plane.001",
+      "primitive": 0,
+      "vertices": 2059,
+      "triangles": 2967,
+      "material": 0,
+      "transform": {},
+      "local_bounds_Yup": [
+        [
+          -0.08561167120933533,
+          -0.00856288243085146,
+          -0.11112131178379059
+        ],
+        [
+          0.13378866016864777,
+          0.06389475613832474,
+          0.17979809641838074
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0073991636745631695,
+          0.004437625408172607
+        ],
+        [
+          0.9984168410301208,
+          0.9995608329772949
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 525,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.999999934764373,
+        1.0000001179913065
+      ]
+    },
+    {
+      "node": "weed_plant_02_b_LOD0",
+      "mesh": "Plane.003",
+      "primitive": 0,
+      "vertices": 1656,
+      "triangles": 2273,
+      "material": 0,
+      "transform": {
+        "translation": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.07528062909841537,
+          -0.001182800973765552,
+          -0.11112130433320999
+        ],
+        [
+          0.11226735264062881,
+          0.06651004403829575,
+          0.08741479367017746
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0073991636745631695,
+          0.004437625408172607
+        ],
+        [
+          0.9984168410301208,
+          0.9995608329772949
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 401,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999193241947,
+        1.0000001159591778
+      ]
+    },
+    {
+      "node": "weed_plant_02_c_LOD0",
+      "mesh": "Plane.033",
+      "primitive": 0,
+      "vertices": 1199,
+      "triangles": 1766,
+      "material": 0,
+      "transform": {
+        "translation": [
+          1,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.062056250870227814,
+          -0.0015672353329136968,
+          -0.0678434818983078
+        ],
+        [
+          0.0803200751543045,
+          0.053356561809778214,
+          0.07560799270868301
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.13895386457443237,
+          0.15353924036026
+        ],
+        [
+          0.9984168410301208,
+          0.997740626335144
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 318,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999329305665,
+        1.0000001201777193
+      ]
+    },
+    {
+      "node": "weed_plant_02_d_LOD0",
+      "mesh": "Plane.042",
+      "primitive": 0,
+      "vertices": 1428,
+      "triangles": 1928,
+      "material": 0,
+      "transform": {
+        "translation": [
+          1.500000238418579,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.07664976269006729,
+          -0.0004347926005721092,
+          -0.06183432415127754
+        ],
+        [
+          0.07741555571556091,
+          0.03851133957505226,
+          0.046274278312921524
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.13895386457443237,
+          0.004437625408172607
+        ],
+        [
+          0.8471338748931885,
+          0.7821962833404541
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 330,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999269186552,
+        1.0000001360073127
+      ]
+    },
+    {
+      "node": "weed_plant_02_e_LOD0",
+      "mesh": "Plane.012",
+      "primitive": 0,
+      "vertices": 1614,
+      "triangles": 2182,
+      "material": 0,
+      "transform": {
+        "translation": [
+          2,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.07960858196020126,
+          -0.0034620026126503944,
+          -0.03337923809885979
+        ],
+        [
+          0.039641283452510834,
+          0.0366172157227993,
+          0.027607137337327003
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.0073991636745631695,
+          0.004437625408172607
+        ],
+        [
+          0.9924130439758301,
+          0.7657797336578369
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 386,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999262102713,
+        1.0000001210972946
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "alphaCutoff": 0.5,
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "weed_plant_02",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    }
+  ],
+  "glTF_images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "weed_plant_02_nor_gl",
+      "uri": "textures/weed_plant_02_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "weed_plant_02_diff-weed_plant_02_alpha",
+      "uri": "textures/weed_plant_02_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "weed_plant_02_rough",
+      "uri": "textures/weed_plant_02_arm_2k.jpg"
+    }
+  ],
+  "texture_files": {
+    "weed_plant_02_alpha_2k.png": {
+      "format": "PNG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "I;16",
+      "decoded_sha256": "9f7db9b3d2d4995faeef2e897a1fe806bc03a58f42bd9b16f358040f52166c0b"
+    },
+    "weed_plant_02_ao_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "weed_plant_02_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "7d912a459f83bc1cbaedb03224bb1dc5bcd31ab6c64da7f3dd65ea34d5bda466"
+    },
+    "weed_plant_02_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "4b5f6e68c9ae5aff3ad1e55623b550717ab9d05fb02ed15a12dac90b66c0e064"
+    },
+    "weed_plant_02_disp_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "weed_plant_02_nor_gl_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "B": "HALF16",
+        "G": "HALF16",
+        "R": "HALF16"
+      }
+    },
+    "weed_plant_02_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "ebf5b53435f5fedefda669d8e84e968266abbbe58c3f4e001ca5ba0ed70648ed"
+    },
+    "weed_plant_02_rough_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    }
+  },
+  "scope": "Actual exact downloaded source binary arrays and image file metadata; no Blender, no mesh modifications, no actual tangent or art claim. Intentional open leaf planes separately verify opacity, normals, placement."
+}

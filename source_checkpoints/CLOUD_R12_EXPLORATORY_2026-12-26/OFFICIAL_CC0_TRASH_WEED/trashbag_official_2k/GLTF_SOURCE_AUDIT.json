@@ -1,0 +1,157 @@
+{
+  "state": "OFFICIAL_CC0_GLTF_SOURCE_ARRAY_AUDIT_NOT_ACTUAL_NOT_ART",
+  "asset": "trashbag",
+  "source_receipt_sha256": "58b5f9c9afc79f84a18060d6c6f091137f3a67b9f23a0264e5399e534cf6b382",
+  "supplier_polycount": 4482,
+  "actual_glTF_triangles_all_primitives": 4482,
+  "source_meshes": [
+    {
+      "node": "trashbag",
+      "mesh": "Plane.006",
+      "primitive": 0,
+      "vertices": 2482,
+      "triangles": 4482,
+      "material": 0,
+      "transform": {},
+      "local_bounds_Yup": [
+        [
+          -0.2604704797267914,
+          -0.0014541670680046082,
+          -0.23981982469558716
+        ],
+        [
+          0.26759958267211914,
+          0.5735452175140381,
+          0.22307318449020386
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.011770069599151611,
+          0.013667583465576172
+        ],
+        [
+          0.981541633605957,
+          0.986937403678894
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 11,
+      "welded_1um_open_edges": 0,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999999289424848,
+        1.000000123734626
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "trashbag",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    }
+  ],
+  "glTF_images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "trashbag_nor_gl",
+      "uri": "textures/trashbag_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "trashbag_diff",
+      "uri": "textures/trashbag_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "trashbag_rough",
+      "uri": "textures/trashbag_arm_2k.jpg"
+    }
+  ],
+  "texture_files": {
+    "trashbag_ao_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "trashbag_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "840ec4f5df3f891baef8a19a13d17f51148a9b592f1362ad4acb7cc9ebae11b0"
+    },
+    "trashbag_diff_02_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "43de32f1356bd6f48864cd23807eb95dc59b85efe2d8d9d7bf0ac6342c6abd92"
+    },
+    "trashbag_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "8662d497463fa8ab71079148d6c43babcf91fd04e1ac956ed365c703a6cc727d"
+    },
+    "trashbag_nor_gl_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "B": "HALF16",
+        "G": "HALF16",
+        "R": "HALF16"
+      }
+    },
+    "trashbag_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "7253100613a7de065c824a78341b04338b9500b7dac454ddad7c6fcf72d25faa"
+    },
+    "trashbag_rough_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    }
+  },
+  "scope": "Actual exact downloaded source binary arrays and image file metadata; no Blender, no mesh modifications, no actual tangent or art claim. Intentional open leaf planes separately verify opacity, normals, placement."
+}
