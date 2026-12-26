@@ -1,0 +1,313 @@
+{
+  "state": "OFFICIAL_CC0_GLTF_SOURCE_ARRAY_AUDIT_NOT_ACTUAL_NOT_ART",
+  "asset": "fern_02",
+  "source_receipt_sha256": "5de111c5473e3e93899f73667d7c47a585e554154e8e1704fa73d56d0c74d1f3",
+  "supplier_polycount": 6232,
+  "actual_glTF_triangles_all_primitives": 6232,
+  "source_meshes": [
+    {
+      "node": "fern_02_b",
+      "mesh": "Plane.024",
+      "primitive": 0,
+      "vertices": 1660,
+      "triangles": 2384,
+      "material": 0,
+      "transform": {},
+      "local_bounds_Yup": [
+        [
+          -0.5281425714492798,
+          -0.030510280281305313,
+          -0.421874463558197
+        ],
+        [
+          0.4616048336029053,
+          0.39718443155288696,
+          0.4718152582645416
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.07399309426546097,
+          0.020091772079467773
+        ],
+        [
+          0.8451855182647705,
+          0.9710894823074341
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 756,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999512469958679,
+        0.999999356300693
+      ]
+    },
+    {
+      "node": "fern_02_c",
+      "mesh": "Plane.044",
+      "primitive": 0,
+      "vertices": 1568,
+      "triangles": 2248,
+      "material": 0,
+      "transform": {
+        "translation": [
+          1.0000009536743164,
+          0,
+          0
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.4299395680427551,
+          -0.028773672878742218,
+          -0.4172818064689636
+        ],
+        [
+          0.44438624382019043,
+          0.32024669647216797,
+          0.34794387221336365
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.07399309426546097,
+          0.020091772079467773
+        ],
+        [
+          0.8451855182647705,
+          0.9710894823074341
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 714,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999533511331925,
+        0.9999990796715236
+      ]
+    },
+    {
+      "node": "fern_02_a",
+      "mesh": "Plane.006",
+      "primitive": 0,
+      "vertices": 544,
+      "triangles": 784,
+      "material": 0,
+      "transform": {
+        "translation": [
+          0,
+          0,
+          1.0000001192092896
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.2976571321487427,
+          -0.028773518279194832,
+          -0.31126806139945984
+        ],
+        [
+          0.25428348779678345,
+          0.2580300271511078,
+          0.3021530210971832
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.07399309426546097,
+          0.020419836044311523
+        ],
+        [
+          0.6305733919143677,
+          0.9710894823074341
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 2,
+      "welded_1um_open_edges": 252,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.999953630158896,
+        0.9999996265136856
+      ]
+    },
+    {
+      "node": "fern_02_d",
+      "mesh": "Plane.059",
+      "primitive": 0,
+      "vertices": 565,
+      "triangles": 816,
+      "material": 0,
+      "transform": {
+        "translation": [
+          1,
+          0,
+          0.9999995827674866
+        ]
+      },
+      "local_bounds_Yup": [
+        [
+          -0.2907802164554596,
+          -0.013578944839537144,
+          -0.35213664174079895
+        ],
+        [
+          0.28200197219848633,
+          0.19950860738754272,
+          0.2411416471004486
+        ]
+      ],
+      "source_uv_bounds": [
+        [
+          0.3115155100822449,
+          0.020419836044311523
+        ],
+        [
+          0.8451855182647705,
+          0.9710894823074341
+        ]
+      ],
+      "zero_geom_face_count": 0,
+      "zero_geom_face_ids": [],
+      "zero_UV_face_count": 0,
+      "zero_UV_face_ids": [],
+      "nonpositive_authored_corner_geom_normal_count": 0,
+      "welded_1um_open_edges": 260,
+      "welded_1um_nonmanifold_edges": 0,
+      "normal_length_range": [
+        0.9999541313421864,
+        0.9999982615594336
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "alphaCutoff": 0.5,
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "fern_02",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    }
+  ],
+  "glTF_images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "fern_02_nor_gl",
+      "uri": "textures/fern_02_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "fern_02_diff-fern_02_alpha",
+      "uri": "textures/fern_02_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "fern_02_rough",
+      "uri": "textures/fern_02_arm_2k.jpg"
+    }
+  ],
+  "texture_files": {
+    "fern_02_alpha_2k.png": {
+      "format": "PNG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "I;16",
+      "decoded_sha256": "90702784151a070ba788a21852d523d8517247208b3f9952abc5774bd13f372e"
+    },
+    "fern_02_ao_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "fern_02_arm_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "4bf5cb4c0d6eced174abb6bc3a982de832fbaa570f5f2fe547f300b8f3b66b1c"
+    },
+    "fern_02_diff_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "0ba38ab9646b0a1978951c236c08933b6dc2d31555f21179f566dd63d7bddca2"
+    },
+    "fern_02_disp_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    },
+    "fern_02_nor_gl_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "B": "HALF16",
+        "G": "HALF16",
+        "R": "HALF16"
+      }
+    },
+    "fern_02_nor_gl_2k.jpg": {
+      "format": "JPEG",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "decoded_sha256": "dba125b2c1f5b76cd943c1bb306d83355912731ad6076c1b3474f8241cd27c96"
+    },
+    "fern_02_rough_2k.exr": {
+      "format": "EXR header",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": {
+        "Y": "HALF16"
+      }
+    }
+  },
+  "scope": "Actual exact downloaded source binary arrays and image file metadata; no Blender, no mesh modifications, no actual tangent or art claim. Intentional open leaf planes separately verify opacity, normals, placement."
+}
