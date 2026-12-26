@@ -1,0 +1,81 @@
+# Floorfall E2F/E2G — final independent five-view exploratory critique
+**Art REJECT: 29/70 whole scene. Actual five-frame recovery PASS only as a controlled rendering/evidence workflow.** The new bridge, true secondary bank and new roof service equipment are real geometry and visual progress. They do not constitute a visually credible ruined urban superblock. The complete macro exposes one staged strip with a short adjacent group sitting on a gigantic blank ground rectangle; the surrounding city is absent. No runtime, collision/navigation, native, official queue or AAA approval.
+
+## Actual inputs and provenance
+I directly examined all five E2G actual outputs (water street from original E2F, four recovered views) and the four historical E1E views. Each of the nine PNGs was independently parsed for signature, 1920×1080 RGB8 IHDR, every chunk CRC, IDAT, complete IEND and full PIL RGB decode/hash. All five exactly match final receipt, recovered binding and original saved-scene copy:
+- E2G final receipt: `a53f0eaab88c86f07140b925de0623c2893a57042f7fd55444893d835053bbff`
+- Binding: `7567fb4a91bb688f52783d39d5a6f1e61e8eceec070d9f8d44d3c4d41d01b069`
+- Original E2F editable and untouched E2G input copy: `9e37075f0a1d1fe2c552ffe329b315d2de936853a3b54aa407f24aa82d620efa`
+- Source prior E2F geometry 7778 meshes/77236 base polys/55 curves; actual bound court, roof and service bridge in source receipts. The new renders are an exact scene reload, no geometry or materials changed by recovery. New roof/court visible details representative of current actual model, not a new E2G asset pass.
+
+| E2G view | Exact PNG SHA256 | Bytes | CRC chunks |
+|---|---|---:|---:|
+| Water street (E2F original) | `3d9cb26f9d7288d97b01ac1dbeb7de9986ae3ece90f2e57bf14ce723096dd870` |3986676|502|
+| Dry street | `2bc1d5e2b5851e26965fc0679e6c417fbfec694fc81c0c67200cc9a9411b8430` |3974452|501|
+| Damp street | `da021a78bf65d9d519ce317c3d64f2513edcea2f333ff3892d89855067fdd3f9` |3975022|501|
+| Matched fixed roof | `d26148cdabf8aa113777d3d10c8eef3e7c7dcc4d28252e9564730ef53d8a740f` |2744534|351|
+| Supplemental full macro | `5e6eb9e5bfb5e99f1f724d7817012f4a2d43451954b7f6d32a30a87f1b748002` |2513106|323|
+
+Historical E1E exact roof `bcc8192e126c913ec810c091351610f968ad974595069e106e8626c28462b4f2` (345 CRC). Historical E1E dry/damp/water exact frames also independently validated in numeric receipt. Source image evidence and complete decoded RGB hashes in `E2G_FINAL_NUMERIC_RECEIPT.json`, reproduced from `measure_final.py`. Directly reviewed Thomas's supplied reference photographs in the conversation (Kowloon aerial, detailed urban alley, concrete/metal futuristic street, multilevel flyovers, photo refs with dense roof/service layer and material/weather stories). Cloud does not contain independently accessible desktop refs folder; no false claim to read it. Brick, actual brand/glyph copies and neon in some references excluded by latest theme. Lighting limited to pale practicals and cool natural sky.
+
+## Actual macro — quantitatively larger, still a severe city-scale failure
+Manual hand-traced outer building silhouette masks in pixel space include small interior occlusion gaps; exclude visible bare ground/sidewalk. These values are approximate silhouette-envelope proxy, not semantic segmentation, structural plan coverage or actual gameplay area. They are intentionally reproducible landmarks from same fixed image coordinates, not a camera trick. The new supplemental macro has a different wider camera, so its percentage is not directly a matched delta.
+
+| Macro | Hand-traced architectural silhouette px | Frame share | Complement (outside traced architecture) | Traced bbox maximum | Approx exposed stage area proxy |
+|---|---:|---:|---:|---:|---:|
+| E1E fixed roof |384757|18.56%|81.44%|46.44%|25.72%|
+| E2G fixed roof, same camera |488525|23.56%|76.44%|51.69%|18.39%|
+| E2G full macro, different camera |326830|15.76%|84.24%|37.26%|14.14%|
+
+E2G matched roof approximate 103,768px architectural gain, +5.004 percentage points / +27.0% relative silhouette coverage. This is meaningful but nowhere near a finished city: even a generously hand-traced outline outside small silhouette gaps is only about 24% of the fixed view. The supplemental full-fit macro remains only about 16%, with massive visible empty sky and rectangular stage. Its wide camera was specifically intended to expose the complete finite geometry; do not switch to a cropped frame or misleadingly compare its coverage directly to the fixed E1E camera. Bbox numbers are manual trace bounds; unlike earlier broader bbox estimates they use same new trace method here, not semantic area.
+
+Actual fixed-camera E1E→E2G image differences using manually chosen rectangular ROIs, luma median, max-channel delta:
+- Whole roof >16 delta 10.68%, mean abs RGB 5.41 /255; median remains 212 due dominant empty sky.
+- New foreground bank wall [1080,795,1165,860] 94.15% >16; new bank roof [888,695,970,743] 77.08%. This proves visibly changed mass, not fake camera or uniform grading.
+- New middle roof service [1020,300,1075,326] 88.53% >16; apparent true equipment housing/piping added on actual central roof. Roof equipment should remain purposeful and localized.
+- Open sky [100,50,800,300] median213→213, >16=0, mean change0.0007/255; bare stage left [175,800,410,950] median120→120 and right [1510,540,1740,625] median126→126, >16=0 both. Large unused visible regions unchanged.
+- Far retained naked blank wall [1375,325,1420,400] median160→160 and >16=0; near old pale roof [715,517,742,537] median176→176 >16=0.
+
+Visual read: the added foreground bank creates a second row and real circulation context, but its exterior is actually less mature than the existing front facade. Four near-identical elevation strips with repeated 2–3-wide glass openings, no visibly deep window treatment except color variation, oversized plain roof parapets, broad empty flat decks, no AC/pipe/fire escape hierarchy, no visible awnings/sign/plant story on this face. Rear side and upper sides remain visibly smooth rectangular walls. Stepped storey heights alternate but are arranged in a regular bank, not dense accretions/adaptation. The old thin strip rises progressively toward one tall plain background tower; narrow strips run to nowhere in a vast field. The full macro makes it unmistakably a model railroad-like lane demonstration, not real Kowloon urban form. Actual close-up architectural gains are lost at city scale. The route and bearing source receipts are technically useful, but no human-scale use/read of the new court is shown from a street-level rear camera, and no dynamic route has been tested. Do not assume empty roofs will be solved by scattered tanks/antennas. **Macro failure is mass connectivity + roof/side individuality + use/age story**, not just missing small props. No need to fill undecided interiors; structural shells, rendered textures, open entries and correct route geometry suffice.
+
+## Actual fixed street optical controls
+The historical street camera remains eye 1.67m and 27mm. New high service bridge fills former blank sky gap with actual open truss, two muted weathered closure panels, anchored silhouettes and remaining openings. Gap ROI [1170,155,1500,320] median E1→E2 209→52, bright≥180 occupancy76.43→25.52%; no changes to open sky outside bridge. Near shutter still median9/255 and 48.19%≤8, practical sign median43 unchanged. **Dry/damp/water controls are now genuine, not hypothetical.**
+
+| Metric (E2G dry → damp → water) | Value |
+|---|---|
+| Whole image mean abs RGB delta dry→damp, damp→water |0.2501, 0.2881 /255|
+| Whole changed >16 max-channel dry→damp, damp→water |0.4117%, 0.6086%|
+| Water envelope [1180,945,1380,1070] luma median |83 → 78 → 67|
+| Water center [1235,998,1320,1030] luma median |85 → 79 → 61|
+| Center changed >16 (dry→damp, damp→water) |26.91%, 68.31%|
+| Mirror ROI [1190,1030,1204,1042] luma median, max |92.5→78.5→79.5; max121→106→200|
+| Mirror threshold ≥180 pixels |0 → 0 → 3|
+| Unchanged open sky control |exact pixel equal all three|
+
+Actual inherited geometric owner lens and reflection path verified by E2G saved reload (824 evaluated optical samples, 283 eye-visible water; exact source receipt). Only three threshold-bright water pixels in the tight mirror ROI; clear localized difference, not robust bright area reflection claim. Water extent is a real bigger shallow volume, approximate image outline ~14,322px vs old ~1,288px (previous independent E2F proxy). But resulting water looks an isolated flat dark speckled oval with a single pale sliver. Dry and damp controls look more natural as road material but simply a largely uniform matte lane and broad dark diffuse patch. Real visual rain scene not achieved. Controlled physical mechanism PASS bounded, contextual wet art REJECT. Drain R1B future source (three smaller drainage-linked irregular pools, continuous physical damp shoulders and exact single owner) is a principled correction but has no actual render yet. Avoid fake luminous field or arbitrary brighter reflection.
+
+Street quality otherwise: heavy repetitive balcony edges/window bays, oversized louver stripes, near total black shop openings and simplified copied blade motifs. Reference narrow alleys exhibit multiple scale bands of cables/services, doors/transoms/frames/repaired cladding, localized water/soot stains, real street clutter along curb, variation in old structural material. Our street remains artificially tidy, monochromatic and overly repeated. Current restrained wood-metal hues, limited pale practicals, open circulation and mast/cable layers are valuable; keep. Texture noise in actual 40-sample un-denoised previews cannot substitute for underlying fine material structure or weather.
+
+## Harsh art rubric — per actual view and final whole scene
+All categories /10; any <8 fails the high user standard, combined values below are independent qualitative art judgments, not a formal queue run. Dry and damp views are purposeful optical controls and not separately faulted for absence of standing water. Overall whole-scene is non-average judgment prioritizing actual macro fail; it is not an arithmetic average of views or a status count. Previous E1E combined rubric 27/70 remains prior separately assessed history.
+
+| Actual view | Silhouette | Detail density | Materials | Wear/story | Lighting | Theme | Ref match | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| E2G water street |6|5|5|3|5|4|4|32|
+| E2G dry street |6|5|5|3|5|4|4|32|
+| E2G damp street |6|5|5|3|5|4|4|32|
+| E2G matched fixed roof |3|3|4|2|3|3|3|21|
+| E2G supplemental full macro |3|3|4|2|3|2|2|19|
+| **Whole scene** |**4**|**4**|**5**|**3**|**5**|**4**|**4**|**29/70**|
+
+Whole scene reasoning: silhouette and density remain poor despite real bridge/context; local real scan and texture sources justify material5 only due huge bland surfaces and visually failed wetness; wear3 from plausible local details but uniform stripped roofs/backs; lighting5 credible practical ownership and haze locally, washed macro without surroundings; theme4 includes restrained correct no-brick/no-neon palette but not dense ruin; reference4 street partially echoes mood, whole environment plainly fails. Every aspect below acceptance.
+
+## Ranked next work — make the macro city, not an ever-more-decorated test lane
+1. **Immediate high-priority real multidirectional mass integration.** The already source-cleared north U-court `north_courtyard.py` exact42ccbcbf… is next credible macro addition, not another ornamental asset. Source-only 2620 meshes,221 true apertures,1791 rooted details,42.78m² court,3m longitudinal lane,2.8m throat entry (2.62m after two side sills), source east seam2.75m and west3.0m; source projected volume region x341…736/y359…751 in macro is physically opposite the current new foreground mass. Integrate only on a fresh verified scene copy or generator successor with exact old rear-partition deletion, named host and all road/footing seams/route protections; existing E2G all5 never overwritten. North court must have a real ground-level exterior/side-court camera with visible connection and varied full-depth blocks. It will address a substantial blank region but cannot alone fill the city.
+2. **Second macro coverage block, planned in parallel before expensive detailing.** Derive available XY rectangles and clearance from actual new scene's measured active road/footing/curb/door accesses (existing continuous site bearing −.25 and already source-limited finite stage are not permission to place guessed coordinates). Populate another substantial lateral/perpendicular run further into the long empty stage flank around the receding bank: lower service blocks against one genuinely taller irregular stepped landmark, deeper structures with joined rear court, real side return/T connection, roof bridges only between physical measured endpoints. Vary actual footprint, window/floor rhythm, mass height, setbacks and service use. Occupied block plan must be multidirectional, not another isolated parallel single facade. Preserve 3.8m main lane/real later T widths, actual sidewalks, routes and sections. Establish source ground polygon union (developed-zone building footprint fraction working target55–70% excluding known courts and lanes; not arbitrary filling of original whole rectangular stage). Next actual fixed roof target ≥35% hand-trace architectural coverage and full macro ≥25%, eventually sustained richer city silhouette ≥45%/≥35% with genuinely developed context; these are **planning improvement benchmarks**, not thresholds for passing art or masking via zoom. Review same cameras from historical E1 before any additional flattering framing.
+3. **Make multiscale roofs and outer walls believable.** New R3 adjacent bank currently reads like a generic office apartment model. At macro distance vary at least three distinct use families across it: improvised roof housing/stair access, actual drainage pipes/plant service cluster, one perforated equipment shelter and collapsed/repair area with legible structure, rooted rust/moss seams. Real side-wall fencing, recesses, irregular balcony lines and utility structure at functional floor levels, not uniform plane; don't add random holes or duplicate flooring. Existing R2B roof source module and service span conditional backdrop are starting points, not repeat everywhere. Before replicating, demand differentiated silhouette and large/medium/detail weather story from fixed rooftop image. Avoid painting all broad roofs same pale flat concrete.
+4. **One eye-height facade genuinely hero-quality, in parallel but lower macro priority.** E2H_R1B measured shutter and salvaged shop window proof addresses visible huge coarse shutter/black bands, real bent/rolled profile and physically seated frame/transom/recess. This is targeted; preserve current valid bridge/practical and door access. Evaluate exact same street and supplemental close, then propagate only if actually better.
+5. **Contextual wear/water/refuse, measured host only.** R5 ivy at whole block actual supports and drainage R1B source, proven dumpster, generic vehicle only if real dedicated bay created and actual lane protected. Place foliage and trash in causal drainage/repair/service clusters visible from real cameras; no random scatter or invented tiny repeated pots. No interior dressing density quota while user decides. Shading/texture/weather must look coherent and walkable empty shell remains acceptable. No adding direct fill/emissive colored palette or wet uniform dark oval. More small props cannot replace missing mass/context.
+6. **Render and reject until reference-consistent.** After new macro actual source and peer gates, compare identical fixed street + roof cameras, full macro + rear/court human-height. Need visually connected developed footprint and believable actual roof/side materials before scaling the queue. Do not infer game readiness from geometry counts, image coverage, or a hero crop. No AAA/native claim, no Studio task.
+
+The prior E2F single-frame review is preserved separately; this report supplies the five-view final critique now that all outputs exist.
