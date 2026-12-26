@@ -1,0 +1,753 @@
+{
+  "state": "INDEPENDENT_WEED_PLANT02_RGB8_DECODE_AND_CUTOUT_WITNESS_NOT_ART",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "22a310f358370f134cb4aea9bcaa8217e3af09a36a92db9e5d86d63b41b128c6",
+  "frames": {
+    "weed_plant02_broad.png": {
+      "sha256": "280d476cfc49346686b6b908042e470877d43f39ca605e5f2538675d0e4ac404",
+      "bytes": 2036582,
+      "crc_chunks": 265,
+      "decoded_RGB_sha256": "acd29689f9643bc12a6a8708af4cfedfae7dfbc3d5abe7adbfdb206990043302",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    },
+    "weed_plant02_close.png": {
+      "sha256": "989214f9bf7f1e92689e345aa3a701b92f47703be5da8e7c36287a9762cf57d2",
+      "bytes": 2792132,
+      "crc_chunks": 357,
+      "decoded_RGB_sha256": "76633eb4fc3edae171a8fb256972b82b8de29e201019321022c54b084739fe3c",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8"
+    }
+  },
+  "actual_close_mask_pixel_evidence": {
+    "transparent_to_ground": {
+      "rows": [
+        {
+          "pixel_XY_top": [
+            520,
+            290
+          ],
+          "RGB8": [
+            178,
+            178,
+            179
+          ],
+          "green_excess": -0.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 2665,
+              "source_UV": [
+                0.15409373446975125,
+                0.6851562327335036
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            520,
+            292
+          ],
+          "RGB8": [
+            177,
+            178,
+            179
+          ],
+          "green_excess": 0.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 2666,
+              "source_UV": [
+                0.15567446080299832,
+                0.6870349220980619
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            522,
+            290
+          ],
+          "RGB8": [
+            177,
+            177,
+            178
+          ],
+          "green_excess": -0.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 2665,
+              "source_UV": [
+                0.1564417681931985,
+                0.6836945899100112
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            707,
+            638
+          ],
+          "RGB8": [
+            148,
+            149,
+            149
+          ],
+          "green_excess": 0.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 2139,
+              "source_UV": [
+                0.3594259197583115,
+                0.31333952484616484
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0015518289292231202,
+                0.00034038882586173713,
+                0.0020607567857950926
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            709,
+            636
+          ],
+          "RGB8": [
+            141,
+            142,
+            143
+          ],
+          "green_excess": 0.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 2139,
+              "source_UV": [
+                0.36109310781846166,
+                0.31445202276765466
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                3.647147968877107e-05,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            982,
+            525
+          ],
+          "RGB8": [
+            154,
+            155,
+            155
+          ],
+          "green_excess": 0.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 385,
+              "source_UV": [
+                0.6728582339444905,
+                0.5494569671581923
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            984,
+            525
+          ],
+          "RGB8": [
+            152,
+            153,
+            154
+          ],
+          "green_excess": 0.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 385,
+              "source_UV": [
+                0.6736962001284649,
+                0.5511719146071892
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            984,
+            527
+          ],
+          "RGB8": [
+            151,
+            152,
+            153
+          ],
+          "green_excess": 0.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 385,
+              "source_UV": [
+                0.6721147884764063,
+                0.5514025315982438
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            986,
+            525
+          ],
+          "RGB8": [
+            155,
+            156,
+            157
+          ],
+          "green_excess": 0.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 385,
+              "source_UV": [
+                0.6745352780456266,
+                0.5528890710047927
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            993,
+            769
+          ],
+          "RGB8": [
+            146,
+            147,
+            146
+          ],
+          "green_excess": 1.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 1696,
+              "source_UV": [
+                0.035529002440322026,
+                0.36153804154595615
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            995,
+            767
+          ],
+          "RGB8": [
+            139,
+            140,
+            139
+          ],
+          "green_excess": 1.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 1696,
+              "source_UV": [
+                0.03762689469067694,
+                0.35756606032220983
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            995,
+            769
+          ],
+          "RGB8": [
+            119,
+            120,
+            120
+          ],
+          "green_excess": 0.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 1696,
+              "source_UV": [
+                0.03706841656515812,
+                0.3615105876280788
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        }
+      ],
+      "median_green_excess": 0.0
+    },
+    "opaque_leaf": {
+      "rows": [
+        {
+          "pixel_XY_top": [
+            264,
+            648
+          ],
+          "RGB8": [
+            160,
+            167,
+            147
+          ],
+          "green_excess": 13.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 147,
+              "source_UV": [
+                0.6073787181909203,
+                0.8348718705859182
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.24915292859077454,
+                0.3138413429260254,
+                0.1514061838388443
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            266,
+            646
+          ],
+          "RGB8": [
+            167,
+            174,
+            158
+          ],
+          "green_excess": 11.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 147,
+              "source_UV": [
+                0.6089743022351102,
+                0.8344195830396267
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.24436980485916138,
+                0.31103649735450745,
+                0.1463305801153183
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            266,
+            648
+          ],
+          "RGB8": [
+            174,
+            179,
+            167
+          ],
+          "green_excess": 8.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 147,
+              "source_UV": [
+                0.6083270414153032,
+                0.8354294974497527
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.22906923294067383,
+                0.29181432723999023,
+                0.1388731598854065
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            266,
+            650
+          ],
+          "RGB8": [
+            166,
+            172,
+            157
+          ],
+          "green_excess": 10.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 147,
+              "source_UV": [
+                0.6076798364586007,
+                0.8364391788637532
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.2351306974887848,
+                0.2939542233943939,
+                0.13316990435123444
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            268,
+            648
+          ],
+          "RGB8": [
+            163,
+            169,
+            155
+          ],
+          "green_excess": 10.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 147,
+              "source_UV": [
+                0.6092756191571188,
+                0.835987289003713
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.21285459399223328,
+                0.27702340483665466,
+                0.11771153658628464
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            676,
+            544
+          ],
+          "RGB8": [
+            70,
+            68,
+            29
+          ],
+          "green_excess": 18.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 0,
+              "source_UV": [
+                0.8945560138060362,
+                0.8778296764858022
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.305630087852478,
+                0.34730881452560425,
+                0.13415434956550598
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            678,
+            544
+          ],
+          "RGB8": [
+            71,
+            73,
+            30
+          ],
+          "green_excess": 22.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 0,
+              "source_UV": [
+                0.895596585855391,
+                0.8786560033104258
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.2594320774078369,
+                0.3162257671356201,
+                0.09193652123212814
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            678,
+            546
+          ],
+          "RGB8": [
+            95,
+            111,
+            44
+          ],
+          "green_excess": 41.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 0,
+              "source_UV": [
+                0.8944102558519311,
+                0.8813699093166236
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.30133992433547974,
+                0.3671284019947052,
+                0.14127734303474426
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            714,
+            553
+          ],
+          "RGB8": [
+            86,
+            108,
+            19
+          ],
+          "green_excess": 55.5,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 303,
+              "source_UV": [
+                0.9047191141493073,
+                0.9102690201971071
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.25958365201950073,
+                0.33801501989364624,
+                0.1009095162153244
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            714,
+            555
+          ],
+          "RGB8": [
+            106,
+            126,
+            38
+          ],
+          "green_excess": 54.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 303,
+              "source_UV": [
+                0.903754409747014,
+                0.9123537508872672
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.29432737827301025,
+                0.3649156093597412,
+                0.1296215057373047
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            716,
+            553
+          ],
+          "RGB8": [
+            105,
+            125,
+            37
+          ],
+          "green_excess": 54.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 303,
+              "source_UV": [
+                0.9052195682002753,
+                0.9132027349375419
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.27973952889442444,
+                0.355114609003067,
+                0.11663000285625458
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        },
+        {
+          "pixel_XY_top": [
+            729,
+            371
+          ],
+          "RGB8": [
+            100,
+            110,
+            78
+          ],
+          "green_excess": 21.0,
+          "actual_source_ray_layers": [
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 868,
+              "source_UV": [
+                0.32413308942809393,
+                0.4289865341502441
+              ],
+              "actual_author_alpha": 0.0,
+              "source_diffuse_RGB_RNA": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "object": "weed_plant_02_a_LOD0",
+              "face": 858,
+              "source_UV": [
+                0.29371802453439966,
+                0.4055007137778294
+              ],
+              "actual_author_alpha": 1.0,
+              "source_diffuse_RGB_RNA": [
+                0.28819355368614197,
+                0.35824474692344666,
+                0.1313212513923645
+              ]
+            }
+          ],
+          "four_neighbor_same_class": true
+        }
+      ],
+      "median_green_excess": 19.75
+    }
+  },
+  "actual_green_separation_RGB8": 19.75,
+  "scope": "Opaque leaf and author-mask transparent geometric-card-through-ground camera rays yield distinct actual rendered RGB; exact shader/material source gate is separate. No universal alpha accuracy or art/native claim."
+}
