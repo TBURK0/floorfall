@@ -1,0 +1,48 @@
+{
+  "archives": [
+    {
+      "folder": "baseline",
+      "filename": "Floorfall_WEST_REGIONAL_BASELINE_ACTUAL_NOT_AAA.zip",
+      "bytes": 10116168,
+      "sha256": "cd5da1834215b9da7efb748b6f0af3b1a4183afd6a4927a6f7fa5d3da8e03aef",
+      "parts": [
+        {
+          "name": "archive.part00",
+          "offset": 0,
+          "bytes": 3600000,
+          "sha256": "79e5808cacd2b41b5c6278a453bee8895d29805731803062fc7aec21993f1b2f",
+          "gitsha": "713b33b3c1457af6809d08f7e0786c7b54ca0143"
+        },
+        {
+          "name": "archive.part01",
+          "offset": 3600000,
+          "bytes": 3600000,
+          "sha256": "901153cd6064f84f5dd4640e18391367fb3782dd47f098ad31aac31300fcb255",
+          "gitsha": "15708dba0df3f8d5f94c5a3ecab155001a85f40a"
+        },
+        {
+          "name": "archive.part02",
+          "offset": 7200000,
+          "bytes": 2916168,
+          "sha256": "c42eb62a55760db4ad083a290dafa1e3870c0db18e6603c294b0f67b3c040ada",
+          "gitsha": "6aa5764b5f34208e868982e510a80afa4b0c856f"
+        }
+      ]
+    },
+    {
+      "folder": "occupancy",
+      "filename": "Floorfall_West_Side_City_Actual_Readonly_Evidence.zip",
+      "bytes": 575313,
+      "sha256": "586721d478b0593a4f4a88b1b3d7379384703d6444e8a4272aabfaee43bee536",
+      "parts": [
+        {
+          "name": "archive.part00",
+          "offset": 0,
+          "bytes": 575313,
+          "sha256": "586721d478b0593a4f4a88b1b3d7379384703d6444e8a4272aabfaee43bee536",
+          "gitsha": "9741d85c7f8b3bd017ed289582936b8383ad264d"
+        }
+      ]
+    }
+  ]
+}
