@@ -1,0 +1,2 @@
+# E10 exact physical right-neighborhood diagnosis
+Natural exit 0. 398 evaluated objects, 51,346 world triangles, 28,800 actual scene first-hit samples; no geometry/model mutation. Not rendered pixel visibility or art approval. Local evaluated V/F/P/M and exact actual receipt in archive. SHA256 9b4409e5e9dcb13e9403a6531537065229b351a2c064f55ac468043bcfe3e2f0, size 1,133,082 bytes. Use to select real visible architecture, not to claim an approved model.
