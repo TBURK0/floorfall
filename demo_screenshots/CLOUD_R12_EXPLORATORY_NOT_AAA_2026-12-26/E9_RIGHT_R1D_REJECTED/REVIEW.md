@@ -1,0 +1,3 @@
+# Actual right facade R1D — rejected
+
+Genuine 1920×1080 fixed camera from exact left predecessor. New geometry passed physical checkpoint (74 closed meshes, 94 seats), but render failed right service visibility: all Service_ direct faces physically occluded by retained cast pier/service box/conduits. Only 0.907% of full image pixels changed >16/255. Scene 33/70: still too sparse, no meaningful opposite-facade transformation. No approval. Exact PNG SHA256 2d12fcf945162edbe08fe8c53cd047365595c768e2f7978d2dfcb900084facc7. Close-only diagnosis planned; source redesigned to target visible broad mass and deeper weather enclosure.
