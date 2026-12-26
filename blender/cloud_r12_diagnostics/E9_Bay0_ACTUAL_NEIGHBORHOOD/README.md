@@ -1,0 +1,1 @@
+Read-only actual exact E5 scene Bay0 neighborhood dump, natural0, 226 old evaluated objects and 24,596 triangles. Original E5 model unchanged. Used to diagnose actual nonhost collisions in E9 before full scene rerun: L1 service gallery brace and drain clamp plate. Source-only geometry refinements must pass actual integration. No art or queue approval.

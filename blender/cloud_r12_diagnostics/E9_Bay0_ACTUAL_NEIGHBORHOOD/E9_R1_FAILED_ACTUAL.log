@@ -1,0 +1,14 @@
+E9_EXACT_E5_PRECHECK_PASS 8793 53 642
+Traceback (most recent call last):
+  File "/workspace/shared/floorfall_cloud_r12_facade_E9_R1/e9_actual.py", line 128, in <module>
+    canopy=CM.emit_actual(bpy,s,collection('E9 measured foreground canopy'),contract);assert canopy['state']=='ACTUAL_E9_BAY0_CANOPY_LOCAL_COPY_GATES_NOT_ART_NOT_NATIVE' and len(canopy['actual_exact_removed_names'])==46 and len(canopy['actual_new_names'])==50
+  File "/workspace/shared/floorfall_cloud_r12_E9_bay0_canopy_source_R1E/adapter.py", line 124, in emit_actual
+    overlap=T.overlap(trees[n]);assert not overlap,(n,o.name,'unexpected actual nonhost surface',overlap[:3])
+                                       ^^^^^^^^^^^
+AssertionError: ('E9_B0_canopy_flashing3', 'L1 service gallery_brace', 'unexpected actual nonhost surface', [(45, 31), (45, 26), (45, 29)])
+
+Error: script failed, file: '/workspace/shared/floorfall_cloud_r12_facade_E9_R1/e9_actual.py', exiting.
+Blender 4.3.2
+Read blend: "/workspace/shared/floorfall_cloud_r12_facade_E9_R1/E5_EXACT_INPUT.blend"
+
+Blender quit
