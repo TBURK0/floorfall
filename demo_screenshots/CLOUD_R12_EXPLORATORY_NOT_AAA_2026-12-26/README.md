@@ -15,6 +15,7 @@
 | E9 corrected creeper R2 | [Clean combined stack/foliage](E9_LEFT_WET_STACK_CREEPER_R2/STREET_OIDN.png) · [Original actual](E9_LEFT_WET_STACK_CREEPER_R2/STREET_FIXED_CREEPER.png) | Technical pass, visually too small; no art approval. |
 | E10 right R1C | [Actual fixed right-side redesign](E10_RIGHT_R1C/STREET_FIXED.png) · [Actual close](E10_RIGHT_R1C/SIDE_CLOSE.png) | 36–38/70 fixed, 34/70 after close, rejected. Formed service bay technically passed; weather excessively mottled, terminal generic. |
 | E10 formed albedo R3 | [Actual material correction](E10_FORMED_ALBEDO_R3/STREET_FIXED_R3.png) | 39/70 still rejected. Less harsh oxidation and better local enamel; selected local correction for future combined. |
+| E10 terminal R1 | [Actual terminal material and architecture pass](E10_TERMINAL_R1/STREET_FIXED.png) | Technical pass, still rejected. Distant core and cast variation are visible but insufficient. |
 | Weed Plant 02 R2 | [Broad and close actual CC0 render](WEED_PLANT02_R2/) | Conditional background donor, small natural foliage. |
 | Architectural Donors R1C | [Actual fire escape and roller shutter](ARCHITECTURE_DONORS_R1C/) | Conditional source donors; exploded catalog only, assembly not approved. |
 | Pipe isolated R1 | [Broad and close actual industrial pipe](PIPE_ISOLATED_R1/) | Conditional source donor; realistic flange/rust, repeating pattern. |
