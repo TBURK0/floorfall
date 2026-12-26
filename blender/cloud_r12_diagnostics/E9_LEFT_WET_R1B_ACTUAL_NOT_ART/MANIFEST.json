@@ -1,0 +1,51 @@
+{
+  "bytes": 25091855,
+  "sha256": "0850993a26857cbb62765e88b6cc574af579e34b79442bf1549b843b7bae6237",
+  "parts": [
+    {
+      "name": "archive.part00",
+      "offset": 0,
+      "bytes": 3600000,
+      "sha256": "8028d39b6870747e9ce6938bc9ab60a9b5230690cc8acf75698b72f9370be981"
+    },
+    {
+      "name": "archive.part01",
+      "offset": 3600000,
+      "bytes": 3600000,
+      "sha256": "f13ca63be50fad58ad723b569556166877787c6ab2925cd348dab9ff43b65679"
+    },
+    {
+      "name": "archive.part02",
+      "offset": 7200000,
+      "bytes": 3600000,
+      "sha256": "838af5a797ad59f131492ec36177235e9a538e76154ebf0bf195a7ed3781d6e8"
+    },
+    {
+      "name": "archive.part03",
+      "offset": 10800000,
+      "bytes": 3600000,
+      "sha256": "50a451bc8f909678e9c0309c9c11ff006ad03c6c0bf5dff32580528679a924c1"
+    },
+    {
+      "name": "archive.part04",
+      "offset": 14400000,
+      "bytes": 3600000,
+      "sha256": "691318045635a81e3a5f6b948e6752eb7be38a34cd6639ded3df71983ebd1174"
+    },
+    {
+      "name": "archive.part05",
+      "offset": 18000000,
+      "bytes": 3600000,
+      "sha256": "6e46d2250715d050bc58b45d6dd96f277dd28cf318069ae1916f3af215da0b3d"
+    },
+    {
+      "name": "archive.part06",
+      "offset": 21600000,
+      "bytes": 3491855,
+      "sha256": "4390f255814440a69f4eb4246c07328d791b935166d0d01cc494ed587e768f07"
+    }
+  ],
+  "filename": "Floorfall_E9_Left_Wet_R1B_Exploratory.zip",
+  "verdict": "Exploratory technical pass, art rejected 35/70. Not formal queue approval.",
+  "join": "Concatenate archive.part00 through archive.part06 in numerical order; verify SHA256 before extraction."
+}
