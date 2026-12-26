@@ -1,0 +1,83 @@
+{
+  "state": "SOURCE_ONLY_E3_EXACT_COPY_CAMERA_CLIP_CORRECTION_NOT_LAUNCHED",
+  "inputs": {
+    "floorfall_cloud_r12_facade_E3_macro_R1B/facade_r12E3_macro.blend": {
+      "sha256": "c35628fb3eb5916b6108d099865f2b7428f3a47c6d8563eb6e6453df37221aed",
+      "bytes": 128819080
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ACTUAL_MACRO_PREFLIGHT.json": {
+      "sha256": "3f31b0cd85810c1bcc6ad4e6b972c7a62a3504f3bee29d4038b7dbab1f7016c3",
+      "bytes": 2405520
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ACTUAL_E3_RECEIPT.json": {
+      "sha256": "f827c80195978a722ab5bd57a68f6a615dde73dddf7c63be5964b08732a8cfad",
+      "bytes": 2911
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/INDEPENDENT_FRAME_DECODE_RECEIPT.json": {
+      "sha256": "244ef66aa5449168a72e1e3f026c7753febe853e0662ca786579fa935fc0efea",
+      "bytes": 1227
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/macro_actual.py": {
+      "sha256": "45787bd6f58c37123dda727fda2b5956c9661a3cbafa6631599398963ea7924c",
+      "bytes": 27643
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/SOURCE_PLAN.json": {
+      "sha256": "59a614752e6bce299f6632fb3fac6d7e7962484e9a6e98cf04acbee849f83af5",
+      "bytes": 8554
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/WHOLE_FIT_CLIP_ARTIFACT_LOCALIZATION_R2.json": {
+      "sha256": "5f65f254d18255bd80f74512f65b50b44cdbac35b1d93a02066dac6f18a5f754",
+      "bytes": 64683
+    },
+    "floorfall_cloud_r12_facade_E2H_R1B/retrofit_exact.py": {
+      "sha256": "909a90c3c67a0ec446f948f735a6ec4468a6920f9af20b104305f3ced98f9752",
+      "bytes": 38262
+    },
+    "floorfall_cloud_r12_macro_megablock_source/GROUPED_PREFLIGHT_R4.json": {
+      "sha256": "7d94e01cf2d7211492a91fb05a3653b2b0351eaacd5293c1f70da72df7818fe6",
+      "bytes": 23294133
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ROOF_FIXED.png": {
+      "sha256": "41a93d39b5eeb234b6d41faea2b1858742e74a3addeed979e08331171e156196",
+      "bytes": 3246150
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/ROOF_FIXED.png.frame.json": {
+      "sha256": "14d346eabdd2ca101682e23bd87b277ce42083febe1b6cb8f62ad07ba3e714ee",
+      "bytes": 675
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/WHOLE_FIT.png": {
+      "sha256": "ebf7f057ae935c0709804d89b1669630899c47b93eb337f8e93cdf505ea6e04d",
+      "bytes": 2370914
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/WHOLE_FIT.png.frame.json": {
+      "sha256": "cf0029fb3c122439e8dbb78542181ba56b495aa13050c134c074f91726b80b03",
+      "bytes": 706
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/STREET_FIXED.png": {
+      "sha256": "e531673beb8ea1952767ec1eda91252f2c5a4354f6c1ecd358adc3754351f1c3",
+      "bytes": 3976810
+    },
+    "floorfall_cloud_r12_facade_E3_macro_R1B/STREET_FIXED.png.frame.json": {
+      "sha256": "d8eda1215dc91346fcc459470213b3811d6e747c9dc10e479a407dff59ac6c8f",
+      "bytes": 701
+    }
+  },
+  "driver": {
+    "sha256": "77156d708e364e84162400a7918047bd43d8f0cb929fcc9cb4541b3a5ff34ecf",
+    "bytes": 11120
+  },
+  "decoder": {
+    "sha256": "455bbe98fd4cbdbb2e31c795b00c566fdd731d9a3bbc48c5df95fad506d4333d",
+    "bytes": 1489
+  },
+  "planned_outputs": [
+    "ACTUAL_CLIP_PREFLIGHT.json",
+    "facade_r12E3_fullfit_clip_corrected.blend",
+    "WHOLE_FIT_CORRECTED.png",
+    "WHOLE_FIT_CORRECTED.png.frame.json",
+    "ACTUAL_CLIP_FINAL_RECEIPT.json",
+    "INDEPENDENT_DECODE_RECEIPT.json",
+    "decode.log"
+  ],
+  "scope": "Distinct exact saved E3 copy, only whole-fit diagnostic camera far clip correction. Preserve original flawed render, all geometry/material/light/world/original cameras. Actual evaluated bounds and actual source part ray localization mandatory. No art/native claim. Root explicit slot; CPU4 fresh \u22654.5GiB mem disk\u22658GiB."
+}
