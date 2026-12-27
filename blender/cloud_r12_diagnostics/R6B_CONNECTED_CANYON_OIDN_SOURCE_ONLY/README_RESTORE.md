@@ -1,0 +1,1 @@
+R6B separate OIDN-only render-driver revision of exact R6 source. No changes to source NPZ or source plan; all reverse dependencies remain listed by digest. Official Blender 4.3.2 pin included by hash, binary not duplicated. Extract to corner/r6b_source beside exact R5D and material dependencies; root grants launch only after peer and fresh guard. No actual render or AAA claim.
