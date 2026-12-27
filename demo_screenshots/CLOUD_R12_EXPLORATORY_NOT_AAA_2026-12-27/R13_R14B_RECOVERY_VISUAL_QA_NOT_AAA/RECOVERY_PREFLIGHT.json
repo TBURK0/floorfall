@@ -1,0 +1,364 @@
+{
+  "actual_cameras": {
+    "CANYON_STREET": {
+      "clip": [
+        0.05000000074505806,
+        150.0
+      ],
+      "lens_mm": 20.0,
+      "lens_shift": [
+        0.0,
+        0.0
+      ],
+      "matrix_world": [
+        [
+          0.9999996423721313,
+          -0.00018046241893898696,
+          -0.0007927456172183156,
+          -6.110000133514404
+        ],
+        [
+          -0.0008130266214720905,
+          -0.22196367383003235,
+          -0.9750546216964722,
+          -3.0999999046325684
+        ],
+        [
+          -2.8561077114463984e-11,
+          0.975054919719696,
+          -0.22196374833583832,
+          1.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensor_width": 36.0
+    },
+    "REAR_DISTRICT_FULLFIT_HIGH": {
+      "clip": [
+        0.05000000074505806,
+        158.0
+      ],
+      "lens_mm": 18.799999237060547,
+      "lens_shift": [
+        0.0,
+        0.0
+      ],
+      "matrix_world": [
+        [
+          0.8386411070823669,
+          -0.2907138168811798,
+          0.46061548590660095,
+          51.47739791870117
+        ],
+        [
+          0.5446844100952148,
+          0.44760704040527344,
+          -0.7092015147209167,
+          -54.363037109375
+        ],
+        [
+          -4.1814818274588106e-08,
+          0.845655620098114,
+          0.5337289571762085,
+          71.25584411621094
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensor_width": 36.0
+    },
+    "ROAD_DETAIL": {
+      "clip": [
+        0.05000000074505806,
+        150.0
+      ],
+      "lens_mm": 28.0,
+      "lens_shift": [
+        0.0,
+        0.0
+      ],
+      "matrix_world": [
+        [
+          0.2972863018512726,
+          0.09279243648052216,
+          -0.9502686262130737,
+          -3.5999999046325684
+        ],
+        [
+          -0.9547883868217468,
+          0.02889227867126465,
+          -0.2958790063858032,
+          -2.549999952316284
+        ],
+        [
+          9.144145707296047e-08,
+          0.9952661991119385,
+          0.09718641638755798,
+          1.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensor_width": 36.0
+    },
+    "STREET_EYE": {
+      "clip": [
+        0.05000000074505806,
+        150.0
+      ],
+      "lens_mm": 18.0,
+      "lens_shift": [
+        0.0,
+        0.0
+      ],
+      "matrix_world": [
+        [
+          0.6259454488754272,
+          -0.19378839433193207,
+          -0.7554060816764832,
+          -7.800000190734863
+        ],
+        [
+          -0.7798668146133423,
+          -0.15554066002368927,
+          -0.6063124537467957,
+          -4.800000190734863
+        ],
+        [
+          -3.1233081898562887e-08,
+          0.9686346650123596,
+          -0.248489111661911,
+          1.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensor_width": 36.0
+    }
+  },
+  "actual_images": {
+    "R10_AgingMask_ladder_receiver": {
+      "bytes": 281616,
+      "colorspace": "Non-Color",
+      "sha256": "d6cbb5eeee3a78f3c0ed1da7e0bf3c722147d70adc3b7d4b93b8ffc44a6bce99",
+      "storage": "packed",
+      "users": 1
+    },
+    "R10_AgingMask_pipe_pier": {
+      "bytes": 117268,
+      "colorspace": "Non-Color",
+      "sha256": "8dbc6a3e809c797e099c611bc4db8bd74a4693bcc51709b4dc973b0c695d2b80",
+      "storage": "packed",
+      "users": 1
+    },
+    "R10_AgingMask_shutter_threshold": {
+      "bytes": 121686,
+      "colorspace": "Non-Color",
+      "sha256": "547b1ddfb18b813f7b346990f5857d37517b5e48fec63a808f855af6c8850b5f",
+      "storage": "packed",
+      "users": 4
+    },
+    "R14B_CC0_Trashbag_arm": {
+      "bytes": 2362466,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_arm_2k.jpg",
+      "sha256": "2a8274fd1f48ec230a5a7125c9840073b983c70bdc6cc90b456d9c68f27023bf",
+      "storage": "external",
+      "users": 1
+    },
+    "R14B_CC0_Trashbag_diff": {
+      "bytes": 1142564,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_diff_2k.jpg",
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+      "storage": "external",
+      "users": 1
+    },
+    "R14B_CC0_Trashbag_normal": {
+      "bytes": 1659399,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_nor_gl_2k.jpg",
+      "sha256": "7d7893ef3143770e9da25c80debccf6ea6ad913be78beef5df9c861bb94afa85",
+      "storage": "external",
+      "users": 1
+    },
+    "asphalt_04_diff_2k.jpg": {
+      "bytes": 3999385,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_diff_2k.jpg",
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+      "storage": "external",
+      "users": 14
+    },
+    "asphalt_04_nor_gl_2k.png": {
+      "bytes": 23448987,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_nor_gl_2k.png",
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+      "storage": "external",
+      "users": 14
+    },
+    "asphalt_04_rough_2k.png": {
+      "bytes": 9926232,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_rough_2k.png",
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+      "storage": "external",
+      "users": 14
+    },
+    "concrete_slab_wall_02_diff_2k.jpg": {
+      "bytes": 2424125,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "storage": "external",
+      "users": 1
+    },
+    "concrete_slab_wall_02_nor_gl_2k.png": {
+      "bytes": 20920964,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "storage": "external",
+      "users": 1
+    },
+    "concrete_slab_wall_02_rough_2k.png": {
+      "bytes": 7106481,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "storage": "external",
+      "users": 1
+    },
+    "rough_concrete_diff_2k.jpg": {
+      "bytes": 4355641,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_diff_2k.jpg",
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "storage": "external",
+      "users": 3
+    },
+    "rough_concrete_nor_gl_2k.png": {
+      "bytes": 23850159,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_nor_gl_2k.png",
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "storage": "external",
+      "users": 3
+    },
+    "rough_concrete_rough_2k.png": {
+      "bytes": 9879978,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_rough_2k.png",
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "storage": "external",
+      "users": 3
+    },
+    "rusty_metal_04_diff_2k.jpg": {
+      "bytes": 3463347,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "storage": "external",
+      "users": 6
+    },
+    "rusty_metal_04_metal_2k.png": {
+      "bytes": 7693556,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "storage": "external",
+      "users": 6
+    },
+    "rusty_metal_04_nor_gl_2k.png": {
+      "bytes": 21918173,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "storage": "external",
+      "users": 6
+    },
+    "rusty_metal_04_rough_2k.png": {
+      "bytes": 7396254,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "storage": "external",
+      "users": 6
+    },
+    "scuffed_cement_diff_2k.jpg": {
+      "bytes": 2354199,
+      "colorspace": "sRGB",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "storage": "external",
+      "users": 8
+    },
+    "scuffed_cement_nor_gl_2k.png": {
+      "bytes": 21207947,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "storage": "external",
+      "users": 8
+    },
+    "scuffed_cement_rough_2k.png": {
+      "bytes": 9069878,
+      "colorspace": "Non-Color",
+      "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "storage": "external",
+      "users": 8
+    }
+  },
+  "camera_comparison_available": true,
+  "canonical_semantic_sha256": "597b612261a0e1f1e418011fa18a0f8a4703895c279e1ac44a10a7aa5e3dcb8f",
+  "model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "native_ID_inventories": {
+    "cameras": 15,
+    "curves": 0,
+    "exact_image_bytes_and_roles": 22,
+    "groups": 0,
+    "lights": 4,
+    "materials": 40,
+    "meshes": 6082,
+    "objects": 6101,
+    "scenes": 1,
+    "worlds": 1
+  },
+  "native_runtime_threads": 4,
+  "no_save": true,
+  "runtime_nonasset_images": [
+    {
+      "authored_user_map_and_graph_object_refs": 0,
+      "name": "Render Result",
+      "payload_len": 0,
+      "size": [
+        0,
+        0
+      ],
+      "source": "VIEWER",
+      "type": "RENDER_RESULT",
+      "use_extra_user": true,
+      "users": 1
+    }
+  ],
+  "state": "EXACT_ARCHIVE_AND_NATIVE_READONLY_SCOPE_CLEAR_NOT_FULL_ROUTE_REPLAY"
+}

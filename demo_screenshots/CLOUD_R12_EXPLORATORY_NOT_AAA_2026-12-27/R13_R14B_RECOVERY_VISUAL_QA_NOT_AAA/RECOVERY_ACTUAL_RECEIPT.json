@@ -1,0 +1,203 @@
+{
+  "all_22_media_before_after_exact": true,
+  "canonical_receipt_sha256": "0bf4fbf23fbc21765af968ac3b5561cfcca51248c97a080544aa61bbe5890f70",
+  "frames": {
+    "CANYON_STREET": {
+      "bytes": 2184658,
+      "camera": {
+        "clip": [
+          0.05000000074505806,
+          150.0
+        ],
+        "lens_mm": 20.0,
+        "lens_shift": [
+          0.0,
+          0.0
+        ],
+        "matrix_world": [
+          [
+            0.9999996423721313,
+            -0.00018046241893898696,
+            -0.0007927456172183156,
+            -6.110000133514404
+          ],
+          [
+            -0.0008130266214720905,
+            -0.22196367383003235,
+            -0.9750546216964722,
+            -3.0999999046325684
+          ],
+          [
+            -2.8561077114463984e-11,
+            0.975054919719696,
+            -0.22196374833583832,
+            1.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sensor_width": 36.0
+      },
+      "elapsed_seconds": 169.56393194198608,
+      "path": "CANYON_STREET.png",
+      "sha256": "eed6b018171eb545c537193f7e9e0b74dd37b537d60eb5ed2f83c91e422adf89"
+    },
+    "REAR_DISTRICT_FULLFIT_HIGH": {
+      "bytes": 1855407,
+      "camera": {
+        "clip": [
+          0.05000000074505806,
+          158.0
+        ],
+        "lens_mm": 18.799999237060547,
+        "lens_shift": [
+          0.0,
+          0.0
+        ],
+        "matrix_world": [
+          [
+            0.8386411070823669,
+            -0.2907138168811798,
+            0.46061548590660095,
+            51.47739791870117
+          ],
+          [
+            0.5446844100952148,
+            0.44760704040527344,
+            -0.7092015147209167,
+            -54.363037109375
+          ],
+          [
+            -4.1814818274588106e-08,
+            0.845655620098114,
+            0.5337289571762085,
+            71.25584411621094
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sensor_width": 36.0
+      },
+      "elapsed_seconds": 38.00705862045288,
+      "path": "REAR_DISTRICT_FULLFIT_HIGH.png",
+      "sha256": "070772699e46d1b37dcfb06f25f53e71eff52d1efd8b1bb93136174aa41a3924"
+    },
+    "ROAD_DETAIL": {
+      "bytes": 2668692,
+      "camera": {
+        "clip": [
+          0.05000000074505806,
+          150.0
+        ],
+        "lens_mm": 28.0,
+        "lens_shift": [
+          0.0,
+          0.0
+        ],
+        "matrix_world": [
+          [
+            0.2972863018512726,
+            0.09279243648052216,
+            -0.9502686262130737,
+            -3.5999999046325684
+          ],
+          [
+            -0.9547883868217468,
+            0.02889227867126465,
+            -0.2958790063858032,
+            -2.549999952316284
+          ],
+          [
+            9.144145707296047e-08,
+            0.9952661991119385,
+            0.09718641638755798,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sensor_width": 36.0
+      },
+      "elapsed_seconds": 151.07622289657593,
+      "path": "ROAD_DETAIL.png",
+      "sha256": "e0e5d870f98a1952832989b12170a7c80aa87c284e4b1d2f3112c8840b52738f"
+    },
+    "STREET_EYE": {
+      "bytes": 2522459,
+      "camera": {
+        "clip": [
+          0.05000000074505806,
+          150.0
+        ],
+        "lens_mm": 18.0,
+        "lens_shift": [
+          0.0,
+          0.0
+        ],
+        "matrix_world": [
+          [
+            0.6259454488754272,
+            -0.19378839433193207,
+            -0.7554060816764832,
+            -7.800000190734863
+          ],
+          [
+            -0.7798668146133423,
+            -0.15554066002368927,
+            -0.6063124537467957,
+            -4.800000190734863
+          ],
+          [
+            -3.1233081898562887e-08,
+            0.9686346650123596,
+            -0.248489111661911,
+            1.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sensor_width": 36.0
+      },
+      "elapsed_seconds": 136.97447323799133,
+      "path": "STREET_EYE.png",
+      "sha256": "6a95d3d2d0daa1ebe8a62d293c8a5a76a9329c32f9112c35f30efb9719ae77fb"
+    }
+  },
+  "independent_reopen_sha256": "690bc80bb946c9c374f0ef18cd4bd5023753e7894f0bcfcb20679fd4b74ee935",
+  "model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "no_model_save": true,
+  "preflight_sha256": "a7a5fba50b648fb162f77705861e980f3509b391736548525ddc206eeb483591",
+  "runtime_nonasset_images": [
+    {
+      "authored_user_map_and_graph_object_refs": 0,
+      "name": "Render Result",
+      "payload_len": 0,
+      "size": [
+        0,
+        0
+      ],
+      "source": "VIEWER",
+      "type": "RENDER_RESULT",
+      "use_extra_user": true,
+      "users": 1
+    }
+  ],
+  "scope": "New read-only archive recovery render; prior authored model byte-identical and independently reopened; native inventory/media/cameras/settings verified, not a rerun of full inherited route or graph hashing.",
+  "state": "NEW_GENUINE_EXACT_ARCHIVE_VISUAL_REVIEW_NOT_ORIGINAL_LOST_BYTES_NOT_ART"
+}

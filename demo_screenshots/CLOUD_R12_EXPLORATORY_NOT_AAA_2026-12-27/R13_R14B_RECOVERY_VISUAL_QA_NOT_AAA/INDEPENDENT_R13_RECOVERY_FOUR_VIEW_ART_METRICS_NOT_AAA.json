@@ -1,0 +1,228 @@
+{
+  "all_png_crc_iend_rgb8_1920x1080_exact": true,
+  "canonical_receipt_sha256": "0bf4fbf23fbc21765af968ac3b5561cfcca51248c97a080544aa61bbe5890f70",
+  "frames": {
+    "CANYON_STREET": {
+      "camera_matrix_delta": 0,
+      "dark_after": 36.6186824845679,
+      "dark_before": 31.603491512345677,
+      "full_mean_abs": 3.5722653034979426,
+      "gray_new": 3118,
+      "gray_old": 3119,
+      "left_wall": {
+        "mean_abs": 0.39071310993533215,
+        "pct_any_gt10": 0.0,
+        "roi": [
+          0,
+          0,
+          630,
+          900
+        ]
+      },
+      "lens": 20.0,
+      "main_lane": {
+        "mean_abs": 0.5797727272727272,
+        "pct_any_gt10": 0.0,
+        "roi": [
+          720,
+          915,
+          1200,
+          1080
+        ]
+      },
+      "new": {
+        "bytes": 2184658,
+        "crc_chunks": 283,
+        "rgb_sha256": "6c0db062cb2f1d78792d85c099c7e2cca201f08d1b16c1922f8dc54041c4d01d",
+        "sha256": "eed6b018171eb545c537193f7e9e0b74dd37b537d60eb5ed2f83c91e422adf89"
+      },
+      "old": {
+        "bytes": 2175247,
+        "crc_chunks": 282,
+        "rgb_sha256": "351e4511c5ecca5c9b0006b4801fcb3ee09e75da36575685f51966a707c99499",
+        "sha256": "966b89cf6cf0b8e2b74d340a49e208606430bff8480ca761748bc81b7da33212"
+      },
+      "pct_any_gt10": 9.652488425925926,
+      "service_bay_right": {
+        "mean_abs": 27.458941358024692,
+        "pct_any_gt10": 77.08935185185184,
+        "roi": [
+          1440,
+          0,
+          1920,
+          450
+        ]
+      }
+    },
+    "REAR_DISTRICT_FULLFIT_HIGH": {
+      "camera_matrix_delta": 0,
+      "dark_after": 1.4262635030864197,
+      "dark_before": 1.4177276234567902,
+      "full_mean_abs": 0.016701067386831275,
+      "gray_new": 1726322,
+      "gray_old": 1726322,
+      "lens": 18.799999237060547,
+      "new": {
+        "bytes": 1855407,
+        "crc_chunks": 243,
+        "rgb_sha256": "6101fd7c81a56820ea5dd0d515f1a57ce176e4a8968bb9ba02e6dc31bdf95f4e",
+        "sha256": "070772699e46d1b37dcfb06f25f53e71eff52d1efd8b1bb93136174aa41a3924"
+      },
+      "old": {
+        "bytes": 1856177,
+        "crc_chunks": 243,
+        "rgb_sha256": "fe2555a507b8dbe78214c313c25430febdfcc8622df7ab804313b23feac912b9",
+        "sha256": "202503a7fb973ee005790646a8adbf30bca3e6129be5fe9614de872930ea8969"
+      },
+      "pct_any_gt10": 0.04918981481481481,
+      "rear_tower_roof": {
+        "mean_abs": 0.0008769448373408769,
+        "pct_any_gt10": 0.0,
+        "roi": [
+          890,
+          55,
+          1310,
+          560
+        ]
+      }
+    },
+    "ROAD_DETAIL": {
+      "asphalt": {
+        "mean_abs": 0.40009837177747626,
+        "pct_any_gt10": 0.0,
+        "roi": [
+          1250,
+          640,
+          1920,
+          1080
+        ]
+      },
+      "camera_matrix_delta": 0,
+      "dark_after": 6.858410493827161,
+      "dark_before": 5.5365065586419755,
+      "full_mean_abs": 4.409687660751029,
+      "gray_new": 49456,
+      "gray_old": 49456,
+      "lens": 28.0,
+      "new": {
+        "bytes": 2668692,
+        "crc_chunks": 342,
+        "rgb_sha256": "618abd87194bd3b09ff6fafd69f69e63ef04bc74c8bdc26773ca87782d63fac5",
+        "sha256": "e0e5d870f98a1952832989b12170a7c80aa87c284e4b1d2f3112c8840b52738f"
+      },
+      "old": {
+        "bytes": 2661965,
+        "crc_chunks": 341,
+        "rgb_sha256": "6e1200766af501ee6e102d1f5ca55588fbecff797b1d0a5a5bebeff0a2345dbb",
+        "sha256": "4fddee068de10232ba069f256ab7d1eaae027ce435801bf451c885d9ccea5f58"
+      },
+      "pct_any_gt10": 16.94627700617284,
+      "salvage": {
+        "mean_abs": 13.885091458298373,
+        "pct_any_gt10": 49.63450243329417,
+        "roi": [
+          0,
+          575,
+          590,
+          1080
+        ]
+      },
+      "shutters": {
+        "mean_abs": 1.107921568627451,
+        "pct_any_gt10": 3.2542199488491046,
+        "roi": [
+          525,
+          25,
+          1035,
+          600
+        ]
+      }
+    },
+    "STREET_EYE": {
+      "asphalt": {
+        "mean_abs": 0.46576164874551973,
+        "pct_any_gt10": 0.1496415770609319,
+        "roi": [
+          1200,
+          925,
+          1920,
+          1080
+        ]
+      },
+      "base_of_portal": {
+        "mean_abs": 5.085468468468468,
+        "pct_any_gt10": 17.278378378378378,
+        "roi": [
+          585,
+          880,
+          1140,
+          1080
+        ]
+      },
+      "camera_matrix_delta": 0,
+      "dark_after": 19.216869212962965,
+      "dark_before": 15.676793981481483,
+      "full_mean_abs": 3.346211741255144,
+      "gray_new": 222991,
+      "gray_old": 223094,
+      "lens": 18.0,
+      "new": {
+        "bytes": 2522459,
+        "crc_chunks": 324,
+        "rgb_sha256": "7da959c82ae2437cabfc61f1e72a1497cbca936f765a6c47c30fddfdf7d88abb",
+        "sha256": "6a95d3d2d0daa1ebe8a62d293c8a5a76a9329c32f9112c35f30efb9719ae77fb"
+      },
+      "old": {
+        "bytes": 2504711,
+        "crc_chunks": 322,
+        "rgb_sha256": "0cfd0f5cc620e5cfb98843a2e61e928e1da6a590746361d0a8bdaa70946ab78b",
+        "sha256": "70329907f250e71af1e365552b6fa2778f45c1a66fcc11d0c1f0d2c84b828cc5"
+      },
+      "pct_any_gt10": 10.49464699074074,
+      "service_bay": {
+        "mean_abs": 18.298690580856924,
+        "pct_any_gt10": 55.75206611570248,
+        "roi": [
+          590,
+          120,
+          1195,
+          590
+        ]
+      }
+    }
+  },
+  "gray_cue": "RGB [150,159,168]\u00b12, color cue not semantic sky segmentation",
+  "independent_reopen_sha256": "690bc80bb946c9c374f0ef18cd4bd5023753e7894f0bcfcb20679fd4b74ee935",
+  "model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "native_runtime_nonasset_images": [
+    {
+      "authored_user_map_and_graph_object_refs": 0,
+      "name": "Render Result",
+      "payload_len": 0,
+      "size": [
+        0,
+        0
+      ],
+      "source": "VIEWER",
+      "type": "RENDER_RESULT",
+      "use_extra_user": true,
+      "users": 1
+    }
+  ],
+  "natural_exit": 0,
+  "old_R11_score_total": 43,
+  "old_archive_sha256": "fbc80746177c3f4eeb0f37a25f8c158c9da8d95732d3c22ce8a1702606b20df1",
+  "recovery_actual_receipt_sha256": "619e54a74930883b42301ad05f2f84a807914ec9b54b90843a9f498fd304c5f4",
+  "recovery_preflight_sha256": "a7a5fba50b648fb162f77705861e980f3509b391736548525ddc206eeb483591",
+  "score_total": 44,
+  "scores": {
+    "architectural_detail_density": 7,
+    "lighting_atmosphere": 6,
+    "material_quality_hierarchy": 6,
+    "reference_match": 6,
+    "silhouette_structure": 8,
+    "theme_match": 6,
+    "wear_story": 5
+  },
+  "state": "INDEPENDENT_FOUR_GENUINE_RECOVERY_MATCHED_VISUAL_REVIEW_REJECT_NOT_AAA"
+}

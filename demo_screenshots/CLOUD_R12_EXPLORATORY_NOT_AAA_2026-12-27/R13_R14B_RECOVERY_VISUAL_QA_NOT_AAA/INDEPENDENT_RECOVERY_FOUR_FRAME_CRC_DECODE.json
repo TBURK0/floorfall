@@ -1,0 +1,61 @@
+{
+  "actual_receipt_sha256": "619e54a74930883b42301ad05f2f84a807914ec9b54b90843a9f498fd304c5f4",
+  "frames": {
+    "CANYON_STREET.png": {
+      "Pillow_full_decode": true,
+      "bytes": 2184658,
+      "crc_chunks": 283,
+      "decoded_rgb_sha256": "6c0db062cb2f1d78792d85c099c7e2cca201f08d1b16c1922f8dc54041c4d01d",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "7bd8d5c96f523eeedc7aa7eb4959faeaf0503bce06447d9ccadf07e2726f7033",
+      "mode": "RGB8",
+      "sha256": "eed6b018171eb545c537193f7e9e0b74dd37b537d60eb5ed2f83c91e422adf89"
+    },
+    "REAR_DISTRICT_FULLFIT_HIGH.png": {
+      "Pillow_full_decode": true,
+      "bytes": 1855407,
+      "crc_chunks": 243,
+      "decoded_rgb_sha256": "6101fd7c81a56820ea5dd0d515f1a57ce176e4a8968bb9ba02e6dc31bdf95f4e",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "4de35344d4f2bff570b25c36e27b3aacbb19ecce16391d1a445ce6ee551b3487",
+      "mode": "RGB8",
+      "sha256": "070772699e46d1b37dcfb06f25f53e71eff52d1efd8b1bb93136174aa41a3924"
+    },
+    "ROAD_DETAIL.png": {
+      "Pillow_full_decode": true,
+      "bytes": 2668692,
+      "crc_chunks": 342,
+      "decoded_rgb_sha256": "618abd87194bd3b09ff6fafd69f69e63ef04bc74c8bdc26773ca87782d63fac5",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "70c33831ff8884faee5ff4825b4d765c722b4bd8c84421718bf04dd5dca4b9df",
+      "mode": "RGB8",
+      "sha256": "e0e5d870f98a1952832989b12170a7c80aa87c284e4b1d2f3112c8840b52738f"
+    },
+    "STREET_EYE.png": {
+      "Pillow_full_decode": true,
+      "bytes": 2522459,
+      "crc_chunks": 324,
+      "decoded_rgb_sha256": "7da959c82ae2437cabfc61f1e72a1497cbca936f765a6c47c30fddfdf7d88abb",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "frame_receipt_sha256": "e70e8fe316fcc1624460771af86a15d34eb3871e4d89138a7f10e5ad8f57e152",
+      "mode": "RGB8",
+      "sha256": "6a95d3d2d0daa1ebe8a62d293c8a5a76a9329c32f9112c35f30efb9719ae77fb"
+    }
+  },
+  "model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "preflight_sha256": "a7a5fba50b648fb162f77705861e980f3509b391736548525ddc206eeb483591",
+  "scope": "All four new actual render PNGs independent full CRC and Pillow decode; natural0 actual receipt; no claim lost original PNG byte recovery or historical gate replay.",
+  "state": "INDEPENDENT_FOUR_FRAME_CRC_DECODE_ACTUAL_RECOVERY_NATURAL0_NOT_ART"
+}
