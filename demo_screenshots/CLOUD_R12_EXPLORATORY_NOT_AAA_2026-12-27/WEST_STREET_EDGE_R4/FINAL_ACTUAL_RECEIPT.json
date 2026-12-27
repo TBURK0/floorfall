@@ -1,0 +1,226 @@
+{
+  "actual_preflight_sha256": "3e7b49b14c23625b700d89835da6cb8c308abce4b837d6da4d8f2f68943816fc",
+  "all_old_graphs_preserved_two_explicit_material_clone_slot_bindings": true,
+  "dynamic_plan_sha256": "45c82da5e1b22937da3afbcb9606822aac560b62be068c4ef2adeadba486d1cd",
+  "exact_input_sha256": "1c886ae820e9ac36728bf497c497ee3c2d2dfa3d04b59246d4e00e9dda6d9731",
+  "frames": {
+    "WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2417108,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.2766197621822357,
+          0.39462292194366455,
+          15.883596420288086
+        ],
+        [
+          0.4819188416004181,
+          0.5029448866844177,
+          -0.7174960374832153,
+          -29.738353729248047
+        ],
+        [
+          -1.8561241432735187e-09,
+          0.8188574910163879,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 311,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 165.944447812999,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "exact matched Terminal current prior camera",
+      "sha256": "01ef2f055e7a1dc15620302eac9bea96ed437bd6201e7de6fe14c181888f303c"
+    },
+    "WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2630735,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 254.51837383100064,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "exact matched Terminal current prior camera",
+      "sha256": "5d816038c4e15f29fe3da27155b52dd1a48ae2091027f75c29e07aa85596d3ff"
+    },
+    "WEST_R4_WET_DETAIL_DOWNWARD.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "actual_existing_lens_first_geometry_mirror_path": {
+        "actual_geo_normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "direct_target_offscreen_fixed": true,
+        "eye_to_actual_old_road": [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.986833572387695,
+              -2.500443696975708,
+              -0.04999995231628418
+            ]
+          ]
+        ],
+        "normal_half_mm_reflected_to_existing_lens": [
+          [
+            "WestService_Lantern_Lens",
+            [
+              -13.483109474182129,
+              -0.14373207092285156,
+              2.4110000133514404
+            ]
+          ]
+        ]
+      },
+      "actual_mirror_target_projected_normalized_xyz": [
+        0.5000002384185791,
+        0.4999995231628418,
+        2.336864471435547
+      ],
+      "actual_same_verified_west_eye_5_support_and_headroom": [
+        [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.649999618530273,
+              -4.099999904632568,
+              -0.04999983310699463
+            ]
+          ]
+        ],
+        [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.869999885559082,
+              -4.320000171661377,
+              -0.04999983310699463
+            ]
+          ]
+        ],
+        [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.869999885559082,
+              -3.880000114440918,
+              -0.04999983310699463
+            ]
+          ]
+        ],
+        [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.430000305175781,
+              -4.320000171661377,
+              -0.04999995231628418
+            ]
+          ]
+        ],
+        [
+          [
+            "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+            [
+              -12.430000305175781,
+              -3.880000114440918,
+              -0.04999995231628418
+            ]
+          ]
+        ]
+      ],
+      "bytes": 3244905,
+      "camera_matrix": [
+        [
+          0.978539228439331,
+          -0.14725753664970398,
+          0.1441393494606018,
+          -12.649999618530273
+        ],
+        [
+          0.2060605138540268,
+          0.6992959380149841,
+          -0.6844883561134338,
+          -4.099999904632568
+        ],
+        [
+          3.835301853882811e-09,
+          0.6995001435279846,
+          0.7146324515342712,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 412,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 222.15194507399974,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "same_actual_world_optical_target": [
+        -12.986833572387695,
+        -2.500443696975708,
+        -0.05000000074505806
+      ],
+      "samples": 40,
+      "scope": "separate downward diagnostic from exact physically supported West eye, not matched view; actual reflection quality must be reviewed",
+      "sha256": "1cb4d2141e849f63e38e10835ae1f767552fc4d85cd80d7f3dfeb54b750fa699"
+    }
+  },
+  "new_model_bytes": 278278825,
+  "new_model_sha256": "b444cb618644823209bf203655184e1e4a1d8db99b4da3fe2f07f6cb9105246a",
+  "original_terminal_input_unchanged": true,
+  "scope": "Actual natural0, independent reopen and frame decode, harsh art review required. No AAA/native claim.",
+  "state": "ACTUAL_WEST_R4_STREET_EDGE_EDITABLE_AND_MATCHED_FRAMES_NOT_ART_NOT_NATIVE"
+}

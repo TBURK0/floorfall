@@ -1,0 +1,11 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)
+Read blend: "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/west/street_edge_R4_actual_binder/actual_1798344080516135966/WEST_R4_EDITABLE.blend"
+Traceback (most recent call last):
+  File "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/west/street_edge_R4_actual_binder/verify_reopened.py", line 17, in <module>
+    o=s.objects[n];assert objstate_no_material_slots(o)==q['target_raw_no_material_slots_digest']==pf['actual_original_target_no_slots_digests'][n] and objstate(o)==q['target_full_digest_after_clone']and len(o.data.materials)==1 and o.data.materials[0].name==q['new_material']and bpy.data.materials.get(q['original_material'])is not None
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'west/street_edge_R4_actual_binder/verify_reopened.py', exiting.
+
+Blender quit
