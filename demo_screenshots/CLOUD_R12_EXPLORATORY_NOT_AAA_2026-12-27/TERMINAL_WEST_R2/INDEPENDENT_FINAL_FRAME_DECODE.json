@@ -1,0 +1,33 @@
+{
+  "state": "INDEPENDENT_TERMINAL_R2_ACTUAL_NATURAL0_AND_TWO_FRAME_DECODE_NOT_ART",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "836aa96541c086ab015a575cb3d1dae3aba67f8983645f1469dd781f1ce32a17",
+  "model_sha256": "1c886ae820e9ac36728bf497c497ee3c2d2dfa3d04b59246d4e00e9dda6d9731",
+  "model_bytes": 277806815,
+  "frames": {
+    "TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "sha256": "bfc2e63b39ea2ef823cb01c8131d4ebf08a589eb468bb17ce72d69342471cccf",
+      "bytes": 2416193,
+      "crc_chunks": 311,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "Pillow_full_decode": true
+    },
+    "TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "sha256": "91fbae796ed6d376a0e303dfa6980dc2a4f474681cc9a4b5890b94f2279c6df6",
+      "bytes": 2628788,
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "Pillow_full_decode": true
+    }
+  },
+  "independent_art_review_sha256": "28e508edfde832ec3f33346882352087a2a1541c16e1ed28030b5bb916e3b758",
+  "self_critique_sha256": "c23340746f5132aebd9ce910adfe20d645714bdfa6e7174749f49b1bc4b5d209"
+}
