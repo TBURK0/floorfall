@@ -1,0 +1,181 @@
+{
+  "canonical_disk_unchanged": true,
+  "frames": {
+    "GATEWAY_R4_FAR_R2_SUPPORTED_PLAYER_EYE.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2731000,
+      "camera_matrix": [
+        [
+          0.9802485704421997,
+          -0.05216275155544281,
+          -0.19076627492904663,
+          -30.299999237060547
+        ],
+        [
+          -0.1977693736553192,
+          -0.25854602456092834,
+          -0.9455375075340271,
+          32.099998474121094
+        ],
+        [
+          -2.3552379602165274e-08,
+          0.964589536190033,
+          -0.26375555992126465,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 349,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 208.9785769350019,
+      "lens_mm": 24.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "exact matched preceding Far camera, no reframe",
+      "sha256": "bcac344121072233abee29be0f049e67263f8a4633faaf92a9adc3376074e974"
+    },
+    "GATEWAY_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2603167,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.2766197621822357,
+          0.3946228623390198,
+          15.883596420288086
+        ],
+        [
+          0.4819187819957733,
+          0.5029448866844177,
+          -0.7174960374832153,
+          -29.738353729248047
+        ],
+        [
+          9.910881004771e-09,
+          0.8188574910163879,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 334,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 159.3123743420001,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "exact matched preceding Far camera, no reframe",
+      "sha256": "f170133037d11b41ff6d52e4b23c3e3b42e01d6665068757ac08eefb3853e761"
+    },
+    "GATEWAY_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2631854,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 259.5947002239991,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "exact matched preceding Far camera, no reframe",
+      "sha256": "ba2a5997ff916124953e1ba67aa1948c69d7f1262696dbd450d7ef6120a504aa"
+    },
+    "GATEWAY_R4_SUPPORTED_UNDERPASS_EYE.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2686087,
+      "camera_matrix": [
+        [
+          0.9969250559806824,
+          -0.02151818573474884,
+          -0.07534847408533096,
+          -30.299999237060547
+        ],
+        [
+          -0.07836086302995682,
+          -0.27375930547714233,
+          -0.9586007595062256,
+          59.349998474121094
+        ],
+        [
+          3.383818114599535e-09,
+          0.9615575075149536,
+          -0.2746036946773529,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 344,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 250.1968504300021,
+      "lens_mm": 24.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "supplemental gateway player eye, five actual old source support/headroom witnesses",
+      "sha256": "03830c841b28b14d89290f53ca50ca93325d60c2004782fd3b63385c0b4cbca8"
+    }
+  },
+  "independent_reopen_receipt_sha256": "ac50059c3f760b1ad989bf0fa55723cdaaa0ad8bcbca83dfa05012d295cc820a",
+  "model_sha256": "f81a3ffaeddc0430e78b9da79e7ba8c3f872b43c5b34bff7520b4932edbe6cd2",
+  "render_generated_viewer_scope": {
+    "colorspace": "",
+    "dimensions": [
+      0,
+      0
+    ],
+    "kind": "non_file",
+    "source": "VIEWER"
+  },
+  "state": "ACTUAL_GATEWAY_R4_READ_ONLY_GENUINE_FOUR_FRAMES_NOT_ART"
+}
