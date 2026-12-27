@@ -1,0 +1,11 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)
+Read blend: "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/west/street_edge_R4_actual_binder/retention_recovery_V5_1798347318379633963/WEST_R4_EDITABLE.blend"
+Traceback (most recent call last):
+  File "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/west/street_edge_R4_actual_binder/verify_reopened.py", line 26, in <module>
+    i=bpy.data.images[n];assert i.source==v['source']and i.colorspace_settings.name==v['colorspace']
+      ~~~~~~~~~~~~~~~^^^
+KeyError: 'bpy_prop_collection[key]: key "Render Result" not found'
+
+Error: script failed, file: 'west/street_edge_R4_actual_binder/verify_reopened.py', exiting.
+
+Blender quit

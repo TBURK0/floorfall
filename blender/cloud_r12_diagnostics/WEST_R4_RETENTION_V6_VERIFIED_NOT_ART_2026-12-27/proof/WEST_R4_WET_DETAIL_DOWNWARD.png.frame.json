@@ -1,0 +1,131 @@
+{
+  "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+  "actual_existing_lens_first_geometry_mirror_path": {
+    "actual_geo_normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "direct_target_offscreen_fixed": true,
+    "eye_to_actual_old_road": [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.986833572387695,
+          -2.500443696975708,
+          -0.04999995231628418
+        ]
+      ]
+    ],
+    "normal_half_mm_reflected_to_existing_lens": [
+      [
+        "WestService_Lantern_Lens",
+        [
+          -13.483109474182129,
+          -0.14373207092285156,
+          2.4110000133514404
+        ]
+      ]
+    ]
+  },
+  "actual_mirror_target_projected_normalized_xyz": [
+    0.5000002384185791,
+    0.4999995231628418,
+    2.336864471435547
+  ],
+  "actual_same_verified_west_eye_5_support_and_headroom": [
+    [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.649999618530273,
+          -4.099999904632568,
+          -0.04999983310699463
+        ]
+      ]
+    ],
+    [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.869999885559082,
+          -4.320000171661377,
+          -0.04999983310699463
+        ]
+      ]
+    ],
+    [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.869999885559082,
+          -3.880000114440918,
+          -0.04999983310699463
+        ]
+      ]
+    ],
+    [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.430000305175781,
+          -4.320000171661377,
+          -0.04999995231628418
+        ]
+      ]
+    ],
+    [
+      [
+        "MB_Cross_street_and_walk__AS_5b4b84a1a81c47b46d49",
+        [
+          -12.430000305175781,
+          -3.880000114440918,
+          -0.04999995231628418
+        ]
+      ]
+    ]
+  ],
+  "bytes": 3244905,
+  "camera_matrix": [
+    [
+      0.978539228439331,
+      -0.14725753664970398,
+      0.1441393494606018,
+      -12.649999618530273
+    ],
+    [
+      0.2060605138540268,
+      0.6992959380149841,
+      -0.6844883561134338,
+      -4.099999904632568
+    ],
+    [
+      3.835301853882811e-09,
+      0.6995001435279846,
+      0.7146324515342712,
+      1.6200000047683716
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "crc_chunks": 412,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "elapsed_s": 222.15194507399974,
+  "lens_mm": 22.0,
+  "mode": "RGB8",
+  "same_actual_world_optical_target": [
+    -12.986833572387695,
+    -2.500443696975708,
+    -0.05000000074505806
+  ],
+  "samples": 40,
+  "scope": "separate downward diagnostic from exact physically supported West eye, not matched view; actual reflection quality must be reviewed",
+  "sha256": "1cb4d2141e849f63e38e10835ae1f767552fc4d85cd80d7f3dfeb54b750fa699"
+}

@@ -1,0 +1,261 @@
+{
+  "all_material_world_group_graphs_equal_exact_r4_preflight": true,
+  "all_object_digests_unchanged": 10048,
+  "candidate_model_sha256": "b444cb618644823209bf203655184e1e4a1d8db99b4da3fe2f07f6cb9105246a",
+  "diagnostic_sha256": "3dc815e66e166a1734061ff34a9068c96b9ed99ba22fc0cddf23802ca43158d2",
+  "duplicate_coordinate_empty_reused_only_exact_native_identity": {
+    "coordinate_state_exact": {
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "empty_display_size": 1.0,
+      "empty_display_type": "PLAIN_AXES",
+      "hide_render": true,
+      "hide_viewport": false,
+      "local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "properties": {
+        "cycles": {
+          "items": {},
+          "type": "IDPropertyGroup"
+        }
+      },
+      "rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "XYZ",
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "duplicate": "Shared world metric material origin.001",
+    "existing_exact": "Shared world metric material origin",
+    "existing_full_object_digest": "7996c340ce2d1dcf638dd3bdd217be19256fa4c0a020c6928b3521d1d379440b",
+    "native_node_refs": [
+      "Texture Coordinate"
+    ],
+    "normalized_native_full_object_digest": "78f31e7e301f4b873c259c23318b43cffc4f31429a9d34aad12ad22f8661fdcd"
+  },
+  "duplicate_images_reused_only_exact_native_identity": [
+    {
+      "duplicate": "asphalt_04_diff_2k.jpg.001",
+      "existing_exact": "asphalt_04_diff_2k.jpg",
+      "physical_identity": {
+        "bytes": 3999385,
+        "colorspace": "sRGB",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "kind": "external",
+        "resolved_absolute_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_diff_2k.jpg",
+        "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+        "source": "FILE"
+      }
+    },
+    {
+      "duplicate": "asphalt_04_nor_gl_2k.png.001",
+      "existing_exact": "asphalt_04_nor_gl_2k.png",
+      "physical_identity": {
+        "bytes": 23448987,
+        "colorspace": "Non-Color",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "kind": "external",
+        "resolved_absolute_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_nor_gl_2k.png",
+        "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+        "source": "FILE"
+      }
+    },
+    {
+      "duplicate": "asphalt_04_rough_2k.png.001",
+      "existing_exact": "asphalt_04_rough_2k.png",
+      "physical_identity": {
+        "bytes": 9926232,
+        "colorspace": "Non-Color",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "kind": "external",
+        "resolved_absolute_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_rough_2k.png",
+        "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+        "source": "FILE"
+      }
+    }
+  ],
+  "exact_image_count": 60,
+  "exact_terminal_source_model_sha256": "1c886ae820e9ac36728bf497c497ee3c2d2dfa3d04b59246d4e00e9dda6d9731",
+  "frames_are_original_actual_natural0_r4_not_rerendered": true,
+  "native_appended_custom_and_material_settings_unchanged_except_retention": {
+    "custom_properties": {
+      "cycles": {
+        "items": {},
+        "type": "IDPropertyGroup"
+      }
+    },
+    "settings": {
+      "blend_method": "'HASHED'",
+      "diffuse_color": "bpy.data.materials['MacroR4 default AS b4f5c70839dd'].diffuse_color",
+      "displacement_method": "'BUMP'",
+      "metallic": "0.0",
+      "roughness": "0.4000000059604645",
+      "surface_render_method": "'DITHERED'",
+      "use_backface_culling": "False",
+      "use_nodes": "True"
+    }
+  },
+  "native_material_append_no_manual_reconstruction": true,
+  "new_model_bytes": 277984666,
+  "new_model_sha256": "55eb47c7ba8d9796685e2b01b75ac7391e7f7f76a9e42b4327a93487ba6708d3",
+  "only_metadata_change": "use_fake_user=true; material has no object/node user; one retention pseudo-user",
+  "original_candidate_render_model_sha256": "b444cb618644823209bf203655184e1e4a1d8db99b4da3fe2f07f6cb9105246a",
+  "original_predecessor_graph_sha256": "e75692d76d927c8d0b32bf3489063c65cb9dac5b098dbffa049ae6e4ce67cb50",
+  "recovery_plan_sha256": "e993992ac71027da925bf8ff4706b8974e3d73505a219ce1d0e3b8d4dc03e34d",
+  "retained_canonical_graph_sha256": "e75692d76d927c8d0b32bf3489063c65cb9dac5b098dbffa049ae6e4ce67cb50",
+  "retained_material": "MacroR4 default AS b4f5c70839dd",
+  "state": "ACTUAL_WEST_R4_SOLE_ORIGINAL_MATERIAL_RETENTION_RECOVERY_NOT_RENDER_NOT_ART"
+}
