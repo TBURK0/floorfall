@@ -1,0 +1,97 @@
+{
+  "state": "E10_RAPID_INTERRUPTED_UNKNOWN_R16E_PROBE_PENDING_R14B_BAG_HELPER_SOURCE_ONLY_NOT_ART",
+  "archives": [
+    {
+      "name": "Floorfall_E10_R4_Rapid_16Sample_Technical_Preview_SOURCE_ONLY.zip",
+      "library_file_id": "libfile_fde3_f-9892cafa094081918d2876937a6d081e_654163283d6c8191a45ef971d8509c1b",
+      "bytes": 61187,
+      "sha256": "fb1a664039b9bff58edc6bde3837bebae6b36ea5e7da649955e5da28a730360a",
+      "git_blob_sha1": "5371542f44c021c6e3c43f4c13852ae20bd1f76e",
+      "members": [
+        {
+          "path": "e10/macro_rapid_16sample_street_visual_QA_R4_source/RECOVERY_RENDER_PLAN.json",
+          "bytes": 13385,
+          "sha256": "99dbc75d0c94e322ab1a04eb545ffc4a1c0d08736ae339eb636ee89c9b271f38"
+        },
+        {
+          "path": "e10/macro_rapid_16sample_street_visual_QA_R4_source/render_rapid.py",
+          "bytes": 11486,
+          "sha256": "f5ef229ec665fd66a37e3ebc0fa7c37fd845c5cacabcfbc8a2cb36e5d89e30a4"
+        },
+        {
+          "path": "e10/macro_recovery_current_visual_QA_R3_source/actual_1798371379754902488/RECOVERY_PREFLIGHT.json",
+          "bytes": 394743,
+          "sha256": "8fcec06e812074318163a8e67982ca45a8d148ce824b1ca7d775d24ff713d054"
+        }
+      ]
+    },
+    {
+      "name": "Floorfall_R14B_TwoBag_Material_Binder_SOURCE_ONLY.zip",
+      "library_file_id": "libfile_fde3_f-1dd20c8b09248191a1fa32999653c841_654163283d6c8191a45ef971d8509c1b",
+      "bytes": 9144,
+      "sha256": "ed4e50426734916ede7ce4259499a8a258be5393a8c4a6b248bfbb14509bb1af",
+      "git_blob_sha1": "8732f029bb3bf5f65fe84f46c4f91db7734e30b9",
+      "members": [
+        {
+          "path": "Floorfall_R14B_TwoBag_Material_Binder_SOURCE_ONLY.py",
+          "bytes": 13680,
+          "sha256": "32ddbc5589c73dc9c9f2e30c18e87d771317487b73e8e42762c9d4c6ba8ffb27"
+        },
+        {
+          "path": "Floorfall_R14B_TwoBag_Material_Binder_Notes.md",
+          "bytes": 4242,
+          "sha256": "2a8c3d72938b5c2d283d6ab14c3247a79c3899ef4b018f75e0e907ea2a7281b5"
+        },
+        {
+          "path": "Floorfall_R14B_TwoBag_Material_Binder_SourceProof.json",
+          "bytes": 908,
+          "sha256": "52c9335a048ec21cdf9fd9e8e1a1428752b17fab4308bb97db4112678c9aba38"
+        }
+      ]
+    },
+    {
+      "name": "Floorfall_R16E_Fresh13_Route_Exact19_Dynamic_SOURCE_ONLY.zip",
+      "library_file_id": "libfile_fde3_f-2f2158308aac8191a47d17f6ece4e09f_654163283d6c8191a45ef971d8509c1b",
+      "bytes": 11820,
+      "sha256": "b07ab2d17e71a5b587f4afbcd4aa6fbe0a6ff6494bf1f4753426f5a39c651bb5",
+      "git_blob_sha1": "a76cdac4f953b23c4d5a16f657d2b43de2b30434",
+      "members": [
+        {
+          "path": "README.md",
+          "bytes": 1335,
+          "sha256": "db1f250366515b3b228484e09c7d927410c40b8b351d95c8b1cf5de33d33a11f"
+        },
+        {
+          "path": "joint_plan.py",
+          "bytes": 3559,
+          "sha256": "9475dea99c5a86cab5d833f90fefe65a75aa7e5f5bcc07d28d6fe5e5cbcb2ce2"
+        },
+        {
+          "path": "FRESH_MEASURED_ROUTE_JOINT_PLAN.json",
+          "bytes": 2896,
+          "sha256": "f8760126757cb5560b6c875f5e5f877c5fb7b1b5b457bd646410a6da3f70030c"
+        },
+        {
+          "path": "route_probe.py",
+          "bytes": 11177,
+          "sha256": "55743dc01d6fd884f1bdbf9727358db934590699499bbaab891c9ceab5d4d6af"
+        },
+        {
+          "path": "prepare_dynamic.py",
+          "bytes": 2746,
+          "sha256": "0fa96577bd582cf7458a6a2f3601b25009e41978ffbe2ce9b095574dfe3c8b32"
+        },
+        {
+          "path": "SOURCE_SEAL.json",
+          "bytes": 561,
+          "sha256": "d15b52060f34b7a06a03c0d6360f5b25dfeab06dc34e85de813bc95866b675fa"
+        },
+        {
+          "path": "EXACT_CURRENT_ROUTE_PROBE_PLAN.json",
+          "bytes": 6892,
+          "sha256": "92be6d293d930c663781cd0df8b20a24290be4d6f54cfa81d748d8f70aa4d1b2"
+        }
+      ]
+    }
+  ]
+}
