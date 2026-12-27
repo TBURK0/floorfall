@@ -1,0 +1,46 @@
+{
+  "state": "SEALED_FAR_R1_NEAR_CAUSAL_MATERIAL_SOURCE_ONLY_NOT_ACTUAL",
+  "source_files": {
+    "west/far_material_hierarchy_R1_source/projection_probe.py": {
+      "sha256": "895d358b925a1c98d6d5f3d55e95b6e8bf2e3ae77f42d268e5a3f152b701ad1e",
+      "bytes": 5085
+    },
+    "west/far_material_hierarchy_R1_source/FAR_SOURCE_PROJECTION_RECEIPT.json": {
+      "sha256": "d27e64902290dda300663d64c6b9bf58cfaee61ef6aea7d7f04014ffed24f12f",
+      "bytes": 1267686
+    },
+    "west/far_material_hierarchy_R1_source/build_material_scope.py": {
+      "sha256": "78a873a9ff96212753ff2eec8083ec8cce3d5ebfd1b9f5f166077152ce95ce35",
+      "bytes": 12320
+    },
+    "west/far_material_hierarchy_R1_source/FAR_MATERIAL_SCOPE_PLAN.json": {
+      "sha256": "a0b0977895aaf9454c4b5e0e9dd50111c8093508a33b4f01c72133de0b27b33d",
+      "bytes": 742421
+    },
+    "west/far_material_hierarchy_R1_source/NOTES.md": {
+      "sha256": "ebbde3ef09c21c9469cf71aba50a52952244772712cc60cb1bf7d214ea87e3c5",
+      "bytes": 7534
+    }
+  },
+  "exact_inputs": {
+    "west/far_district_R2_source/FAR_DISTRICT_PLAN.json": "979e3360f6b9ebe63cbe284528c89a343f3d03de7f19bc7efb76847c5bfcb597",
+    "west/far_district_R2_source/FAR_DISTRICT_ARRAYS.npz": "3f53c69f6fcc8e897328e99842ba722e1cbd9f998131ca75c000ad35b2017e79",
+    "west/far_district_R2_source/FAR_DISTRICT_CHUNK_PLAN.json": "b29622840b32b4db16f6a5a78358004a54ea163eadf2b3382a23bc8abda8b88c",
+    "west/far_district_R2_source/FAR_DISTRICT_CHUNKS.npz": "d9c5709d05e33fa1b0f796a1a34eb852252ee23553175c48c8615f85ed327edc",
+    "west/far_district_R2_actual_binder_V2/actual_1798348029157647727/ACTUAL_PREFLIGHT.json": "dcbf69ea0713bfa95fea2798bc6980e6bb17a23beb570910bab4c411f886ee76",
+    "west/far_district_R2_actual_binder_V2/actual_1798348029157647727/FINAL_ACTUAL_RECEIPT.json": "976a1ec75e6b7fd545c4e951f7ce2530525f0b38b268dc2cd97ad7b28b564245",
+    "west/far_workshop_R3_source/MACRO_PLAN.json": "62485644cd59131d53fdf326163496172c734ae3faa1704935093c27a1640700",
+    "west/far_gateway_R3_envelope_source/GATEWAY_ENVELOPE_PLAN.json": "a273400ee1cc5b2e23f91a6709b31dfbb394df1b5d09b60f65b537b8a37d7d27",
+    "west/far_material_hierarchy_R1_source/FAR_SOURCE_PROJECTION_RECEIPT.json": "d27e64902290dda300663d64c6b9bf58cfaee61ef6aea7d7f04014ffed24f12f",
+    "materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_diff_2k.jpg": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+    "materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_nor_gl_2k.png": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+    "materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_rough_2k.png": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+    "materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_diff_2k.jpg": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+    "materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_nor_gl_2k.png": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+    "materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_rough_2k.png": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+    "materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+    "materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+    "materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+    "materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+  }
+}

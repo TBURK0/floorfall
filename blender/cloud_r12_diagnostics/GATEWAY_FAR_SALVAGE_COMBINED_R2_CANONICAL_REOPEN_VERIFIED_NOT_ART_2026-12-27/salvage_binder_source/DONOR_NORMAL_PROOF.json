@@ -1,0 +1,80 @@
+{
+  "state": "SOURCE_ONLY_NATIVE_SPLIT_NORMALS_EXACT_ROTATION",
+  "donor_glTF_sha256": "aa8e3e600b17f0dc39cb7c99ca37f9189ecd4e1012500c33688eeab01ce33de0",
+  "donor_binary_sha256": "7bfac5b9c39a058af347944b437f712718ec129ec883c16339179862cc155fe2",
+  "source_arrays_sha256": "f9da8994af9288c220ef088f52aed06d4446b29964a4364c5e9dd7842b79073a",
+  "normal_arrays_sha256": "a43d1a332162dcaf21052c0c3c9320330850268254f76d2a469ae7472e3ee6f9",
+  "proof": [
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.35085619626817877,
+      "name": "SalvageR1_WestShutter_TiedA",
+      "proper_rotation_det": 1.0,
+      "uniform_scale": 0.65,
+      "position_replay_max_abs_m": 1.9314305674811294e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.35076721818932727,
+      "name": "SalvageR1_WestShutter_TiedB",
+      "proper_rotation_det": 1.0,
+      "uniform_scale": 0.72,
+      "position_replay_max_abs_m": 1.9342267307820293e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.35094452404378873,
+      "name": "SalvageR1_EastShutter_TiedA",
+      "proper_rotation_det": 1.0000000000000002,
+      "uniform_scale": 0.71,
+      "position_replay_max_abs_m": 1.936595673157626e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.35055805676863605,
+      "name": "SalvageR1_EastShutter_TiedB",
+      "proper_rotation_det": 1.0,
+      "uniform_scale": 0.61,
+      "position_replay_max_abs_m": 1.9356298182060527e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.3507791274969825,
+      "name": "SalvageR1_Dogleg_TiedA",
+      "proper_rotation_det": 1.0,
+      "uniform_scale": 1.03,
+      "position_replay_max_abs_m": 3.876700489513496e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.3508583674487658,
+      "name": "SalvageR1_Terminal_TiedA",
+      "proper_rotation_det": 0.9999999999999999,
+      "uniform_scale": 0.84,
+      "position_replay_max_abs_m": 3.890286237151486e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    },
+    {
+      "native_corner_normals_opposed_to_geometric_face": 11,
+      "native_min_dot_geometric_face": -0.35120264123798167,
+      "name": "SalvageR1_Terminal_TiedB",
+      "proper_rotation_det": 0.9999999999999999,
+      "uniform_scale": 0.64,
+      "position_replay_max_abs_m": 3.820124561570992e-06,
+      "source_normals_count": 2482,
+      "split_loop_normals_count": 13446
+    }
+  ],
+  "scope": "Exact donor source normals proper rotation and normalize, actual Blender encoded split normal readback mandatory. No smooth-averaging replacement or actual claim."
+}

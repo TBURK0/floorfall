@@ -1,0 +1,1026 @@
+{
+  "state": "SOURCE_ONLY_NOT_ACTUAL",
+  "exact_gateway_manifest": "c0526e29ac5d0ae095c071a69188da0437a77c93004664cb23cd9dfa49a72d25",
+  "parts": {
+    "SalvageR1_WestShutter_TiedA": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -33.38325119018555,
+          60.846275329589844,
+          0.18000000715255737
+        ],
+        [
+          -33.05674743652344,
+          61.15372848510742,
+          0.5537496209144592
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "WestPlant_Slab_0p18"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_WestShutter_TiedB": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -33.41795349121094,
+          61.39354705810547,
+          0.18000000715255737
+        ],
+        [
+          -33.042049407958984,
+          61.72645568847656,
+          0.5939995646476746
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "WestPlant_Slab_0p18"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_WestShutter_TornSkin": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -33.380001068115234,
+          62.56999969482422,
+          0.18000000715255737
+        ],
+        [
+          -33.119998931884766,
+          63.25,
+          0.9700000286102295
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.03366074896372003,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "WestPlant_Slab_0p18"
+      ]
+    },
+    "SalvageR1_WestShutter_TornSkinFoot": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -33.40999984741211,
+          62.53000259399414,
+          0.18000000715255737
+        ],
+        [
+          -33.28000259399414,
+          63.28000259399414,
+          0.22500000894069672
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.004387407477196348,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "WestPlant_Slab_0p18",
+        "WestShutter_TornSkin"
+      ]
+    },
+    "SalvageR1_EastShutter_TiedA": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -27.567174911499023,
+          58.84544372558594,
+          0.18000000715255737
+        ],
+        [
+          -27.192825317382812,
+          59.174556732177734,
+          0.5882495641708374
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "EastExchange_Slab_0p18"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_EastShutter_TiedB": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -27.524354934692383,
+          59.451961517333984,
+          0.18000000715255737
+        ],
+        [
+          -27.21564483642578,
+          59.7280387878418,
+          0.5307496190071106
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "EastExchange_Slab_0p18"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_Dogleg_CrateA_Base": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -36.75,
+          66.45999908447266,
+          0.0
+        ],
+        [
+          -35.90999984741211,
+          67.05999755859375,
+          0.07000000029802322
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.03527991683719852,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Post00": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -36.75,
+          66.45999908447266,
+          0.07000000029802322
+        ],
+        [
+          -36.68000030517578,
+          66.52999877929688,
+          0.6100000143051147
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0026459769973306013,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Post01": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -36.75,
+          66.98999786376953,
+          0.07000000029802322
+        ],
+        [
+          -36.68000030517578,
+          67.05999755859375,
+          0.4147999882698059
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0016895052096271475,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Post10": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.97999954223633,
+          66.45999908447266,
+          0.07000000029802322
+        ],
+        [
+          -35.90999984741211,
+          66.52999877929688,
+          0.6100000143051147
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0026459769974063927,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Post11": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.97999954223633,
+          66.98999786376953,
+          0.07000000029802322
+        ],
+        [
+          -35.90999984741211,
+          67.05999755859375,
+          0.6100000143051147
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.002645976997481888,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Rail0_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -36.68000030517578,
+          66.45999908447266,
+          0.10000000149011612
+        ],
+        [
+          -35.97999954223633,
+          66.5199966430664,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.00272989210413499,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Rail0_1": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -36.68000030517578,
+          67.0,
+          0.10000000149011612
+        ],
+        [
+          -35.97999954223633,
+          67.05999755859375,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.00272989210413499,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_End0_0": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -36.75,
+          66.52999877929688,
+          0.10000000149011612
+        ],
+        [
+          -36.689998626708984,
+          66.98999786376953,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.001794037630604613,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_End0_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.970001220703125,
+          66.52999877929688,
+          0.10000000149011612
+        ],
+        [
+          -35.90999984741211,
+          66.98999786376953,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0017940376306046872,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Rail1_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -36.68000030517578,
+          66.45999908447266,
+          0.25999999046325684
+        ],
+        [
+          -35.97999954223633,
+          66.5199966430664,
+          0.32499998807907104
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0027298917912190745,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Rail1_1": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -36.68000030517578,
+          67.0,
+          0.25999999046325684
+        ],
+        [
+          -35.97999954223633,
+          67.05999755859375,
+          0.32499998807907104
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0027298917912190745,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_End1_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.970001220703125,
+          66.52999877929688,
+          0.25999999046325684
+        ],
+        [
+          -35.90999984741211,
+          66.98999786376953,
+          0.32499998807907104
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0017940374249577988,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_Rail2_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -36.68000030517578,
+          66.45999908447266,
+          0.41999998688697815
+        ],
+        [
+          -35.97999954223633,
+          66.5199966430664,
+          0.48500001430511475
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0027298930428836243,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_End2_0": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -36.75,
+          66.52999877929688,
+          0.41999998688697815
+        ],
+        [
+          -36.689998626708984,
+          66.98999786376953,
+          0.48500001430511475
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0017940382475160426,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateA_End2_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.970001220703125,
+          66.52999877929688,
+          0.41999998688697815
+        ],
+        [
+          -35.90999984741211,
+          66.98999786376953,
+          0.48500001430511475
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0017940382475255163,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateA_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Base": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.7400016784668,
+          66.73999786376953,
+          0.0
+        ],
+        [
+          -35.02000045776367,
+          67.26000213623047,
+          0.07000000029802322
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.02620825987757806,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Post00": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.7400016784668,
+          66.73999786376953,
+          0.07000000029802322
+        ],
+        [
+          -35.66999816894531,
+          66.80999755859375,
+          0.4399999976158142
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0018130829789992549,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Post01": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.7400016784668,
+          67.18999481201172,
+          0.07000000029802322
+        ],
+        [
+          -35.66999816894531,
+          67.26000213623047,
+          0.4399999976158142
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0018132805902341491,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Post10": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.09000015258789,
+          66.73999786376953,
+          0.07000000029802322
+        ],
+        [
+          -35.02000045776367,
+          66.80999755859375,
+          0.4399999976158142
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.001812984178771145,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Post11": {
+      "role": "rust_frame",
+      "bounds": [
+        [
+          -35.09000015258789,
+          67.18999481201172,
+          0.07000000029802322
+        ],
+        [
+          -35.02000045776367,
+          67.26000213623047,
+          0.4399999976158142
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0018131817792651865,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail0_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          66.73999786376953,
+          0.10000000149011612
+        ],
+        [
+          -35.09000015258789,
+          66.79999542236328,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022619003993940012,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail0_1": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          67.19999694824219,
+          0.10000000149011612
+        ],
+        [
+          -35.09000015258789,
+          67.26000213623047,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022621880266073813,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End0_0": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.7400016784668,
+          66.80999755859375,
+          0.10000000149011612
+        ],
+        [
+          -35.68000030517578,
+          67.18999481201172,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0014820233238883596,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End0_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.08000183105469,
+          66.80999755859375,
+          0.10000000149011612
+        ],
+        [
+          -35.02000045776367,
+          67.18999481201172,
+          0.16500000655651093
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0014820233238789597,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail1_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          66.73999786376953,
+          0.20333333313465118
+        ],
+        [
+          -35.09000015258789,
+          66.79999542236328,
+          0.2683333456516266
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022619006586701573,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail1_1": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          67.19999694824219,
+          0.20333333313465118
+        ],
+        [
+          -35.09000015258789,
+          67.26000213623047,
+          0.2683333456516266
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022621882859056677,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End1_0": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.7400016784668,
+          66.80999755859375,
+          0.20333333313465118
+        ],
+        [
+          -35.68000030517578,
+          67.18999481201172,
+          0.2683333456516266
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.001482023493755184,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End1_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.08000183105469,
+          66.80999755859375,
+          0.20333333313465118
+        ],
+        [
+          -35.02000045776367,
+          67.18999481201172,
+          0.2683333456516266
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0014820234937646577,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail2_0": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          66.73999786376953,
+          0.30666667222976685
+        ],
+        [
+          -35.09000015258789,
+          66.79999542236328,
+          0.37166666984558105
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022619001401362007,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_Rail2_1": {
+      "role": "sheet_worn",
+      "bounds": [
+        [
+          -35.66999816894531,
+          67.19999694824219,
+          0.30666667222976685
+        ],
+        [
+          -35.09000015258789,
+          67.26000213623047,
+          0.37166666984558105
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0022621877673089466,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End2_0": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.7400016784668,
+          66.80999755859375,
+          0.30666667222976685
+        ],
+        [
+          -35.68000030517578,
+          67.18999481201172,
+          0.37166666984558105
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0014820231540026245,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_CrateB_End2_1": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.08000183105469,
+          66.80999755859375,
+          0.30666667222976685
+        ],
+        [
+          -35.02000045776367,
+          67.18999481201172,
+          0.37166666984558105
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.0014820231540120983,
+      "physical_metric_UV_error_m": 0.0,
+      "declared_root_ids": [
+        "Dogleg_CrateB_Base"
+      ]
+    },
+    "SalvageR1_Dogleg_TiedA": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -36.60783386230469,
+          67.28152465820312,
+          0.0
+        ],
+        [
+          -36.132164001464844,
+          67.79846954345703,
+          0.5922493934631348
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_Terminal_TiedA": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -36.333518981933594,
+          69.62965393066406,
+          0.0
+        ],
+        [
+          -35.92647933959961,
+          70.03034210205078,
+          0.4829994738101959
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "Site_Parcel_WestNorth"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_Terminal_TiedB": {
+      "role": "trashbag_cc0",
+      "bounds": [
+        [
+          -36.77344512939453,
+          69.45254516601562,
+          0.0
+        ],
+        [
+          -36.44655227661133,
+          69.74745178222656,
+          0.3679996132850647
+        ]
+      ],
+      "triangles": 4482,
+      "declared_root_ids": [
+        "Site_Parcel_WestNorth"
+      ],
+      "donor_native_UV": true,
+      "ground_contact": "exact minimum z; contact vertex only, no claim watertight or broad physical seat"
+    },
+    "SalvageR1_Terminal_WastePanel": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.720001220703125,
+          69.51000213623047,
+          0.0
+        ],
+        [
+          -35.310001373291016,
+          69.93000030517578,
+          0.9399999976158142
+        ]
+      ],
+      "triangles": 12,
+      "volume_m3": 0.026199473269480578,
+      "physical_metric_UV_error_m": 1.1920928955078125e-07,
+      "declared_root_ids": [
+        "Site_Parcel_WestNorth"
+      ]
+    },
+    "SalvageR1_Dogleg_Moss0": {
+      "role": "moss_dark",
+      "bounds": [
+        [
+          -36.630001068115234,
+          68.11000061035156,
+          0.0
+        ],
+        [
+          -36.54499816894531,
+          68.22000122070312,
+          0.02800000086426735
+        ]
+      ],
+      "triangles": 8,
+      "volume_m3": 0.00012138593396807118,
+      "physical_metric_UV_error_m": 7.450580596923828e-09,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_Moss1": {
+      "role": "moss_dark",
+      "bounds": [
+        [
+          -36.494998931884766,
+          68.1500015258789,
+          0.0
+        ],
+        [
+          -36.40999984741211,
+          68.26000213623047,
+          0.02800000086426735
+        ]
+      ],
+      "triangles": 8,
+      "volume_m3": 0.00012138096710911002,
+      "physical_metric_UV_error_m": 7.450580596923828e-09,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_Moss2": {
+      "role": "moss_dark",
+      "bounds": [
+        [
+          -36.36000061035156,
+          68.11000061035156,
+          0.0
+        ],
+        [
+          -36.275001525878906,
+          68.22000122070312,
+          0.02800000086426735
+        ]
+      ],
+      "triangles": 8,
+      "volume_m3": 0.0001213800593034368,
+      "physical_metric_UV_error_m": 7.450580596923828e-09,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_Moss3": {
+      "role": "moss_dark",
+      "bounds": [
+        [
+          -36.224998474121094,
+          68.1500015258789,
+          0.0
+        ],
+        [
+          -36.13999938964844,
+          68.26000213623047,
+          0.02800000086426735
+        ]
+      ],
+      "triangles": 8,
+      "volume_m3": 0.00012138096710910078,
+      "physical_metric_UV_error_m": 7.450580596923828e-09,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_Moss4": {
+      "role": "moss_dark",
+      "bounds": [
+        [
+          -36.09000015258789,
+          68.11000061035156,
+          0.0
+        ],
+        [
+          -36.005001068115234,
+          68.22000122070312,
+          0.02800000086426735
+        ]
+      ],
+      "triangles": 8,
+      "volume_m3": 0.0001213800593034368,
+      "physical_metric_UV_error_m": 7.450580596923828e-09,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    },
+    "SalvageR1_Dogleg_RolledDuct": {
+      "role": "sheet_rust",
+      "bounds": [
+        [
+          -35.566650390625,
+          67.6199951171875,
+          0.0
+        ],
+        [
+          -35.09334945678711,
+          68.25,
+          0.4733036458492279
+        ]
+      ],
+      "triangles": 96,
+      "declared_root_ids": [
+        "Site_Parcel_WestDogleg"
+      ]
+    }
+  },
+  "source_donor": {
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/trashbag.bin": "7bfac5b9c39a058af347944b437f712718ec129ec883c16339179862cc155fe2",
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/trashbag_2k.gltf": "aa8e3e600b17f0dc39cb7c99ca37f9189ecd4e1012500c33688eeab01ce33de0",
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_arm_2k.jpg": "2a8274fd1f48ec230a5a7125c9840073b983c70bdc6cc90b456d9c68f27023bf",
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_diff_2k.jpg": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_nor_gl_2k.jpg": "7d7893ef3143770e9da25c80debccf6ea6ad913be78beef5df9c861bb94afa85",
+    "materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_diff_02_2k.jpg": "1b998a111e0365f469c993a6f5695d012f4e5574978266748e2394c405ab20c3"
+  },
+  "source_donor_edge_counts": {
+    "2": 6723
+  },
+  "arrays_sha": "f9da8994af9288c220ef088f52aed06d4446b29964a4364c5e9dd7842b79073a",
+  "scope": "Unmodified official CC0 bag position/index/UV donor with rigid placement/uniform scale, source clusters in actual planned recesses and parcel geometry. No current actual placement or approval."
+}

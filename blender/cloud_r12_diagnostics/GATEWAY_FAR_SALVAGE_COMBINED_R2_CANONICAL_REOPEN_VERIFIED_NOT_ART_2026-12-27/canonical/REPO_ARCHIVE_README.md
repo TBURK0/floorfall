@@ -1,0 +1,6 @@
+# Gateway combined Far+Salvage R2 technical canonical foundation
+Exact independently reopened editable Blender model b274267b. Reassemble ordered raw model parts from canonical/REPO_PARTS_MANIFEST.json and verify SHA-256. Large source and proof files have raw parts with exact order, sizes and hashes in canonical/REPO_PROOF_FILES_MANIFEST.json. README/model and proof manifests are archive navigation, not original scene receipts.
+- Canonical save and independent reopen natural0; 10211 old objects, 48 grounded salvage meshes, 31930 source triangles, 7 actual native donor bag normals, 61 exact image maps. Far exact 6 chunks/268 faces/126 source components, 9 graph clones, 354 protected endpoints. Prior 35 frontage graph/native user roles exact. Old geometry/routes/optics preserved; no art or runtime admission.
+- Original R1 pre-edit HOLD natural19 preserved. R2 narrow exact native polygon material scope correction, no waiver.
+- New two external CC0 Poly Haven raw map roles and original supplier receipts/mesh source included under donor_source; other prior dependencies remain in previous archives and exact input pins.
+- Render source is prepared only, NO genuine current combined screenshots yet. No render/AAA/native approval. Prior de-striping visual rejection and transient post-render HOLD remain separate, not a claim this model is visually verified.
