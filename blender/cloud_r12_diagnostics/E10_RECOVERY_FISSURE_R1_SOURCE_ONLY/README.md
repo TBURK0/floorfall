@@ -1,0 +1,2 @@
+# Source-only explicit E10 recovery fissure revision
+The original scene and its old mask SHA are preserved in the prior archive. Cloud reset lost one externally referenced 4K fissure image; this newly authored physically support-checked replacement is not identical. All other 31 image datablocks are exact verified raw CC0 maps. ZIP SHA256 a882cebe4f2330425693848dfedaaf1f3d202ecb181656c27278e6239ae32a2f (795459 bytes). Actual recovery save/reopen and render pending. No art approval.
