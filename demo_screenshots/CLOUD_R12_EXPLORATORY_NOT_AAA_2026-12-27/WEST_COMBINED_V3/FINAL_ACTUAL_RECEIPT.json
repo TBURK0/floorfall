@@ -1,0 +1,96 @@
+{
+  "actual_preflight_sha256": "692c1a9bb9df53d804af929d01400280c91937f19db7a8d7302698dfc317273c",
+  "all_old_raw_and_regional_geometry_preserved": true,
+  "dynamic_plan_sha256": "d3fbd627b375b88cd6817001bdcc371f7e7bcffaf71f55fc39aca1120d498834",
+  "exact_input_sha256": "6981d58707e09071e871ee6b7512801381fa98a19cc956423c890ec0b1d54532",
+  "frames": {
+    "WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2424085,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.2766197919845581,
+          0.39462292194366455,
+          15.883596420288086
+        ],
+        [
+          0.4819188416004181,
+          0.5029449462890625,
+          -0.7174960374832153,
+          -29.738353729248047
+        ],
+        [
+          -1.517808101425544e-08,
+          0.8188575506210327,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 312,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 146.1503565739995,
+      "exact_current_north_matched_camera": true,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "1bddff1784ef3e857bc6564b763710019eb957f5f38e0d7b9c8e249073ed1d70"
+    },
+    "WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2637624,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 338,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 272.74499768699934,
+      "exact_current_north_matched_camera": true,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "ab4ee0356bcb082c9874a322ecac5dd2ead63b5495064b0e1343152044b68570"
+    }
+  },
+  "new_model_bytes": 277751743,
+  "new_model_sha256": "06549dba63aa105c8d30917a3e56e4c0761e463e83ff4cb6a07c346ad24b8506",
+  "original_file_unchanged": true,
+  "scope": "Natural0, independently reopened model/exact bytes, actual PNGs and harsh independent review required. No AAA/native claim.",
+  "state": "ACTUAL_WEST_R2_R3_EDITABLE_AND_OFFICIAL_FRAMES_NOT_ART_NOT_NATIVE",
+  "temporary_cameras_removed": true
+}
