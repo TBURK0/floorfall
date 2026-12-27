@@ -1,0 +1,30 @@
+{
+  "scope": "Old undenoised 40 samples vs new OIDN 40 samples plus one new fissure, no exact texture or isolated effect claim. Blur is diagnostic only.",
+  "regions": {
+    "full": {
+      "mean_raw_abs_RGB8": 7.034839153289795,
+      "mean_blurred3px_abs_RGB8": 0.8584883213043213,
+      "pixel_any_channel_gt20_fraction": 0.07507089120370371
+    },
+    "near_shutter": {
+      "mean_raw_abs_RGB8": 10.824317932128906,
+      "mean_blurred3px_abs_RGB8": 1.4779598712921143,
+      "pixel_any_channel_gt20_fraction": 0.18382352941176472
+    },
+    "far_terminal": {
+      "mean_raw_abs_RGB8": 13.539039611816406,
+      "mean_blurred3px_abs_RGB8": 2.180300712585449,
+      "pixel_any_channel_gt20_fraction": 0.27670426065162906
+    },
+    "road": {
+      "mean_raw_abs_RGB8": 8.982048988342285,
+      "mean_blurred3px_abs_RGB8": 0.9063654541969299,
+      "pixel_any_channel_gt20_fraction": 0.0907075873827792
+    },
+    "near_water": {
+      "mean_raw_abs_RGB8": 10.096813201904297,
+      "mean_blurred3px_abs_RGB8": 1.3274725675582886,
+      "pixel_any_channel_gt20_fraction": 0.1341025641025641
+    }
+  }
+}
