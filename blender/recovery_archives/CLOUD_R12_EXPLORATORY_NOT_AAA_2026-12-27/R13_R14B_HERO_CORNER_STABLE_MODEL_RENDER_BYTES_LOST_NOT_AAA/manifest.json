@@ -1,0 +1,82 @@
+{
+  "state": "STABLE_EDITABLE_MODEL_AND_RENDER_SOURCE_RECOVERED_EXACT_NOT_ART_RENDER_BYTES_LOST",
+  "archives": [
+    {
+      "file": "Floorfall_R13_R14B_Four_Matched_View_Render_Source.zip",
+      "size": 39574,
+      "sha256": "38243381d1b4d5175bfdc0924e0bde277701a0a977be70789a1fd524998c5eb5",
+      "chunks": [
+        {
+          "offset": 0,
+          "size": 39574,
+          "sha256": "38243381d1b4d5175bfdc0924e0bde277701a0a977be70789a1fd524998c5eb5",
+          "git_sha": "2b8d93938eeb3898101c863ba9c0a4afa1433693",
+          "path": "blender/recovery_archives/CLOUD_R12_EXPLORATORY_NOT_AAA_2026-12-27/R13_R14B_HERO_CORNER_STABLE_MODEL_RENDER_BYTES_LOST_NOT_AAA/Floorfall_R13_R14B_Four_Matched_View_Render_Source.zip"
+        }
+      ]
+    },
+    {
+      "file": "Floorfall_R13_R14B_R3_Canonical_Actual_Stable_Reopened_NOT_ART.zip",
+      "size": 7085422,
+      "sha256": "6361a79e597482729fb1f02e1a5d4f206e4e05395778890ba05e32456fba0cbb",
+      "chunks": [
+        {
+          "offset": 0,
+          "size": 3000000,
+          "sha256": "c7b0d080772459c8bc947059528fc3dec10d292a09b0977d44f9b405fe5efd43",
+          "git_sha": "c0111794a15b6ac027ad9cbb92e1da699f1ea6ab",
+          "path": "blender/recovery_archives/CLOUD_R12_EXPLORATORY_NOT_AAA_2026-12-27/R13_R14B_HERO_CORNER_STABLE_MODEL_RENDER_BYTES_LOST_NOT_AAA/Floorfall_R13_R14B_R3_Canonical_Actual_Stable_Reopened_NOT_ART.zip.part01"
+        },
+        {
+          "offset": 3000000,
+          "size": 3000000,
+          "sha256": "f8eb65657284c8a8893b20ecda05f58c39aebcc1cb65e0481a7d71d7b66b8a9a",
+          "git_sha": "886fe90f23ff21e286dcccc38504ca8a34bde30c",
+          "path": "blender/recovery_archives/CLOUD_R12_EXPLORATORY_NOT_AAA_2026-12-27/R13_R14B_HERO_CORNER_STABLE_MODEL_RENDER_BYTES_LOST_NOT_AAA/Floorfall_R13_R14B_R3_Canonical_Actual_Stable_Reopened_NOT_ART.zip.part02"
+        },
+        {
+          "offset": 6000000,
+          "size": 1085422,
+          "sha256": "7275ec3abe6d84e2e0c7040b53f574fc63df9477cb52f797c0488b60f604d77e",
+          "git_sha": "f365d177b54b494b885fd97efb5be3798028fa29",
+          "path": "blender/recovery_archives/CLOUD_R12_EXPLORATORY_NOT_AAA_2026-12-27/R13_R14B_HERO_CORNER_STABLE_MODEL_RENDER_BYTES_LOST_NOT_AAA/Floorfall_R13_R14B_R3_Canonical_Actual_Stable_Reopened_NOT_ART.zip.part03"
+        }
+      ]
+    }
+  ],
+  "canonical_model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "canonical_actual_save_receipt_sha256": "0bf4fbf23fbc21765af968ac3b5561cfcca51248c97a080544aa61bbe5890f70",
+  "independent_reopen_receipt_sha256": "690bc80bb946c9c374f0ef18cd4bd5023753e7894f0bcfcb20679fd4b74ee935",
+  "reported_prior_actual_render": {
+    "natural_exit": 0,
+    "actual_receipt_sha256": "b0799145f2418df7713b32582dd2a87c08366e56177ce32b8bda25de819a91f3",
+    "independent_receipt_sha256": "935e61d0b51346eb1b348a24f3d55c3acacf3aaebbfc31f49c2122518c3b6fdf",
+    "preflight_sha256": "a602681c88c846ae2e238a00efadbaaec604097c1dfc0d4280bdb7327874ec30",
+    "artifact_status": "Bytes lost during cloud reset before archival. Prior tool-observed hash metadata is not a durable copy or new verification; no screenshot attachment.",
+    "frames": {
+      "STREET_EYE": {
+        "sha256": "d33638276d501495c7abf0ac928292d96b5ac7bd0439ec1e690603b027422c6c",
+        "size": 2522459,
+        "crc_chunks": 324
+      },
+      "CANYON_STREET": {
+        "sha256": "b0bae757cf0d9975ee5313424ad0b0e3ee346fa07201e1244b22d64c96c1675c",
+        "size": 2184630,
+        "crc_chunks": 283
+      },
+      "ROAD_DETAIL": {
+        "sha256": "25ff32f3eaaf4659424554f424a52b06afa134ec12d59e420812c98f930ea8e5",
+        "size": 2668692,
+        "crc_chunks": 342
+      },
+      "REAR_DISTRICT_FULLFIT_HIGH": {
+        "sha256": "6f687d850d557ec8f6c527ea21ba59b72cbb943acf7754aa864caed0efe8cb2a",
+        "size": 1855407,
+        "crc_chunks": 243
+      }
+    }
+  },
+  "no_AAA": true,
+  "no_native": true,
+  "independent_complete_art_review": "not completed before reset"
+}
