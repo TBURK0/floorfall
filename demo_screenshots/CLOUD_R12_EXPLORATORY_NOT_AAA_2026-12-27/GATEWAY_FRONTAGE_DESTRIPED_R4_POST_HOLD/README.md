@@ -1,0 +1,3 @@
+# Gateway frontal material correction — visual REJECT / render-post HOLD
+
+Four genuine matched 1920px renders were written and decoded exactly. The separate no-save render process stopped with natural exit 19 at the post-render transient Render Result viewer predicate. There is no final in-memory post-state receipt; both original and corrected disk models are unchanged and the corrected model previously passed canonical save and independent reopen. Provisional independent art score **40/70 REJECT**, up from 39; concrete repetitive striping reduced in targeted areas, but larger city quality unchanged. Treat images as review evidence only, not a completed technical render or AAA.
