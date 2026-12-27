@@ -1,0 +1,161 @@
+{
+  "state": "R16D_ACTUAL_NATIVE_HISTORICAL_SWEEP_HOLD_R16E_EXPERIMENTAL_SOURCE_ONLY_NOT_ART",
+  "archives": [
+    {
+      "name": "Floorfall_R16D_Actual_Native_Receiver_Extraction_Historical_Sweep_HOLD.zip",
+      "bytes": 1046844,
+      "sha256": "e0a400f6039c945da830b68cb7ca89032d0486bc2cebbdd167228b99acc8742d",
+      "git_blob_sha1": "76aa075e133edb9e2e8a318b16d339c55386b7a7",
+      "archive_members": [
+        {
+          "path": "actual_1798370654029704960/ACTUAL_NATIVE_CAMERA_FIRST_HIT_GRID.json",
+          "bytes": 4038712,
+          "sha256": "15e2bc3a791978776601a1783b1918fcc4d37bb76a9bb9568c23dae655d12b9d"
+        },
+        {
+          "path": "actual_1798370654029704960/ACTUAL_NATIVE_GEOMETRY_INVENTORY.json",
+          "bytes": 4368375,
+          "sha256": "ef9f62307a2abb73cf4c72f062615f6e0592b82b42cc8b6c72aea3d02b1e6488"
+        },
+        {
+          "path": "actual_1798370654029704960/ACTUAL_NATIVE_IMAGE_AND_GRAPH_PROJECTION.json",
+          "bytes": 1005606,
+          "sha256": "5e855b7b7c94c9b440d87dc1057c569cede9f0fae19f0003f963efb045695a1e"
+        },
+        {
+          "path": "actual_1798370654029704960/ACTUAL_NATIVE_LIGHT_SCOPE.json",
+          "bytes": 3193,
+          "sha256": "73aaa53828e2b429fcafa25ce793d83e4153e1cfb2190aa068ccd5c2f75b913f"
+        },
+        {
+          "path": "actual_1798370654029704960/ACTUAL_NATIVE_RECEIVER_AND_BROAD_ARRAYS.npz",
+          "bytes": 75660,
+          "sha256": "7e71a94574cb1d7eb95d1f611b6e3c7cf0eb72d7671922988b2cb673a32f52eb"
+        },
+        {
+          "path": "actual_1798370654029704960/ACTUAL_R16D_NATIVE_RECEIVER_READONLY_HOLD.json",
+          "bytes": 17501,
+          "sha256": "3b912ae60533fe85bc317fc3f4de54288f8bc177317a77eb801b1752c724510f"
+        },
+        {
+          "path": "actual_1798370654029704960/HISTORICAL_RETAINED_ROUTE_INVENTORY_HOLD.json",
+          "bytes": 6571,
+          "sha256": "139ac7792234b8444e3fb27ce63f5691e121d5fc29499095fd49f6b9d6a42290"
+        },
+        {
+          "path": "diagnostics_1798370654029704960/FRESH_GUARD.json",
+          "bytes": 175,
+          "sha256": "2a6dea916f9291fa7451e66b9ffcbfb2da6d2bd443a7a7213bdb9839fa10a4d5"
+        },
+        {
+          "path": "diagnostics_1798370654029704960/actual.log",
+          "bytes": 479,
+          "sha256": "3d94eb82a9d4112a35e469e87b0d80ba39c716224bfaa8c10d3e7270c8cfec8c"
+        },
+        {
+          "path": "diagnostics_1798370654029704960/natural_exit.txt",
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        {
+          "path": "diagnostics_1798370654029704960/pid.txt",
+          "bytes": 2,
+          "sha256": "06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7"
+        },
+        {
+          "path": "actual_extract.py",
+          "bytes": 21157,
+          "sha256": "b2ebad92e147280753ef992dfd31c9b62de56e613d8668f0959cb353ff916b0c"
+        },
+        {
+          "path": "prepare.py",
+          "bytes": 1683,
+          "sha256": "6e4912562b17684c99f289fba11d09ce9c0c505dde6da95b84603fa87cc6d241"
+        },
+        {
+          "path": "README.md",
+          "bytes": 1362,
+          "sha256": "6e331f890d61f904dec5e77a2e17b0df103111970110413787e625baa23213f3"
+        },
+        {
+          "path": "PURE_RECEIPT_SCOPE_TEST.json",
+          "bytes": 542,
+          "sha256": "ff4b57e31fe6936c82995dd4cb92046df2b6eb4c1806301922aee89e365f91c5"
+        },
+        {
+          "path": "EXACT_EXTRACT_PLAN.json",
+          "bytes": 12330,
+          "sha256": "05fd06dd3e8c86f5ec24896f282554c3fc64dc0e1ea6c6caf3425575294abbd5"
+        },
+        {
+          "path": "SOURCE_SEAL.json",
+          "bytes": 556,
+          "sha256": "29a89dffa9c0774369f072ea20ef4d2b807140cd003b1794a602ee729c51e92c"
+        },
+        {
+          "path": "ACTUAL_ARCHIVE_MANIFEST.json",
+          "bytes": 3189,
+          "sha256": "d3b1b0c525abadb04bbcc77b3d4dfffac6e73ffffa68c565bde9aa98777be9b8"
+        }
+      ]
+    },
+    {
+      "name": "Floorfall_R16E_Experimental_Actual_Native_Facade_Material_SOURCE_ONLY.zip",
+      "bytes": 294452,
+      "sha256": "02cf71947d3df9103f0765823310191285a67b6703a141f2530c8d160333ac79",
+      "git_blob_sha1": "affc580085f81e66fa34fc175442734692718190",
+      "archive_members": [
+        {
+          "path": "README.md",
+          "bytes": 2513,
+          "sha256": "2e7680fe4e5504e05f82602fed9204b4621c6de438ed9aff3ea8f5c1a2b7a3c9"
+        },
+        {
+          "path": "build_geometry.py",
+          "bytes": 9839,
+          "sha256": "0744c4535e269a8844650c9a50253d89fee400eadd27a3db5ee3c6a83c2a933c"
+        },
+        {
+          "path": "source_optics.py",
+          "bytes": 2313,
+          "sha256": "7074acc642e7375f4061cc8bb128dbc35aca3937879f249f06f043023e55ab33"
+        },
+        {
+          "path": "material_plan.py",
+          "bytes": 5437,
+          "sha256": "ac613949386521e6c08d72e0094da4f995f778df5f97aae26d6585a0b6cf78a3"
+        },
+        {
+          "path": "graph_recipe.py",
+          "bytes": 9294,
+          "sha256": "f042c87752c8576905a9347b1837b449e9cd61ebce341a26968c0c43b365fcf4"
+        },
+        {
+          "path": "R16E_EXPERIMENTAL_ARRAYS.npz",
+          "bytes": 26903,
+          "sha256": "588d4371388be2ef5e8dd8fb2e8fdf0049852e6122c365272a33573f4ac8d6cb"
+        },
+        {
+          "path": "R16E_GEOMETRY_SOURCE_PLAN.json",
+          "bytes": 86083,
+          "sha256": "f719711abaf1e4f7fa5d022bde2953b444d0630e3b396fb822651351ed6b27a4"
+        },
+        {
+          "path": "R16E_BOUNDED_SOURCE_OPTICS_NOT_RENDER.json",
+          "bytes": 466301,
+          "sha256": "b26460a08766059edc482d98ddea77d7526898614c92032585fb7347c94b0643"
+        },
+        {
+          "path": "R16E_MATERIAL_SCOPE_PLAN.json",
+          "bytes": 2668423,
+          "sha256": "32d190b741587c937df365cec2ac1e2fe503920080bad660eb0e93000173460d"
+        },
+        {
+          "path": "SOURCE_SEAL.json",
+          "bytes": 2836,
+          "sha256": "ca02ff8112f64dfb31f62b5f3c4dcd616dd19e608dafaf3da058013fb0c0713f"
+        }
+      ]
+    }
+  ]
+}
