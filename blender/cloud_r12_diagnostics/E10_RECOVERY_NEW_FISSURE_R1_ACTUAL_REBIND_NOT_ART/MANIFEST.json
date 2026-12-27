@@ -1,0 +1,50 @@
+{
+  "bytes": 21223506,
+  "sha256": "24e382c16de5a9c284608dd4ef323e9ffffdd2b6932e6f2a6004c9eb828484db",
+  "parts": [
+    {
+      "name": "archive.part00",
+      "offset": 0,
+      "bytes": 3600000,
+      "sha256": "728ddc0775f5d7d6bd3bd7f498f4b134ca837f22c3f39708456860deeffffb70",
+      "gitsha": "ba1711edef0d37d657fe79719e5865bc46fc4a2d"
+    },
+    {
+      "name": "archive.part01",
+      "offset": 3600000,
+      "bytes": 3600000,
+      "sha256": "04ec1ad3dbbc0cb89649f04d519c30135779039842ae0f7a7cacf971ace8f904",
+      "gitsha": "4e80ba97e96cb1f9268e5733ad1587e7351da5e7"
+    },
+    {
+      "name": "archive.part02",
+      "offset": 7200000,
+      "bytes": 3600000,
+      "sha256": "0a391fcc371de6dedc60b169188965984550b12ed53210845dd1704a6e5bc545",
+      "gitsha": "08e69cf42eb481c729e0ae4f3748b21f78d46d27"
+    },
+    {
+      "name": "archive.part03",
+      "offset": 10800000,
+      "bytes": 3600000,
+      "sha256": "0c325e253830d76f5d9e6fa250e3514f6624ad5c108cd75c41e653ccc9802f81",
+      "gitsha": "573b446589cbf96bc285d03198756e4e04f860cf"
+    },
+    {
+      "name": "archive.part04",
+      "offset": 14400000,
+      "bytes": 3600000,
+      "sha256": "1e109b3ffebc8f10011f602a9780ed0038adf01f0d0beefdbe77d6119f142d6e",
+      "gitsha": "f0653bb4eb7be01c3c63b435974b527a54e9b896"
+    },
+    {
+      "name": "archive.part05",
+      "offset": 18000000,
+      "bytes": 3223506,
+      "sha256": "d46ea59dcec748d1a5912a19b6bbe6d2d6eefda012bab583f2adc9300e65a029",
+      "gitsha": "a98dd13fbd01def12ab3447eaaf081a19b8a5d42"
+    }
+  ],
+  "filename": "Floorfall_E10_Recovery_R1_Reopen_Verified_Checkpoint_NOT_AAA.zip",
+  "verdict": "Actual explicit replacement revision, independent reopen passed; art not approved."
+}

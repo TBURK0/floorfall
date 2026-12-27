@@ -1,0 +1,2 @@
+# E10 actual recovery checkpoint, explicit new fissure
+Saved Blender model and independently reopened 32 image roles. 31 image datablocks restored original exact bytes, one new authored localized asphalt fissure mask replaces missing external file; original model remains archived unchanged. No geometry, material graph, camera or lighting drift by verifier. Genuine OIDN render pending. Concatenate parts and verify manifest SHA256; exact raw map dependency bundle separate.
