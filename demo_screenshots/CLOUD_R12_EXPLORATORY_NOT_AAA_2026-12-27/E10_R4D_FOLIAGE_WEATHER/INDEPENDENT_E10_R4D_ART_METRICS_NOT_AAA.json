@@ -1,0 +1,97 @@
+{
+  "state": "INDEPENDENT_E10_R4D_ACTUAL_ART_REJECT_NOT_AAA",
+  "model_sha256": "7cf97925ee5345bb0652d15db10e9fbbcae397d626c3ab740e5bdf8e83105c39",
+  "render_receipt_sha256": "3d553d44eac9e7dfb15599cd00d2e6148d125363d1e0b8c73f392af67d35466e",
+  "prior_independent_decode_receipt_sha256": "d3aa1094faad77828148726ca0ebecfb69af24957d06d4983ce4ac3ce5bdf8ca",
+  "natural_exit": 0,
+  "scores": {
+    "silhouette": 6,
+    "detail_density": 6,
+    "materials": 6,
+    "wear_story": 4,
+    "lighting": 6,
+    "theme_match": 6,
+    "reference_match": 6
+  },
+  "score_total": 40,
+  "bright_green_cue": "G>=110 and G>R+15 and G>B+30; RGB image color cue only not semantic leaf mask",
+  "near_sill_roi_halfopen_xyxy": [
+    250,
+    0,
+    800,
+    380
+  ],
+  "gray_definition": "RGB 209/214/215 within2 each; color cue, not automatically sky",
+  "frames": {
+    "STREET_FIXED_COMBINED_OIDN.png": {
+      "sha256": "ae569465a464570f8b88fa41c391e231fcf572f42328c5b552ba21f16de725d8",
+      "bytes": 2635652,
+      "independent_png_crc_chunks": 338,
+      "decoded_RGB_sha256": "32ab4bab0caab5f81e8751128d6cad416db8202b492f14d097f4c66d352b819f",
+      "decoded_mode": "RGB8",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bright_green_pixels": 16841,
+      "bright_green_fraction": 0.008121624228395062,
+      "near_ROI_green_pixels": 16752,
+      "near_ROI_green_fraction": 0.08015311004784689,
+      "max_RGB_below20_fraction": 0.2609008487654321,
+      "gray_fraction": 0.011508487654320988,
+      "prior_matched": {
+        "name": "STREET_FIXED_NEW_FISSURE_R1_OIDN.png",
+        "sha256": "bb00a7589fab9d22d05307331a6338fdd1a9ef23dea48f4c334f692e80f0e324",
+        "matrix_lens_exact": true,
+        "bright_green_pixels": 89,
+        "bright_green_fraction": 4.2920524691358025e-05,
+        "near_ROI_green_pixels": 0,
+        "near_ROI_green_fraction": 0.0,
+        "max_RGB_below20_fraction": 0.264375,
+        "gray_fraction": 0.011511863425925925,
+        "mean_abs_RGB_delta_0_255": 1.6159651491769547,
+        "fraction_pixels_max_RGB_delta_over10": 0.039170524691358025,
+        "near_ROI_mean_abs_RGB_delta": 14.32795374800638,
+        "near_ROI_fraction_pixels_max_RGB_delta_over10": 0.3271148325358852,
+        "below_y380_mean_abs_RGB_delta": 0.014530257936507937,
+        "below_y380_fraction_pixels_max_RGB_delta_over10": 0.0
+      }
+    },
+    "ROOF_FIXED_COMBINED_OIDN.png": {
+      "sha256": "99ff67e5526f3a2fa766acfe49440aff68f7e87b3ba934ab036a8b9ba4eb58f7",
+      "bytes": 2803802,
+      "independent_png_crc_chunks": 358,
+      "decoded_RGB_sha256": "0eecba892a478374378520983999766268cae4fa369e3269233c459e7258916b",
+      "decoded_mode": "RGB8",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bright_green_pixels": 264,
+      "bright_green_fraction": 0.0001273148148148148,
+      "near_ROI_green_pixels": 15,
+      "near_ROI_green_fraction": 7.177033492822967e-05,
+      "max_RGB_below20_fraction": 0.01046826774691358,
+      "gray_fraction": 0.35759307484567904
+    },
+    "NEAR_SILL_SUPPLEMENTAL_OIDN.png": {
+      "sha256": "8cbae64715737aaf15ceeb34d2d764a14e8eb995ee9ee5d1f264dcc593cb29ce",
+      "bytes": 2835770,
+      "independent_png_crc_chunks": 362,
+      "decoded_RGB_sha256": "fc2b2701bdac31e9228affb1949a2fd7ba45af72693147ca1de82aec1b661500",
+      "decoded_mode": "RGB8",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bright_green_pixels": 50041,
+      "bright_green_fraction": 0.024132426697530865,
+      "near_ROI_green_pixels": 1493,
+      "near_ROI_green_fraction": 0.00714354066985646,
+      "max_RGB_below20_fraction": 0.29616415895061726,
+      "gray_fraction": 0.0009080825617283951
+    }
+  },
+  "close_distinct_geometric_leaf_hits": 100,
+  "close_weather_visible_count": 39
+}

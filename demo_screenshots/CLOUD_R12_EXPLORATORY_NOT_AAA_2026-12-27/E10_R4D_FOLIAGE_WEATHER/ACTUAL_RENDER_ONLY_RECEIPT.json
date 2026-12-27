@@ -1,0 +1,456 @@
+{
+  "state": "ACTUAL_CORRECTED_E10_THREE_OFFICIAL_RENDER_ONLY_FRAMES_NOT_AAA",
+  "model_sha256": "7cf97925ee5345bb0652d15db10e9fbbcae397d626c3ab740e5bdf8e83105c39",
+  "plan_sha256": "119991d5d42ff9ddd891d16d43986ac75a2562d8cd40db716ff162715d5139d2",
+  "frames": [
+    {
+      "frame": "STREET_FIXED_COMBINED_OIDN.png",
+      "camera": "Street eye",
+      "matrix": [
+        [
+          0.3183838725090027,
+          -0.13680382072925568,
+          -0.9380385875701904,
+          -6.849999904632568
+        ],
+        [
+          -0.9479618668556213,
+          -0.045947134494781494,
+          -0.31505101919174194,
+          -3.299999952316284
+        ],
+        [
+          -4.01105992864359e-09,
+          0.9895319938659668,
+          -0.14431363344192505,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 27.0,
+      "sha256": "ae569465a464570f8b88fa41c391e231fcf572f42328c5b552ba21f16de725d8",
+      "bytes": 2635652,
+      "seconds": 332.7827452679994
+    },
+    {
+      "frame": "ROOF_FIXED_COMBINED_OIDN.png",
+      "camera": "Actual rooftop macro silhouette",
+      "matrix": [
+        [
+          0.7300214171409607,
+          0.3335442543029785,
+          -0.5965039730072021,
+          -30.0
+        ],
+        [
+          -0.6834242939949036,
+          0.3562859296798706,
+          -0.637174665927887,
+          -48.0
+        ],
+        [
+          3.270374904218443e-08,
+          0.8728164434432983,
+          0.48804861307144165,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 28.0,
+      "sha256": "99ff67e5526f3a2fa766acfe49440aff68f7e87b3ba934ab036a8b9ba4eb58f7",
+      "bytes": 2803802,
+      "seconds": 181.20262916599677
+    },
+    {
+      "frame": "NEAR_SILL_SUPPLEMENTAL_OIDN.png",
+      "camera": "TEMP_E10_SILL_DIAGNOSTIC_CAMERA",
+      "matrix": [
+        [
+          0.6116507053375244,
+          -0.30635571479797363,
+          -0.729403555393219,
+          -6.849999904632568
+        ],
+        [
+          -0.7911279201507568,
+          -0.236855149269104,
+          -0.5639292597770691,
+          -3.299999952316284
+        ],
+        [
+          -3.119391323025411e-08,
+          0.9219793081283569,
+          -0.3872391879558563,
+          1.6699999570846558
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 48.0,
+      "sha256": "8cbae64715737aaf15ceeb34d2d764a14e8eb995ee9ee5d1f264dcc593cb29ce",
+      "bytes": 2835770,
+      "seconds": 304.1834282230011
+    }
+  ],
+  "actual_close_distinct_geometric_leaf_hits": [
+    "GS_Sill_0_branch_0_leaf_1_1",
+    "GS_Sill_0_branch_0_leaf_1_7",
+    "GS_Sill_0_branch_0_leaf_2_3",
+    "GS_Sill_0_branch_0_leaf_2_8",
+    "GS_Sill_0_branch_0_leaf_2_9",
+    "GS_Sill_0_branch_0_leaf_3_0",
+    "GS_Sill_0_branch_0_leaf_3_1",
+    "GS_Sill_0_branch_0_leaf_3_5",
+    "GS_Sill_0_branch_0_leaf_3_6",
+    "GS_Sill_0_branch_0_leaf_4_1",
+    "GS_Sill_0_branch_0_leaf_4_2",
+    "GS_Sill_0_branch_0_leaf_4_5",
+    "GS_Sill_0_branch_0_leaf_5_0",
+    "GS_Sill_0_branch_0_leaf_5_6",
+    "GS_Sill_0_branch_1_leaf_1_6",
+    "GS_Sill_0_branch_1_leaf_2_1",
+    "GS_Sill_0_branch_1_leaf_2_2",
+    "GS_Sill_0_branch_1_leaf_2_3",
+    "GS_Sill_0_branch_1_leaf_2_6",
+    "GS_Sill_0_branch_1_leaf_2_7",
+    "GS_Sill_0_branch_1_leaf_3_1",
+    "GS_Sill_0_branch_1_leaf_3_4",
+    "GS_Sill_0_branch_1_leaf_3_5",
+    "GS_Sill_0_branch_1_leaf_3_8",
+    "GS_Sill_0_branch_1_leaf_4_1",
+    "GS_Sill_0_branch_1_leaf_4_2",
+    "GS_Sill_0_branch_1_leaf_4_5",
+    "GS_Sill_0_branch_1_leaf_4_6",
+    "GS_Sill_0_branch_1_leaf_5_3",
+    "GS_Sill_0_branch_1_leaf_5_6",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_0",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_1",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_3",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_5",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_6",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_1_9",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_2_4",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_2_5",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_2_6",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_2_9",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_3_0",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_3_4",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_3_7",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_3_8",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_4_1",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_4_2",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_4_6",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_4_9",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_5_1",
+    "GS_Sill_0_main_rooted_gravity_vine_leaf_5_3",
+    "GS_Sill_1_branch_0_leaf_1_2",
+    "GS_Sill_1_branch_0_leaf_1_9",
+    "GS_Sill_1_branch_0_leaf_2_0",
+    "GS_Sill_1_branch_0_leaf_2_3",
+    "GS_Sill_1_branch_0_leaf_2_4",
+    "GS_Sill_1_branch_0_leaf_2_5",
+    "GS_Sill_1_branch_0_leaf_2_9",
+    "GS_Sill_1_branch_0_leaf_3_2",
+    "GS_Sill_1_branch_0_leaf_3_5",
+    "GS_Sill_1_branch_0_leaf_3_6",
+    "GS_Sill_1_branch_0_leaf_3_9",
+    "GS_Sill_1_branch_0_leaf_4_2",
+    "GS_Sill_1_branch_0_leaf_4_3",
+    "GS_Sill_1_branch_0_leaf_4_5",
+    "GS_Sill_1_branch_0_leaf_5_0",
+    "GS_Sill_1_branch_0_leaf_5_1",
+    "GS_Sill_1_branch_0_leaf_5_4",
+    "GS_Sill_1_branch_0_leaf_5_7",
+    "GS_Sill_1_branch_1_leaf_1_6",
+    "GS_Sill_1_branch_1_leaf_1_8",
+    "GS_Sill_1_branch_1_leaf_2_1",
+    "GS_Sill_1_branch_1_leaf_2_7",
+    "GS_Sill_1_branch_1_leaf_3_0",
+    "GS_Sill_1_branch_1_leaf_3_1",
+    "GS_Sill_1_branch_1_leaf_3_6",
+    "GS_Sill_1_branch_1_leaf_4_1",
+    "GS_Sill_1_branch_1_leaf_4_2",
+    "GS_Sill_1_branch_1_leaf_4_6",
+    "GS_Sill_1_branch_1_leaf_5_0",
+    "GS_Sill_1_branch_1_leaf_5_5",
+    "GS_Sill_1_branch_1_leaf_5_7",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_1_0",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_1_1",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_1_4",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_1_8",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_1_9",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_2_1",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_2_2",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_2_6",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_3_2",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_3_4",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_3_7",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_3_9",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_4_0",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_4_1",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_4_4",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_4_7",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_5_1",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_5_2",
+    "GS_Sill_1_main_rooted_gravity_vine_leaf_5_6"
+  ],
+  "actual_close_exact_weather_first_hit_witnesses": [
+    {
+      "x": 316,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 324,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 332,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 340,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 348,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 356,
+      "y": 4,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 324,
+      "y": 12,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 332,
+      "y": 12,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 340,
+      "y": 12,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 348,
+      "y": 12,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 356,
+      "y": 12,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 340,
+      "y": 20,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 348,
+      "y": 20,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 356,
+      "y": 20,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 348,
+      "y": 28,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 356,
+      "y": 28,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 460,
+      "y": 68,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 460,
+      "y": 76,
+      "owner": "GS_Sill_0_branch_0_leaf_4_1",
+      "preserved": false
+    },
+    {
+      "x": 468,
+      "y": 76,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 476,
+      "y": 76,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 460,
+      "y": 84,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 468,
+      "y": 84,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 476,
+      "y": 84,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 484,
+      "y": 84,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 460,
+      "y": 92,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 468,
+      "y": 92,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 476,
+      "y": 92,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 484,
+      "y": 92,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 492,
+      "y": 92,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 460,
+      "y": 100,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 468,
+      "y": 100,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 476,
+      "y": 100,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 484,
+      "y": 100,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 476,
+      "y": 108,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 484,
+      "y": 108,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 484,
+      "y": 116,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 548,
+      "y": 132,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 548,
+      "y": 140,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 548,
+      "y": 148,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    },
+    {
+      "x": 548,
+      "y": 156,
+      "owner": "L1_mixed_sill_0",
+      "preserved": true
+    }
+  ],
+  "camera_inventory_restored": true,
+  "on_disk_model_unchanged": true,
+  "scope": "Historic fixed Street eye exact matrix; previously saved rooftop camera exact raw XYZ transform, no surviving historical roof image in this recovery ZIP. Supplemental historical eye position reaimed at exact R4B bounds and measured R4 underside; geometry witness, not alpha/material art. No save or AAA claim; CRC/natural0 independently required."
+}
