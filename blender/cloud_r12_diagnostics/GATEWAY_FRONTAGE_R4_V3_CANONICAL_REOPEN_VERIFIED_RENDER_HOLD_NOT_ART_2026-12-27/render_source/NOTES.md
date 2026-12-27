@@ -1,0 +1,2 @@
+# Gateway de-striping candidate render-only
+Source-only. Exact independently reopened material-only model 109eadc5. Four prior actual matched Gateway cameras, including supported hero and underpass. Official Blender 4.3.2, fixed CPU4, 1920x1080 RGB8, Cycles40 CPU accurate OIDN. Full canonical actual state rechecked before and after, all independent route/optics/source evidence pinned and previous geometry unchanged. No resave or fallback. Fresh exclusive guard >=8.5GiB RAM / >=8GiB disk, root permission required. The four PNGs do not establish art/native approval.

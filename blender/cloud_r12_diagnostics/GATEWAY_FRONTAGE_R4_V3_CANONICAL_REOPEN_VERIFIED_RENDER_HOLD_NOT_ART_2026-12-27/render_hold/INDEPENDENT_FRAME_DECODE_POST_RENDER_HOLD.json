@@ -1,0 +1,62 @@
+{
+  "actual_log_sha256": "eb09fc97db263497331eec6bf25d1a920df7e020918ae12e2bca289799f92247",
+  "candidate_model_sha256_unchanged": "109eadc5070c5504faf664e265c0954d2c3dab465e4f45380fab060a1823f3d6",
+  "frames": {
+    "GATEWAY_FRONTAGE_R4_FAR_R2_SUPPORTED_PLAYER_EYE.png": {
+      "CRC_chunks": 349,
+      "Pillow_full_decode": true,
+      "bytes": 2729505,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "max_prior_camera_matrix_abs_delta": 3.725290298461914e-09,
+      "mode": "RGB8",
+      "prior_frame_sha256": "bcac344121072233abee29be0f049e67263f8a4633faaf92a9adc3376074e974",
+      "sha256": "7eaceb66c49c7de2dde20b86096f2ae3e8c5af61544f8c0dd6fffe406855b79d"
+    },
+    "GATEWAY_FRONTAGE_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "CRC_chunks": 334,
+      "Pillow_full_decode": true,
+      "bytes": 2602356,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "max_prior_camera_matrix_abs_delta": 0.0,
+      "mode": "RGB8",
+      "prior_frame_sha256": "f170133037d11b41ff6d52e4b23c3e3b42e01d6665068757ac08eefb3853e761",
+      "sha256": "0734a8a5150cb89f2e1730c53569a3fd2c499abed176efcbb3ea449b7c79f4a3"
+    },
+    "GATEWAY_FRONTAGE_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "CRC_chunks": 337,
+      "Pillow_full_decode": true,
+      "bytes": 2631997,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "max_prior_camera_matrix_abs_delta": 0.0,
+      "mode": "RGB8",
+      "prior_frame_sha256": "ba2a5997ff916124953e1ba67aa1948c69d7f1262696dbd450d7ef6120a504aa",
+      "sha256": "dc729dd313c9ddd686c3ca6e09113ebb700b7b1e891951fdd50e0c56715069a3"
+    },
+    "GATEWAY_FRONTAGE_R4_SUPPORTED_UNDERPASS_EYE.png": {
+      "CRC_chunks": 342,
+      "Pillow_full_decode": true,
+      "bytes": 2668970,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "max_prior_camera_matrix_abs_delta": 3.739290432847042e-09,
+      "mode": "RGB8",
+      "prior_frame_sha256": "03830c841b28b14d89290f53ca50ca93325d60c2004782fd3b63385c0b4cbca8",
+      "sha256": "f57ffdea16fce77b5c2de6ab66afcd00c8a323dfddc7b335625a4d93d4ccead7"
+    }
+  },
+  "original_model_sha256_unchanged": "f81a3ffaeddc0430e78b9da79e7ba8c3f872b43c5b34bff7520b4932edbe6cd2",
+  "render_plan_sha256": "c7051a0db0c938855904b1372151eeed4d2ccd71f3c48dfd0ef46b193187d0da",
+  "scope": "All four genuine official rendered frames and matched cameras independently verified. Post-render full state verifier failed strict transient viewer predicate; no final render receipt or claim, no scene save. Disk canonical model and original both unchanged. Exact failed field not measured.",
+  "state": "INDEPENDENT_FOUR_REAL_FRAMES_CRC_AND_DECODE_PASS_POST_RENDER_CANONICAL_HOLD_NATURAL19_NOT_ART"
+}

@@ -1,0 +1,64 @@
+{
+  "members": {
+    "ACTUAL_PREFLIGHT.json": {
+      "bytes": 15379529,
+      "sha256": "251a35d6d06d5dbe6e6dd17ee710d8b574c9737166d17ca4a27f5a25856620f3"
+    },
+    "ACTUAL_PROTECTED_RAYS.json": {
+      "bytes": 3170102,
+      "sha256": "d00ad2e13cec94d45a862721fefd628b0e551430ea0f122f67955c1cc2a133f3"
+    },
+    "ACTUAL_SOURCE_VISIBILITY_AND_MASK_WEIGHTS.json": {
+      "bytes": 5254803,
+      "sha256": "2c22a41e28031f09db33ea69f4966be915db12d68a69a7c101da779815ef8fed"
+    },
+    "BASELINE_CANONICAL.json": {
+      "bytes": 7493366,
+      "sha256": "562e2a9bc00243090d49e7a6ed53da97a450cdbd98fa7741af96cdd95b39a681"
+    },
+    "CANDIDATE_CANONICAL.json": {
+      "bytes": 7725689,
+      "sha256": "f8945c477ee0fa7fa98d386b2c4ef9ec75ab92e161100252f50053e0079139ef"
+    },
+    "DYNAMIC_PLAN.json": {
+      "bytes": 71181,
+      "sha256": "bdc358de24b7c0ee82440aecd6fadb8489dba17a4d25212592b4a63d2325867b"
+    },
+    "FINAL_ACTUAL_RECEIPT.json": {
+      "bytes": 540,
+      "sha256": "a013247c43044e122e95936a010290c6b5441434b2b125416b8b0c176c7a9b16"
+    },
+    "FRESH_GUARD.txt": {
+      "bytes": 71,
+      "sha256": "f2c6c3ccd8a4d5fd5b921ea862f1caccd830a305b8b1f00233d36cbe9f379c3d"
+    },
+    "INDEPENDENT_REOPEN.json": {
+      "bytes": 981,
+      "sha256": "54575cb7274faf05fe4b9ffba70c4b2380d9fc6e69126884edb537dc814f5ccd"
+    },
+    "REOPEN_FRESH_GUARD.txt": {
+      "bytes": 71,
+      "sha256": "02e604736273f900831db5595e404de94ff5e5420d6a18dd9fa5d39c14ebaf6e"
+    },
+    "actual.log": {
+      "bytes": 531,
+      "sha256": "ab903ca4e3e86f4c8bc281b4934c653c02e3eda95ba937c95a2398140fa7d626"
+    },
+    "actual_natural_exit.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "reopen.log": {
+      "bytes": 312,
+      "sha256": "0091b4c8505e3c82da59bf1b572818b6c0b006d2eb6511b883245ac0c6aaace8"
+    },
+    "reopen_natural_exit.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "model_bytes": 279869761,
+  "model_excluded_from_archive_due_disk_guard": true,
+  "model_sha256": "109eadc5070c5504faf664e265c0954d2c3dab465e4f45380fab060a1823f3d6",
+  "state": "ACTUAL_CANONICAL_AND_INDEPENDENT_REOPEN_PROOF_NOT_RENDER_NOT_ART"
+}

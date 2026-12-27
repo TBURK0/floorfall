@@ -1,0 +1,53 @@
+{
+  "actual_natural19_log_sha256": "8f316b1f1e9c5fe28de3a1726096f28b6d35c121d62b08342c45ce8603736d76",
+  "all_non_ast_original_lineage_fields_exact": true,
+  "bundled_runtime_ast_hashes": {
+    "detail": "1ddbf3e82bebd31f136128e3e489c4fdb1309aee774ee7b4d23d69ef59e0baa2",
+    "ev_arrays": "a80d7fd038cdbc9e94baaf4ec4121cc7b68f7652fb2607442b7851a06d0f24e4",
+    "far_routes": "751b40f40c6cef995e9aedffcbb2e383685f86b4d521d5b2fe5bfc7005b59f03",
+    "isvolume": "a95b9bd4501e3267c20701f80dc16edcaa454202f0d7432e60d4f29ad0fd7b74",
+    "old_seam": "255d359818d26051bba6f3380fac89880ead84a9e1a5a9c95a6ede60a7140490",
+    "oldroutes": "41605e102ba4984656df250449193ebe9915c8360634c2bac57816b5d7f01797",
+    "oldsem": "2bcd68a312fd51fe31e173b9b0ec2716fd4f06324f5daa08a745fbbc895806ba",
+    "realimages": "e9f4694647b7658b9e3bf640350184a5565606455c4100a4244f6a5b5384f31e",
+    "same": "57a5774c7ebb097a61b5bcc28fb61fcdb4c3c1e1df069c2f697d250333773b8b",
+    "semantic": "d764bed8a4256d8bff0d25a8cd317938f30a242d70c72315f406e62c3193457f"
+  },
+  "exact_latest_real_selection_pass": true,
+  "host_previous_ast_hashes": {
+    "detail": "5eaa57b1b9eeeafcad83540926e4cc88934e73bf9e69b9da17c40a35187a27cf",
+    "ev_arrays": "f1140d98d49c74005b1c3a34753ad981eb22022497b237e019ecd87c944f0aa6",
+    "far_routes": "dfd0c3cea89e70581c9eb22fc888553b111c90298de139be39b44130e6ffc0fc",
+    "isvolume": "deb048c843312305fa88136382e8e1da2867e8e26e0fac88188b278cb8f5aa44",
+    "old_seam": "984ae6f8ed6b134bd7036a9ea89317acd093e1533f385db7ee0237ca8bcd212b",
+    "oldroutes": "8a2e4296c0d264a3f6d64f047f96db25025cee4c9ebde25f9931ad53b518edc7",
+    "oldsem": "e76fe699df00e29fdc1dc94de231c7cc2dc9f298c1bfdb9afc2701baa120fb2f",
+    "realimages": "2499079e02fd8d6f29bb990ed173fb25a2d271bf5887258811ace5a94008216b",
+    "same": "95c6367a4eea34c7054c76e2846730a738b8fd02a7ba4260e4412f900c8a01ff",
+    "semantic": "ef36426b90328fa827a6db1b4039e908d91592e769dbaff260c28a7df7d724a3"
+  },
+  "only_cross_runtime_AST_hashes_changed": [
+    "gateway_helper_ast_sha256"
+  ],
+  "original_failed_exact_plan_sha256": "34a212b5cfe318c2101e57f8da4d44c43a4f94f6205e9c7f4abd8687cad38dbb",
+  "runtime": {
+    "FunctionDef_fields": [
+      "name",
+      "args",
+      "body",
+      "decorator_list",
+      "returns",
+      "type_comment"
+    ],
+    "python_version": [
+      3,
+      11,
+      9
+    ]
+  },
+  "state": "BUNDLED_AST_SCHEMA_EXACT_NO_BLENDER",
+  "synthetic_stale_newer_natural0_rejected": true,
+  "wrong_AST_hash_rejected": true,
+  "wrong_hash_rejected": true,
+  "wrong_path_rejected": true
+}

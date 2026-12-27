@@ -1,0 +1,44 @@
+{
+  "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+  "bytes": 2631997,
+  "camera_matrix": [
+    [
+      0.8796049952507019,
+      0.0238802470266819,
+      0.47510504722595215,
+      -12.649999618530273
+    ],
+    [
+      0.4757048189640045,
+      -0.04415586218237877,
+      -0.878495991230011,
+      -4.099999904632568
+    ],
+    [
+      -2.861661840825036e-08,
+      0.9987391829490662,
+      -0.05019966512918472,
+      1.6200000047683716
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "crc_chunks": 337,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "elapsed_s": 264.2625291129989,
+  "lens_mm": 22.0,
+  "max_prior_camera_matrix_abs_delta": 0.0,
+  "mode": "RGB8",
+  "prior_frame_name": "GATEWAY_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png",
+  "prior_frame_sha256": "ba2a5997ff916124953e1ba67aa1948c69d7f1262696dbd450d7ef6120a504aa",
+  "samples": 40,
+  "scope": "exact prior actual Gateway matched camera; no reframe or saved mutation",
+  "sha256": "dc729dd313c9ddd686c3ca6e09113ebb700b7b1e891951fdd50e0c56715069a3"
+}

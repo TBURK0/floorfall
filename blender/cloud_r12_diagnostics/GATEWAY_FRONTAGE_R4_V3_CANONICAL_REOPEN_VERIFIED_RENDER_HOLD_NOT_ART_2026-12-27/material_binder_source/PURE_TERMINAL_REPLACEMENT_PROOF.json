@@ -1,0 +1,89 @@
+{
+  "expected_roles_pass": {
+    "cast_beam": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "cast_column": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "cast_field": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "cast_sill": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "cast_slab": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "dark_steel": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Bounded raw roughness",
+        "Value"
+      ]
+    },
+    "recess_dark": {
+      "('Opaque surface', 'Base Color')": [
+        "Role-specific calibrated cast/metal",
+        "Color"
+      ],
+      "('Opaque surface', 'Roughness')": [
+        "Final bounded roughness_hi",
+        "Value"
+      ]
+    }
+  },
+  "receipt_roundtrip_exact": true,
+  "state": "PURE_NO_BLENDER_EXPLICIT_TWO_TERMINAL_BYPASS",
+  "wrong_cases_rejected": {
+    "new_to_other_terminal": "only exact C/R original input targeted",
+    "old_node_socket_change": "all original node RNA/socket defaults unchanged",
+    "old_normal_removed": "exact TWO original C/R terminal links intentionally removed",
+    "old_old_added": "all old-to-old links other than two terminals exact",
+    "original_stripe_missing": "old exact periodic branch dependency bypassed only for eligible roles",
+    "undeclared_graph_link": "every new graph link exactly declared; no missing or extra",
+    "unexpected_old_source": "('unexpected old endpoint in terminal replacement', ('Opaque surface', 'Roughness'), [('Bounded raw roughness', 'Value'), ('Metal Source', 'Value')], ('Bounded raw roughness', 'Value'))",
+    "unused_new_node": "all new nodes feed the explicit C/R scope only",
+    "wrong_color_old_endpoint": "('unexpected old endpoint in terminal replacement', ('Opaque surface', 'Base Color'), [('Localized mineral runoff', 'Color')], ('Role-specific calibrated cast/metal', 'Color'))",
+    "wrong_role_family": "exact reviewed role/family",
+    "wrong_rough_old_endpoint": "('unexpected old endpoint in terminal replacement', ('Opaque surface', 'Roughness'), [('Final bounded roughness_hi', 'Value')], ('Bounded raw roughness', 'Value'))"
+  }
+}

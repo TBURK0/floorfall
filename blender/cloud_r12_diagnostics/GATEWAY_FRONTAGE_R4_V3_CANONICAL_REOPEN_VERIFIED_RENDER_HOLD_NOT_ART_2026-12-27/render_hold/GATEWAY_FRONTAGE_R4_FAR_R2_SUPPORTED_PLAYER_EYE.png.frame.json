@@ -1,0 +1,44 @@
+{
+  "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+  "bytes": 2729505,
+  "camera_matrix": [
+    [
+      0.9802485704421997,
+      -0.05216274783015251,
+      -0.19076627492904663,
+      -30.299999237060547
+    ],
+    [
+      -0.1977693736553192,
+      -0.25854602456092834,
+      -0.9455375075340271,
+      32.099998474121094
+    ],
+    [
+      -2.7076136888126712e-08,
+      0.964589536190033,
+      -0.26375555992126465,
+      1.6200000047683716
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "crc_chunks": 349,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "elapsed_s": 208.83694910399936,
+  "lens_mm": 24.0,
+  "max_prior_camera_matrix_abs_delta": 3.725290298461914e-09,
+  "mode": "RGB8",
+  "prior_frame_name": "GATEWAY_R4_FAR_R2_SUPPORTED_PLAYER_EYE.png",
+  "prior_frame_sha256": "bcac344121072233abee29be0f049e67263f8a4633faaf92a9adc3376074e974",
+  "samples": 40,
+  "scope": "exact prior actual Gateway matched camera; no reframe or saved mutation",
+  "sha256": "7eaceb66c49c7de2dde20b86096f2ae3e8c5af61544f8c0dd6fffe406855b79d"
+}

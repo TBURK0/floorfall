@@ -1,0 +1,44 @@
+{
+  "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+  "bytes": 2668970,
+  "camera_matrix": [
+    [
+      0.9969250559806824,
+      -0.021518182009458542,
+      -0.07534847408533096,
+      -30.299999237060547
+    ],
+    [
+      -0.07836086302995682,
+      -0.27375930547714233,
+      -0.9586007595062256,
+      59.349998474121094
+    ],
+    [
+      -3.5547231824750725e-10,
+      0.9615575075149536,
+      -0.2746036946773529,
+      1.6200000047683716
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "crc_chunks": 342,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "elapsed_s": 266.8221159829991,
+  "lens_mm": 24.0,
+  "max_prior_camera_matrix_abs_delta": 3.739290432847042e-09,
+  "mode": "RGB8",
+  "prior_frame_name": "GATEWAY_R4_SUPPORTED_UNDERPASS_EYE.png",
+  "prior_frame_sha256": "03830c841b28b14d89290f53ca50ca93325d60c2004782fd3b63385c0b4cbca8",
+  "samples": 40,
+  "scope": "exact prior actual Gateway matched camera; no reframe or saved mutation",
+  "sha256": "f57ffdea16fce77b5c2de6ab66afcd00c8a323dfddc7b335625a4d93d4ccead7"
+}
