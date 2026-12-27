@@ -1,0 +1,2 @@
+# Actual recovered R5D attached wing — not AAA
+Genuine three 1920px matched/reframed Blender views. Actual 560 closed source meshes/40,544 tris; 346 exact retained old components, sole old courtyard replaced and expanded. All four new sampled paths and 50 opposed partywall contacts verified. Wider three-level industrial wing with distinct shutters and glazing, but still isolated and too sparse/clean for user references; independent art review pending. Source reconstructed after reset, not original R5C.
