@@ -1,0 +1,2 @@
+# Recovered West source work (not actual)
+Cloud reset lost the prior unfinished source. The reconstructed shutter is physically fitted to exact measured opening, 37 meshes/620 triangles and verified source contacts/routes. North T source proposes actual grounded 3.2m road continuity and three varied north-side building shells; exact 1649 prior blank rays guide the source test. Both sources independently cleared but actual runtime and art review remain required. Dynamic North T binder intentionally unlaunched. No AAA/native claims.
