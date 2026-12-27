@@ -1,0 +1,133 @@
+{
+  "state": "INDEPENDENT_ACTUAL_FAR_THREE_FRAME_CRC_PIXEL_ART_DIAGNOSTIC_NOT_AAA",
+  "model_sha256": "cfd82e258d7a9a40a74e60d377a4ebb31bdd08c19e786588820905d63cc12c38",
+  "actual_final_receipt_sha256": "976a1ec75e6b7fd545c4e951f7ce2530525f0b38b268dc2cd97ad7b28b564245",
+  "natural_exit": 0,
+  "technical_reopen_not_asserted": true,
+  "gray_visual_rgb_center": [
+    209,
+    214,
+    215
+  ],
+  "gray_visual_rgb_tolerance": 2,
+  "frames": {
+    "FAR_R2_SUPPORTED_PLAYER_EYE.png": {
+      "sha256": "0e6b3496a3bc03ab740fb2b572e4386ad00e858d4a77b5b335511b9974cc308f",
+      "bytes": 2508976,
+      "crc_chunks": 322,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "decoded_rgb_sha256": "cdf55a4cb9ae68e18ae7c8f86f9b52cb59a30029d9fe2a99eab67b377aa916b8",
+      "gray_pixels": 626050,
+      "gray_percent": 30.191454475308642,
+      "luma_percentiles_5_25_50_75_95": [
+        11.29,
+        57.2138,
+        90.5692,
+        212.79659999999998,
+        213.0814
+      ],
+      "gray_center_roi_x450_1160_y0_990": 626050,
+      "center_roi_gray_percent": 89.06672357376583,
+      "gray_row_10": [
+        550,
+        1119,
+        570
+      ],
+      "gray_row_270": [
+        524,
+        1129,
+        606
+      ],
+      "gray_row_540": [
+        497,
+        1139,
+        643
+      ],
+      "gray_row_810": [
+        470,
+        1147,
+        678
+      ],
+      "gray_row_980": [
+        454,
+        1050,
+        595
+      ]
+    },
+    "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "sha256": "9f6c211b8681884a54531b562080cb6c0c837cbb694d76cb66d65d598ff587ea",
+      "bytes": 2564850,
+      "crc_chunks": 329,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "decoded_rgb_sha256": "239dd470eeb209742d6baac5655726cb91da181c55f2f0e5cf67803dd4fc96ad",
+      "gray_pixels": 1065290,
+      "gray_percent": 51.37393904320988,
+      "luma_percentiles_5_25_50_75_95": [
+        56.0878,
+        115.1456,
+        212.08139999999997,
+        213.0092,
+        213.7966
+      ],
+      "gray_center_roi_x450_1160_y0_990": 225785,
+      "center_roi_gray_percent": 32.12192345995163,
+      "old_frame_sha256": "01ef2f055e7a1dc15620302eac9bea96ed437bd6201e7de6fe14c181888f303c",
+      "old_gray": 1187455,
+      "old_gray_now_non": 122176,
+      "old_gray_now_non_pct": 10.288895158132307,
+      "new_gray_from_old_non": 11,
+      "mean_rgb_abs": 6.986076549639917,
+      "pct_pixels_max_gt10": 6.081018518518518,
+      "camera_matrix_max_delta": 5.960464477539063e-08,
+      "lens": [
+        23.0,
+        23.0
+      ]
+    },
+    "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "sha256": "50606d4196f715a0f4d05177cde3c4ae845c8e850c7aee46ad1ab3debb86443c",
+      "bytes": 2631675,
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB8",
+      "decoded_rgb_sha256": "48d67522081478116e535912ba238a53ce24ab8dc124363f1c69c169eca0f6d9",
+      "gray_pixels": 0,
+      "gray_percent": 0.0,
+      "luma_percentiles_5_25_50_75_95": [
+        12.362199999999998,
+        56.1456,
+        79.6522,
+        95.9198,
+        139.5708
+      ],
+      "gray_center_roi_x450_1160_y0_990": 0,
+      "center_roi_gray_percent": 0.0,
+      "old_frame_sha256": "5d816038c4e15f29fe3da27155b52dd1a48ae2091027f75c29e07aa85596d3ff",
+      "old_gray": 3296,
+      "old_gray_now_non": 3296,
+      "old_gray_now_non_pct": 100.0,
+      "new_gray_from_old_non": 0,
+      "mean_rgb_abs": 0.5716443222736626,
+      "pct_pixels_max_gt10": 0.5125868055555556,
+      "camera_matrix_max_delta": 0.0,
+      "lens": [
+        22.0,
+        22.0
+      ]
+    }
+  },
+  "actual_preflight_roof_hits": 216,
+  "actual_preflight_road_missing_fills": 25,
+  "scope": "Photometric gray threshold identifies visible background cue, not semantic geometry ownership; new supported eye has no matched prior frame. Actual model independent reopen pending."
+}

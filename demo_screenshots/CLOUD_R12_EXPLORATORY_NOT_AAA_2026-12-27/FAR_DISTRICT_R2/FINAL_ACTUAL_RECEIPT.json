@@ -1,0 +1,148 @@
+{
+  "actual_preflight_sha256": "dcbf69ea0713bfa95fea2798bc6980e6bb17a23beb570910bab4c411f886ee76",
+  "dynamic_plan_sha256": "c49d1498136df374b15493344ff8ad81347de64ae58ca05b42b826ac69a581d8",
+  "exact_input_sha256": "55eb47c7ba8d9796685e2b01b75ac7391e7f7f76a9e42b4327a93487ba6708d3",
+  "frames": {
+    "FAR_R2_SUPPORTED_PLAYER_EYE.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2508976,
+      "camera_matrix": [
+        [
+          0.9802485704421997,
+          -0.052162736654281616,
+          -0.19076630473136902,
+          -30.299999237060547
+        ],
+        [
+          -0.1977694034576416,
+          -0.2585459053516388,
+          -0.9455375671386719,
+          32.099998474121094
+        ],
+        [
+          -2.197735149422897e-08,
+          0.9645895957946777,
+          -0.2637554407119751,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 322,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 154.64178109099885,
+      "lens_mm": 24.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "new actual player-eye diagnostic, 5 physical road supports and headroom verified",
+      "sha256": "0e6b3496a3bc03ab740fb2b572e4386ad00e858d4a77b5b335511b9974cc308f"
+    },
+    "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2564850,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.27661973237991333,
+          0.3946228623390198,
+          15.883596420288086
+        ],
+        [
+          0.4819187819957733,
+          0.5029448866844177,
+          -0.7174960374832153,
+          -29.738353729248047
+        ],
+        [
+          -2.37444108819318e-09,
+          0.8188574910163879,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 329,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 169.2337627750003,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "matched exact current West R4 prior camera",
+      "sha256": "9f6c211b8681884a54531b562080cb6c0c837cbb694d76cb66d65d598ff587ea"
+    },
+    "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2631675,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 262.1198222160001,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "scope": "matched exact current West R4 prior camera",
+      "sha256": "50606d4196f715a0f4d05177cde3c4ae845c8e850c7aee46ad1ab3debb86443c"
+    }
+  },
+  "new_model_bytes": 278967175,
+  "new_model_sha256": "cfd82e258d7a9a40a74e60d377a4ebb31bdd08c19e786588820905d63cc12c38",
+  "old_input_unchanged": true,
+  "render_generated_unreferenced_viewer_receipt": [
+    {
+      "dimensions": [
+        0,
+        0
+      ],
+      "has_data": false,
+      "kind": "non_file",
+      "name": "Render Result",
+      "no_referencers": true,
+      "source": "VIEWER"
+    }
+  ],
+  "scope": "Natural0 and independent reopen/PNG decode/art review required; no AAA/native claim.",
+  "state": "ACTUAL_FAR_DISTRICT_R2_WEST_R4_PRESERVED_EDITABLE_THREE_FRAMES_NOT_ART"
+}
