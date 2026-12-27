@@ -1,0 +1,40 @@
+{
+  "state": "INDEPENDENT_ACTUAL_THREE_FRAME_RGB_DECODE_NOT_ART_NOT_NATIVE",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "6613c135dcabe0f13ff6f50d6d1a01a127474d248efd602ef248732558679c8b",
+  "model_sha256": "4e72d9f65755684f08048ca01526df0ad893c203e4e1243a2d32a3772b4ba295",
+  "actual_part_count": 1768,
+  "actual_triangle_count": 55040,
+  "frames": {
+    "STREET_EYE": {
+      "sha256": "4514c649e38846d98f88bbf5a149baae2f8af20b03682f5c9eaa341cc3bcc6cf",
+      "bytes": 2214693,
+      "crc_chunks": 286,
+      "decoded_RGB_sha256": "9fba3c37b8ccf596b9bf53abb1b88b4fb5e9ffc907ddba84ddae51e03f2de471",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "CANYON_STREET": {
+      "sha256": "8e951209bfcee919a40133343c296df679fe0b2fcedee4049163f715d5227922",
+      "bytes": 2068690,
+      "crc_chunks": 269,
+      "decoded_RGB_sha256": "5fb18a9d01301fae57626ca4b29e6507bd66a6eef81627f3f5ab80d6860597e5",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "CANYON_HIGH": {
+      "sha256": "94a501fc265eb34f21b6d61ea15eeb08104464b70e4c64f778cb50e3679fd634",
+      "bytes": 2106204,
+      "crc_chunks": 273,
+      "decoded_RGB_sha256": "44d605ba41a68203eafcb99f96fc8241698f83c89405d02d56005bde33303f83",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  }
+}
