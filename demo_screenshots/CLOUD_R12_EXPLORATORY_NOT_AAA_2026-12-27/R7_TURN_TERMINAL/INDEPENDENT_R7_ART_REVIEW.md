@@ -1,0 +1,10 @@
+# R7 independent art review
+**35/70 REJECT AAA / conditional macro street-layout reference only.**
+
+Exact model ce8446c29f6c38eff335fa987fc4e3f92d80afa8718efb4d86b4c80b6cc9e3db, actual receipt c4d8d10d…, preflight ff3f2491…, independent e38d18b5…, natural0 logs/receipt. Independently all four PNG SHA/bytes/full CRC+Pillow RGB1920×1080 296/275/295/264 chunks. 4445 actual meshes/87164 tris;1768 retained,31 T routes and independent measured roof access; not native. Exact matched camera matrices old/new diff0. Legacy gray787720→555658 (232066 old covered +4 newly gray,29.4605% replaced), canyon345189→69284 (275907 old covered +2 new,79.9293%), central x800:1120 y350:870 former100% gray now .0745%. Physical macro achievement.
+
+T_STREET eye actual road but upward crop only repetitive facade, no visible turn/sidewalk/ground, gray0% meaningless. T_HIGH gray1458211/2073600=70.3227%, heights/three rows connected but miniature island with razor-edge apron in flat gray. Repeated roof box/pole; no credible service plant. Score silhouette7/detail5/material5/wear3/lighting4/theme5/reference6=35 (R6B34). Canyon non-gray median23.1 vs26.7 and72.08% luma<32 vs64.66%, graphical legibility regressed. Repeated tan blocks/blue-black windows/white fins, almost no actual signs/cables/utility hierarchy, no vegetation/rubble/weather story, matte asphalt, no haze.
+
+Missing before approval: (1) route-safe distinct east industrial receiver R8 source option (71.52% right gray proxy; must prove turns and retain old route); (2) industrial podium/exposed frame/maintenance silhouette vs more window-slot repeats, 2–3 physical practical cues and overhead utility groups; (3) causal runoff/soot/moss/drain water/roof networks; (4) cool midtones vs isolated pale light, haze depth + wet specular, no neon; (5) new T road-level view showing actual road edge/turn/sidewalk and rooftop continuity, retain exact two matched cameras. No empty interiors penalty. Actual render not production/native/AAA.
+
+Independent review by queue_verify; exact verdict transcribed by coordinating corner worker.

@@ -1,0 +1,50 @@
+{
+  "state": "INDEPENDENT_ACTUAL_FOUR_FRAME_RGB_DECODE_NOT_ART_NOT_NATIVE",
+  "natural_blender_exit": 0,
+  "actual_receipt_sha256": "c4d8d10daf7e547045926095fec32f564411a5be4eef946e6e4e0a40234a9bf7",
+  "model_sha256": "ce8446c29f6c38eff335fa987fc4e3f92d80afa8718efb4d86b4c80b6cc9e3db",
+  "actual_part_count": 4445,
+  "actual_triangle_count": 87164,
+  "frames": {
+    "STREET_EYE": {
+      "sha256": "a71719d3b580424be16a3f5db3653243349477c6e11103d06df713bb0ed5d56b",
+      "bytes": 2293826,
+      "crc_chunks": 296,
+      "decoded_RGB_sha256": "1795776c921a918c7b42e9cc0178b5de63e75133e7ccf19ee6f2071a0878ed2f",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "CANYON_STREET": {
+      "sha256": "1dc13c3f93ab704a1237027d0e0d89ac8c63f60f9e8e108c7b8fb20a44c803d8",
+      "bytes": 2118282,
+      "crc_chunks": 275,
+      "decoded_RGB_sha256": "0acf33bcf6c97771f5103908a893c7838c95c4784582309dfa89750a5548301f",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "T_STREET": {
+      "sha256": "0d5fc5cd9de9d86761c24cb742453cf7245a7eb755edc95ce7cf2b18b7be7ba6",
+      "bytes": 2285763,
+      "crc_chunks": 295,
+      "decoded_RGB_sha256": "40e30b402fe59358b9aaa67d0185a5819420e541b70dc81ff24b805e3913a52b",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "T_HIGH": {
+      "sha256": "b4a2322370c50f9e7aa2273742b66b2edb296d57bfbc7380c0455c4f7f58a4dc",
+      "bytes": 2031291,
+      "crc_chunks": 264,
+      "decoded_RGB_sha256": "be4db4c850d953523efb85cf837c1892f36ee13fd585a0143cfd952323798050",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  }
+}
