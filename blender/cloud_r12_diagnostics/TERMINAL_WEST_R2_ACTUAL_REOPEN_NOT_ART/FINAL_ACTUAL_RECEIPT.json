@@ -1,0 +1,91 @@
+{
+  "actual_preflight_sha256": "e28d3f24ff2b73ba1e96ca47b6486fc197a9b317263a6fad27b53f7fc263fbc3",
+  "exact_input_sha256": "06549dba63aa105c8d30917a3e56e4c0761e463e83ff4cb6a07c346ad24b8506",
+  "frames": {
+    "TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2416193,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.2766197919845581,
+          0.39462292194366455,
+          15.883596420288086
+        ],
+        [
+          0.4819188416004181,
+          0.5029449462890625,
+          -0.7174960374832153,
+          -29.738353729248047
+        ],
+        [
+          -1.517808101425544e-08,
+          0.8188574910163879,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 311,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 140.09389817199917,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "bfc2e63b39ea2ef823cb01c8131d4ebf08a589eb468bb17ce72d69342471cccf"
+    },
+    "TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "bytes": 2628788,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 337,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 278.91990667499977,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "91fbae796ed6d376a0e303dfa6980dc2a4f474681cc9a4b5890b94f2279c6df6"
+    }
+  },
+  "new_model_bytes": 277806815,
+  "new_model_sha256": "1c886ae820e9ac36728bf497c497ee3c2d2dfa3d04b59246d4e00e9dda6d9731",
+  "original_combined_file_unchanged": true,
+  "scope": "Actual natural exit and independent reopen/decode required. No AAA/native claim.",
+  "state": "ACTUAL_TERMINAL_R2_COMBINED_WEST_PRESERVED_EDITABLE_AND_FRAMES_NOT_ART"
+}
