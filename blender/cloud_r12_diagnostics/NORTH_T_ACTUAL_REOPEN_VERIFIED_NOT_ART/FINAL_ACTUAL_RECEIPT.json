@@ -1,0 +1,139 @@
+{
+  "actual_preflight_sha256": "a3b78dad710102b47cc68d8b8019ce11355626364f5ca0a64d061a5a0d72174a",
+  "all_old_raw_and_regional_geometry_preserved": true,
+  "dynamic_plan_sha256": "088373adfb9ea6f555c159e8e17b44ab54a57c1702944a8762e4f2fb8261de54",
+  "exact_input_sha256": "a79623e71c826dac14830d0efab27a1ee6ac92a469dbc36eba98aab592406c2e",
+  "frames": {
+    "NORTH_T_ROOF_FULLFIT.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "aerial_diagnostic_not_player_support": true,
+      "all_source_and_old_west_bbox_projected": [
+        [
+          0.2933846116065979,
+          0.24789731204509735,
+          66.30587005615234
+        ],
+        [
+          0.248648002743721,
+          0.544145941734314,
+          54.50449752807617
+        ],
+        [
+          0.4850959777832031,
+          0.5640111565589905,
+          94.93396759033203
+        ],
+        [
+          0.4829801917076111,
+          0.8031166791915894,
+          83.1325912475586
+        ],
+        [
+          0.5254246592521667,
+          0.04719828441739082,
+          55.65105056762695
+        ],
+        [
+          0.5322672724723816,
+          0.361416220664978,
+          43.84967803955078
+        ],
+        [
+          0.6625529527664185,
+          0.47144997119903564,
+          84.27914428710938
+        ],
+        [
+          0.6890209913253784,
+          0.7306343913078308,
+          72.47777557373047
+        ]
+      ],
+      "bytes": 2422475,
+      "camera_matrix": [
+        [
+          0.8762158751487732,
+          -0.2766197919845581,
+          0.39462292194366455,
+          15.883596420288086
+        ],
+        [
+          0.4819188416004181,
+          0.5029450058937073,
+          -0.7174959778785706,
+          -29.738353729248047
+        ],
+        [
+          -4.202022907406899e-08,
+          0.8188576102256775,
+          0.5739967226982117,
+          49.6906852722168
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 312,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 147.99998252500018,
+      "fit_distance_m": 69.39182296874998,
+      "lens_mm": 23.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "35de6a7fe7bef64597d8a34cd90e1b42deb5247d93e4a403ca05b7f38feabc37"
+    },
+    "NORTH_T_STREET_FIXED.png": {
+      "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+      "actual_old_fixed_camera_match": true,
+      "bytes": 2583254,
+      "camera_matrix": [
+        [
+          0.8796049952507019,
+          0.0238802470266819,
+          0.47510504722595215,
+          -12.649999618530273
+        ],
+        [
+          0.4757048189640045,
+          -0.04415586218237877,
+          -0.878495991230011,
+          -4.099999904632568
+        ],
+        [
+          -2.861661840825036e-08,
+          0.9987391829490662,
+          -0.05019966512918472,
+          1.6200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "crc_chunks": 331,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "elapsed_s": 253.2928297450003,
+      "lens_mm": 22.0,
+      "mode": "RGB8",
+      "samples": 40,
+      "sha256": "2c0a9257d41688506148954cba6304907032eabbc9ee2998ace09f543b6b1e05"
+    }
+  },
+  "new_model_bytes": 237126121,
+  "new_model_sha256": "6981d58707e09071e871ee6b7512801381fa98a19cc956423c890ec0b1d54532",
+  "original_file_unchanged": true,
+  "scope": "Independent natural exit, frame decode, model reopen and art critique required.",
+  "state": "ACTUAL_NORTH_T_EDITABLE_AND_TWO_OFFICIAL_FRAMES_NOT_ART_NOT_NATIVE",
+  "temporary_cameras_removed": true
+}
