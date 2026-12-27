@@ -1,0 +1,63 @@
+{
+  "state": "SOURCE_ONLY_BOTH_FIXTURE_AUTHORED_ENDPOINT_BINARY32_EXACT",
+  "lenses": [
+    {
+      "lens": "GatewayR4_Bridge_PracticalLens",
+      "exact_raw_source_V_sha256": "7f9f1f7340aa7ca4e7c91b2f1af44f2ac8ed230f05c206709f3db291f21cec42",
+      "authored_area_m": [
+        0.26,
+        0.15
+      ],
+      "quantized_endpoints_xy": [
+        [
+          -30.43000030517578,
+          61.64500045776367
+        ],
+        [
+          -30.170000076293945,
+          61.79499816894531
+        ]
+      ],
+      "actual_extent_xy_m": [
+        0.26000022888183594,
+        0.14999771118164062
+      ],
+      "quantized_underside_z": 5.550000190734863,
+      "exact_source_light_center": [
+        -30.3,
+        61.72,
+        5.548
+      ],
+      "exact_all_endpoint_and_underside_bits": true
+    },
+    {
+      "lens": "GatewayR4_Terminal_PracticalLens",
+      "exact_raw_source_V_sha256": "e98a5268873ab4ddce1b86a19d9413dc6d0ba20a1e7201a7b6079d2ac42fd289",
+      "authored_area_m": [
+        0.22,
+        0.074
+      ],
+      "quantized_endpoints_xy": [
+        [
+          -31.170000076293945,
+          69.61799621582031
+        ],
+        [
+          -30.950000762939453,
+          69.69200134277344
+        ]
+      ],
+      "actual_extent_xy_m": [
+        0.2199993133544922,
+        0.074005126953125
+      ],
+      "quantized_underside_z": 3.5820000171661377,
+      "exact_source_light_center": [
+        -31.06,
+        69.655,
+        3.58
+      ],
+      "exact_all_endpoint_and_underside_bits": true
+    }
+  ]
+}

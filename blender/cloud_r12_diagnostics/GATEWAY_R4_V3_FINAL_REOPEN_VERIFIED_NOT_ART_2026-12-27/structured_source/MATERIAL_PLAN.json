@@ -1,0 +1,441 @@
+{
+  "state": "SOURCE_ONLY_EXACT_CC0_GATEWAY_MATERIAL_ROLES_NOT_ACTUAL",
+  "raw_families": {
+    "cast": {
+      "diff": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_diff_2k.jpg",
+        "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f"
+      },
+      "nor_gl": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_nor_gl_2k.png",
+        "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+      },
+      "rough": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_rough_2k.png",
+        "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+      }
+    },
+    "metal": {
+      "diff": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+        "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22"
+      },
+      "nor_gl": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+        "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d"
+      },
+      "rough": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+        "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde"
+      },
+      "metal": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+        "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267"
+      }
+    },
+    "asphalt": {
+      "diff": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_diff_2k.jpg",
+        "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+      },
+      "nor_gl": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_nor_gl_2k.png",
+        "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+      },
+      "rough": {
+        "path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_rough_2k.png",
+        "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+      }
+    }
+  },
+  "roles": {
+    "bearing": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.18,
+        0.19,
+        0.17
+      ],
+      "scan_mix": 0.82,
+      "roughness_target": 0.8,
+      "normal_strength": 0.5,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "parcel": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.38,
+        0.37,
+        0.32
+      ],
+      "scan_mix": 0.73,
+      "roughness_target": 0.76,
+      "normal_strength": 0.65,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "asphalt": {
+      "raw_family": "asphalt",
+      "base_tint": [
+        0.31,
+        0.32,
+        0.3
+      ],
+      "scan_mix": 0.86,
+      "roughness_target": 0.54,
+      "normal_strength": 0.64,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_base": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.35,
+        0.34,
+        0.29
+      ],
+      "scan_mix": 0.72,
+      "roughness_target": 0.76,
+      "normal_strength": 0.65,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_column": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.36,
+        0.375,
+        0.35
+      ],
+      "scan_mix": 0.68,
+      "roughness_target": 0.7,
+      "normal_strength": 0.64,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_beam": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.29,
+        0.305,
+        0.28
+      ],
+      "scan_mix": 0.73,
+      "roughness_target": 0.74,
+      "normal_strength": 0.58,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_field": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.37,
+        0.36,
+        0.31
+      ],
+      "scan_mix": 0.72,
+      "roughness_target": 0.76,
+      "normal_strength": 0.67,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_slab": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.31,
+        0.32,
+        0.29
+      ],
+      "scan_mix": 0.73,
+      "roughness_target": 0.69,
+      "normal_strength": 0.61,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "cast_sill": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.25,
+        0.25,
+        0.225
+      ],
+      "scan_mix": 0.65,
+      "roughness_target": 0.75,
+      "normal_strength": 0.53,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "dark_steel": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.072,
+        0.082,
+        0.076
+      ],
+      "scan_mix": 0.43,
+      "roughness_target": 0.61,
+      "normal_strength": 0.44,
+      "metallic": 0.66,
+      "uv_period_m": 2
+    },
+    "steel_dark": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.1,
+        0.12,
+        0.105
+      ],
+      "scan_mix": 0.53,
+      "roughness_target": 0.59,
+      "normal_strength": 0.44,
+      "metallic": 0.64,
+      "uv_period_m": 2
+    },
+    "rust_frame": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.22,
+        0.145,
+        0.085
+      ],
+      "scan_mix": 0.69,
+      "roughness_target": 0.75,
+      "normal_strength": 0.67,
+      "metallic": 0.59,
+      "uv_period_m": 2
+    },
+    "sheet_rust": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.23,
+        0.18,
+        0.11
+      ],
+      "scan_mix": 0.77,
+      "roughness_target": 0.69,
+      "normal_strength": 0.68,
+      "metallic": 0.54,
+      "uv_period_m": 2
+    },
+    "sheet_worn": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.25,
+        0.235,
+        0.182
+      ],
+      "scan_mix": 0.62,
+      "roughness_target": 0.63,
+      "normal_strength": 0.58,
+      "metallic": 0.61,
+      "uv_period_m": 2
+    },
+    "metal_panel": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.16,
+        0.19,
+        0.17
+      ],
+      "scan_mix": 0.56,
+      "roughness_target": 0.63,
+      "normal_strength": 0.52,
+      "metallic": 0.54,
+      "uv_period_m": 2
+    },
+    "recess_dark": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.09,
+        0.105,
+        0.096
+      ],
+      "scan_mix": 0.33,
+      "roughness_target": 0.8,
+      "normal_strength": 0.4,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "tank_steel": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.14,
+        0.19,
+        0.16
+      ],
+      "scan_mix": 0.57,
+      "roughness_target": 0.57,
+      "normal_strength": 0.46,
+      "metallic": 0.7,
+      "uv_period_m": 2
+    },
+    "sign_base": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.25,
+        0.19,
+        0.092
+      ],
+      "scan_mix": 0.38,
+      "roughness_target": 0.75,
+      "normal_strength": 0.31,
+      "metallic": 0.29,
+      "uv_period_m": 2
+    },
+    "sign_paint": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.61,
+        0.54,
+        0.34
+      ],
+      "scan_mix": 0.1,
+      "roughness_target": 0.76,
+      "normal_strength": 0.12,
+      "metallic": 0.06,
+      "uv_period_m": 2
+    },
+    "glass_dark": {
+      "raw_family": "metal",
+      "base_tint": [
+        0.07,
+        0.09,
+        0.083
+      ],
+      "scan_mix": 0.06,
+      "roughness_target": 0.29,
+      "normal_strength": 0.08,
+      "metallic": 0.1,
+      "uv_period_m": 2
+    },
+    "moss_dark": {
+      "raw_family": "cast",
+      "base_tint": [
+        0.08,
+        0.14,
+        0.062
+      ],
+      "scan_mix": 0.3,
+      "roughness_target": 0.91,
+      "normal_strength": 0.4,
+      "metallic": 0,
+      "uv_period_m": 2
+    },
+    "glow_a": {
+      "emission_color": [
+        1.0,
+        0.86,
+        0.6,
+        1
+      ],
+      "emission_strength": 0.7,
+      "base_tint": [
+        0.8,
+        0.68,
+        0.42,
+        1
+      ],
+      "roughness_target": 0.4,
+      "metallic": 0,
+      "scope": "Separate lens only, actual visible physical area lights only and pale-yellow."
+    }
+  },
+  "building_role_tint_multipliers": {
+    "WestPlant": [
+      0.88,
+      0.89,
+      0.79
+    ],
+    "WestProcessStack": [
+      0.8,
+      0.86,
+      0.82
+    ],
+    "EastExchange": [
+      0.79,
+      0.91,
+      0.92
+    ],
+    "EastSetbackStack": [
+      0.82,
+      0.86,
+      0.8
+    ],
+    "TerminalDogleg": [
+      1.04,
+      0.91,
+      0.77
+    ],
+    "TerminalSetbackStack": [
+      0.87,
+      0.85,
+      0.73
+    ],
+    "EastRemoteProcess": [
+      0.86,
+      0.88,
+      0.84
+    ],
+    "EastRearPlantStack": [
+      0.78,
+      0.82,
+      0.77
+    ],
+    "Terminal_Hood": [
+      1.02,
+      0.86,
+      0.7
+    ],
+    "Terminal_Practical": [
+      1,
+      1,
+      1
+    ],
+    "Exchange_Dead": [
+      1.02,
+      0.91,
+      0.82
+    ],
+    "Bridge": [
+      0.91,
+      0.91,
+      0.87
+    ],
+    "Road": [
+      1,
+      1,
+      1
+    ],
+    "Site": [
+      1,
+      1,
+      1
+    ],
+    "ThresholdRamp": [
+      0.94,
+      0.94,
+      0.91
+    ]
+  },
+  "causal_weather_mask_rules": [
+    {
+      "family": "cast structural columns / beams / slabs",
+      "basis": "per actual component local world bounds, dark runoff below horizontal seams and shadow soffit, thin 0.04\u20130.16m streaks; localized darkness max .23, roughness up to .12 higher",
+      "scope": "no blanket grayscale or broad noise-only wear"
+    },
+    {
+      "family": "metal ducts, shades, signs and bridge",
+      "basis": "physical seam fastener/edge zones, drip falloff below top edge; localized rust/oxidation at bracket/plate, varied desaturated hue across families"
+    },
+    {
+      "family": "new asphalt only",
+      "basis": "world XY masks bound to actual source road rectangles/ramp, shallow puddle-like variable damp shoulders along curb and route turns; roughness lower locally, true-normal up and exact grade must gate; no old road change, do not claim optical reflection before actual"
+    },
+    {
+      "family": "roof moss seats",
+      "basis": "matte dark olive, physical roots at roof seams only"
+    }
+  ],
+  "scope": "Existing exact CC0 PBR maps; new geometry only. Cast value and hue differentiate brutalist industrial mass families, no cream-window clone, no brick/neon. Only two pale separate physical lens materials and actual associated fixture lights. Dynamic material graphs must preserve old prior graph state."
+}

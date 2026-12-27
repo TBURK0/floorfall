@@ -1,0 +1,127 @@
+{
+  "state": "INDEPENDENT_ACTUAL_ART_REJECT_NOT_AAA",
+  "model_sha256": "f81a3ffaeddc0430e78b9da79e7ba8c3f872b43c5b34bff7520b4932edbe6cd2",
+  "render_receipt_sha256": "02e07a29819a7fdab178f063de308d59f8adf27af815fc3bb77b5f8fbce30939",
+  "natural_exit": 0,
+  "scores": {
+    "silhouette": 7,
+    "detail_density": 6,
+    "materials": 5,
+    "wear_story": 4,
+    "lighting": 6,
+    "theme_match": 6,
+    "reference_match": 5
+  },
+  "score_total": 39,
+  "gray_definition": "RGB [209,214,215] each within 2, color cue only except independently proved prior solid-free rays",
+  "central_ROI_halfopen_xyxy": [
+    450,
+    0,
+    1160,
+    990
+  ],
+  "frames": {
+    "GATEWAY_R4_FAR_R2_SUPPORTED_PLAYER_EYE.png": {
+      "sha256": "bcac344121072233abee29be0f049e67263f8a4633faaf92a9adc3376074e974",
+      "bytes": 2731000,
+      "independent_png_crc_chunks": 349,
+      "decoded_mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "gray_pixels": 61628,
+      "gray_fraction": 0.02972029320987654,
+      "central_gray_pixels": 61628,
+      "central_gray_fraction": 0.08767676767676767,
+      "max_RGB_below20_fraction": 0.11759741512345678,
+      "prior_matched": {
+        "name": "FAR_R2_SUPPORTED_PLAYER_EYE.png",
+        "sha256": "0e6b3496a3bc03ab740fb2b572e4386ad00e858d4a77b5b335511b9974cc308f",
+        "max_matrix_element_delta": 1.1920928955078125e-07,
+        "translations_and_lens_exact": true,
+        "gray_pixels": 626050,
+        "gray_fraction": 0.30191454475308643,
+        "central_gray_pixels": 626050,
+        "central_gray_fraction": 0.8906672357376583,
+        "old_gray_replaced_pixels": 564423,
+        "new_gray_pixels": 1,
+        "mean_abs_rgb_delta_0_255": 46.751092624742796,
+        "fraction_pixels_max_rgb_delta_over10": 0.6390933641975308
+      }
+    },
+    "GATEWAY_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png": {
+      "sha256": "f170133037d11b41ff6d52e4b23c3e3b42e01d6665068757ac08eefb3853e761",
+      "bytes": 2603167,
+      "independent_png_crc_chunks": 334,
+      "decoded_mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "gray_pixels": 1003869,
+      "gray_fraction": 0.4841189236111111,
+      "central_gray_pixels": 205176,
+      "central_gray_fraction": 0.2918992744344857,
+      "max_RGB_below20_fraction": 0.002648533950617284,
+      "prior_matched": {
+        "name": "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_ROOF_FULLFIT.png",
+        "sha256": "9f6c211b8681884a54531b562080cb6c0c837cbb694d76cb66d65d598ff587ea",
+        "max_matrix_element_delta": 2.9802322387695312e-08,
+        "translations_and_lens_exact": true,
+        "gray_pixels": 1065290,
+        "gray_fraction": 0.5137393904320988,
+        "central_gray_pixels": 225785,
+        "central_gray_fraction": 0.3212192345995163,
+        "old_gray_replaced_pixels": 61433,
+        "new_gray_pixels": 12,
+        "mean_abs_rgb_delta_0_255": 2.783947723765432,
+        "fraction_pixels_max_rgb_delta_over10": 0.04003761574074074
+      }
+    },
+    "GATEWAY_R4_FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png": {
+      "sha256": "ba2a5997ff916124953e1ba67aa1948c69d7f1262696dbd450d7ef6120a504aa",
+      "bytes": 2631854,
+      "independent_png_crc_chunks": 337,
+      "decoded_mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "gray_pixels": 0,
+      "gray_fraction": 0.0,
+      "central_gray_pixels": 0,
+      "central_gray_fraction": 0.0,
+      "max_RGB_below20_fraction": 0.0750583526234568,
+      "prior_matched": {
+        "name": "FAR_R2_WEST_R4_TERMINAL_R2_WEST_COMBINED_NORTH_T_STREET_FIXED.png",
+        "sha256": "50606d4196f715a0f4d05177cde3c4ae845c8e850c7aee46ad1ab3debb86443c",
+        "max_matrix_element_delta": 0.0,
+        "translations_and_lens_exact": true,
+        "gray_pixels": 0,
+        "gray_fraction": 0.0,
+        "central_gray_pixels": 0,
+        "central_gray_fraction": 0.0,
+        "old_gray_replaced_pixels": 0,
+        "new_gray_pixels": 0,
+        "mean_abs_rgb_delta_0_255": 0.19538998199588478,
+        "fraction_pixels_max_rgb_delta_over10": 0.00016107253086419752
+      }
+    },
+    "GATEWAY_R4_SUPPORTED_UNDERPASS_EYE.png": {
+      "sha256": "03830c841b28b14d89290f53ca50ca93325d60c2004782fd3b63385c0b4cbca8",
+      "bytes": 2686087,
+      "independent_png_crc_chunks": 344,
+      "decoded_mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "gray_pixels": 0,
+      "gray_fraction": 0.0,
+      "central_gray_pixels": 0,
+      "central_gray_fraction": 0.0,
+      "max_RGB_below20_fraction": 0.268002025462963
+    }
+  }
+}

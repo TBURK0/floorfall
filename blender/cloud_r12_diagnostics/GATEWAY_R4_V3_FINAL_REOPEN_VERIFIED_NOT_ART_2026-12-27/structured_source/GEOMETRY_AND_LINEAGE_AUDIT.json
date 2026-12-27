@@ -1,0 +1,5775 @@
+{
+  "state": "SOURCE_ONLY_GATEWAY_GEOMETRY_EXACT_REOPENED_FAR_INPUT_NOT_ACTUAL_NEW",
+  "closed_positive_oriented_components": 1152,
+  "all_components_exact_chunk_roundtrip": 1152,
+  "max_uv_shared_jump": 0.0,
+  "max_metric_UV_edge_error_m": 5.960464477539063e-08,
+  "shared_checks": 14346,
+  "min_volume_m3": 4.501853955448295e-05,
+  "exact_stable_far_model_sha256": "cfd82e258d7a9a40a74e60d377a4ebb31bdd08c19e786588820905d63cc12c38",
+  "far_actual_reopen_sha256": "cc6cd67fcd5166c73fbfb1bf7375b6681dead6268580ece63de6d0daa73bb1b0",
+  "far_actual_final_receipt_sha256": "976a1ec75e6b7fd545c4e951f7ce2530525f0b38b268dc2cd97ad7b28b564245",
+  "far_actual_reopen_natural0": true,
+  "geometry": {
+    "GatewayR4_Site_Bearing": {
+      "volume_m3": 138.0059840371613,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Road_ShallowRamp": {
+      "volume_m3": 0.8999996766448012,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Road_Longitudinal": {
+      "volume_m3": 5.535996534705703,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Road_EastDogleg": {
+      "volume_m3": 8.768011777638307,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Road_EastTurn": {
+      "volume_m3": 4.28799649739337,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_WestLong": {
+      "volume_m3": 17.572496881484767,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_EastLong": {
+      "volume_m3": 75.9824843215938,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_WestDogleg": {
+      "volume_m3": 5.680008430481394,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_EastDogleg": {
+      "volume_m3": 16.160023727417865,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_WestNorth": {
+      "volume_m3": 29.479987211227126,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Site_Parcel_EastNorth": {
+      "volume_m3": 33.83498586654605,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_Slab_0p18": {
+      "volume_m3": 7.692296199524662,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_0": {
+      "volume_m3": 1.1930166202285288,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_1": {
+      "volume_m3": 0.45209091213051994,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_2": {
+      "volume_m3": 1.1930166202282255,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_3": {
+      "volume_m3": 0.1326959100793109,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_4": {
+      "volume_m3": 0.7595156818347041,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_5": {
+      "volume_m3": 0.3173765919190193,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_6": {
+      "volume_m3": 0.09630912576984467,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_7": {
+      "volume_m3": 0.09630912576984467,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_8": {
+      "volume_m3": 0.5585313083624422,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_9": {
+      "volume_m3": 0.01982177909001237,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_10": {
+      "volume_m3": 0.01982177909001,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_11": {
+      "volume_m3": 0.019821768349372586,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_12": {
+      "volume_m3": 0.0198217790900177,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_13": {
+      "volume_m3": 0.01982175760873754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_14": {
+      "volume_m3": 0.0198217790900177,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_15": {
+      "volume_m3": 0.019821779090017106,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_16": {
+      "volume_m3": 0.01982175760873754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_17": {
+      "volume_m3": 0.01982175760872747,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_18": {
+      "volume_m3": 0.019821800571278914,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_19": {
+      "volume_m3": 1.1930057845717812,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_20": {
+      "volume_m3": 1.1930057845717812,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_21": {
+      "volume_m3": 0.49932068382218137,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_22": {
+      "volume_m3": 2.857977230804257,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_23": {
+      "volume_m3": 0.2888321726056991,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_24": {
+      "volume_m3": 0.4520868059831997,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_25": {
+      "volume_m3": 0.2888369630817114,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_26": {
+      "volume_m3": 0.2626562739254368,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_27": {
+      "volume_m3": 1.5033547169529164,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_28": {
+      "volume_m3": 0.41313688748201355,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_29": {
+      "volume_m3": 0.6764794458769204,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_30": {
+      "volume_m3": 0.049851241026698766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_31": {
+      "volume_m3": 0.04985124102669639,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_32": {
+      "volume_m3": 0.596687332422348,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_33": {
+      "volume_m3": 0.07106368531896301,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_34": {
+      "volume_m3": 0.07106368531896361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_35": {
+      "volume_m3": 0.07106368531896361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_36": {
+      "volume_m3": 0.07106375591441368,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_37": {
+      "volume_m3": 0.071063614723523,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_38": {
+      "volume_m3": 0.28883217260539595,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_39": {
+      "volume_m3": 0.4520868059832092,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_40": {
+      "volume_m3": 0.28883696308140827,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_41": {
+      "volume_m3": 0.18057631878661815,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_42": {
+      "volume_m3": 0.4952168426208085,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_43": {
+      "volume_m3": 0.09630912576983992,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_44": {
+      "volume_m3": 0.0963091257698423,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_45": {
+      "volume_m3": 0.8978601759059579,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_46": {
+      "volume_m3": 0.031976678283930283,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_47": {
+      "volume_m3": 0.03197667828392792,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_48": {
+      "volume_m3": 0.031976660957034074,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_49": {
+      "volume_m3": 0.031976678283930283,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_50": {
+      "volume_m3": 0.03197664363013342,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_51": {
+      "volume_m3": 0.03197667828392555,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_52": {
+      "volume_m3": 0.031976678283934724,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_53": {
+      "volume_m3": 0.0319766436301426,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_54": {
+      "volume_m3": 0.03197664363013312,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_55": {
+      "volume_m3": 0.031976712937708505,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_Slab_3p35": {
+      "volume_m3": 7.692288557915201,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_56": {
+      "volume_m3": 1.1052360999529753,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_57": {
+      "volume_m3": 0.4188266852907721,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_58": {
+      "volume_m3": 1.1052360999529849,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_59": {
+      "volume_m3": 0.3105366826327772,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_60": {
+      "volume_m3": 0.5084798254392334,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_61": {
+      "volume_m3": 0.04410920308339309,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_62": {
+      "volume_m3": 0.044109203083239144,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_63": {
+      "volume_m3": 0.3885330877184761,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_64": {
+      "volume_m3": 0.05216371514538783,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_65": {
+      "volume_m3": 0.05216392242552814,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_66": {
+      "volume_m3": 0.05216371514534993,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_67": {
+      "volume_m3": 0.05216392242556841,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_68": {
+      "volume_m3": 0.05216371514538783,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_69": {
+      "volume_m3": 0.13953581936558143,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_70": {
+      "volume_m3": 0.7313449917736866,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_71": {
+      "volume_m3": 1.1052260615690699,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_72": {
+      "volume_m3": 1.105226061569373,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_73": {
+      "volume_m3": 0.4993206838222572,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_74": {
+      "volume_m3": 2.6170748347103086,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_75": {
+      "volume_m3": 0.26758029903258534,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_76": {
+      "volume_m3": 0.26758473703201463,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_77": {
+      "volume_m3": 0.725041343231382,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_78": {
+      "volume_m3": 3.8000895765324807,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_79": {
+      "volume_m3": 0.26758029903258534,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_80": {
+      "volume_m3": 0.41882288126793554,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_81": {
+      "volume_m3": 0.26758473703201463,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_82": {
+      "volume_m3": 0.27633661434959816,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_83": {
+      "volume_m3": 1.4483365639870982,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_84": {
+      "volume_m3": 0.39945654705780953,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_85": {
+      "volume_m3": 0.6540792333984342,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_86": {
+      "volume_m3": 0.08365500501631591,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_87": {
+      "volume_m3": 0.08365500501616434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_88": {
+      "volume_m3": 0.6019823272120254,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_Slab_6p30": {
+      "volume_m3": 7.692308935540439,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_89": {
+      "volume_m3": 1.2049864609180645,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_90": {
+      "volume_m3": 1.2049864609180456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_91": {
+      "volume_m3": 0.4993206838222193,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_92": {
+      "volume_m3": 2.8908269256344283,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_93": {
+      "volume_m3": 1.204975516544901,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_94": {
+      "volume_m3": 1.2049755165443041,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_95": {
+      "volume_m3": 0.49932068382233297,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_96": {
+      "volume_m3": 2.8908269256344283,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_97": {
+      "volume_m3": 0.2917300996197601,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_98": {
+      "volume_m3": 0.29173493815985313,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_99": {
+      "volume_m3": 0.7250413432313773,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_100": {
+      "volume_m3": 1.1871983734135985,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_101": {
+      "volume_m3": 0.05063423474495229,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_102": {
+      "volume_m3": 0.050634234745264926,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_103": {
+      "volume_m3": 1.0926135982338774,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_104": {
+      "volume_m3": 0.12851937480946654,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_105": {
+      "volume_m3": 0.12851988550008286,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_106": {
+      "volume_m3": 0.12851988550000706,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_107": {
+      "volume_m3": 0.12851937480946654,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_108": {
+      "volume_m3": 0.12851937480939077,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_109": {
+      "volume_m3": 0.2917300996200633,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_110": {
+      "volume_m3": 0.4566227084624141,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_111": {
+      "volume_m3": 0.678590736592767,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_112": {
+      "volume_m3": 0.29173493815985313,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_113": {
+      "volume_m3": 0.27360054626478814,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_114": {
+      "volume_m3": 1.5839956054696813,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_115": {
+      "volume_m3": 0.32558427432193565,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_116": {
+      "volume_m3": 0.0034202155689359395,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_117": {
+      "volume_m3": 0.019801153560860502,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_Slab_9p50": {
+      "volume_m3": 7.69230893554042,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_118": {
+      "volume_m3": 1.2448868336150365,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_119": {
+      "volume_m3": 0.47174701053199897,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_120": {
+      "volume_m3": 1.2448868336150365,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_121": {
+      "volume_m3": 0.146376250503522,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_122": {
+      "volume_m3": 0.23967963775651432,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_123": {
+      "volume_m3": 0.04957216716373125,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_124": {
+      "volume_m3": 0.04957216716402968,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_125": {
+      "volume_m3": 0.12563759316620823,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_126": {
+      "volume_m3": 0.12563759316620823,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_127": {
+      "volume_m3": 0.08163718240407529,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_128": {
+      "volume_m3": 0.015708018382637096,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_129": {
+      "volume_m3": 0.015708018382637096,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_130": {
+      "volume_m3": 0.3036962514947845,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_S_131": {
+      "volume_m3": 1.8248562785109546,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_132": {
+      "volume_m3": 1.2448755268435054,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_133": {
+      "volume_m3": 1.2448755268438088,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_134": {
+      "volume_m3": 0.49932068382202033,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_N_135": {
+      "volume_m3": 3.0003283885738106,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_136": {
+      "volume_m3": 0.3013900751293477,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_137": {
+      "volume_m3": 0.47174272585696525,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_138": {
+      "volume_m3": 0.3013950738867284,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_139": {
+      "volume_m3": 0.4268167060546754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_140": {
+      "volume_m3": 2.56463238556186,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_141": {
+      "volume_m3": 0.24897645535281754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_142": {
+      "volume_m3": 0.4076794317629056,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_143": {
+      "volume_m3": 0.05324425736684901,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_144": {
+      "volume_m3": 0.053244257366545845,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_145": {
+      "volume_m3": 0.36801789814674163,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_146": {
+      "volume_m3": 0.040823756172519175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_147": {
+      "volume_m3": 0.040823756172481275,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_148": {
+      "volume_m3": 0.040823756172490754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_149": {
+      "volume_m3": 0.040823756172481275,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_W_150": {
+      "volume_m3": 0.0408237561724718,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_151": {
+      "volume_m3": 0.30139007512904453,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_152": {
+      "volume_m3": 0.47174272585724947,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_153": {
+      "volume_m3": 0.3013950738864253,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_154": {
+      "volume_m3": 0.2489764553528365,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_155": {
+      "volume_m3": 0.4076794317629056,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_156": {
+      "volume_m3": 0.053243556986965736,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_157": {
+      "volume_m3": 0.053243556986492045,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_158": {
+      "volume_m3": 0.36800513570058513,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_159": {
+      "volume_m3": 0.04082385230238591,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_160": {
+      "volume_m3": 0.04082385230234801,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_161": {
+      "volume_m3": 0.04082385230238591,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_162": {
+      "volume_m3": 0.04082385230233854,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_163": {
+      "volume_m3": 0.04082385230234801,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_164": {
+      "volume_m3": 0.42681670605458066,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_side_E_165": {
+      "volume_m3": 2.56463238556186,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_Slab_12p80": {
+      "volume_m3": 7.69230893554042,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_Slab_0p18": {
+      "volume_m3": 12.606297647917316,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_166": {
+      "volume_m3": 1.2927645759200175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_167": {
+      "volume_m3": 0.48989115474526795,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_168": {
+      "volume_m3": 0.7620508886342326,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_169": {
+      "volume_m3": 1.2927645759200175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_170": {
+      "volume_m3": 0.1190163524325077,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_171": {
+      "volume_m3": 0.746458809891512,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_172": {
+      "volume_m3": 0.4090327853547346,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_173": {
+      "volume_m3": 0.2763366143496408,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_174": {
+      "volume_m3": 0.10553413797671911,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_175": {
+      "volume_m3": 0.10553413797671733,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_176": {
+      "volume_m3": 0.526232005519328,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_177": {
+      "volume_m3": 0.017017579773405345,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_178": {
+      "volume_m3": 0.017017579773405345,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_179": {
+      "volume_m3": 0.017017579773407714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_180": {
+      "volume_m3": 0.017017579773407714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_181": {
+      "volume_m3": 0.017017579773416003,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_182": {
+      "volume_m3": 0.01701757977340712,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_183": {
+      "volume_m3": 0.01701756133110166,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_184": {
+      "volume_m3": 0.017017598215713765,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_185": {
+      "volume_m3": 0.01701759821571258,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_186": {
+      "volume_m3": 0.01701756133110166,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_187": {
+      "volume_m3": 1.292752834295565,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_188": {
+      "volume_m3": 1.2927528342957164,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_189": {
+      "volume_m3": 0.930242013855775,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_190": {
+      "volume_m3": 5.834460240087083,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_191": {
+      "volume_m3": 0.3129834406083016,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_192": {
+      "volume_m3": 0.48988893001008665,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_193": {
+      "volume_m3": 0.3129782495672231,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_194": {
+      "volume_m3": 0.22161512219264523,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_195": {
+      "volume_m3": 0.10553462892897869,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_196": {
+      "volume_m3": 0.1055301557964512,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_197": {
+      "volume_m3": 0.41184226276616265,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_198": {
+      "volume_m3": 0.013276841601057873,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_199": {
+      "volume_m3": 0.01327684160105728,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_200": {
+      "volume_m3": 0.013276841601054912,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_201": {
+      "volume_m3": 0.013276841601058464,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_202": {
+      "volume_m3": 0.013276841601056097,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_203": {
+      "volume_m3": 0.013276841601058464,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_204": {
+      "volume_m3": 0.013276827212675832,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_205": {
+      "volume_m3": 0.013276855989441097,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_206": {
+      "volume_m3": 0.013276855989441097,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_207": {
+      "volume_m3": 0.013276827212671094,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_208": {
+      "volume_m3": 0.5020546137681,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_209": {
+      "volume_m3": 0.3129834406083016,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_210": {
+      "volume_m3": 0.3129782495672231,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_211": {
+      "volume_m3": 0.772917656858823,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_212": {
+      "volume_m3": 4.8477197249341515,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_Slab_3p60": {
+      "volume_m3": 12.606285124686195,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_213": {
+      "volume_m3": 1.0054835299815987,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_214": {
+      "volume_m3": 0.38102644267572333,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_215": {
+      "volume_m3": 1.0054835299815892,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_216": {
+      "volume_m3": 0.48153702404830295,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_217": {
+      "volume_m3": 0.7231484278317453,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_218": {
+      "volume_m3": 0.07415100642948502,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_219": {
+      "volume_m3": 0.07415100642948975,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_220": {
+      "volume_m3": 0.650417743586767,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_221": {
+      "volume_m3": 0.39945680798360667,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_222": {
+      "volume_m3": 1.8746351645662571,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_223": {
+      "volume_m3": 1.0054743976075997,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_224": {
+      "volume_m3": 1.005474397607448,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_225": {
+      "volume_m3": 0.9302420138558508,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_226": {
+      "volume_m3": 4.365644871525736,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_227": {
+      "volume_m3": 0.24343155788031132,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_228": {
+      "volume_m3": 0.38102471232628216,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_229": {
+      "volume_m3": 0.2434275204040451,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_230": {
+      "volume_m3": 0.4404947126454554,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_231": {
+      "volume_m3": 0.6615166243038525,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_232": {
+      "volume_m3": 0.039097981056767615,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_233": {
+      "volume_m3": 0.03909798105677235,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_234": {
+      "volume_m3": 0.5009340193727674,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_235": {
+      "volume_m3": 0.07610351104049091,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_236": {
+      "volume_m3": 0.07610351104049091,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_237": {
+      "volume_m3": 0.07610351104050987,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_238": {
+      "volume_m3": 0.07610351104052882,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_239": {
+      "volume_m3": 0.07610381344896666,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_240": {
+      "volume_m3": 0.2831750233152282,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_241": {
+      "volume_m3": 1.328944790667535,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_242": {
+      "volume_m3": 0.24343155788031132,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_243": {
+      "volume_m3": 0.2434275204040451,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_244": {
+      "volume_m3": 0.7729176568588608,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_245": {
+      "volume_m3": 1.1607355651544822,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_246": {
+      "volume_m3": 0.039097981056767615,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_247": {
+      "volume_m3": 0.039099638242374134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_248": {
+      "volume_m3": 0.901350974124199,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_249": {
+      "volume_m3": 0.1373392894940153,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_250": {
+      "volume_m3": 0.13733928949403426,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_251": {
+      "volume_m3": 0.1373392894940153,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_252": {
+      "volume_m3": 0.13733928949401294,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_253": {
+      "volume_m3": 0.13733983523185125,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_Slab_6p30": {
+      "volume_m3": 12.606318519969255,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_254": {
+      "volume_m3": 1.2049840416259485,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_255": {
+      "volume_m3": 0.45662443651541196,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_256": {
+      "volume_m3": 1.2049840416259485,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_257": {
+      "volume_m3": 0.146376511429357,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_258": {
+      "volume_m3": 0.2396800650020244,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_259": {
+      "volume_m3": 0.047142149654348486,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_260": {
+      "volume_m3": 0.047142149654500067,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_261": {
+      "volume_m3": 0.11947886401007442,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_262": {
+      "volume_m3": 0.11947886400992047,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_263": {
+      "volume_m3": 0.07763534439683421,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_264": {
+      "volume_m3": 0.014938014529687868,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_265": {
+      "volume_m3": 0.014938828590653467,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_266": {
+      "volume_m3": 0.7346175815283212,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_267": {
+      "volume_m3": 4.2530288653569714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_268": {
+      "volume_m3": 1.2049730972746506,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_269": {
+      "volume_m3": 1.2049730972745085,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_270": {
+      "volume_m3": 0.9302420138556992,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_271": {
+      "volume_m3": 5.385654446407595,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_272": {
+      "volume_m3": 0.29173142446107175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_273": {
+      "volume_m3": 0.45662478213496627,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_274": {
+      "volume_m3": 0.7103057542725443,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_275": {
+      "volume_m3": 0.29172658589936873,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_276": {
+      "volume_m3": 0.3009591107170972,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_277": {
+      "volume_m3": 1.7424068481451183,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_278": {
+      "volume_m3": 0.32558254931725134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_279": {
+      "volume_m3": 0.020520140990489228,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_280": {
+      "volume_m3": 0.11880163422075422,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_281": {
+      "volume_m3": 0.2917314244613749,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_282": {
+      "volume_m3": 0.29172658589921713,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_283": {
+      "volume_m3": 0.772917656858823,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_284": {
+      "volume_m3": 4.474817243957967,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_Slab_9p50": {
+      "volume_m3": 12.606318519969065,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_285": {
+      "volume_m3": 1.0054837202402116,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_286": {
+      "volume_m3": 0.38102651477401156,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_287": {
+      "volume_m3": 1.0054837202402307,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_288": {
+      "volume_m3": 0.584137228897608,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_289": {
+      "volume_m3": 0.8772283284970209,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_290": {
+      "volume_m3": 0.03909799350213916,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_291": {
+      "volume_m3": 0.03909799350229074,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_292": {
+      "volume_m3": 0.6739540298747784,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_293": {
+      "volume_m3": 0.10256612556683582,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_294": {
+      "volume_m3": 0.10256531045011741,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_295": {
+      "volume_m3": 0.10256531045011741,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_296": {
+      "volume_m3": 0.10256531044996582,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_297": {
+      "volume_m3": 0.10256531044996582,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_298": {
+      "volume_m3": 0.2968566031343869,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_S_299": {
+      "volume_m3": 1.3931367295451007,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_300": {
+      "volume_m3": 1.005474587864607,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_301": {
+      "volume_m3": 1.0054745878644553,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_302": {
+      "volume_m3": 0.9302420138560024,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_N_303": {
+      "volume_m3": 4.365645844283411,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_304": {
+      "volume_m3": 0.24343160394266286,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_305": {
+      "volume_m3": 0.3810247844240469,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_306": {
+      "volume_m3": 0.24342756646558428,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_307": {
+      "volume_m3": 0.30369516430579324,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_308": {
+      "volume_m3": 1.4252464492074353,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_309": {
+      "volume_m3": 0.4199745716549235,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_310": {
+      "volume_m3": 0.6307003306944617,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_311": {
+      "volume_m3": 0.03909799350228719,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_312": {
+      "volume_m3": 0.0390996506884728,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_313": {
+      "volume_m3": 0.47621615926514,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_314": {
+      "volume_m3": 0.07232425971019059,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_315": {
+      "volume_m3": 0.07232368493263645,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_316": {
+      "volume_m3": 0.07232368493266488,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_317": {
+      "volume_m3": 0.07232368493267434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_W_318": {
+      "volume_m3": 0.07232368493262697,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_319": {
+      "volume_m3": 0.24343160394280972,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_320": {
+      "volume_m3": 0.24342756646573585,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_321": {
+      "volume_m3": 0.7729176568589272,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_322": {
+      "volume_m3": 1.1607355651544822,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_323": {
+      "volume_m3": 0.07415128718211861,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_324": {
+      "volume_m3": 0.07415443011801888,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_side_E_325": {
+      "volume_m3": 1.065236150122568,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_Slab_12p20": {
+      "volume_m3": 12.606251729403363,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_Slab_12p98": {
+      "volume_m3": 3.968985219957176,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_326": {
+      "volume_m3": 1.093256400942721,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_327": {
+      "volume_m3": 1.093256400942721,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_328": {
+      "volume_m3": 0.2188802282712269,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_329": {
+      "volume_m3": 0.3583997070307987,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_330": {
+      "volume_m3": 0.04332620625330227,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_331": {
+      "volume_m3": 0.04332620625330227,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_332": {
+      "volume_m3": 0.2592930805336759,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_333": {
+      "volume_m3": 0.03527985099784322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_334": {
+      "volume_m3": 0.035279850997919006,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_335": {
+      "volume_m3": 0.03527985099784322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_336": {
+      "volume_m3": 0.03527985099783374,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_337": {
+      "volume_m3": 0.035280131377220414,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_338": {
+      "volume_m3": 1.093256400942683,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_339": {
+      "volume_m3": 1.093256400942683,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_340": {
+      "volume_m3": 0.2188802282712269,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_341": {
+      "volume_m3": 1.1327819275023217,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_342": {
+      "volume_m3": 0.2646823892917685,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_343": {
+      "volume_m3": 0.2646823892917685,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_344": {
+      "volume_m3": 0.5335207521053084,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_345": {
+      "volume_m3": 0.8735996063223391,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_346": {
+      "volume_m3": 0.04332620625329516,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_347": {
+      "volume_m3": 0.04332620625330463,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_348": {
+      "volume_m3": 0.6792752329376412,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_349": {
+      "volume_m3": 0.09323952381165175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_350": {
+      "volume_m3": 0.09323952381165175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_351": {
+      "volume_m3": 0.09323952381165175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_352": {
+      "volume_m3": 0.09323952381165175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_353": {
+      "volume_m3": 0.0932402648134693,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_354": {
+      "volume_m3": 0.264682389291778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_355": {
+      "volume_m3": 0.264682389291778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_356": {
+      "volume_m3": 0.5335207521053084,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_357": {
+      "volume_m3": 0.8735996063223391,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_358": {
+      "volume_m3": 0.08217001777625417,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_359": {
+      "volume_m3": 0.08217001777625417,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_360": {
+      "volume_m3": 0.8027819622447415,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_Slab_15p90": {
+      "volume_m3": 3.968985219957176,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_361": {
+      "volume_m3": 0.9655765962946248,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_362": {
+      "volume_m3": 0.9655765962946248,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_363": {
+      "volume_m3": 0.21887967895438956,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_S_364": {
+      "volume_m3": 0.9791970153817715,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_365": {
+      "volume_m3": 0.9655765962945869,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_366": {
+      "volume_m3": 0.9655765962945869,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_367": {
+      "volume_m3": 0.21887967895438956,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_N_368": {
+      "volume_m3": 0.9791845642159464,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_369": {
+      "volume_m3": 0.23377052293582778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_370": {
+      "volume_m3": 0.23377052293582778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_371": {
+      "volume_m3": 0.5335194131451999,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_E_372": {
+      "volume_m3": 2.386793600464008,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_373": {
+      "volume_m3": 0.23377052293582778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_374": {
+      "volume_m3": 0.23377052293582778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_375": {
+      "volume_m3": 0.5335194131451999,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_376": {
+      "volume_m3": 0.7637742139906057,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_377": {
+      "volume_m3": 0.034700551776235024,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_378": {
+      "volume_m3": 0.03470055177638661,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_379": {
+      "volume_m3": 0.6033939615496896,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_380": {
+      "volume_m3": 0.6033939615496896,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_381": {
+      "volume_m3": 0.08168220542683002,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_382": {
+      "volume_m3": 0.010995623882711433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_side_W_383": {
+      "volume_m3": 0.010995623882711433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_Slab_18p50": {
+      "volume_m3": 3.969006248473306,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_Slab_12p38": {
+      "volume_m3": 6.552004859913723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_384": {
+      "volume_m3": 1.0932560204281192,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_385": {
+      "volume_m3": 1.0932560204281192,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_386": {
+      "volume_m3": 0.6292743795778127,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_387": {
+      "volume_m3": 1.030398394775915,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_388": {
+      "volume_m3": 0.04332620625330227,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_389": {
+      "volume_m3": 0.04332620625330227,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_390": {
+      "volume_m3": 0.8070960697304675,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_391": {
+      "volume_m3": 0.11087944931045257,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_392": {
+      "volume_m3": 0.11088033050218134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_393": {
+      "volume_m3": 0.1108794493104573,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_394": {
+      "volume_m3": 0.11087944931060889,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_395": {
+      "volume_m3": 0.11087944931060889,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_396": {
+      "volume_m3": 1.0932560204280435,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_397": {
+      "volume_m3": 1.0932560204280435,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_398": {
+      "volume_m3": 0.6292743795779643,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_399": {
+      "volume_m3": 3.2568315757589894,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_400": {
+      "volume_m3": 0.26468349917586426,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_401": {
+      "volume_m3": 0.26468349917597794,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_402": {
+      "volume_m3": 0.4377609783940102,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_403": {
+      "volume_m3": 0.7167992919921744,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_404": {
+      "volume_m3": 0.043325921295036096,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_405": {
+      "volume_m3": 0.0433259212949603,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_406": {
+      "volume_m3": 0.5514455307917672,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_407": {
+      "volume_m3": 0.07559959831269225,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_408": {
+      "volume_m3": 0.07560019912489224,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_409": {
+      "volume_m3": 0.07559959831269225,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_410": {
+      "volume_m3": 0.07559959831269225,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_411": {
+      "volume_m3": 0.07559959831269225,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_412": {
+      "volume_m3": 0.26468349917616746,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_413": {
+      "volume_m3": 0.2646834991758264,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_414": {
+      "volume_m3": 0.43776097839395334,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_415": {
+      "volume_m3": 0.7167992919921744,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_416": {
+      "volume_m3": 0.08217001777625892,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_417": {
+      "volume_m3": 0.08217001777625892,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_418": {
+      "volume_m3": 0.6517118316342211,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_Slab_15p30": {
+      "volume_m3": 6.552004859913723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_419": {
+      "volume_m3": 1.2448755268435434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_420": {
+      "volume_m3": 1.244875526843695,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_421": {
+      "volume_m3": 0.6292728003078499,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_422": {
+      "volume_m3": 3.7811901298528787,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_423": {
+      "volume_m3": 1.2448755268435434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_424": {
+      "volume_m3": 1.2448755268435434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_425": {
+      "volume_m3": 0.6292728003078499,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_426": {
+      "volume_m3": 3.7812382102936226,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_427": {
+      "volume_m3": 0.3013914438400415,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_428": {
+      "volume_m3": 0.3013914438398899,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_429": {
+      "volume_m3": 0.437759879759066,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_430": {
+      "volume_m3": 2.630394633480629,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_431": {
+      "volume_m3": 0.3013914438398899,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_432": {
+      "volume_m3": 0.3013914438398899,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_433": {
+      "volume_m3": 0.437759879759066,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_434": {
+      "volume_m3": 0.7167992919921744,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_435": {
+      "volume_m3": 0.04957184014842634,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_436": {
+      "volume_m3": 0.04957184014842634,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_437": {
+      "volume_m3": 0.6692235189977396,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_438": {
+      "volume_m3": 0.6692235189977396,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_439": {
+      "volume_m3": 0.11668677923402981,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_440": {
+      "volume_m3": 0.015707889541777337,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_441": {
+      "volume_m3": 0.015707889541777337,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_Slab_18p60": {
+      "volume_m3": 6.552004859913723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_442": {
+      "volume_m3": 1.0852758661620783,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_443": {
+      "volume_m3": 1.08527586616223,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_444": {
+      "volume_m3": 0.6292728003075467,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_445": {
+      "volume_m3": 1.0303969909692416,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_446": {
+      "volume_m3": 0.04280424155466278,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_447": {
+      "volume_m3": 0.04280424155466752,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_448": {
+      "volume_m3": 0.797372724595391,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_449": {
+      "volume_m3": 0.11088033050217898,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_450": {
+      "volume_m3": 0.11088033050218844,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_451": {
+      "volume_m3": 0.11087856811930881,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_452": {
+      "volume_m3": 0.11088033050218844,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_S_453": {
+      "volume_m3": 0.11088033050248214,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_454": {
+      "volume_m3": 1.085275866162533,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_455": {
+      "volume_m3": 1.08527586616223,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_456": {
+      "volume_m3": 0.6292728003078499,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_N_457": {
+      "volume_m3": 3.229231988516782,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_458": {
+      "volume_m3": 0.2627514584502819,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_459": {
+      "volume_m3": 0.2627514584503956,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_460": {
+      "volume_m3": 0.4377598797590849,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_E_461": {
+      "volume_m3": 2.246394969175526,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_462": {
+      "volume_m3": 0.2627514584502819,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_463": {
+      "volume_m3": 0.262751458450244,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_464": {
+      "volume_m3": 0.4377598797590849,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_465": {
+      "volume_m3": 0.7167983154304048,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_466": {
+      "volume_m3": 0.08118008922563529,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_467": {
+      "volume_m3": 0.08118008922559738,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_side_W_468": {
+      "volume_m3": 0.6438604502372888,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_Slab_21p50": {
+      "volume_m3": 6.552004859913723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_Slab_0p18": {
+      "volume_m3": 15.456145471197374,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_469": {
+      "volume_m3": 1.4523548050992996,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_470": {
+      "volume_m3": 0.550366522511967,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_471": {
+      "volume_m3": 0.8561234337310045,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_472": {
+      "volume_m3": 0.5503665225122703,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_473": {
+      "volume_m3": 1.4523518891577443,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_474": {
+      "volume_m3": 0.3378961077760086,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_475": {
+      "volume_m3": 2.415620640165457,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_476": {
+      "volume_m3": 0.5937130946885247,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_477": {
+      "volume_m3": 0.4432325755459961,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_478": {
+      "volume_m3": 0.12029528026097698,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_479": {
+      "volume_m3": 0.12029528026097698,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_480": {
+      "volume_m3": 0.9976207274386676,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_481": {
+      "volume_m3": 0.02842368827063287,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_482": {
+      "volume_m3": 0.02842368827063287,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_483": {
+      "volume_m3": 0.0284236728689559,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_484": {
+      "volume_m3": 0.028423688270623398,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_485": {
+      "volume_m3": 0.028423688270623398,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_486": {
+      "volume_m3": 0.02842365746730498,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_487": {
+      "volume_m3": 0.028423657467287217,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_488": {
+      "volume_m3": 0.028423719073979708,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_489": {
+      "volume_m3": 0.028423657467269454,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_490": {
+      "volume_m3": 0.028423719073977338,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_491": {
+      "volume_m3": 0.38577648644222035,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_492": {
+      "volume_m3": 2.7579176607696163,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_493": {
+      "volume_m3": 1.4523548050998916,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_494": {
+      "volume_m3": 1.4523518891577585,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_495": {
+      "volume_m3": 1.9357225981318227,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_496": {
+      "volume_m3": 13.838840613995822,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_497": {
+      "volume_m3": 0.35162759195902993,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_498": {
+      "volume_m3": 0.35162759195903465,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_499": {
+      "volume_m3": 0.40356013505856936,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_500": {
+      "volume_m3": 0.6607986749656151,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_501": {
+      "volume_m3": 0.06681349379680175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_502": {
+      "volume_m3": 0.06681349379680175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_503": {
+      "volume_m3": 0.7800375501444824,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_504": {
+      "volume_m3": 0.06929970062969915,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_505": {
+      "volume_m3": 0.06929970062969915,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_506": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_507": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_508": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_509": {
+      "volume_m3": 0.3516291888145133,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_510": {
+      "volume_m3": 0.3516291888148165,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_511": {
+      "volume_m3": 0.40355799692368066,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_Slab_4p00": {
+      "volume_m3": 15.456150589297655,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_512": {
+      "volume_m3": 1.2847753468857945,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_513": {
+      "volume_m3": 0.48686267115393395,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_514": {
+      "volume_m3": 0.7573399266392281,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_515": {
+      "volume_m3": 1.2847727673985787,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_516": {
+      "volume_m3": 0.6114960987153969,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_517": {
+      "volume_m3": 3.808379882385225,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_518": {
+      "volume_m3": 0.6621127729179174,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_519": {
+      "volume_m3": 1.0841591320797004,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_520": {
+      "volume_m3": 0.10593078435999459,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_521": {
+      "volume_m3": 0.10593078435998511,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_522": {
+      "volume_m3": 1.2964613895448263,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_523": {
+      "volume_m3": 0.536256408202244,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_524": {
+      "volume_m3": 0.8780789404299488,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_525": {
+      "volume_m3": 0.05585427998782796,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_526": {
+      "volume_m3": 0.05585427998767637,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_527": {
+      "volume_m3": 0.8804009723744457,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_528": {
+      "volume_m3": 0.09374348460437076,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_529": {
+      "volume_m3": 0.09374348460436958,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_530": {
+      "volume_m3": 0.09374348460436958,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_531": {
+      "volume_m3": 0.09374348460437194,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_532": {
+      "volume_m3": 0.0937438571078933,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_533": {
+      "volume_m3": 1.2847753468852072,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_534": {
+      "volume_m3": 1.2847727673985598,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_535": {
+      "volume_m3": 1.935721383625662,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_536": {
+      "volume_m3": 12.055922960666067,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_537": {
+      "volume_m3": 0.31105516355057716,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_538": {
+      "volume_m3": 0.31105516355057716,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_539": {
+      "volume_m3": 0.4035598818578971,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_540": {
+      "volume_m3": 2.513391143042071,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_541": {
+      "volume_m3": 0.31105657615309684,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_542": {
+      "volume_m3": 0.31105657615309684,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_543": {
+      "volume_m3": 0.40355774372433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_544": {
+      "volume_m3": 0.6607985061655531,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_545": {
+      "volume_m3": 0.055851912578608186,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_546": {
+      "volume_m3": 0.055851912578759766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_547": {
+      "volume_m3": 0.652062728395966,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_548": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_549": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_550": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_551": {
+      "volume_m3": 0.06929963178663456,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_552": {
+      "volume_m3": 0.06929990715889289,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_Slab_7p40": {
+      "volume_m3": 15.45617106169837,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_553": {
+      "volume_m3": 1.4443750075664543,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_554": {
+      "volume_m3": 0.5473425965385275,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_555": {
+      "volume_m3": 0.8514224612641405,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_556": {
+      "volume_m3": 1.4443721076460463,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_557": {
+      "volume_m3": 0.32421650120533246,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_558": {
+      "volume_m3": 0.530879471435469,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_559": {
+      "volume_m3": 0.06629432069028714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_560": {
+      "volume_m3": 0.06629432069059504,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_561": {
+      "volume_m3": 0.6118890022524397,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_562": {
+      "volume_m3": 0.05468375943367221,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_563": {
+      "volume_m3": 0.05468375943367695,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_564": {
+      "volume_m3": 0.05468375943367695,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_565": {
+      "volume_m3": 0.05468375943367221,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_566": {
+      "volume_m3": 0.054683759433752734,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_567": {
+      "volume_m3": 0.8946736506046212,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_568": {
+      "volume_m3": 6.356782524154217,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_569": {
+      "volume_m3": 0.5909771381838501,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_570": {
+      "volume_m3": 0.9676794042963669,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_571": {
+      "volume_m3": 0.12573090891019234,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_572": {
+      "volume_m3": 0.1257309089102018,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_573": {
+      "volume_m3": 1.3670791236257476,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_574": {
+      "volume_m3": 1.444375007566426,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_575": {
+      "volume_m3": 1.44437210764634,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_576": {
+      "volume_m3": 1.9357238126380405,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_577": {
+      "volume_m3": 13.753940592677282,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_578": {
+      "volume_m3": 0.3496956143314378,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_579": {
+      "volume_m3": 0.3496956143314378,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_580": {
+      "volume_m3": 0.40356038825927953,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_581": {
+      "volume_m3": 2.8673899609635023,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_582": {
+      "volume_m3": 0.349697202413419,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_583": {
+      "volume_m3": 0.349697202413419,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_584": {
+      "volume_m3": 0.4035582501230124,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_585": {
+      "volume_m3": 2.8674081913841007,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_Slab_11p20": {
+      "volume_m3": 15.456089172095867,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_586": {
+      "volume_m3": 1.4443748173091724,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_587": {
+      "volume_m3": 0.5473425244403813,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_588": {
+      "volume_m3": 1.4443719173893423,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_589": {
+      "volume_m3": 0.7893373776706577,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_590": {
+      "volume_m3": 5.6083526168332964,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_591": {
+      "volume_m3": 1.0971382531435172,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_592": {
+      "volume_m3": 1.7964778997808253,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_593": {
+      "volume_m3": 0.06629432069028478,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_594": {
+      "volume_m3": 0.06629432069058794,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_595": {
+      "volume_m3": 2.19050816403175,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_596": {
+      "volume_m3": 0.1970629452449136,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_597": {
+      "volume_m3": 0.19706294524461043,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_598": {
+      "volume_m3": 0.1970629452449136,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_599": {
+      "volume_m3": 0.1970629452449136,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_S_600": {
+      "volume_m3": 0.19706294524461043,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_601": {
+      "volume_m3": 1.4443748173091346,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_602": {
+      "volume_m3": 1.4443719173892948,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_603": {
+      "volume_m3": 1.9357238126380405,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_N_604": {
+      "volume_m3": 13.753938568483136,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_605": {
+      "volume_m3": 0.3496955682687286,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_606": {
+      "volume_m3": 0.34969556826810333,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_607": {
+      "volume_m3": 0.40356038825920376,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_608": {
+      "volume_m3": 0.6607985061655199,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_609": {
+      "volume_m3": 0.12572470774402214,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_610": {
+      "volume_m3": 0.12572470774434427,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_W_611": {
+      "volume_m3": 0.9146629120866976,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_612": {
+      "volume_m3": 0.349697156349644,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_613": {
+      "volume_m3": 0.34969715634994714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_614": {
+      "volume_m3": 0.40355825012297447,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_615": {
+      "volume_m3": 0.6607985061655578,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_616": {
+      "volume_m3": 0.06171959223885892,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_617": {
+      "volume_m3": 0.06171959223887787,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_618": {
+      "volume_m3": 0.7475259769067577,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_619": {
+      "volume_m3": 0.7475259769064356,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_620": {
+      "volume_m3": 0.1452899977026855,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_621": {
+      "volume_m3": 0.019555721751707722,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_side_E_622": {
+      "volume_m3": 0.01955572175109192,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalDogleg_Slab_15p00": {
+      "volume_m3": 15.456171061698123,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_Slab_15p18": {
+      "volume_m3": 8.471263847350201,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_623": {
+      "volume_m3": 1.3326499699581784,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_624": {
+      "volume_m3": 1.332655321192637,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_625": {
+      "volume_m3": 1.4569267739948941,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_626": {
+      "volume_m3": 2.385597416687233,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_627": {
+      "volume_m3": 0.05898626730729006,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_628": {
+      "volume_m3": 0.05898626730759323,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_629": {
+      "volume_m3": 2.602855910980755,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_630": {
+      "volume_m3": 0.26335023210584535,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_631": {
+      "volume_m3": 0.26335023210584535,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_632": {
+      "volume_m3": 0.2633502321058406,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_633": {
+      "volume_m3": 0.2633502321052295,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_634": {
+      "volume_m3": 0.263350232105239,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_635": {
+      "volume_m3": 1.3326499699581784,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_636": {
+      "volume_m3": 1.332655321192637,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_637": {
+      "volume_m3": 1.4569267739948941,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_638": {
+      "volume_m3": 9.457054124474174,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_639": {
+      "volume_m3": 0.32263807993948035,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_640": {
+      "volume_m3": 0.32263807993948035,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_641": {
+      "volume_m3": 0.18468166717999188,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_642": {
+      "volume_m3": 0.30240279884931925,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_643": {
+      "volume_m3": 0.0589887674670706,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_644": {
+      "volume_m3": 0.0589887674670706,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_645": {
+      "volume_m3": 0.29086306540763945,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_646": {
+      "volume_m3": 0.028980185736770636,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_647": {
+      "volume_m3": 0.028980185736770636,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_648": {
+      "volume_m3": 0.028980185736789583,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_649": {
+      "volume_m3": 0.02898018573675169,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_650": {
+      "volume_m3": 0.02898018573673274,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_651": {
+      "volume_m3": 0.32263661474123256,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_652": {
+      "volume_m3": 0.32263661474123256,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_653": {
+      "volume_m3": 0.1846797102258885,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_654": {
+      "volume_m3": 0.3024009963973337,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_655": {
+      "volume_m3": 0.11187551621137952,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_656": {
+      "volume_m3": 0.11187551621137952,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_657": {
+      "volume_m3": 0.3437481761002725,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_Slab_18p70": {
+      "volume_m3": 8.471263847350201,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_658": {
+      "volume_m3": 1.3645696978190927,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_659": {
+      "volume_m3": 1.3645751772258354,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_660": {
+      "volume_m3": 1.4569267739955005,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_661": {
+      "volume_m3": 9.712650017193331,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_662": {
+      "volume_m3": 1.3645696978190927,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_663": {
+      "volume_m3": 1.3645751772258354,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_664": {
+      "volume_m3": 1.4569267739955005,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_665": {
+      "volume_m3": 9.712650017193331,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_666": {
+      "volume_m3": 0.3303659304186037,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_667": {
+      "volume_m3": 0.3303659304186037,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_668": {
+      "volume_m3": 0.18468166717991608,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_669": {
+      "volume_m3": 1.231202033600539,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_670": {
+      "volume_m3": 0.3303644301257502,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_671": {
+      "volume_m3": 0.3303644301257502,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_672": {
+      "volume_m3": 0.1846797102259643,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_673": {
+      "volume_m3": 0.30240058440858775,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_674": {
+      "volume_m3": 0.05686460664794405,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_675": {
+      "volume_m3": 0.05686460664794405,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_676": {
+      "volume_m3": 0.2024894800434538,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_677": {
+      "volume_m3": 0.2024894800434538,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_678": {
+      "volume_m3": 0.11814716899550604,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_679": {
+      "volume_m3": 0.018019673958524624,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_680": {
+      "volume_m3": 0.018019673958524624,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_Slab_22p30": {
+      "volume_m3": 8.47117408276002,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_681": {
+      "volume_m3": 1.3246706087630855,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_682": {
+      "volume_m3": 1.324675927956368,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_683": {
+      "volume_m3": 1.4569267739955005,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_684": {
+      "volume_m3": 2.385600666806605,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_685": {
+      "volume_m3": 0.05846427771777485,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_686": {
+      "volume_m3": 0.05846427771777485,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_687": {
+      "volume_m3": 2.5798223516305065,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_688": {
+      "volume_m3": 0.2633460462949084,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_689": {
+      "volume_m3": 0.263346046296121,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_690": {
+      "volume_m3": 0.2633502321064564,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_691": {
+      "volume_m3": 0.2633502321052295,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_S_692": {
+      "volume_m3": 0.2633502321052295,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_693": {
+      "volume_m3": 1.3246706087630855,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_694": {
+      "volume_m3": 1.324675927956368,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_695": {
+      "volume_m3": 1.4569267739955005,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_N_696": {
+      "volume_m3": 9.393159721709404,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_697": {
+      "volume_m3": 0.32070625550460363,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_698": {
+      "volume_m3": 0.32070625550460363,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_699": {
+      "volume_m3": 0.18468166717991608,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_E_700": {
+      "volume_m3": 1.1907025714739727,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_701": {
+      "volume_m3": 0.32070479907959754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_702": {
+      "volume_m3": 0.32070479907959754,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_703": {
+      "volume_m3": 0.1846797102259643,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_704": {
+      "volume_m3": 0.3024014083860796,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_705": {
+      "volume_m3": 0.1108854916268361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_706": {
+      "volume_m3": 0.1108854916268361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_side_W_707": {
+      "volume_m3": 0.34070623129588284,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_Slab_25p80": {
+      "volume_m3": 8.47117408276002,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_0p18": {
+      "volume_m3": 30.928499735534132,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_708": {
+      "volume_m3": 1.6917659797263411,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_709": {
+      "volume_m3": 0.6410904268943393,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_710": {
+      "volume_m3": 1.6917676780375264,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_711": {
+      "volume_m3": 0.6662174449621526,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_712": {
+      "volume_m3": 5.639446563758876,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_713": {
+      "volume_m3": 0.6456973257145174,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_714": {
+      "volume_m3": 1.0572790335082658,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_715": {
+      "volume_m3": 0.08247639933696267,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_716": {
+      "volume_m3": 0.0824763993367353,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_717": {
+      "volume_m3": 1.5781127264183017,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_718": {
+      "volume_m3": 0.1139055765553157,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_719": {
+      "volume_m3": 0.11390557655529676,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_720": {
+      "volume_m3": 0.11390546340026712,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_721": {
+      "volume_m3": 0.11390568971030153,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_722": {
+      "volume_m3": 0.11390546340026712,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_723": {
+      "volume_m3": 1.6917506141438043,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_724": {
+      "volume_m3": 1.6917523124398883,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_725": {
+      "volume_m3": 1.3611628220375753,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_726": {
+      "volume_m3": 11.522217957134595,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_727": {
+      "volume_m3": 0.4095832658951271,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_728": {
+      "volume_m3": 0.6410892138236169,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_729": {
+      "volume_m3": 0.40957647268089187,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_730": {
+      "volume_m3": 0.7004135413815504,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_731": {
+      "volume_m3": 0.905613385739945,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_732": {
+      "volume_m3": 1.4828791757959305,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_733": {
+      "volume_m3": 0.08247989513629743,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_734": {
+      "volume_m3": 0.08247989513645611,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_735": {
+      "volume_m3": 2.2385545938982054,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_736": {
+      "volume_m3": 0.16178344722396432,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_737": {
+      "volume_m3": 0.1617834472239655,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_738": {
+      "volume_m3": 0.16178328650654925,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_739": {
+      "volume_m3": 0.16178360794138058,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_740": {
+      "volume_m3": 0.16178328650654805,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_741": {
+      "volume_m3": 0.4095828008844909,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_742": {
+      "volume_m3": 0.40957600767799346,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_743": {
+      "volume_m3": 1.6552792330162873,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_744": {
+      "volume_m3": 14.011789123318223,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_4p60": {
+      "volume_m3": 30.928469010831282,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_745": {
+      "volume_m3": 1.8034863375942507,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_746": {
+      "volume_m3": 0.68342657313242,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_747": {
+      "volume_m3": 1.8034881480580793,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_748": {
+      "volume_m3": 0.6662174449622285,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_749": {
+      "volume_m3": 6.048525465028547,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_750": {
+      "volume_m3": 0.6456973257145222,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_751": {
+      "volume_m3": 1.0572794836420674,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_752": {
+      "volume_m3": 0.17028003171883258,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_753": {
+      "volume_m3": 0.17028003171883377,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_754": {
+      "volume_m3": 2.0302448402688547,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_755": {
+      "volume_m3": 1.8034699573041355,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_756": {
+      "volume_m3": 1.8034717677514134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_757": {
+      "volume_m3": 1.361162822037708,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_758": {
+      "volume_m3": 12.358026260095434,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_759": {
+      "volume_m3": 0.4366312084539719,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_760": {
+      "volume_m3": 0.683425279953326,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_761": {
+      "volume_m3": 0.43662396663174263,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_762": {
+      "volume_m3": 0.7004135413815504,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_763": {
+      "volume_m3": 6.359062726129667,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_764": {
+      "volume_m3": 0.9056133857399308,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_765": {
+      "volume_m3": 1.4828798071279436,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_766": {
+      "volume_m3": 0.08978823027098078,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_767": {
+      "volume_m3": 0.08978823027082446,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_768": {
+      "volume_m3": 2.4369072610807856,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_769": {
+      "volume_m3": 0.1617832865065528,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_770": {
+      "volume_m3": 0.16178328650654805,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_771": {
+      "volume_m3": 0.16178328650654805,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_772": {
+      "volume_m3": 0.16178328650654805,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_773": {
+      "volume_m3": 0.16178328650658594,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_774": {
+      "volume_m3": 0.4366307127349553,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_775": {
+      "volume_m3": 0.43662347092072196,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_776": {
+      "volume_m3": 1.6552792330163015,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_777": {
+      "volume_m3": 15.02818802604447,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_9p30": {
+      "volume_m3": 30.928550943372112,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_778": {
+      "volume_m3": 1.8433864399230704,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_779": {
+      "volume_m3": 0.6985466157040889,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_780": {
+      "volume_m3": 1.8433882904414531,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_781": {
+      "volume_m3": 0.6662174449622285,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_782": {
+      "volume_m3": 6.194624979322119,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_783": {
+      "volume_m3": 0.6456973257145174,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_784": {
+      "volume_m3": 1.0572787634280303,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_785": {
+      "volume_m3": 0.09239444733852764,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_786": {
+      "volume_m3": 0.09239444733860107,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_787": {
+      "volume_m3": 1.7678857754209123,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_788": {
+      "volume_m3": 0.11390546340034054,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_789": {
+      "volume_m3": 0.11390546340019132,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_790": {
+      "volume_m3": 0.11390546340034291,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_791": {
+      "volume_m3": 0.11390546340034291,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_792": {
+      "volume_m3": 0.11390546340019132,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_793": {
+      "volume_m3": 1.8433696972376008,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_794": {
+      "volume_m3": 1.8433715477389494,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_795": {
+      "volume_m3": 1.36116282203803,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_796": {
+      "volume_m3": 12.656529034808045,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_797": {
+      "volume_m3": 0.44629118177012117,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_798": {
+      "volume_m3": 0.6985452939147668,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_799": {
+      "volume_m3": 0.4462837797306065,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_800": {
+      "volume_m3": 0.7004135413816547,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_801": {
+      "volume_m3": 6.512663133538619,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_802": {
+      "volume_m3": 0.9056133857399876,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_803": {
+      "volume_m3": 1.4828787969967436,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_804": {
+      "volume_m3": 0.09239836351919924,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_805": {
+      "volume_m3": 0.09239836351919924,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_806": {
+      "volume_m3": 2.5077478673134785,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_807": {
+      "volume_m3": 0.1617832865065433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_808": {
+      "volume_m3": 0.1617832865065433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_809": {
+      "volume_m3": 0.1617832865065433,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_810": {
+      "volume_m3": 0.1617832865065528,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_811": {
+      "volume_m3": 0.1617832865065528,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_812": {
+      "volume_m3": 0.4462906750840669,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_813": {
+      "volume_m3": 0.4462832730526429,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_814": {
+      "volume_m3": 1.655279233016273,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_815": {
+      "volume_m3": 15.391187402341671,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_14p10": {
+      "volume_m3": 30.928550943372112,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_816": {
+      "volume_m3": 1.843386059406119,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_817": {
+      "volume_m3": 0.6985464715080619,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_818": {
+      "volume_m3": 1.8433879099238197,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_819": {
+      "volume_m3": 0.6662157729771346,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_820": {
+      "volume_m3": 6.194624979322119,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_821": {
+      "volume_m3": 0.6456957052281069,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_822": {
+      "volume_m3": 1.0572787634278882,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_823": {
+      "volume_m3": 0.17523005212730425,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_824": {
+      "volume_m3": 0.1752300521274582,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_825": {
+      "volume_m3": 2.0892638179636074,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_826": {
+      "volume_m3": 1.8433693167234726,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_827": {
+      "volume_m3": 1.8433711672246318,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_828": {
+      "volume_m3": 1.3611594059705112,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_829": {
+      "volume_m3": 12.656529034808045,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_830": {
+      "volume_m3": 0.4462910896454275,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_831": {
+      "volume_m3": 0.6985451497189388,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_832": {
+      "volume_m3": 0.44628368760692183,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_833": {
+      "volume_m3": 0.7004117835757976,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_834": {
+      "volume_m3": 6.5126631335386,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_835": {
+      "volume_m3": 0.9056111129506613,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_836": {
+      "volume_m3": 1.4828787969966584,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_837": {
+      "volume_m3": 0.0923983635192182,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_838": {
+      "volume_m3": 0.0923983635191803,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_839": {
+      "volume_m3": 2.5077478673134785,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_840": {
+      "volume_m3": 0.16178457224589238,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_841": {
+      "volume_m3": 0.1617832865065528,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_842": {
+      "volume_m3": 0.16178200076722268,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_843": {
+      "volume_m3": 0.1617845722458071,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_844": {
+      "volume_m3": 0.16178457224579765,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_845": {
+      "volume_m3": 0.4462905829593448,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_846": {
+      "volume_m3": 0.44628318092950775,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_847": {
+      "volume_m3": 1.6552750788141377,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_848": {
+      "volume_m3": 15.391187402341663,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_18p90": {
+      "volume_m3": 30.928550943371505,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_849": {
+      "volume_m3": 1.9630869371684792,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_850": {
+      "volume_m3": 0.7439068155178555,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_851": {
+      "volume_m3": 1.9630889078504954,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_852": {
+      "volume_m3": 0.6662157729771252,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_853": {
+      "volume_m3": 6.6329256121766775,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_854": {
+      "volume_m3": 0.6456957052284196,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_855": {
+      "volume_m3": 1.0572802038558962,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_856": {
+      "volume_m3": 0.10022449031119625,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_857": {
+      "volume_m3": 0.10022449031119152,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_858": {
+      "volume_m3": 1.9177067007143098,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_859": {
+      "volume_m3": 0.11390455816020999,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_860": {
+      "volume_m3": 0.11390455816020761,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_861": {
+      "volume_m3": 0.11390455816020999,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_862": {
+      "volume_m3": 0.11390455816020524,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_S_863": {
+      "volume_m3": 0.1139063686404782,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_864": {
+      "volume_m3": 1.9630691072949276,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_865": {
+      "volume_m3": 1.9630710779587919,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_866": {
+      "volume_m3": 1.3611594059699048,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_N_867": {
+      "volume_m3": 13.552041629067238,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_868": {
+      "volume_m3": 0.4752711477812568,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_869": {
+      "volume_m3": 0.7439054078979931,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_870": {
+      "volume_m3": 0.47526326508913525,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_871": {
+      "volume_m3": 0.7004117835758734,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_872": {
+      "volume_m3": 6.973466553039164,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_873": {
+      "volume_m3": 0.9056111129504719,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_874": {
+      "volume_m3": 1.4828808172591532,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_875": {
+      "volume_m3": 0.10022873837167386,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_876": {
+      "volume_m3": 0.10022873837169281,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_877": {
+      "volume_m3": 2.7202690104255773,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_878": {
+      "volume_m3": 0.16178200076712793,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_879": {
+      "volume_m3": 0.16178200076745006,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_880": {
+      "volume_m3": 0.16178200076729846,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_881": {
+      "volume_m3": 0.16178200076727953,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_W_882": {
+      "volume_m3": 0.16178457224568396,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_883": {
+      "volume_m3": 0.4752706081933506,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_884": {
+      "volume_m3": 0.4752627255103145,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_885": {
+      "volume_m3": 1.6552750788141566,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_side_E_886": {
+      "volume_m3": 16.48019072398584,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRemoteProcess_Slab_24p00": {
+      "volume_m3": 30.928550943372112,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_Slab_24p18": {
+      "volume_m3": 13.832124826243072,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_887": {
+      "volume_m3": 1.2129650894899744,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_888": {
+      "volume_m3": 1.2129656983182524,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_889": {
+      "volume_m3": 0.7045195863317607,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_890": {
+      "volume_m3": 1.1535969284077605,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_891": {
+      "volume_m3": 0.05115627411691529,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_892": {
+      "volume_m3": 0.05115573204646277,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_893": {
+      "volume_m3": 1.0715385453595825,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_894": {
+      "volume_m3": 0.12474258969546052,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_895": {
+      "volume_m3": 0.12474060697941525,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_896": {
+      "volume_m3": 0.12474060697911209,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_897": {
+      "volume_m3": 0.12474258969546052,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_898": {
+      "volume_m3": 0.12474258969576368,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_899": {
+      "volume_m3": 1.2129540726500447,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_900": {
+      "volume_m3": 1.2129546814727707,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_901": {
+      "volume_m3": 0.7045195863317607,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_902": {
+      "volume_m3": 4.109636750801769,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_903": {
+      "volume_m3": 0.2936630396584358,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_904": {
+      "volume_m3": 0.2936581690592372,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_905": {
+      "volume_m3": 1.1627983850460168,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_906": {
+      "volume_m3": 1.9039987630818018,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_907": {
+      "volume_m3": 0.05115610588847138,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_908": {
+      "volume_m3": 0.05115827416312868,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_909": {
+      "volume_m3": 1.7938027950485018,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_910": {
+      "volume_m3": 0.20916138542123028,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_911": {
+      "volume_m3": 0.2091580609137734,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_912": {
+      "volume_m3": 0.2091580609137734,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_913": {
+      "volume_m3": 0.20916138542123028,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_914": {
+      "volume_m3": 0.20916138542115448,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_915": {
+      "volume_m3": 0.2936633730622778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_916": {
+      "volume_m3": 0.2936585024573617,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_917": {
+      "volume_m3": 1.1627968448647152,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_918": {
+      "volume_m3": 1.9039959259040604,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_919": {
+      "volume_m3": 0.09702024723066908,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_920": {
+      "volume_m3": 0.09702435947774764,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_921": {
+      "volume_m3": 2.1199388612068524,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_Slab_27p40": {
+      "volume_m3": 13.832124826242465,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_922": {
+      "volume_m3": 1.5241867708568482,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_923": {
+      "volume_m3": 1.5241875358977381,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_924": {
+      "volume_m3": 0.7045195863317607,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_S_925": {
+      "volume_m3": 5.314786915205521,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_926": {
+      "volume_m3": 1.524172927324192,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_927": {
+      "volume_m3": 1.5241736923583555,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_928": {
+      "volume_m3": 0.7045195863317607,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_N_929": {
+      "volume_m3": 5.314719334023418,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_930": {
+      "volume_m3": 0.36901088416745625,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_931": {
+      "volume_m3": 0.36900476387364733,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_932": {
+      "volume_m3": 1.1627983850459411,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_E_933": {
+      "volume_m3": 8.771982990252013,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_934": {
+      "volume_m3": 0.36901130311573144,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_935": {
+      "volume_m3": 0.3690051828149781,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_936": {
+      "volume_m3": 1.1627968448647152,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_937": {
+      "volume_m3": 1.90400111388999,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_938": {
+      "volume_m3": 0.06658222020717612,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_939": {
+      "volume_m3": 0.06658504232503996,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_940": {
+      "volume_m3": 2.859330028527135,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_941": {
+      "volume_m3": 2.859330028527097,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_942": {
+      "volume_m3": 0.15672784475161924,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_943": {
+      "volume_m3": 0.021100139900899723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_side_W_944": {
+      "volume_m3": 0.021100139900899723,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_Slab_31p40": {
+      "volume_m3": 13.832124826242465,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_MainDeck": {
+      "volume_m3": 3.3072057281523635,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_LowerChord_S": {
+      "volume_m3": 0.28930161781310443,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_UpperChord_S": {
+      "volume_m3": 0.2893016178131802,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_S_0": {
+      "volume_m3": 0.08736251107925597,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_S_1": {
+      "volume_m3": 0.08736163408641318,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_S_2": {
+      "volume_m3": 0.0873616340864108,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_S_3": {
+      "volume_m3": 0.08736163408701714,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_S_4": {
+      "volume_m3": 0.08736163408656476,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_S_0": {
+      "volume_m3": 0.049503998748400356,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_S_1": {
+      "volume_m3": 0.04950399874858746,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_S_2": {
+      "volume_m3": 0.0495039987488172,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_S_3": {
+      "volume_m3": 0.04950399874858983,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardTop_S": {
+      "volume_m3": 0.047249108793948835,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_0": {
+      "volume_m3": 0.0028927638479541904,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_1": {
+      "volume_m3": 0.0028927638479541904,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_2": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_3": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_4": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_5": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_6": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_7": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_8": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_S_9": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_LowerChord_N": {
+      "volume_m3": 0.2893016178131802,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_UpperChord_N": {
+      "volume_m3": 0.2893016178131802,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_N_0": {
+      "volume_m3": 0.08736251107925597,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_N_1": {
+      "volume_m3": 0.08736163408641791,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_N_2": {
+      "volume_m3": 0.08736163408671871,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_N_3": {
+      "volume_m3": 0.08736163408671871,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Column_N_4": {
+      "volume_m3": 0.08736163408641791,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_N_0": {
+      "volume_m3": 0.04950399874885628,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_N_1": {
+      "volume_m3": 0.0495039987487047,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_N_2": {
+      "volume_m3": 0.04950399874870707,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Diagonal_N_3": {
+      "volume_m3": 0.04950399874862891,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardTop_N": {
+      "volume_m3": 0.04725091123191305,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_0": {
+      "volume_m3": 0.0028927638480299813,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_1": {
+      "volume_m3": 0.0028927638480299813,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_2": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_3": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_4": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_5": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_6": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_7": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_8": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_GuardPost_N_9": {
+      "volume_m3": 0.0028926616734832322,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_RoofCap": {
+      "volume_m3": 2.5439997405988115,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Seat_W_0": {
+      "volume_m3": 0.05947214051828098,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Seat_W_1": {
+      "volume_m3": 0.05947214051823361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Seat_E_0": {
+      "volume_m3": 0.05947214051823361,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_Seat_E_1": {
+      "volume_m3": 0.05947214051829519,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_UndersideDuct_0": {
+      "volume_m3": 0.6921719826276463,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_0": {
+      "volume_m3": 0.011437977718241399,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_1": {
+      "volume_m3": 0.011438289379697153,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_2": {
+      "volume_m3": 0.011437977718198766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_3": {
+      "volume_m3": 0.011437977718201134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_4": {
+      "volume_m3": 0.011437977718239031,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_0_5": {
+      "volume_m3": 0.011437977718205872,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_UndersideDuct_1": {
+      "volume_m3": 0.6921719826277979,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_0": {
+      "volume_m3": 0.011437977718203504,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_1": {
+      "volume_m3": 0.01143828937977176,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_2": {
+      "volume_m3": 0.011437977718236661,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_3": {
+      "volume_m3": 0.011437977718239031,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_4": {
+      "volume_m3": 0.011437977718201134,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_DuctCollar_1_5": {
+      "volume_m3": 0.011437977718205872,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignPlate": {
+      "volume_m3": 0.03667639180063512,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_0": {
+      "volume_m3": 0.00011764706095999482,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_1": {
+      "volume_m3": 5.101986664331667e-05,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_2": {
+      "volume_m3": 0.00010644285881170983,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_3": {
+      "volume_m3": 4.501853955448295e-05,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_4": {
+      "volume_m3": 0.00012325110829839817,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_5": {
+      "volume_m3": 4.802013808435923e-05,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_SignGlyph_6": {
+      "volume_m3": 8.96363648036728e-05,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_PlantFoot": {
+      "volume_m3": 0.2701096940626826,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_Tank": {
+      "volume_m3": 0.37932782406111204,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_WestProcessStack_OffsetVent": {
+      "volume_m3": 0.27323829818851664,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestProcessStack_MossSeat": {
+      "volume_m3": 0.01914357094983643,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_PlantFoot": {
+      "volume_m3": 0.27010931800987237,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_Tank": {
+      "volume_m3": 0.3793273914373927,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_EastSetbackStack_OffsetVent": {
+      "volume_m3": 0.2732392633060954,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastSetbackStack_MossSeat": {
+      "volume_m3": 0.019143813718339214,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_PlantFoot": {
+      "volume_m3": 0.27010969406266366,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_Tank": {
+      "volume_m3": 0.37932947901443487,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_TerminalSetbackStack_OffsetVent": {
+      "volume_m3": 0.27323829818851664,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_TerminalSetbackStack_MossSeat": {
+      "volume_m3": 0.019143284160738478,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_PlantFoot": {
+      "volume_m3": 0.270109129983382,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_Tank": {
+      "volume_m3": 0.3793284138389256,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_EastRearPlantStack_OffsetVent": {
+      "volume_m3": 0.19223944259647396,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastRearPlantStack_MossSeat": {
+      "volume_m3": 0.019143605396640357,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_0_0": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_0_1": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_VerticalServiceRib_0": {
+      "volume_m3": 0.2205914767725261,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_EastExchange_FinSeat_1_0": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_1_1": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_VerticalServiceRib_1": {
+      "volume_m3": 0.3735780486780366,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_EastExchange_FinSeat_2_0": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_2_1": {
+      "volume_m3": 0.0030029317134889766,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_VerticalServiceRib_2": {
+      "volume_m3": 0.1537996996613676,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_EastExchange_FinSeat_3_0": {
+      "volume_m3": 0.0030030080831598602,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_3_1": {
+      "volume_m3": 0.0030030080831598602,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_VerticalServiceRib_3": {
+      "volume_m3": 0.30573546720244,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_EastExchange_FinSeat_4_0": {
+      "volume_m3": 0.003003008083150386,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_FinSeat_4_1": {
+      "volume_m3": 0.003003008083150386,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_EastExchange_VerticalServiceRib_4": {
+      "volume_m3": 0.23123872962900074,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_WestPlant_FinSeat_0_0": {
+      "volume_m3": 0.0030029946548294126,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_FinSeat_0_1": {
+      "volume_m3": 0.0030029946548305966,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_VerticalServiceRib_0": {
+      "volume_m3": 0.2463448041830342,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_WestPlant_FinSeat_1_0": {
+      "volume_m3": 0.0030030710261061224,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_FinSeat_1_1": {
+      "volume_m3": 0.003003071026112044,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_VerticalServiceRib_1": {
+      "volume_m3": 0.41531535538201564,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_WestPlant_FinSeat_2_0": {
+      "volume_m3": 0.0030029946548294126,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_FinSeat_2_1": {
+      "volume_m3": 0.00300299465482586,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_VerticalServiceRib_2": {
+      "volume_m3": 0.1724474802557078,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_WestPlant_FinSeat_3_0": {
+      "volume_m3": 0.0030030710261013858,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_FinSeat_3_1": {
+      "volume_m3": 0.0030030710261025697,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_VerticalServiceRib_3": {
+      "volume_m3": 0.340375908373602,
+      "triangles": 16,
+      "vertices": 10
+    },
+    "GatewayR4_WestPlant_UtilityMount_0": {
+      "volume_m3": 0.011844041559082067,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityRiser_0": {
+      "volume_m3": 0.040919595104583095,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityElbow_0": {
+      "volume_m3": 0.033725070140238365,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_WestPlant_UtilityMount_1": {
+      "volume_m3": 0.011844192164221093,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityRiser_1": {
+      "volume_m3": 0.06115940024827182,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityElbow_1": {
+      "volume_m3": 0.0204016773285014,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_WestPlant_UtilityMount_2": {
+      "volume_m3": 0.011844041559082067,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityRiser_2": {
+      "volume_m3": 0.08139920539173436,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_WestPlant_UtilityElbow_2": {
+      "volume_m3": 0.045903610355131796,
+      "triangles": 60,
+      "vertices": 32
+    },
+    "GatewayR4_Terminal_HoodMount_0": {
+      "volume_m3": 0.0068639412414578755,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodBracket_0": {
+      "volume_m3": 0.02522935947814157,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodMount_1": {
+      "volume_m3": 0.0068638866921103174,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodBracket_1": {
+      "volume_m3": 0.025229680290950778,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodMount_2": {
+      "volume_m3": 0.006863941241437743,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodBracket_2": {
+      "volume_m3": 0.025230001103716166,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodRail": {
+      "volume_m3": 0.1561456889476555,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodSheet_0": {
+      "volume_m3": 0.1625039909741588,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodFascia_0": {
+      "volume_m3": 0.02511583959409928,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodSheet_1": {
+      "volume_m3": 0.1690587810321252,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodFascia_1": {
+      "volume_m3": 0.028391865459494642,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodSheet_2": {
+      "volume_m3": 0.20627718095350644,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodFascia_2": {
+      "volume_m3": 0.03130384988032375,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodSheet_3": {
+      "volume_m3": 0.21718278816566775,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodFascia_3": {
+      "volume_m3": 0.03494381304950404,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodSheet_4": {
+      "volume_m3": 0.17818524973720665,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_HoodFascia_4": {
+      "volume_m3": 0.02948388565247247,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadBillboardSeat": {
+      "volume_m3": 0.10644441489216187,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadBillboardPlate": {
+      "volume_m3": 0.30801338497814373,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_0": {
+      "volume_m3": 0.0007650960542378016,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_1": {
+      "volume_m3": 0.0005508576889372563,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_2": {
+      "volume_m3": 0.0007497937829172111,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_3": {
+      "volume_m3": 0.0004743594660506408,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_4": {
+      "volume_m3": 0.0007803941908578101,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_5": {
+      "volume_m3": 0.0005049640087075128,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_6": {
+      "volume_m3": 0.00045905646510672565,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Exchange_DeadGlyph_7": {
+      "volume_m3": 0.0005202648207084751,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_PracticalHousing": {
+      "volume_m3": 0.01080003662082163,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Bridge_PracticalLens": {
+      "volume_m3": 0.001208969375786258,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_PracticalHousing": {
+      "volume_m3": 0.0044350165650654345,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_Terminal_PracticalLens": {
+      "volume_m3": 0.0004884318476256292,
+      "triangles": 12,
+      "vertices": 8
+    },
+    "GatewayR4_ThresholdRamp_00": {
+      "volume_m3": 0.07686016372929316,
+      "triangles": 8,
+      "vertices": 6
+    },
+    "GatewayR4_ThresholdRamp_02": {
+      "volume_m3": 0.18206917502058317,
+      "triangles": 8,
+      "vertices": 6
+    },
+    "GatewayR4_ThresholdRamp_03": {
+      "volume_m3": 0.22490999451730462,
+      "triangles": 8,
+      "vertices": 6
+    },
+    "GatewayR4_ThresholdRamp_05": {
+      "volume_m3": 0.26711871148164806,
+      "triangles": 8,
+      "vertices": 6
+    },
+    "GatewayR4_ThresholdRamp_06": {
+      "volume_m3": 0.17955010669817284,
+      "triangles": 8,
+      "vertices": 6
+    },
+    "GatewayR4_ThresholdRamp_07": {
+      "volume_m3": 0.31626062642845465,
+      "triangles": 8,
+      "vertices": 6
+    }
+  }
+}
