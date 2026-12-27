@@ -1,0 +1,448 @@
+{
+  "state": "RECOVERY_NEW_FISSURE_MASK_R1_31_EXACT_IMAGES_SAVED_NOT_RENDERED_REOPEN_PENDING",
+  "original_sha256": "e95db9ed140467010cb7c886042e56076cf9fffbddb98a932eef8eee5431358b",
+  "output_sha256": "3a6bc2dd987f550c4993a8237debab108c5c07f7d923a48098a28d661b528e7a",
+  "output": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/e10/recovery_actual_R1/facade_E10_Recovery_NEW_FISSURE_R1.blend",
+  "manifest_sha256": "77974bfe79652e4d7809f6536f2e8ec6dca54adae0e89f93b5c9bf5b7bc053d8",
+  "trusted_donor_sha256": "96c56a8034c0a8ba65372a7a64fa1bf3ce942feb4dd6de980a28e0019d04710f",
+  "scene_signature": {
+    "meshes": "1cd516801e461784f0d4ca3b70a119808e09f099c5e3fef5cbd803db6eed2749",
+    "objects": "16ca73b939e6bb185421f00f5a0039fdc9693f60132b4d7690c0a70547907ce5",
+    "curves": "e1087b5aca84c6ba29654d728bd894a0a399a6e70a7b722b5e735aa2e838f2c4",
+    "materials": "aead5f6c9270cd1dec63a048b4a3444fb29cf5e4a1380a9be0b93e1e4f2bcdd1",
+    "groups": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "worlds": "1efc44f9062b6ac8049259e58bd91b82538c80c4c354a6af8c025de6d89dd27c",
+    "cameras": "2401b70dbda3a2eadbf0dbde2b41d5590f734c09b3c9e108e486491b1489e3a4",
+    "lights": "c207739110bb3bd98db018ba239115e2d4a08c03458ab9545c9ee748cf897eb3",
+    "scenes": "1b27c3c8de54d4ae64ba005689ffdbf33eea4eb7fc8788970e38c8ab779ed982"
+  },
+  "counts": {
+    "meshes": 8828,
+    "objects": 8900,
+    "curves": 55,
+    "materials": 488,
+    "groups": 0,
+    "worlds": 1,
+    "cameras": 11,
+    "lights": 4,
+    "scenes": 1
+  },
+  "images": [
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "asphalt_04_diff_2k.jpg",
+      "old_path": "//../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_diff_2k.jpg",
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+      "bytes": 3999385,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "asphalt_04_nor_gl_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_nor_gl_2k.png",
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+      "bytes": 23448987,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "asphalt_04_rough_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_road_r12/asphalt_04/asphalt_04_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_rough_2k.png",
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+      "bytes": 9926232,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "concrete_slab_wall_02_diff_2k.jpg",
+      "old_path": "//../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "bytes": 2424125,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "concrete_slab_wall_02_nor_gl_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "bytes": 20920964,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "concrete_slab_wall_02_rough_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_r12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "bytes": 7106481,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E6 official trashbag diff",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_public_cc0_donor_probe/trashbag_official_2k/textures/trashbag_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_diff_2k.jpg",
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+      "bytes": 1142564,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E6 official trashbag normal",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_public_cc0_donor_probe/trashbag_official_2k/textures/trashbag_nor_gl_2k.exr",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_nor_gl_2k.exr",
+      "sha256": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37",
+      "bytes": 3132429,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E6 official trashbag rough",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_public_cc0_donor_probe/trashbag_official_2k/textures/trashbag_rough_2k.exr",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_rough_2k.exr",
+      "sha256": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4",
+      "bytes": 2391380,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "NEW_FISSURE_R1_NOT_ORIGINAL",
+      "image": "E7 localized asphalt fissure data exact",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_integral_gutter_wet_E5_source_R1/asphalt_local_fissure_mask_4k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/e10/fissure_recovery_revision/asphalt_local_fissure_mask_NEW_RECOVERY_R1_4k.png",
+      "sha256": "2c28ac41b64e0c46de5fe0c53d509714cca36a2377d6a32091de9972929a95ca",
+      "bytes": 33003,
+      "size": [
+        4096,
+        4096
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 Bay0 shutter raw color",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_architectural_CC0_donors/rollershutter_window_01_official_2k/textures/rollershutter_window_01_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_RollerShutter_PolyHaven_Official2K_CC0_Source/textures/rollershutter_window_01_diff_2k.jpg",
+      "sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1",
+      "bytes": 2217772,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 Bay0 shutter raw metal",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_architectural_CC0_donors/rollershutter_window_01_official_2k/textures/rollershutter_window_01_metal_2k.exr",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_RollerShutter_PolyHaven_Official2K_CC0_Source/textures/rollershutter_window_01_metal_2k.exr",
+      "sha256": "81f64f77d2fb7b29d9ed110ec474bde3875bd6969f6622a2f1b8ab73306276f4",
+      "bytes": 14652,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 Bay0 shutter raw normal",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_architectural_CC0_donors/rollershutter_window_01_official_2k/textures/rollershutter_window_01_nor_gl_2k.exr",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_RollerShutter_PolyHaven_Official2K_CC0_Source/textures/rollershutter_window_01_nor_gl_2k.exr",
+      "sha256": "7756f01ee0e42ae80161a50124466f34b2a5f05d90719799e1e74e49d95437c3",
+      "bytes": 2689451,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 Bay0 shutter raw rough",
+      "old_path": "/workspace/shared/floorfall_cloud_r12_architectural_CC0_donors/rollershutter_window_01_official_2k/textures/rollershutter_window_01_rough_2k.exr",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_RollerShutter_PolyHaven_Official2K_CC0_Source/textures/rollershutter_window_01_rough_2k.exr",
+      "sha256": "604384643f5ebce253b583784298645a05ba0c0454552a17cf97204ce2bb9803",
+      "bytes": 2053218,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 canopy exact raw diff",
+      "old_path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 canopy exact raw metal",
+      "old_path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 canopy exact raw nor_gl",
+      "old_path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "E9 canopy exact raw rough",
+      "old_path": "/workspace/shared/floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "LeafSet029_2K-PNG_Color.png",
+      "old_path": "//../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Color.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Ivy_LeafSet029_Exact_Source_Backup/LeafSet029_2K-PNG_Color.png",
+      "sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c",
+      "bytes": 3064858,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "LeafSet029_2K-PNG_NormalGL.png",
+      "old_path": "//../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_NormalGL.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Ivy_LeafSet029_Exact_Source_Backup/LeafSet029_2K-PNG_NormalGL.png",
+      "sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "bytes": 10270531,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "LeafSet029_2K-PNG_Opacity.png",
+      "old_path": "//../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Opacity.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Ivy_LeafSet029_Exact_Source_Backup/LeafSet029_2K-PNG_Opacity.png",
+      "sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a",
+      "bytes": 79531,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "LeafSet029_2K-PNG_Roughness.png",
+      "old_path": "//../floorfall_cloud_r12_ivy_cluster/bound_atlas_original/LeafSet029_2K-PNG_Roughness.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_Ivy_LeafSet029_Exact_Source_Backup/LeafSet029_2K-PNG_Roughness.png",
+      "sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "bytes": 613185,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rough_concrete_diff_2k.jpg",
+      "old_path": "//../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_diff_2k.jpg",
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "bytes": 4355641,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rough_concrete_nor_gl_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_nor_gl_2k.png",
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "bytes": 23850159,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rough_concrete_rough_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_plaincast_r12/rough_concrete/rough_concrete_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_rough_2k.png",
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "bytes": 9879978,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rusty_metal_04_diff_2k.jpg",
+      "old_path": "//../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "bytes": 3463347,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rusty_metal_04_metal_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "bytes": 7693556,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rusty_metal_04_nor_gl_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "bytes": 21918173,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "rusty_metal_04_rough_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_r12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "bytes": 7396254,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "scuffed_cement_diff_2k.jpg",
+      "old_path": "//../floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_diff_2k.jpg",
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "bytes": 2354199,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "scuffed_cement_nor_gl_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "bytes": 21207947,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "revision_status": "EXACT_ORIGINAL_MAP",
+      "image": "scuffed_cement_rough_2k.png",
+      "old_path": "//../floorfall_cloud_cc0_smoothcast_r12/scuffed_cement/scuffed_cement_rough_2k.png",
+      "new_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_rough_2k.png",
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "bytes": 9069878,
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color"
+    }
+  ]
+}
