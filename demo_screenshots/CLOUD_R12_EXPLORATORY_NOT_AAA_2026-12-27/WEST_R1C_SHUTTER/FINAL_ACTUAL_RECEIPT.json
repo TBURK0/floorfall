@@ -1,0 +1,342 @@
+{
+  "actual_150_old_meshes_preserved": true,
+  "actual_all_old_raw_state_preserved": true,
+  "actual_old_file_unchanged": true,
+  "actual_preflight_sha256": "57bc9c036773fe6744284d3a7794936dfb2e44e325102bb229282e37bfb8aead",
+  "exact_input_sha256": "3a6bc2dd987f550c4993a8237debab108c5c07f7d923a48098a28d661b528e7a",
+  "exact_source_plan_sha256": "375bfa865f754ddad9c6facbaf8564db5803a164025b24f15be208be74e56661",
+  "frame": {
+    "OIDN": "RGB_ALBEDO_NORMAL_ACCURATE_CPU",
+    "bytes": 2482653,
+    "camera": "street_primary_front_corner",
+    "camera_matrix": [
+      [
+        0.8796049952507019,
+        0.023880228400230408,
+        0.47510501742362976,
+        -12.649999618530273
+      ],
+      [
+        0.47570478916168213,
+        -0.044155869632959366,
+        -0.878495991230011,
+        -4.099999904632568
+      ],
+      [
+        -8.706695808768927e-09,
+        0.9987391829490662,
+        -0.05019966512918472,
+        1.6200000047683716
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "crc_chunks": 319,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "elapsed_s": 340.1395339169999,
+    "mode": "RGB8",
+    "samples": 40,
+    "sha256": "d955bf90c255e6e119e9ae4719d926deddbf501782a68adad230d960cdb7d869"
+  },
+  "new_model_bytes": 57879164,
+  "new_model_sha256": "a79623e71c826dac14830d0efab27a1ee6ac92a469dbc36eba98aab592406c2e",
+  "old_image_external_byte_receipt": {
+    "E6 official trashbag diff": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+      "size": 1142564
+    },
+    "E6 official trashbag normal": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37",
+      "size": 3132429
+    },
+    "E6 official trashbag rough": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4",
+      "size": 2391380
+    },
+    "E7 localized asphalt fissure data exact": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "sha256": "2c28ac41b64e0c46de5fe0c53d509714cca36a2377d6a32091de9972929a95ca",
+      "size": 33003
+    },
+    "E9 Bay0 shutter raw color": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e233f50ed4687a0b245016261ae76f20240e4c7928598a4a0f9ca9e33db5f4e1",
+      "size": 2217772
+    },
+    "E9 Bay0 shutter raw metal": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "81f64f77d2fb7b29d9ed110ec474bde3875bd6969f6622a2f1b8ab73306276f4",
+      "size": 14652
+    },
+    "E9 Bay0 shutter raw normal": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "7756f01ee0e42ae80161a50124466f34b2a5f05d90719799e1e74e49d95437c3",
+      "size": 2689451
+    },
+    "E9 Bay0 shutter raw rough": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "604384643f5ebce253b583784298645a05ba0c0454552a17cf97204ce2bb9803",
+      "size": 2053218
+    },
+    "E9 canopy exact raw diff": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": 3463347
+    },
+    "E9 canopy exact raw metal": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": 7693556
+    },
+    "E9 canopy exact raw nor_gl": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": 21918173
+    },
+    "E9 canopy exact raw rough": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": 7396254
+    },
+    "LeafSet029_2K-PNG_Color.png": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "3f81e664880a893efbcaefa32086e3bad54fb9cb103858ecac67f367940c8e2c",
+      "size": 3064858
+    },
+    "LeafSet029_2K-PNG_NormalGL.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "b01091049f4bd84f9bf5723739098daffc59a38f1f9393545d6390df60fd1811",
+      "size": 10270531
+    },
+    "LeafSet029_2K-PNG_Opacity.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "3e8624d352429609732ef581f3daa5d2c154fc15181556ca3324f093b1ed9f9a",
+      "size": 79531
+    },
+    "LeafSet029_2K-PNG_Roughness.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "c44a0d332f675dacde28b2254d462acd1f5760032e8ac109415b6179de89cf99",
+      "size": 613185
+    },
+    "asphalt_04_diff_2k.jpg": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+      "size": 3999385
+    },
+    "asphalt_04_nor_gl_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458",
+      "size": 23448987
+    },
+    "asphalt_04_rough_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04",
+      "size": 9926232
+    },
+    "concrete_slab_wall_02_diff_2k.jpg": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+      "size": 2424125
+    },
+    "concrete_slab_wall_02_nor_gl_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "56afea99cedac7e707256b69b1a04537d8be8e297ccaf94668ff364c90e3b5ca",
+      "size": 20920964
+    },
+    "concrete_slab_wall_02_rough_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "d994a3010d4cd295b9897f39afefb9db97cb6811deab72e72d4e8232216f0e43",
+      "size": 7106481
+    },
+    "rough_concrete_diff_2k.jpg": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "size": 4355641
+    },
+    "rough_concrete_nor_gl_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "size": 23850159
+    },
+    "rough_concrete_rough_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5",
+      "size": 9879978
+    },
+    "rusty_metal_04_diff_2k.jpg": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+      "size": 3463347
+    },
+    "rusty_metal_04_metal_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "4174e65ab89871adf2c5a4bd0492099613c7898bed740d942aae7edc4fb42267",
+      "size": 7693556
+    },
+    "rusty_metal_04_nor_gl_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "e29386e08affdb512887e54ac527303ccb7d1f7e5abf5620681fb5f49d1c0b6d",
+      "size": 21918173
+    },
+    "rusty_metal_04_rough_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "ec92cb336b72cf1759b3d529d22d36d093bb5ddfdb2d2996d0cbbc5bf20fcbde",
+      "size": 7396254
+    },
+    "scuffed_cement_diff_2k.jpg": {
+      "colorspace": "sRGB",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92",
+      "size": 2354199
+    },
+    "scuffed_cement_nor_gl_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7",
+      "size": 21207947
+    },
+    "scuffed_cement_rough_2k.png": {
+      "colorspace": "Non-Color",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192",
+      "size": 9069878
+    }
+  },
+  "scope": "Natural process exit, independent image decode and independent reopened destination byte/UV check must be done externally. No AAA claim.",
+  "state": "ACTUAL_WEST_NEW_SHUTTER_EDITABLE_AND_FRAME_NOT_ART_NOT_NATIVE"
+}
