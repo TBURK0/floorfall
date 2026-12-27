@@ -1,0 +1,3 @@
+# Actual diagnostics and conditional gateway source
+
+Actual read-only evidence is preserved independently of unrendered source geometry. Gateway occupancy is proven for the old scene only; the structured gateway needs actual site fit, route checks, save/reopen and render. E10 and R10 exact diagnostic policies retain strict image, geometry and runtime property scope. No AAA approval. Recombine split archive parts in order and verify SHA-256.
