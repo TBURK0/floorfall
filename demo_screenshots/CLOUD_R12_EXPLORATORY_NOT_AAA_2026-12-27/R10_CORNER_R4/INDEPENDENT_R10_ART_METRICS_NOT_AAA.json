@@ -1,0 +1,89 @@
+{
+  "state": "INDEPENDENT_R10_ART_REJECT_NOT_AAA",
+  "scores": {
+    "silhouette": 7,
+    "detail_density": 6,
+    "materials": 6,
+    "wear_story": 4,
+    "lighting": 6,
+    "theme_match": 6,
+    "reference_match": 6
+  },
+  "total_70": 41,
+  "prior_R9_total_70": 40,
+  "model_sha256": "add5a5bf57f98cb758efef6a63f4183a4c95c328fa7d74e7398be7a44b335126",
+  "actual_receipt_sha256": "05f178d40e030ef4d4cc50797f701e4c48e31eab2a99baf2f422cd2d67a0372c",
+  "independent_receipt_sha256": "e13e84ea5d544786a083a5cafcd6b638c85e288a64fd4b7d989690508ae2168e",
+  "render_only_preflight_sha256": "d0b4e35f9179456dca2280c899aec4fa5b962a4b6c9c531d21c2df1f76e03320",
+  "canonical_save_sha256": "6065e67d7bb21f3e3c97c22c9e7cecbf305dc63b0a6e34e53bbac7b8a3cdd150",
+  "independent_reopen_sha256": "bef7290cc25ae2733a9997df6caed763a23c33eba9b4cd06b61e7a19d126be73",
+  "natural_exits": {
+    "canonical_natural_exit.txt": "NATURAL_EXIT=0",
+    "reopen_natural_exit.txt": "NATURAL_EXIT=0",
+    "render_natural_exit.txt": "NATURAL_EXIT=0"
+  },
+  "exact_matched_camera_all_six": true,
+  "frames": {
+    "STREET_EYE": {
+      "sha256": "578a758e407bac483b3d98b1c1efca226efe2f1c514dfd065905009d7cf28729",
+      "crc": 322,
+      "bytes": 2511006,
+      "mean_abs_RGB_255": 0.1031688850308642,
+      "pct_any_channel_gt10": 0.3374807098765432,
+      "gray_old": 258613,
+      "gray_new": 258613,
+      "exact_matched_camera": true
+    },
+    "CANYON_STREET": {
+      "sha256": "72c5af0f528f02b30e00d14295488dd3715f7e342775945a7df45dc52a64d6aa",
+      "crc": 282,
+      "bytes": 2175261,
+      "mean_abs_RGB_255": 0.09385127314814815,
+      "pct_any_channel_gt10": 0.27165316358024694,
+      "gray_old": 69346,
+      "gray_new": 69345,
+      "exact_matched_camera": true
+    },
+    "T_GRADE": {
+      "sha256": "6a4f8d993a7c55d02920e51090d15b412ea98f4d24b3751265571f27ee345680",
+      "crc": 299,
+      "bytes": 2319094,
+      "mean_abs_RGB_255": 1.144930234053498,
+      "pct_any_channel_gt10": 3.7758487654320985,
+      "gray_old": 0,
+      "gray_new": 0,
+      "exact_matched_camera": true
+    },
+    "EAST_LANE": {
+      "sha256": "7461d7728cb5e8401dae2ee532cb567a1eff9e441bfae951041e0cadc8f6ec3a",
+      "crc": 304,
+      "bytes": 2360790,
+      "mean_abs_RGB_255": 0.00010706018518518519,
+      "pct_any_channel_gt10": 0.0,
+      "gray_old": 5116,
+      "gray_new": 5116,
+      "exact_matched_camera": true
+    },
+    "EAST_HIGH": {
+      "sha256": "84da4bcb1bf9d9249e5ab596f3a89067561b526190313ed29a7006691b847abc",
+      "crc": 246,
+      "bytes": 1885800,
+      "mean_abs_RGB_255": 0.001646412037037037,
+      "pct_any_channel_gt10": 0.002797067901234568,
+      "gray_old": 1588278,
+      "gray_new": 1588278,
+      "exact_matched_camera": true
+    },
+    "ROAD_DETAIL": {
+      "sha256": "3323afcf21ec2b0f9d7ee6fd3992cc0b9c3932ddf77b2ac97ed788daf9203eb2",
+      "crc": 341,
+      "bytes": 2662266,
+      "mean_abs_RGB_255": 0.2917283950617284,
+      "pct_any_channel_gt10": 1.1512345679012346,
+      "gray_old": 49457,
+      "gray_new": 49458,
+      "exact_matched_camera": true
+    }
+  },
+  "sky_metric_scope": "Only RGB150,159,168 \u00b12 color cue on same world and camera, not semantic sky or optics proof. All 6 official OIDN RGB8 1920x1080 full decoded, all PNG CRC and IEND exact."
+}
