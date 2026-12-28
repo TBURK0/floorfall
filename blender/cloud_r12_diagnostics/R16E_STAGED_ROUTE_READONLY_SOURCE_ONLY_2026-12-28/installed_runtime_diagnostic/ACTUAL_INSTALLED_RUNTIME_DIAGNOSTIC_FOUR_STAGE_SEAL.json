@@ -1,0 +1,44 @@
+{
+  "base_official_plan_sha256": "92be6d293d930c663781cd0df8b20a24290be4d6f54cfa81d748d8f70aa4d1b2",
+  "candidate_native_installed": false,
+  "exact_input_current_model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "historical_route_recertification": false,
+  "no_save_render_edit": true,
+  "official_runtime_recertified": false,
+  "prior_chain": [
+    {
+      "natural_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "phase": "inventory",
+      "receipt_sha256": "2a33a9b8add684a67397dc69bf4b9b45655460e4ada4dfd44fbc9d76e5fabc84"
+    },
+    {
+      "natural_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "phase": "routes",
+      "receipt_sha256": "2572af3283f61e8aed913e64ce1532f0a0754d73dc935eac31a9a000c0b9c5c5"
+    },
+    {
+      "natural_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "phase": "contacts",
+      "receipt_sha256": "b7f8d571f3ca8c6cff9b16720f821bc867f7d308fdf6f2a7bc62713ff4ae9698"
+    },
+    {
+      "natural_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "phase": "optics",
+      "receipt_sha256": "ce4986c6a8a593c1f405ede0a355c238ed563b8d18f8bc42e5853e1e14d07f4c"
+    }
+  ],
+  "runtime_identity": "INSTALLED_4_3_2_DISTRIBUTION_DIAGNOSTIC_NOT_EXACT_OFFICIAL",
+  "runtime_sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+  "source_plan_sha256": "97026b011f666e38477bde80d2432bf2a698cecf9710118bb33836366126c0bd",
+  "staged_driver_sha256": "2c43923374fb3dfc5013818893d3e35f252f1d3109b46184d171edacbccc2898",
+  "state": "R16E_INSTALLED_RUNTIME_DIAGNOSTIC_FOUR_RECEIPT_CHAIN_VERIFIED_NOT_ART_NOT_OFFICIAL_NOT_HISTORICAL",
+  "witness_summary": {
+    "body_rays": 1755,
+    "bounded_optical_rows": 846,
+    "contact_patches": 119,
+    "fresh_routes_joints": 13,
+    "grade_headroom_sample_pairs": 2601,
+    "inventory_incumbents": 6082,
+    "opposed_contact_pairs": 33
+  }
+}
