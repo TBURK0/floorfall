@@ -1,0 +1,208 @@
+{
+  "branch": {
+    "R7D_sha256": "80eb6b14b6b5ba5a88a2fe4fe6f638f1af284162770f9f2f192c08345f4faa3e",
+    "R8B_sha256": "722e35ab37d3bf4ac3ecc938e0f3fa2fce55be0f7cc66364329d2a34ffd6793a",
+    "camera": "same saved camera, identical lights and geometry as native receipt",
+    "whole": {
+      "bbox": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "mean_abs_RGB": 2.5194526427469137,
+      "any_RGB_gt10_pct": 9.430844907407407,
+      "median_luma_before_after": [
+        40.086600000000004,
+        41.223
+      ],
+      "mean_luma_before_after": [
+        48.154911602141205,
+        49.3639681495949
+      ],
+      "exact_pct": 47.05049189814815
+    },
+    "illustrative_rois": {
+      "road_foreground": {
+        "bbox": [
+          340,
+          520,
+          700,
+          720
+        ],
+        "mean_abs_RGB": 12.432569444444445,
+        "any_RGB_gt10_pct": 58.916666666666664,
+        "median_luma_before_after": [
+          50.5588,
+          57.583999999999996
+        ],
+        "mean_luma_before_after": [
+          58.14668983888889,
+          65.40608193611111
+        ],
+        "exact_pct": 5.775
+      },
+      "curb_edge_left": {
+        "bbox": [
+          245,
+          520,
+          340,
+          720
+        ],
+        "mean_abs_RGB": 0.5617543859649122,
+        "any_RGB_gt10_pct": 1.0473684210526315,
+        "median_luma_before_after": [
+          49.2872,
+          49.6932
+        ],
+        "mean_luma_before_after": [
+          53.19316984210526,
+          53.44506625263158
+        ],
+        "exact_pct": 72.47894736842106
+      },
+      "building_negative": {
+        "bbox": [
+          70,
+          160,
+          230,
+          420
+        ],
+        "mean_abs_RGB": 1.3043349358974359,
+        "any_RGB_gt10_pct": 1.0769230769230769,
+        "median_luma_before_after": [
+          34.053399999999996,
+          34.928999999999995
+        ],
+        "mean_luma_before_after": [
+          32.32630452884615,
+          33.144433903846156
+        ],
+        "exact_pct": 30.32692307692308
+      },
+      "sky_or_far_negative": {
+        "bbox": [
+          450,
+          30,
+          520,
+          175
+        ],
+        "mean_abs_RGB": 0.2025944170771757,
+        "any_RGB_gt10_pct": 0.019704433497536946,
+        "median_luma_before_after": [
+          84.3068,
+          84.379
+        ],
+        "mean_luma_before_after": [
+          93.83659698522168,
+          93.93666819704433
+        ],
+        "exact_pct": 75.54679802955665
+      }
+    },
+    "limits": "16 sample Cycles no OIDN, rectangles illustrative not true semantic masks; path noise can vary. Original mesh/slot role geometry fingerprint unchanged."
+  },
+  "main": {
+    "R7D_sha256": "dcfb4295f13bf69e076de03a8101b32f44e6a36bf31ec2e572bbe48a663bdf99",
+    "R8B_sha256": "7c3d0dc1411e248b20c848e18a1d06d33d2d5dcf24a34609e7d9519f4684f1d8",
+    "camera": "same saved camera, identical lights and geometry as native receipt",
+    "whole": {
+      "bbox": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "mean_abs_RGB": 2.8578771219135803,
+      "any_RGB_gt10_pct": 11.124710648148147,
+      "median_luma_before_after": [
+        53.010400000000004,
+        54.242399999999996
+      ],
+      "mean_luma_before_after": [
+        57.138644225983796,
+        58.89778991030093
+      ],
+      "exact_pct": 54.688657407407405
+    },
+    "illustrative_rois": {
+      "road_foreground": {
+        "bbox": [
+          360,
+          485,
+          620,
+          720
+        ],
+        "mean_abs_RGB": 15.29822149481724,
+        "any_RGB_gt10_pct": 70.25531914893617,
+        "median_luma_before_after": [
+          83.57199999999999,
+          92.992
+        ],
+        "mean_luma_before_after": [
+          85.95785843862521,
+          95.6288213878887
+        ],
+        "exact_pct": 1.1423895253682488
+      },
+      "curb_edge_left": {
+        "bbox": [
+          230,
+          500,
+          350,
+          720
+        ],
+        "mean_abs_RGB": 6.568244949494949,
+        "any_RGB_gt10_pct": 23.31439393939394,
+        "median_luma_before_after": [
+          95.16,
+          96.01760000000002
+        ],
+        "mean_luma_before_after": [
+          97.49116840151515,
+          98.52321488636362
+        ],
+        "exact_pct": 48.583333333333336
+      },
+      "building_negative": {
+        "bbox": [
+          660,
+          120,
+          880,
+          320
+        ],
+        "mean_abs_RGB": 0.40286363636363637,
+        "any_RGB_gt10_pct": 0.2568181818181818,
+        "median_luma_before_after": [
+          29.3818,
+          29.511799999999997
+        ],
+        "mean_luma_before_after": [
+          32.44545764545454,
+          32.60812255454545
+        ],
+        "exact_pct": 69.10681818181818
+      },
+      "sky_or_far_negative": {
+        "bbox": [
+          478,
+          130,
+          510,
+          260
+        ],
+        "mean_abs_RGB": 0.07716346153846154,
+        "any_RGB_gt10_pct": 0.0,
+        "median_luma_before_after": [
+          95.462,
+          95.462
+        ],
+        "mean_luma_before_after": [
+          82.20688596153846,
+          82.22715437499998
+        ],
+        "exact_pct": 89.85576923076923
+      }
+    },
+    "limits": "16 sample Cycles no OIDN, rectangles illustrative not true semantic masks; path noise can vary. Original mesh/slot role geometry fingerprint unchanged."
+  }
+}

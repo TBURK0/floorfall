@@ -1,0 +1,78 @@
+{
+  "target_sha256": "dd70689eb218e0a703bc28f39fa154ead6ac2fc0d53341216e9c6dc3e59770c8",
+  "base_sha256": "3e3303e2e922ec0aa7309244a3e5d27613025daa072e642059d142cfb7f1a76d",
+  "reference_road_receipt_SHA256": "32b1fa1b9200b50ed6b098e1785d22de030c3917cebfa929285be3ce9f7ffcff",
+  "road_owner_geometry_signatures": {
+    "Branch localized damp low spot": "c1ccf6bc8841a5443c51e0899de394dd68c847412e3c6ad693a4b2284716c683",
+    "Branch localized damp low spot.001": "9149ad167ef185ccf833fde31dd8eded92c8617170f02b2be025642e4c005055",
+    "Branch localized damp low spot.002": "4c53032cede273a93c81cb1b14e0adbcc455547187d03a6f3c737bee4509e618",
+    "Branch localized damp low spot.003": "8dbd04c84dde472e5cb5c8f3b2be457b02a2984e974cdca05f288ecfb7155603",
+    "Branch localized damp low spot.004": "e36a2abc8fcff1c35ae7e2a80bd3ae7d00d76efbf9704ae7fd31af9b6d26c80d",
+    "Branch localized damp low spot.005": "871fa2c234c08849b034528655314af78b03c8428aa14c1415ab340343427ab4",
+    "Connected wet asphalt gutter shoulder": "fe7e0188a5687732ab2db5749cda7e46910fddc0b107e5a8b4e981df24b3d0ff",
+    "Connected wet asphalt gutter shoulder.001": "405f93a885030faffcbd77938c0f0b53826a57c0a23bd2a7408a40629d28761e",
+    "Continuous compacted road subgrade": "94211138d8972d645b0ba1f1e19d0f710791adb1739489cf738f05dc76f883af",
+    "Local older asphalt resurfacing patch": "95a12633e977163cef08fed6ce20f03c3a790567608f6d7b915bc3c27358ed29",
+    "Local older asphalt resurfacing patch.001": "c2aa85fea0740ee54a40bd45a171ca22fb9544c8f83a16944f1d138d63dcba28",
+    "Local older asphalt resurfacing patch.002": "a6dc5bbb0a3120a43f99f359c5e6c821938f312c4d127eb754e541ad419ded3e",
+    "Local older asphalt resurfacing patch.003": "0cc713ee1b79f9e71548813c8b5626d12ae97b7d6275d5e91854de97bff8054d",
+    "North branch continuous road extension": "c62a46b734755d23295d56ea6fb9abad93d3f884c8f44923367c72c916ef47db",
+    "R6 corner localized damp asphalt scar": "c1edeb6b466151415c64b760cb535b74db1a66ed28d9e41ff218f065e204dccc",
+    "Small irregular wet drain remnant": "3f423a41678530ead5555649fb16a2c3b7098c05388db420808c85bb5275d9d8",
+    "Small irregular wet drain remnant.001": "7ef9e5030db6b1a9540f98dcf38c98d18ab9eccae3ade1dc7c8905a14a59a682",
+    "Small irregular wet drain remnant.002": "53e751c2f04bbacb7eb23e2c2d98777d5b585baac5d0f409b73c3d9160f1483c",
+    "Small irregular wet drain remnant.003": "dca4ded1b621afb36a697b4a3e9af4cb886b0f58511e5f1c6ef15f84faee8184",
+    "Small irregular wet drain remnant.004": "a0e8b226d96281efbe6150d55be955a8e55e1eefc1bede531600d4328689cd6d",
+    "Small irregular wet drain remnant.005": "407ff1989e14a8a8864873756c37f0fc0ca7e9aa044b0444dd5a2939f102b79b"
+  },
+  "exact_target_signatures_same": true,
+  "matched_camera_matrices_and_intrinsics": {
+    "Alley eye northbound": [
+      [
+        -0.0008990008500404656,
+        -0.032791249454021454,
+        -0.999461829662323,
+        -9.75,
+        -0.9999995827674866,
+        2.9401160645647906e-05,
+        0.0008985199383459985,
+        -5.880000114440918,
+        -7.825402548178317e-08,
+        0.9994622468948364,
+        -0.03279126062989235,
+        1.7200000286102295,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      25.0,
+      0.10000000149011612,
+      200.0
+    ],
+    "R6 R5 matched clear branch": [
+      [
+        0.9980329871177673,
+        -0.002387798158451915,
+        -0.06264503300189972,
+        10.050000190734863,
+        -0.06269052624702454,
+        -0.038013409823179245,
+        -0.9973087906837463,
+        -6.5,
+        2.0918955456750155e-08,
+        0.9992743730545044,
+        -0.03808832913637161,
+        1.7200000286102295,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      25.0,
+      0.10000000149011612,
+      200.0
+    ]
+  },
+  "scope": "Native base and target opened sequentially, exact road-owner V/F/matrix/old UV/material role and camera equality. Original latest input not edited; separate copy only."
+}
