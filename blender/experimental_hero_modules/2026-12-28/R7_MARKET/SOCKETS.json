@@ -1,0 +1,47 @@
+{
+  "status": "SOURCE_ONLY_NO_DONOR_SELECTED",
+  "model": "R6 exact 7fb54bfaf876681998b3986ef6afd70fde3d388b0eab3d11ddd4c53d76627cec",
+  "art_units": "common exploratory scale; not Roblox studs",
+  "sockets": [
+    {
+      "id": "front_roller_shutter_and_frame",
+      "estimated_receiver_opening": {"x": [13.48,15.50], "face_y": -3.16, "z": [0.3,3.08]},
+      "face_normal": [0,-1,0],
+      "max_fit_width": 2.02,
+      "max_fit_depth": 0.43,
+      "allowable_height": 2.82,
+      "notes": "actual clear receiver to be measured; use open or half-raised roll-up only so service aperture remains visible; no unverified whole sealed box facade."
+    },
+    {
+      "id": "street_folded_canopy",
+      "world_aabb": [[13.42,-4.08,2.74],[15.56,-3.02,3.36]],
+      "face_normal": [0,-1,0],
+      "anchor": "actual corner pier plus reinforced front header; underside clear≥2.74",
+      "notes": "match existing R6 side canopy height/profile, retain drained edge. Donor may be cropped only if license/permitted geometry and no missing attachment."
+    },
+    {
+      "id": "built_in_service_counter",
+      "world_aabb": [[13.96,-2.69,0.188],[15.45,-2.12,1.10]],
+      "front_face": [0,-1,0],
+      "notes": "leave side entrance and management clear path; existing sealed utility leaf >x15.40 remains independent; shell-only, no assumed inventory."
+    },
+    {
+      "id": "first_upper_front_pane_repair",
+      "receiver": "Far branch retained bay upper inset glazing first upper storey at z5.22",
+      "notes": "retain real frame and opaque repaired insert, no pasted second plane. Optional supplied door/window/cladding fragment must fit half pane and dimensions."
+    },
+    {
+      "id": "service_duct",
+      "world_aabb": [[16.20,-3.48,3.65],[17.06,-3.18,9.70]],
+      "face_normal": [0,-1,0],
+      "anchor": "retained right main-street cast pier/upper header; no overlap upper window opening",
+      "notes": "vertical ventilation/service route with real support, optional actual industrial donor. Do not install if clashes or blocks existing service passage."
+    }
+  ],
+  "protected_existing_bag": {
+    "name": "CC0 R2 trashbag placement 1",
+    "aabb": [[13.143790245,0.109283060,0.189000085],[13.502877235,0.424050301,0.579999685]],
+    "support": "R6 worn continuous shop floor top .188",
+    "action": "not yet merged; preserve existing floor and drain elbow; reverify in actual R7"
+  }
+}
