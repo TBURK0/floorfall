@@ -1,0 +1,633 @@
+{
+  "status": "R8 exact official AC/pipe refinement actual source geometry, not AAA",
+  "input_core_sha256": "730d0a9751a236a33dd55b1ed8deb24c445c29132c4a235bf8c9272a3c6e98b6",
+  "selected_source": {
+    "ac": {
+      "official_source": "https://polyhaven.com/a/exterior_aircon_unit",
+      "verified_file_count": 14,
+      "source_gltf_sha256": "3baf6dbbe3af4591b60013ebb40aa9441775b5bf7888ec820c6089c31e35acf6",
+      "selected_nodes": [
+        "exterior_aircon_unit_rusted"
+      ],
+      "source_tris": 9493,
+      "wrapper_sha256": "36f65a916fa2b440f20bd98d2c1f6d2a5da8e546db27cfdb2a5d9cd1f3dc7922",
+      "scope": "exact source buffer/maps unchanged; node/mesh selection and catalog translation reset only",
+      "opacity_mask": {
+        "sha256": "24c395f621ba1f4b8251a02afef7a58038b82c78e6cadf758d059e3d93edd8db",
+        "image_mode": "L",
+        "resolution": [
+          2048,
+          2048
+        ],
+        "min": 0.0,
+        "max": 1.0,
+        "sample_fraction_below05": 0.21464872360229492,
+        "sample_fraction_above95": 0.7186779975891113,
+        "mean_RGB_channel_spread": 0.0,
+        "native_alpha_channel_exists": false,
+        "corrected_intent": "actual RGB grayscale NonColor via RGBToBW -> Principled Alpha; neutral dark metal base color"
+      }
+    },
+    "pipes": {
+      "official_source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+      "verified_file_count": 8,
+      "source_gltf_sha256": "cfa5b78079a89be885bfffadd9e3d82980c455c1a41a72aea6a01f9b3ace75b1",
+      "selected_nodes": [
+        "modular_industrial_pipes_01_pipe01",
+        "modular_industrial_pipes_01_pipe02"
+      ],
+      "source_tris": 1248,
+      "wrapper_sha256": "8cd87ea6770a0f5eda201ca214ba1c9c5cdf8a1981e6e67d90e6b29e5c545cd6",
+      "scope": "exact source buffer/maps unchanged; node/mesh selection and catalog translation reset only"
+    }
+  },
+  "original_project_reused_AC_and_line_only_removed": [
+    "R8 reused original A01 AC | AC folded casing",
+    "R8 reused original A01 AC | AC fan inset",
+    "R8 reused original A01 AC | AC fan ring",
+    "R8 reused original A01 AC | AC grille recess",
+    "R8 reused original A01 AC | Fan grille spoke",
+    "R8 reused original A01 AC | Fan grille spoke.001",
+    "R8 reused original A01 AC | Fan grille spoke.002",
+    "R8 reused original A01 AC | Fan grille spoke.003",
+    "R8 reused original A01 AC | Fan grille spoke.004",
+    "R8 reused original A01 AC | Fan grille spoke.005",
+    "R8 reused original A01 AC | Fan grille spoke.006",
+    "R8 reused original A01 AC | Fan grille spoke.007",
+    "R8 reused original A01 AC | Fan axle",
+    "R8 reused original A01 AC | AC right grille fin",
+    "R8 reused original A01 AC | AC right grille fin.001",
+    "R8 reused original A01 AC | AC right grille fin.002",
+    "R8 reused original A01 AC | AC right grille fin.003",
+    "R8 reused original A01 AC | AC right grille fin.004",
+    "R8 reused original A01 AC | AC right grille fin.005",
+    "R8 reused original A01 AC | AC bracket diagonal",
+    "R8 reused original A01 AC | AC bracket diagonal.001",
+    "R8 AC condensate line to retained drain",
+    "R8 condensate line junction sleeve"
+  ],
+  "official_AC_native_bbox": [
+    [
+      8.888667106628418,
+      -1.8426978588104248,
+      3.8599343299865723
+    ],
+    [
+      9.262825965881348,
+      -1.0427265167236328,
+      4.7878313064575195
+    ]
+  ],
+  "actual_two_rail_supports": [
+    {
+      "side": -1,
+      "source_vertices": 97,
+      "local_rear_sample": [
+        -0.2627466022968292,
+        0.20502279698848724,
+        0.03561045974493027
+      ],
+      "world_rear_sample": [
+        8.89961051940918,
+        -1.7127466201782227,
+        4.215610504150391
+      ],
+      "wall_support": {
+        "support": "R8 industrial bay vent lower wall",
+        "point": [
+          8.886666297912598,
+          -1.7127466201782227,
+          4.215610504150391
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seat_gap": 0.012944221496582031
+    },
+    {
+      "side": 1,
+      "source_vertices": 97,
+      "local_rear_sample": [
+        0.2624985873699188,
+        0.20502279698848724,
+        0.03567061573266983
+      ],
+      "world_rear_sample": [
+        8.89961051940918,
+        -1.1875014305114746,
+        4.215670585632324
+      ],
+      "wall_support": {
+        "support": "R8 industrial bay vent lower wall",
+        "point": [
+          8.886666297912598,
+          -1.1875014305114746,
+          4.215670585632324
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seat_gap": 0.012944221496582031
+    }
+  ],
+  "verified_grille_alpha_node": "NonColor exact L JPEG -> RGBToBW -> Principled Alpha; neutral dark-metal base; original UV/normals/ARM unchanged",
+  "official_tail_endpoint": [
+    9.057869911193848,
+    -1.3848882913589478,
+    3.8658595085144043
+  ],
+  "official_service_tail_wall_support": {
+    "support": "R8 retained drill-side solid wall",
+    "point": [
+      8.886666297912598,
+      -1.8600000143051147,
+      3.940000057220459
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "actual_pipe_fits": [
+    {
+      "source": "modular_industrial_pipes_01_pipe02",
+      "height": 1.9546396136283875,
+      "world_bbox": [
+        [
+          8.91811466217041,
+          -2.663160562515259,
+          3.940000057220459
+        ],
+        [
+          9.125218391418457,
+          -2.4568395614624023,
+          5.89463996887207
+        ]
+      ]
+    },
+    {
+      "source": "modular_industrial_pipes_01_pipe01",
+      "height": 0.8590618968009949,
+      "world_bbox": [
+        [
+          8.918112754821777,
+          -2.663160800933838,
+          5.89463996887207
+        ],
+        [
+          9.12522029876709,
+          -2.4568393230438232,
+          6.753702163696289
+        ]
+      ]
+    }
+  ],
+  "actual_pipe_supports": [
+    {
+      "support": "R8 retained drill-side solid wall",
+      "point": [
+        8.886666297912598,
+        -2.559999942779541,
+        4.25
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "support": "R8 retained drill-side solid wall",
+      "point": [
+        8.886666297912598,
+        -2.559999942779541,
+        5.550000190734863
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "support": "R8 retained drill-side solid wall",
+      "point": [
+        8.886666297912598,
+        -2.559999942779541,
+        6.519999980926514
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "new_device_inventory": [
+    {
+      "name": "exterior_aircon_unit_rusted",
+      "triangles": 9493,
+      "bbox": [
+        [
+          8.888667106628418,
+          -1.8426978588104248,
+          3.8599343299865723
+        ],
+        [
+          9.262825965881348,
+          -1.0427265167236328,
+          4.7878313064575195
+        ]
+      ],
+      "UV_layers": [
+        "UVMap"
+      ],
+      "custom_normals": true
+    },
+    {
+      "name": "Official AC measured mounting rail seat",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.78274667263031,
+          4.145610332489014
+        ],
+        [
+          8.90061092376709,
+          -1.6427465677261353,
+          4.285610675811768
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC observed rail seat bolt",
+      "triangles": 28,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.7637466192245483,
+          4.204610347747803
+        ],
+        [
+          8.905610084533691,
+          -1.7417465448379517,
+          4.2266106605529785
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC observed rail seat bolt.001",
+      "triangles": 28,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.6837466955184937,
+          4.204610347747803
+        ],
+        [
+          8.905610084533691,
+          -1.661746621131897,
+          4.2266106605529785
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC measured mounting rail seat.001",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.257501482963562,
+          4.145670413970947
+        ],
+        [
+          8.90061092376709,
+          -1.1175013780593872,
+          4.285670757293701
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC observed rail seat bolt.002",
+      "triangles": 28,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.2385014295578003,
+          4.204670429229736
+        ],
+        [
+          8.905610084533691,
+          -1.2165013551712036,
+          4.226670742034912
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC observed rail seat bolt.003",
+      "triangles": 28,
+      "bbox": [
+        [
+          8.885665893554688,
+          -1.1585015058517456,
+          4.204670429229736
+        ],
+        [
+          8.905610084533691,
+          -1.136501431465149,
+          4.226670742034912
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC actual service tail wall junction",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.87166690826416,
+          -1.940000057220459,
+          3.869999885559082
+        ],
+        [
+          8.991666793823242,
+          -1.7799999713897705,
+          4.010000228881836
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official AC routed actual tail extension",
+      "triangles": 384,
+      "bbox": [
+        [
+          8.958982467651367,
+          -1.8804326057434082,
+          3.854975938796997
+        ],
+        [
+          9.089808464050293,
+          -1.3650023937225342,
+          3.940000057220459
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": null
+    },
+    {
+      "name": "modular_industrial_pipes_01_pipe01",
+      "triangles": 600,
+      "bbox": [
+        [
+          8.918112754821777,
+          -2.663160800933838,
+          5.89463996887207
+        ],
+        [
+          9.12522029876709,
+          -2.4568393230438232,
+          6.753702163696289
+        ]
+      ],
+      "UV_layers": [
+        "UVMap"
+      ],
+      "custom_normals": true
+    },
+    {
+      "name": "modular_industrial_pipes_01_pipe02",
+      "triangles": 648,
+      "bbox": [
+        [
+          8.91811466217041,
+          -2.663160562515259,
+          3.940000057220459
+        ],
+        [
+          9.125218391418457,
+          -2.4568395614624023,
+          5.89463996887207
+        ]
+      ],
+      "UV_layers": [
+        "UVMap"
+      ],
+      "custom_normals": true
+    },
+    {
+      "name": "Official pipe real wall mounting saddle",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.866665840148926,
+          -2.674999952316284,
+          4.197500228881836
+        ],
+        [
+          9.056666374206543,
+          -2.444999933242798,
+          4.302499771118164
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official pipe saddle horizontal retaining strap",
+      "triangles": 44,
+      "bbox": [
+        [
+          9.102666854858398,
+          -2.6649999618530273,
+          4.22599983215332
+        ],
+        [
+          9.150667190551758,
+          -2.4549999237060547,
+          4.27400016784668
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official pipe real wall mounting saddle.001",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.866665840148926,
+          -2.674999952316284,
+          5.497500419616699
+        ],
+        [
+          9.056666374206543,
+          -2.444999933242798,
+          5.602499961853027
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official pipe saddle horizontal retaining strap.001",
+      "triangles": 44,
+      "bbox": [
+        [
+          9.102666854858398,
+          -2.6649999618530273,
+          5.526000022888184
+        ],
+        [
+          9.150667190551758,
+          -2.4549999237060547,
+          5.574000358581543
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official pipe real wall mounting saddle.002",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.866665840148926,
+          -2.674999952316284,
+          6.46750020980835
+        ],
+        [
+          9.056666374206543,
+          -2.444999933242798,
+          6.572499752044678
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official pipe saddle horizontal retaining strap.002",
+      "triangles": 44,
+      "bbox": [
+        [
+          9.102666854858398,
+          -2.6649999618530273,
+          6.495999813079834
+        ],
+        [
+          9.150667190551758,
+          -2.4549999237060547,
+          6.544000148773193
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official service pipe fitted wall terminal",
+      "triangles": 384,
+      "bbox": [
+        [
+          8.869667053222656,
+          -2.635999917984009,
+          3.7546963691711426
+        ],
+        [
+          9.118694305419922,
+          -2.4839999675750732,
+          3.9495253562927246
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": null
+    },
+    {
+      "name": "Official pipe wall sleeve plate",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.874667167663574,
+          -2.684999942779541,
+          3.7200000286102295
+        ],
+        [
+          8.954667091369629,
+          -2.434999942779541,
+          3.9700000286102295
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    },
+    {
+      "name": "Official service pipe fitted wall terminal.001",
+      "triangles": 384,
+      "bbox": [
+        [
+          8.869667053222656,
+          -2.635999917984009,
+          6.744176864624023
+        ],
+        [
+          9.118694305419922,
+          -2.4839999675750732,
+          6.9390058517456055
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": null
+    },
+    {
+      "name": "Official pipe wall sleeve plate.001",
+      "triangles": 44,
+      "bbox": [
+        [
+          8.874667167663574,
+          -2.684999942779541,
+          6.7237019538879395
+        ],
+        [
+          8.954667091369629,
+          -2.434999942779541,
+          6.9737019538879395
+        ]
+      ],
+      "UV_layers": [],
+      "custom_normals": false
+    }
+  ],
+  "route_AABB_clear": true,
+  "grounded_bag_bbox_unchanged": [
+    [
+      13.143789291381836,
+      0.10928305983543396,
+      0.18900007009506226
+    ],
+    [
+      13.502877235412598,
+      0.42405033111572266,
+      0.5799996852874756
+    ]
+  ],
+  "original_R7_road_geometry_and_market_untouched": true
+}
