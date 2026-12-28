@@ -1,0 +1,8 @@
+# R6 widened corner market pocket
+R5 final judge 49/70 REJECT: actual branch proven but another empty dark tube. R6 edits a separate copy of exact R5, retains hero A/B and all original camera views.
+- Replaces only measured first-floor branch side wall bay (11 exact parts including lower drain/bracket); preserves upper structure and reroutes drain across actual opening, adds two load-bearing piers, continuous header, masonry return/back shell.
+- Actual 1.55 unit recess opens into branch. Real low threshold/ramp and shaped curb returns replace five measured raised branch edge pieces, retaining adjacent segments. Main branch design clear width remains2.9167. Pocket door frame is separate from sheltered accessible floor.
+- Raised roller shutter with 10 pressed interlocks, winding box, rails, framed open entrance and distinct closed vented utility door. Anchored projecting awning, blade sign with glyphs and a visible warm caged work light. Separate switching case and service conduit anchored.
+- Material contrast: actual packed verified CC0 rough wall clone applied only to six close ash structural owners with metric existing scan UV repeat1.2 and reduced tangent normal strength .18; new original muted teal enamel, oxide-brown meter/hardware and worn threshold. No brick, no neon; physically plausible world/overcast brightened moderately.
+- Two explicit empty donor trashbag placement pockets documented; no forced mesh install. No interior furnishings assumed, only architectural shell/threshold.
+- Model/source build actual natural0. Camera-matched earlier R5 branch and new corner junction, side angle, rooftop camera saved. Low-sample review not AAA or engine-ready.
