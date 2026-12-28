@@ -1,0 +1,526 @@
+{
+  "scope": "actual selected source preview, not full kit/canonical/AAA",
+  "source_selection": {
+    "state": "SELECTED_SOURCE_WRAPPER_NOT_YET_RENDERED",
+    "source_sha256": "ce1ef4af29b37ca558ca05c29f0b1cc65d5a51dd66627f9d979b5ffc948b5333",
+    "source_receipt_file_sha256": "f37bdf78002145b3b0ed865bd7293da4d9d0501ee5c2cf3f02b07f14827e3873",
+    "selected_names": [
+      "door_window_small_03",
+      "door_offset_small_01",
+      "window_centered_double_02",
+      "wall_window_centered_double_03",
+      "window_centered_double_03",
+      "wall_window_centered_large_03",
+      "window_centered_large_03"
+    ],
+    "selected_source_triangles": 16263,
+    "selected_materials": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "selection_wrapper_sha256": "bb78f8e7a0ab503366bd2ca29c435793a7065faaaf4fbe8c5409d3f5be7d1446",
+    "source_all_14_sha_md5_passed": true,
+    "source_license": "CC0 1.0 https://polyhaven.com/a/modular_urban_apartments_facade",
+    "source_scope": "Original supplier buffer/maps unchanged, scene subset and catalog translation reset only."
+  },
+  "actual_import_stats": [
+    {
+      "name": "door_offset_small_01",
+      "tris": 790,
+      "uv_names": [
+        "UVMap"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects"
+      ],
+      "gallery_world_bounds": [
+        [
+          -1.1800000667572021,
+          -0.11500006169080734,
+          0.0
+        ],
+        [
+          -0.059999942779541016,
+          0.11500006914138794,
+          2.2599997520446777
+        ]
+      ]
+    },
+    {
+      "name": "door_window_small_03",
+      "tris": 2207,
+      "uv_names": [
+        "UVMap"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ],
+      "gallery_world_bounds": [
+        [
+          -5.250006198883057,
+          -0.2200000286102295,
+          0.0
+        ],
+        [
+          -2.449993848800659,
+          0.2200000286102295,
+          2.809999942779541
+        ]
+      ]
+    },
+    {
+      "name": "wall_window_centered_double_03",
+      "tris": 5504,
+      "uv_names": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "DONOR original plaster return | neutral desaturation",
+        "DONOR neutral ash cement rebind | CC0 rough_concrete"
+      ],
+      "gallery_world_bounds": [
+        [
+          -3.6000003814697266,
+          -0.08696292340755463,
+          3.25
+        ],
+        [
+          -0.5999997854232788,
+          0.09303723275661469,
+          6.250000476837158
+        ]
+      ]
+    },
+    {
+      "name": "wall_window_centered_large_03",
+      "tris": 4608,
+      "uv_names": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "DONOR original plaster return | neutral desaturation",
+        "DONOR neutral ash cement rebind | CC0 rough_concrete"
+      ],
+      "gallery_world_bounds": [
+        [
+          0.4999997615814209,
+          -0.0697629302740097,
+          3.25
+        ],
+        [
+          3.500000238418579,
+          0.11023719608783722,
+          6.250000476837158
+        ]
+      ]
+    },
+    {
+      "name": "window_centered_double_02",
+      "tris": 1614,
+      "uv_names": [
+        "UVMap"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ],
+      "gallery_world_bounds": [
+        [
+          1.439990520477295,
+          -0.19500374794006348,
+          0.0
+        ],
+        [
+          4.060009479522705,
+          0.19500374794006348,
+          1.9999996423721313
+        ]
+      ]
+    },
+    {
+      "name": "window_centered_double_03",
+      "tris": 810,
+      "uv_names": [
+        "UVMap"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01",
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ],
+      "gallery_world_bounds": [
+        [
+          -3.2699999809265137,
+          -0.12743718922138214,
+          3.703000068664551
+        ],
+        [
+          -0.929999828338623,
+          0.12743718922138214,
+          5.387638092041016
+        ]
+      ]
+    },
+    {
+      "name": "window_centered_large_03",
+      "tris": 730,
+      "uv_names": [
+        "UVMap"
+      ],
+      "has_custom_normals": true,
+      "source_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ],
+      "gallery_world_bounds": [
+        [
+          1.130000114440918,
+          -0.11023719608783722,
+          3.703000068664551
+        ],
+        [
+          2.870000123977661,
+          0.0946371853351593,
+          5.387638092041016
+        ]
+      ]
+    }
+  ],
+  "neutral_rebinds": [
+    {
+      "node": "wall_window_centered_double_03",
+      "front_exact_triangles": 3360,
+      "original_plaster_slot": 0,
+      "return_material": "DONOR original plaster return | neutral desaturation",
+      "new_material": "DONOR neutral ash cement rebind | CC0 rough_concrete"
+    },
+    {
+      "node": "wall_window_centered_large_03",
+      "front_exact_triangles": 3152,
+      "original_plaster_slot": 0,
+      "return_material": "DONOR original plaster return | neutral desaturation",
+      "new_material": "DONOR neutral ash cement rebind | CC0 rough_concrete"
+    }
+  ],
+  "gallery_groups": [
+    {
+      "gallery_group": "door/window 03",
+      "nodes": [
+        "door_window_small_03"
+      ],
+      "source_common_bounds": [
+        [
+          -2.810009479522705,
+          -0.20000004768371582,
+          -3.427267074584961e-07
+        ],
+        [
+          -0.009997069835662842,
+          0.24000000953674316,
+          2.809999704360962
+        ]
+      ],
+      "gallery_bounds": [
+        [
+          -5.250006198883057,
+          -0.2200000286102295,
+          0.0
+        ],
+        [
+          -2.449993848800659,
+          0.2200000286102295,
+          2.809999942779541
+        ]
+      ],
+      "group_translation": [
+        -2.4399967193603516,
+        -0.019999980926513672,
+        3.427267074584961e-07
+      ]
+    },
+    {
+      "gallery_group": "door offset 01",
+      "nodes": [
+        "door_offset_small_01"
+      ],
+      "source_common_bounds": [
+        [
+          -1.3099998235702515,
+          -0.029999949038028717,
+          9.5367431640625e-07
+        ],
+        [
+          -0.18999969959259033,
+          0.20000018179416656,
+          2.260000705718994
+        ]
+      ],
+      "gallery_bounds": [
+        [
+          -1.1800000667572021,
+          -0.11500006169080734,
+          0.0
+        ],
+        [
+          -0.059999942779541016,
+          0.11500006914138794,
+          2.2599997520446777
+        ]
+      ],
+      "group_translation": [
+        0.12999975681304932,
+        -0.08500011265277863,
+        -9.5367431640625e-07
+      ]
+    },
+    {
+      "gallery_group": "double window 02",
+      "nodes": [
+        "window_centered_double_02"
+      ],
+      "source_common_bounds": [
+        [
+          -2.810009479522705,
+          -0.1500074714422226,
+          0.29999980330467224
+        ],
+        [
+          -0.18999040126800537,
+          0.24000000953674316,
+          2.299999475479126
+        ]
+      ],
+      "gallery_bounds": [
+        [
+          1.439990520477295,
+          -0.19500374794006348,
+          0.0
+        ],
+        [
+          4.060009479522705,
+          0.19500374794006348,
+          1.9999996423721313
+        ]
+      ],
+      "group_translation": [
+        4.25,
+        -0.044996269047260284,
+        -0.29999980330467224
+      ]
+    },
+    {
+      "gallery_group": "double wall pair 03",
+      "nodes": [
+        "wall_window_centered_double_03",
+        "window_centered_double_03"
+      ],
+      "source_common_bounds": [
+        [
+          -3.000000476837158,
+          -0.040474262088537216,
+          0.0
+        ],
+        [
+          0.0,
+          0.21440011262893677,
+          3.000000476837158
+        ]
+      ],
+      "gallery_bounds": [
+        [
+          -3.6000003814697266,
+          -0.12743718922138214,
+          3.25
+        ],
+        [
+          -0.5999997854232788,
+          0.12743718922138214,
+          6.250000476837158
+        ]
+      ],
+      "group_translation": [
+        -0.5999997854232788,
+        -0.08696292340755463,
+        3.25
+      ]
+    },
+    {
+      "gallery_group": "large wall pair 03",
+      "nodes": [
+        "wall_window_centered_large_03",
+        "window_centered_large_03"
+      ],
+      "source_common_bounds": [
+        [
+          -3.000000476837158,
+          -0.040474262088537216,
+          0.0
+        ],
+        [
+          0.0,
+          0.18000012636184692,
+          3.000000476837158
+        ]
+      ],
+      "gallery_bounds": [
+        [
+          0.4999997615814209,
+          -0.11023719608783722,
+          3.25
+        ],
+        [
+          3.500000238418579,
+          0.11023719608783722,
+          6.250000476837158
+        ]
+      ],
+      "group_translation": [
+        3.500000238418579,
+        -0.0697629302740097,
+        3.25
+      ]
+    }
+  ],
+  "source_normals_and_original_UV_preserved": true,
+  "neutral_actual_wall_maps_source": "https://polyhaven.com/a/rough_concrete",
+  "new_metric_repeat": 1.2,
+  "normal_strength": 0.18
+}

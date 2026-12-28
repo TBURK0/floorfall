@@ -1,0 +1,5 @@
+# Actual CC0 architectural donor selection — technical gallery
+
+[Actual seven-module render](gallery.png) · [Independent selection review](REVIEW.md) · [Source/provenance/manifest](../../../blender/experimental_hero_modules/2026-12-28/CC0_FACADE_DONORS)
+
+Exact Poly Haven modular urban apartments CC0 source, 14 original supplier assets hash verified; seven selected meshes 16,263 source tris, no whole-kit admission. Real source joinery atlas retained; two exact planar wall fields rebound to verified CC0 concrete, UV and source mesh preserved. Upper large and double window-wall panels conditionally suitable as reclaimed residential/industrial modules, subject to actual fitted context and darker causal weathering. Decorative lower domestic doors/cornices rejected for hero market. No brick/coursed trim admitted. Technical stage-only render, no city score or AAA claim. Exact packed model/source archive 63,286,636B SHA212b9161f84860a80cc9f848a2d505fd3f3d88f1fcf6fd7cd893761d3b52a099 preserved in project Library.
