@@ -1,0 +1,16 @@
+{
+  "actual_Blender_launched": false,
+  "actual_candidate_installed": false,
+  "diagnostic_seal_sha256": "4bab354d669e72edde9f3ada945c26dffdeb9f6a32944462b64e945a32dc1ab0",
+  "material_adapter_included": false,
+  "new_light_created": false,
+  "source_files": {
+    "integrate_r16e_experimental_31.py": "d39f1ca3de21cdfded3f795419aae65c28acf71fd1ba06e81b0f354d9d86cd09",
+    "test_integration_source.py": "940b499b0e64b49d7b738f55b72867f07a8ed26c09518f5f2947ce0c3a4a30a4"
+  },
+  "source_test_exit_code": 0,
+  "source_test_stderr": "",
+  "source_test_stdout": "INTEGRATION_SOURCE_ONLY_TEST_PASS {\"actual_Blender_launched\": false, \"all_existing_procedural_graphs_no_external_image_nodes\": true, \"current_exact_pins\": 21, \"diagnostic_seal_sha256\": \"4bab354d669e72edde9f3ada945c26dffdeb9f6a32944462b64e945a32dc1ab0\", \"native_candidate_installed\": false, \"new_light_authorized\": false, \"old_AABB_overlap_positive\": 0, \"procedural_fallbacks\": 26, \"roles\": {\"dark_frame\": 4, \"lantern_lens\": 1, \"panel_metal\": 5, \"steel\": 21}, \"source_parts\": 31, \"triangles\": 380}\n",
+  "state": "R16E_EXPERIMENTAL_INTEGRATION_SOURCE_TEST_ONLY_NOT_ACTUAL",
+  "timestamp_utc": "2026-12-28T03:06:26Z"
+}
