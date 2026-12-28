@@ -1,0 +1,89 @@
+{
+  "archive": "R16E_31_Experimental_Actual_Stable_Reopened_NOT_ART_1798427356225177664.zip",
+  "archive_sha256": "c8c1c15a9bff8c97b42f8dbb7c3172447922881edd9048e07f3fc72df12e451a",
+  "archive_bytes": 5966796,
+  "state": "ACTUAL_EXPERIMENTAL31_SAVE_REOPEN_NATURAL0_INSTALLED_RUNTIME_PROCEDURAL_FALLBACK_NOT_ART",
+  "candidate_sha256": "e5258635f8ab0b74ce15795cf6589763accf2fd93835db4cf4d83502a1f99a0b",
+  "candidate_bytes": 57030023,
+  "save_receipt_sha256": "8608837e1daa6b28067998116e4dfc9fd9cecd0856575c5f3f0fbea6b4ec0661",
+  "reopen_receipt_sha256": "40c5a2eea3e7fe85eb5313a64e025c2a3ccadda23c88778a50ef5de1e177c883",
+  "original_model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "official_runtime_recertified": false,
+  "historical_route_recertification": false,
+  "missing_original_media_count": 19,
+  "candidate_texture_adapter_included": false,
+  "procedural_fallback_pieces": 26,
+  "source_parts": 31,
+  "triangles": 380,
+  "bounded_route_rechecks": 13,
+  "rendered": false,
+  "canonical": false,
+  "files": [
+    {
+      "path": "R16E_31_Experimental_ProceduralFallback_NOT_ART.blend",
+      "bytes": 57030023,
+      "sha256": "e5258635f8ab0b74ce15795cf6589763accf2fd93835db4cf4d83502a1f99a0b"
+    },
+    {
+      "path": "EXPERIMENTAL_SAVE_RECEIPT.json",
+      "bytes": 33205,
+      "sha256": "8608837e1daa6b28067998116e4dfc9fd9cecd0856575c5f3f0fbea6b4ec0661"
+    },
+    {
+      "path": "EXPERIMENTAL_REOPEN_RECEIPT.json",
+      "bytes": 4206,
+      "sha256": "40c5a2eea3e7fe85eb5313a64e025c2a3ccadda23c88778a50ef5de1e177c883"
+    },
+    {
+      "path": "save_diagnostics/FRESH_GUARD.json",
+      "bytes": 606,
+      "sha256": "0e973ca718995d9764b088e94d163f16baa7b687e30d1a8ddbe1fe10a5e6379d"
+    },
+    {
+      "path": "save_diagnostics/natural_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "save_diagnostics/stdout.log",
+      "bytes": 408,
+      "sha256": "5fbe8c2c7925b8ef762f1deeeb5d99b3569b45bd7d010f0dae0ea95fddfa3d2d"
+    },
+    {
+      "path": "save_diagnostics/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reopen_diagnostics/FRESH_GUARD.json",
+      "bytes": 608,
+      "sha256": "177b9f7a8aa37430d9a9a67acc941a728b5ecd339f277bb10d75b89031cd13af"
+    },
+    {
+      "path": "reopen_diagnostics/natural_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reopen_diagnostics/stdout.log",
+      "bytes": 348,
+      "sha256": "bb502f72815a30f076837ca07be1214b7f6b9536ee1eeec2148dc15366efde7d"
+    },
+    {
+      "path": "reopen_diagnostics/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "library_file_id": "libfile_fde3_f-f668cdf82cc881919c2684ac4432ad57_654163283d6c8191a45ef971d8509c1b",
+  "save_only_library_archive": {
+    "name": "R16E_31_Experimental_Actual_Save_NOT_ART_1798427295294888854.zip",
+    "sha256": "31d3747a148147857b2ea476448094167ba18e681463c608462a03953d1367ae",
+    "bytes": 5964001,
+    "library_file_id": "libfile_fde3_f-cb83a8660b608191a05691f932b962b4_654163283d6c8191a45ef971d8509c1b"
+  },
+  "archive_crc_and_members_verified": true,
+  "reopen_actual_external_natural_exit": 0,
+  "save_actual_external_natural_exit": 0,
+  "note": "The complete editable model archive is in the user's private Library; exact readable receipts and logs are duplicated here. Original remains physically unchanged. 19 external image files missing, 26 diagnostic procedural material fallback pieces, no visual renders or game/canonical admission."
+}
