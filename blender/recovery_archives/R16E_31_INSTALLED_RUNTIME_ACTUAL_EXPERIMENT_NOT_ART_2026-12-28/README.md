@@ -1,0 +1,5 @@
+# R16E experimental 31-piece model, actual saved and reopened
+
+Reassemble exact binary ZIP in filename order: `cat archive.part* > R16E_31_Experimental_Actual_Stable_Reopened_NOT_ART.zip`; verify SHA256 from MANIFEST.json and unzip. Contains original-candidate comparison, editable candidate and receipts. Candidate SHA e5258635f8ab0b74ce15795cf6589763accf2fd93835db4cf4d83502a1f99a0b, 57,030,023 bytes. Both actual save and independent reopen natural0; 31 pieces/380tri, original geometry and 13 bounded fresh routes verified; 26 use expressly temporary existing procedural metal fallback, 19 original external textures missing. No render or historical/official-runtime recertification. NOT ART or canonical admission.
+
+[Staged native diagnostic](https://github.com/TBURK0/floorfall/tree/fee39d2ffce7f29640e43f88a34289f070876d2a/blender/cloud_r12_diagnostics/R16E_STAGED_ROUTE_READONLY_SOURCE_ONLY_2026-12-28/installed_runtime_diagnostic).
