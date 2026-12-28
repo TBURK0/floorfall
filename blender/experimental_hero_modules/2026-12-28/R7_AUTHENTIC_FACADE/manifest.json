@@ -1,0 +1,1811 @@
+{
+  "state": "R7 exact donor receivers experimental not AAA",
+  "input_R7_L_market_sha256": "3e3303e2e922ec0aa7309244a3e5d27613025daa072e642059d142cfb7f1a76d",
+  "baseline_R6_geometry_source_sha256": "7fb54bfaf876681998b3986ef6afd70fde3d388b0eab3d11ddd4c53d76627cec",
+  "donor_gallery_sha256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03",
+  "conditional_candidates": [
+    {
+      "state": "PAIRED_UNIT_SCALE_RECEIVER_REPLACED_NATIVE_BOUNDS_CLEAR_NOT_ART",
+      "floor": 0,
+      "cell": 1,
+      "kind": "large",
+      "receiver_field": [
+        [
+          8.626667022705078,
+          0.9116666913032532,
+          0.14100000262260437
+        ],
+        [
+          8.886666297912598,
+          4.9683332443237305,
+          3.4590001106262207
+        ]
+      ],
+      "face_recess": 0.0,
+      "removed": [
+        {
+          "name": "Near branch retained bay branch side spandrel.001",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              0.14100000262260437
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              1.065000057220459
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side lintel.001",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              2.494999885559082
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              3.4590001106262207
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.002",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9101666808128357,
+              1.065000057220459
+            ],
+            [
+              8.886666297912598,
+              1.2631666660308838,
+              2.494999885559082
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.003",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.616833209991455,
+              1.065000057220459
+            ],
+            [
+              8.886666297912598,
+              4.9698333740234375,
+              2.494999885559082
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side inset glazing.001",
+          "bounds": [
+            [
+              8.569167137145996,
+              1.2966666221618652,
+              1.1050000190734863
+            ],
+            [
+              8.604166984558105,
+              4.583333492279053,
+              2.4549999237060547
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.002",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.2970999479293823,
+              1.065000057220459
+            ],
+            [
+              8.896666526794434,
+              1.3701000213623047,
+              2.494999885559082
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.003",
+          "bounds": [
+            [
+              8.776666641235352,
+              4.509900093078613,
+              1.065000057220459
+            ],
+            [
+              8.896666526794434,
+              4.582900047302246,
+              2.494999885559082
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side mullion.001",
+          "bounds": [
+            [
+              8.776666641235352,
+              2.9089999198913574,
+              1.065000057220459
+            ],
+            [
+              8.896666526794434,
+              2.9709999561309814,
+              2.494999885559082
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side sill.001",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.181666612625122,
+              1.0099999904632568
+            ],
+            [
+              9.136666297912598,
+              4.698333263397217,
+              1.1200000047683716
+            ]
+          ]
+        }
+      ],
+      "structural_seats": [],
+      "placed": [
+        {
+          "name": "R7 near F0 J1 wall_window_centered_large_03",
+          "role": "authentic donor",
+          "source": "wall_window_centered_large_03",
+          "bounds": [
+            [
+              8.706665992736816,
+              1.4399995803833008,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              4.440000057220459,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J1 window_centered_large_03",
+          "role": "authentic donor",
+          "source": "window_centered_large_03",
+          "bounds": [
+            [
+              8.72226619720459,
+              2.069999933242798,
+              0.7529998421669006
+            ],
+            [
+              8.927140235900879,
+              3.809999942779541,
+              2.437638282775879
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J1 front narrow cast return",
+          "role": "structural infill",
+          "source": "front narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              1.4399995803833008,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J1 rear narrow cast return",
+          "role": "structural infill",
+          "source": "rear narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.440000057220459,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J1 lower cast field",
+          "role": "structural infill",
+          "source": "lower cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              0.14100000262260437
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              0.29999983310699463
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J1 upper cast field",
+          "role": "structural infill",
+          "source": "upper cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              3.3000001907348633
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              3.4590001106262207
+            ]
+          ]
+        }
+      ],
+      "route_AABB_clear": true,
+      "donor_transform": "rigid Z+90 determinant +1; shared mesh/UV/custom normals",
+      "donor_mesh_SHA256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03"
+    },
+    {
+      "state": "PAIRED_UNIT_SCALE_RECEIVER_REPLACED_NATIVE_BOUNDS_CLEAR_NOT_ART",
+      "floor": 1,
+      "cell": 1,
+      "kind": "double",
+      "receiver_field": [
+        [
+          8.626667022705078,
+          0.9116666913032532,
+          3.740999937057495
+        ],
+        [
+          8.886666297912598,
+          4.9683332443237305,
+          7.059000015258789
+        ]
+      ],
+      "face_recess": 0.0,
+      "removed": [
+        {
+          "name": "Near branch retained bay branch side spandrel.004",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              3.740999937057495
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              4.565000057220459
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side lintel.004",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              6.195000171661377
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              7.059000015258789
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.008",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9101666808128357,
+              4.565000057220459
+            ],
+            [
+              8.886666297912598,
+              1.2631666660308838,
+              6.195000171661377
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.009",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.616833209991455,
+              4.565000057220459
+            ],
+            [
+              8.886666297912598,
+              4.9698333740234375,
+              6.195000171661377
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side inset glazing.004",
+          "bounds": [
+            [
+              8.569167137145996,
+              1.2966666221618652,
+              4.605000019073486
+            ],
+            [
+              8.604166984558105,
+              4.583333492279053,
+              6.15500020980835
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.008",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.2970999479293823,
+              4.565000057220459
+            ],
+            [
+              8.896666526794434,
+              1.3701000213623047,
+              6.195000171661377
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.009",
+          "bounds": [
+            [
+              8.776666641235352,
+              4.509900093078613,
+              4.565000057220459
+            ],
+            [
+              8.896666526794434,
+              4.582900047302246,
+              6.195000171661377
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side mullion.004",
+          "bounds": [
+            [
+              8.776666641235352,
+              2.9089999198913574,
+              4.565000057220459
+            ],
+            [
+              8.896666526794434,
+              2.9709999561309814,
+              6.195000171661377
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side sill.004",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.181666612625122,
+              4.510000228881836
+            ],
+            [
+              9.136666297912598,
+              4.698333263397217,
+              4.619999885559082
+            ]
+          ]
+        }
+      ],
+      "structural_seats": [],
+      "placed": [
+        {
+          "name": "R7 near F1 J1 wall_window_centered_double_03",
+          "role": "authentic donor",
+          "source": "wall_window_centered_double_03",
+          "bounds": [
+            [
+              8.706665992736816,
+              1.4399995803833008,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              4.440000057220459,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J1 window_centered_double_03",
+          "role": "authentic donor",
+          "source": "window_centered_double_03",
+          "bounds": [
+            [
+              8.672266006469727,
+              1.7699999809265137,
+              4.352999687194824
+            ],
+            [
+              8.927140235900879,
+              4.110000133514404,
+              6.037637710571289
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J1 front narrow cast return",
+          "role": "structural infill",
+          "source": "front narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              1.4399995803833008,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J1 rear narrow cast return",
+          "role": "structural infill",
+          "source": "rear narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.440000057220459,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J1 lower cast field",
+          "role": "structural infill",
+          "source": "lower cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              3.740999937057495
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              3.8999996185302734
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J1 upper cast field",
+          "role": "structural infill",
+          "source": "upper cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              6.900000095367432
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              7.059000015258789
+            ]
+          ]
+        }
+      ],
+      "route_AABB_clear": true,
+      "donor_transform": "rigid Z+90 determinant +1; shared mesh/UV/custom normals",
+      "donor_mesh_SHA256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03"
+    },
+    {
+      "state": "PAIRED_UNIT_SCALE_RECEIVER_REPLACED_NATIVE_BOUNDS_CLEAR_NOT_ART",
+      "floor": 0,
+      "cell": 2,
+      "kind": "double",
+      "receiver_field": [
+        [
+          8.626667022705078,
+          4.978333473205566,
+          0.14100000262260437
+        ],
+        [
+          8.886666297912598,
+          9.03499984741211,
+          3.4590001106262207
+        ]
+      ],
+      "face_recess": 0.0,
+      "removed": [
+        {
+          "name": "Near branch retained bay branch side spandrel.002",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              0.14100000262260437
+            ],
+            [
+              8.886666297912598,
+              9.03499984741211,
+              0.9649999737739563
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side lintel.002",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              2.5950000286102295
+            ],
+            [
+              8.886666297912598,
+              9.03499984741211,
+              3.4590001106262207
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.004",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.976833343505859,
+              0.9649999737739563
+            ],
+            [
+              8.886666297912598,
+              5.329833507537842,
+              2.5950000286102295
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.005",
+          "bounds": [
+            [
+              8.626667022705078,
+              8.683500289916992,
+              0.9649999737739563
+            ],
+            [
+              8.886666297912598,
+              9.036499977111816,
+              2.5950000286102295
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side inset glazing.002",
+          "bounds": [
+            [
+              8.569167137145996,
+              5.363333225250244,
+              1.0049999952316284
+            ],
+            [
+              8.604166984558105,
+              8.649999618530273,
+              2.555000066757202
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.004",
+          "bounds": [
+            [
+              8.776666641235352,
+              5.363766670227051,
+              0.9649999737739563
+            ],
+            [
+              8.896666526794434,
+              5.436766624450684,
+              2.5950000286102295
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.005",
+          "bounds": [
+            [
+              8.776666641235352,
+              8.576566696166992,
+              0.9649999737739563
+            ],
+            [
+              8.896666526794434,
+              8.649566650390625,
+              2.5950000286102295
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side mullion.002",
+          "bounds": [
+            [
+              8.776666641235352,
+              6.975666522979736,
+              0.9649999737739563
+            ],
+            [
+              8.896666526794434,
+              7.0376667976379395,
+              2.5950000286102295
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side sill.002",
+          "bounds": [
+            [
+              8.776666641235352,
+              5.24833345413208,
+              0.9100000262260437
+            ],
+            [
+              9.136666297912598,
+              8.765000343322754,
+              1.0199999809265137
+            ]
+          ]
+        }
+      ],
+      "structural_seats": [
+        {
+          "name": "Near branch retained bay back partition",
+          "bounds": [
+            [
+              4.730000019073486,
+              8.779999732971191,
+              0.14100000262260437
+            ],
+            [
+              8.886666297912598,
+              9.039999961853027,
+              3.4590001106262207
+            ]
+          ],
+          "end": "rear"
+        }
+      ],
+      "placed": [
+        {
+          "name": "R7 near F0 J2 wall_window_centered_double_03",
+          "role": "authentic donor",
+          "source": "wall_window_centered_double_03",
+          "bounds": [
+            [
+              8.706665992736816,
+              5.506666660308838,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              8.506667137145996,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J2 window_centered_double_03",
+          "role": "authentic donor",
+          "source": "window_centered_double_03",
+          "bounds": [
+            [
+              8.672266006469727,
+              5.836667060852051,
+              0.7529998421669006
+            ],
+            [
+              8.927140235900879,
+              8.176667213439941,
+              2.437638282775879
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J2 front narrow cast return",
+          "role": "structural infill",
+          "source": "front narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              5.506666660308838,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J2 rear narrow cast return",
+          "role": "structural infill",
+          "source": "rear narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              8.506667137145996,
+              0.29999983310699463
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              3.3000001907348633
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J2 lower cast field",
+          "role": "structural infill",
+          "source": "lower cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              0.14100000262260437
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              0.29999983310699463
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F0 J2 upper cast field",
+          "role": "structural infill",
+          "source": "upper cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              3.3000001907348633
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              3.4590001106262207
+            ]
+          ]
+        }
+      ],
+      "route_AABB_clear": true,
+      "donor_transform": "rigid Z+90 determinant +1; shared mesh/UV/custom normals",
+      "donor_mesh_SHA256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03"
+    },
+    {
+      "state": "PAIRED_UNIT_SCALE_RECEIVER_REPLACED_NATIVE_BOUNDS_CLEAR_NOT_ART",
+      "floor": 1,
+      "cell": 2,
+      "kind": "large",
+      "receiver_field": [
+        [
+          8.626667022705078,
+          4.978333473205566,
+          3.740999937057495
+        ],
+        [
+          8.886666297912598,
+          9.03499984741211,
+          7.059000015258789
+        ]
+      ],
+      "face_recess": 0.0,
+      "removed": [
+        {
+          "name": "Near branch retained bay branch side spandrel.005",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              3.740999937057495
+            ],
+            [
+              8.886666297912598,
+              9.03499984741211,
+              4.664999961853027
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side lintel.005",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              6.09499979019165
+            ],
+            [
+              8.886666297912598,
+              9.03499984741211,
+              7.059000015258789
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.010",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.976833343505859,
+              4.664999961853027
+            ],
+            [
+              8.886666297912598,
+              5.329833507537842,
+              6.09499979019165
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.011",
+          "bounds": [
+            [
+              8.626667022705078,
+              8.683500289916992,
+              4.664999961853027
+            ],
+            [
+              8.886666297912598,
+              9.036499977111816,
+              6.09499979019165
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side inset glazing.005",
+          "bounds": [
+            [
+              8.569167137145996,
+              5.363333225250244,
+              4.704999923706055
+            ],
+            [
+              8.604166984558105,
+              8.649999618530273,
+              6.054999828338623
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.010",
+          "bounds": [
+            [
+              8.776666641235352,
+              5.363766670227051,
+              4.664999961853027
+            ],
+            [
+              8.896666526794434,
+              5.436766624450684,
+              6.09499979019165
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.011",
+          "bounds": [
+            [
+              8.776666641235352,
+              8.576566696166992,
+              4.664999961853027
+            ],
+            [
+              8.896666526794434,
+              8.649566650390625,
+              6.09499979019165
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side mullion.005",
+          "bounds": [
+            [
+              8.776666641235352,
+              6.975666522979736,
+              4.664999961853027
+            ],
+            [
+              8.896666526794434,
+              7.0376667976379395,
+              6.09499979019165
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side sill.005",
+          "bounds": [
+            [
+              8.776666641235352,
+              5.24833345413208,
+              4.610000133514404
+            ],
+            [
+              9.136666297912598,
+              8.765000343322754,
+              4.71999979019165
+            ]
+          ]
+        }
+      ],
+      "structural_seats": [
+        {
+          "name": "Near branch retained bay back partition.001",
+          "bounds": [
+            [
+              4.730000019073486,
+              8.779999732971191,
+              3.740999937057495
+            ],
+            [
+              8.886666297912598,
+              9.039999961853027,
+              7.059000015258789
+            ]
+          ],
+          "end": "rear"
+        }
+      ],
+      "placed": [
+        {
+          "name": "R7 near F1 J2 wall_window_centered_large_03",
+          "role": "authentic donor",
+          "source": "wall_window_centered_large_03",
+          "bounds": [
+            [
+              8.706665992736816,
+              5.506666660308838,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              8.506667137145996,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J2 window_centered_large_03",
+          "role": "authentic donor",
+          "source": "window_centered_large_03",
+          "bounds": [
+            [
+              8.72226619720459,
+              6.136666774749756,
+              4.352999687194824
+            ],
+            [
+              8.927140235900879,
+              7.876667022705078,
+              6.037637710571289
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J2 front narrow cast return",
+          "role": "structural infill",
+          "source": "front narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              5.506666660308838,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J2 rear narrow cast return",
+          "role": "structural infill",
+          "source": "rear narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              8.506667137145996,
+              3.8999996185302734
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              6.900000095367432
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J2 lower cast field",
+          "role": "structural infill",
+          "source": "lower cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              3.740999937057495
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              3.8999996185302734
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F1 J2 upper cast field",
+          "role": "structural infill",
+          "source": "upper cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.978333473205566,
+              6.900000095367432
+            ],
+            [
+              8.886666297912598,
+              8.779999732971191,
+              7.059000015258789
+            ]
+          ]
+        }
+      ],
+      "route_AABB_clear": true,
+      "donor_transform": "rigid Z+90 determinant +1; shared mesh/UV/custom normals",
+      "donor_mesh_SHA256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03"
+    },
+    {
+      "state": "PAIRED_UNIT_SCALE_RECEIVER_REPLACED_NATIVE_BOUNDS_CLEAR_NOT_ART",
+      "floor": 2,
+      "cell": 1,
+      "kind": "large",
+      "receiver_field": [
+        [
+          8.626667022705078,
+          0.9116666913032532,
+          7.341000080108643
+        ],
+        [
+          8.886666297912598,
+          4.9683332443237305,
+          10.659000396728516
+        ]
+      ],
+      "face_recess": 0.0,
+      "removed": [
+        {
+          "name": "Near branch retained bay branch side spandrel.007",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              7.341000080108643
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              8.265000343322754
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side lintel.007",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              9.694999694824219
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              10.659000396728516
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.014",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9101666808128357,
+              8.265000343322754
+            ],
+            [
+              8.886666297912598,
+              1.2631666660308838,
+              9.694999694824219
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side jamb.015",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.616833209991455,
+              8.265000343322754
+            ],
+            [
+              8.886666297912598,
+              4.9698333740234375,
+              9.694999694824219
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side inset glazing.007",
+          "bounds": [
+            [
+              8.569167137145996,
+              1.2966666221618652,
+              8.305000305175781
+            ],
+            [
+              8.604166984558105,
+              4.583333492279053,
+              9.654999732971191
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.014",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.2970999479293823,
+              8.265000343322754
+            ],
+            [
+              8.896666526794434,
+              1.3701000213623047,
+              9.694999694824219
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side track.015",
+          "bounds": [
+            [
+              8.776666641235352,
+              4.509900093078613,
+              8.265000343322754
+            ],
+            [
+              8.896666526794434,
+              4.582900047302246,
+              9.694999694824219
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side mullion.007",
+          "bounds": [
+            [
+              8.776666641235352,
+              2.9089999198913574,
+              8.265000343322754
+            ],
+            [
+              8.896666526794434,
+              2.9709999561309814,
+              9.694999694824219
+            ]
+          ]
+        },
+        {
+          "name": "Near branch retained bay branch side sill.007",
+          "bounds": [
+            [
+              8.776666641235352,
+              1.181666612625122,
+              8.210000038146973
+            ],
+            [
+              9.136666297912598,
+              4.698333263397217,
+              8.319999694824219
+            ]
+          ]
+        }
+      ],
+      "structural_seats": [],
+      "placed": [
+        {
+          "name": "R7 near F2 J1 wall_window_centered_large_03",
+          "role": "authentic donor",
+          "source": "wall_window_centered_large_03",
+          "bounds": [
+            [
+              8.706665992736816,
+              1.4399995803833008,
+              7.5
+            ],
+            [
+              8.886666297912598,
+              4.440000057220459,
+              10.5
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F2 J1 window_centered_large_03",
+          "role": "authentic donor",
+          "source": "window_centered_large_03",
+          "bounds": [
+            [
+              8.72226619720459,
+              2.069999933242798,
+              7.953000068664551
+            ],
+            [
+              8.927140235900879,
+              3.809999942779541,
+              9.637638092041016
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F2 J1 front narrow cast return",
+          "role": "structural infill",
+          "source": "front narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              7.5
+            ],
+            [
+              8.886666297912598,
+              1.4399995803833008,
+              10.5
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F2 J1 rear narrow cast return",
+          "role": "structural infill",
+          "source": "rear narrow cast return",
+          "bounds": [
+            [
+              8.626667022705078,
+              4.440000057220459,
+              7.5
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              10.5
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F2 J1 lower cast field",
+          "role": "structural infill",
+          "source": "lower cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              7.341000080108643
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              7.5
+            ]
+          ]
+        },
+        {
+          "name": "R7 near F2 J1 upper cast field",
+          "role": "structural infill",
+          "source": "upper cast field",
+          "bounds": [
+            [
+              8.626667022705078,
+              0.9116666913032532,
+              10.5
+            ],
+            [
+              8.886666297912598,
+              4.9683332443237305,
+              10.659000396728516
+            ]
+          ]
+        }
+      ],
+      "route_AABB_clear": true,
+      "donor_transform": "rigid Z+90 determinant +1; shared mesh/UV/custom normals",
+      "donor_mesh_SHA256": "dd9d23585c8f9ec5462883217ad0c0a49e294f58e18b4cfb43c5035cbcc71b03"
+    }
+  ],
+  "actual_admitted_count": 5,
+  "finished_actual_front_materials": [
+    {
+      "object": "R7 near F0 J1 wall_window_centered_large_03",
+      "slot": 1,
+      "old": "DONOR neutral ash cement rebind | CC0 rough_concrete",
+      "new": "R7 aged cool donor cast | large | R7 near F0 J1 wall_window_cen",
+      "linear_multiplier": [
+        0.38,
+        0.42,
+        0.47
+      ],
+      "weather_scope": "lower band only, original scan/normal/roughness preserved"
+    },
+    {
+      "object": "R7 near F1 J1 wall_window_centered_double_03",
+      "slot": 1,
+      "old": "DONOR neutral ash cement rebind | CC0 rough_concrete",
+      "new": "R7 aged cool donor cast | double | R7 near F1 J1 wall_window_ce",
+      "linear_multiplier": [
+        0.44,
+        0.46,
+        0.48
+      ],
+      "weather_scope": "lower band only, original scan/normal/roughness preserved"
+    },
+    {
+      "object": "R7 near F0 J2 wall_window_centered_double_03",
+      "slot": 1,
+      "old": "DONOR neutral ash cement rebind | CC0 rough_concrete",
+      "new": "R7 aged cool donor cast | double | R7 near F0 J2 wall_window_ce",
+      "linear_multiplier": [
+        0.44,
+        0.46,
+        0.48
+      ],
+      "weather_scope": "lower band only, original scan/normal/roughness preserved"
+    },
+    {
+      "object": "R7 near F1 J2 wall_window_centered_large_03",
+      "slot": 1,
+      "old": "DONOR neutral ash cement rebind | CC0 rough_concrete",
+      "new": "R7 aged cool donor cast | large | R7 near F1 J2 wall_window_cen",
+      "linear_multiplier": [
+        0.38,
+        0.42,
+        0.47
+      ],
+      "weather_scope": "lower band only, original scan/normal/roughness preserved"
+    },
+    {
+      "object": "R7 near F2 J1 wall_window_centered_large_03",
+      "slot": 1,
+      "old": "DONOR neutral ash cement rebind | CC0 rough_concrete",
+      "new": "R7 aged cool donor cast | large | R7 near F2 J1 wall_window_cen",
+      "linear_multiplier": [
+        0.38,
+        0.42,
+        0.47
+      ],
+      "weather_scope": "lower band only, original scan/normal/roughness preserved"
+    }
+  ],
+  "utility": {
+    "status": "ADDED_VERIFIED_ACTUAL_SUPPORTS",
+    "support_rays": [
+      {
+        "z": 2.05,
+        "support": "R7 near F0 J1 rear narrow cast return",
+        "point": [
+          8.886666297912598,
+          4.75,
+          2.049999952316284
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "z": 3.85,
+        "support": "R7 near F1 J1 lower cast field",
+        "point": [
+          8.886666297912598,
+          4.75,
+          3.8499999046325684
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "z": 5.45,
+        "support": "R7 near F1 J1 rear narrow cast return",
+        "point": [
+          8.886666297912598,
+          4.75,
+          5.449999809265137
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "z": 7.45,
+        "support": "R7 near F2 J1 lower cast field",
+        "point": [
+          8.886666297912598,
+          4.75,
+          7.449999809265137
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "z": 8.65,
+        "support": "R7 near F2 J1 rear narrow cast return",
+        "point": [
+          8.886666297912598,
+          4.75,
+          8.649999618530273
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "route_note": "No floor contact or curb change; outer x<9.09, curb inner x9.5067"
+  },
+  "actual_new_inventory": [
+    {
+      "name": "R7 near F0 J1 wall_window_centered_large_03",
+      "triangles": 4608,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J1 window_centered_large_03",
+      "triangles": 730,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap"
+      ]
+    },
+    {
+      "name": "R7 near F0 J1 front narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J1 rear narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J1 lower cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J1 upper cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 wall_window_centered_double_03",
+      "triangles": 5504,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 window_centered_double_03",
+      "triangles": 810,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 front narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 rear narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 lower cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J1 upper cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 wall_window_centered_double_03",
+      "triangles": 5504,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 window_centered_double_03",
+      "triangles": 810,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 front narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 rear narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 lower cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F0 J2 upper cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 wall_window_centered_large_03",
+      "triangles": 4608,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 window_centered_large_03",
+      "triangles": 730,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 front narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 rear narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 lower cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F1 J2 upper cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 wall_window_centered_large_03",
+      "triangles": 4608,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap",
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 window_centered_large_03",
+      "triangles": 730,
+      "custom_normals": true,
+      "UV_layers": [
+        "UVMap"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 front narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 rear narrow cast return",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 lower cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 near F2 J1 upper cast field",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": [
+        "Neutral metric cement 1.2m"
+      ]
+    },
+    {
+      "name": "R7 actual anchored service riser",
+      "triangles": 44,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 high cable protective conduit",
+      "triangles": 44,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 actual service wall saddle",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 actual service wall saddle.001",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 actual service wall saddle.002",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 actual service wall saddle.003",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 actual service wall saddle.004",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    },
+    {
+      "name": "R7 raised utility switch housing",
+      "triangles": 12,
+      "custom_normals": false,
+      "UV_layers": []
+    }
+  ],
+  "max_new_chunk_tris": 5504,
+  "new_total_tris": 29042,
+  "hero_A_B_and_R7_L_market_and_grounded_bag_not_edited": true,
+  "actual_grounded_bag_bbox_preserved": [
+    [
+      13.143789291381836,
+      0.10928305983543396,
+      0.18900007009506226
+    ],
+    [
+      13.502877235412598,
+      0.42405033111572266,
+      0.5799996852874756
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+# R7 authentic fitted façade on L-market scene
+
+[Matched branch](matched_branch.png) · [Oblique](oblique.png) · [Separate daylight diagnostic, not art](DAYLIGHT_DIAGNOSTIC_NOT_ART.png) · [Independent review](REVIEW.md) · [Source/manifest](../../../blender/experimental_hero_modules/2026-12-28/R7_AUTHENTIC_FACADE)
+
+**50/70 REJECT unchanged**. Five genuine selected CC0 window/wall pairs fitted with unit-scale, source UV/normals retained and actual measured nine-part receivers; 29,042 new tris max5,504. Dark neutral concrete finish, authentic joinery; high mounted utility grounded with five actual supporting rays. Existing R7 L-market and grounded bag preserved. Matched whole 2.535%>10, left ROI17.056%>10, new oblique reveals thin realistic sash frames, but plain residential block/low lighting/stage boundary dominate. Daylight is a temporary read-only technical diagnostic, not matching scene light or saved model. No canonical/AAA claim.
+
+Actual model SHA dd70689eb218e0a703bc28f39fa154ead6ac2fc0d53341216e9c6dc3e59770c8; packed model/source archive109,631,540B SHA0e08a180799b118ceb5c6fe4ec4ebf05c02e045bbd6ec9259297df68a7a34698 preserved in project Library. Next substantial industrial mechanical bay and real asphalt corrected material.
