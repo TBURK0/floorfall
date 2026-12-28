@@ -1,0 +1,6 @@
+# A Reclaimed Service Tenement — actual roof view addendum
+RGBA 900×900, full Pillow decode verified. SHA-256 `343db4a9e88c1a586420439f93f17f88b9d6b9ab0d19bb13bfcb2e40bb7bfc03`. Independent R1 score remains 47/70 REJECT.
+
+The roof view confirms a clear structural three-bay facade and stable bulk. The two warm ground practicals read, including one actual wet pavement reflection. However, a nearly empty broad roof parapet, two near-identical freestanding tanks and one regular top room reinforce a generic apartment block silhouette. Right side is vertically striped homogeneous panels, with no significant second-story architecture. The single thin repeated triangular leaf strip is too orderly and abruptly terminates. Three distinct shallow bean shapes create isolated puddles rather than physically linked gutter drainage.
+
+Prioritize asymmetric rooftop galvanized service addition, one repaired/missing parapet cap segment not compromising route, tanks connected via grounded drain/feed/wall brackets, one distinct functional side return and panel age family, less regular vegetation clusters, one continuous uneven curb shoulder. Preserve facade load path and spare practical warm lights. No AAA/queue credit.
