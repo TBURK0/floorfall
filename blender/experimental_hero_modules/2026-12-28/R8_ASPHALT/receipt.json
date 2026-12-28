@@ -1,0 +1,665 @@
+{
+  "status": "ACTUAL EXACT CC0 ASPHALT04 MATERIAL-ONLY EXPERIMENT, NOT AAA",
+  "source_sha256": "3e3303e2e922ec0aa7309244a3e5d27613025daa072e642059d142cfb7f1a76d",
+  "original_geometry_faceUV_index_pose_camera_lights_fingerprint": "679dedb02dee0351db992ff11beee7f55f6f5c317ebf90ff016ff0faf885f287",
+  "after": "679dedb02dee0351db992ff11beee7f55f6f5c317ebf90ff016ff0faf885f287",
+  "same": true,
+  "source_receipt": {
+    "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+    "archive_bytes": 37350867,
+    "archive_sha256": "83d6c17d4bd89eabce8d98ced9f5eadb5a76b68b45b9c7354bc2ba292e826a82",
+    "license": "CC0 1.0",
+    "metallic": "0 dielectric asphalt; no metallic map included",
+    "official_existing_receipt": "https://polyhaven.com/a/asphalt_04",
+    "physical_repeat_m": 4.0,
+    "roles": {
+      "diff": {
+        "actual_sample_linear_luma_p10_p50_p90": [
+          0.19026033434097356,
+          0.2219341738382905,
+          0.2605414699955761
+        ],
+        "actual_unchanged_role_file": true,
+        "bytes": 3999385,
+        "color_space": "sRGB",
+        "file": "asphalt_04_diff_2k.jpg",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_diff_2k.jpg",
+        "prior_bit_depth": 8,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+      },
+      "nor_gl": {
+        "actual_GL_normal_min_z": 0.29729152361333644,
+        "actual_GL_normal_tilt_deg_p50_p95": [
+          8.456051342338416,
+          25.29256184789593
+        ],
+        "actual_decoded_rgb48be_sha256": "447e7618ea078b7e669a392afd2d68d467a3ebbcd5465b628cd41aa55540291e",
+        "actual_unchanged_role_file": true,
+        "bytes": 23448987,
+        "color_space": "Non-Color",
+        "file": "asphalt_04_nor_gl_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_nor_gl_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+      },
+      "rough": {
+        "actual_decoded_rgb48be_sha256": "f4ea3da232b1d35436cb2392719cf30520480fa46bd76e549aebc884ad5231d1",
+        "actual_linear_roughness_p05_p50_p95": [
+          0.8986037994964523,
+          0.9342946517128252,
+          0.9541161211566339
+        ],
+        "actual_mean_roughness": 0.9313554451796123,
+        "actual_min_max_roughness": [
+          0.7542992294193942,
+          0.9907682917524987
+        ],
+        "actual_unchanged_role_file": true,
+        "bytes": 9926232,
+        "color_space": "Non-Color",
+        "file": "asphalt_04_rough_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_rough_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+      }
+    },
+    "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; dry source, wetness authored separately, no render or native admission.",
+    "source_appearance": "Dry, fine aggregate and weathered cracked asphalt. No baked water/wet response claim.",
+    "source_manifest_sha256": "0c71fc43952cffc1dc9e07491c768b33efcee02602c9717d9f3157f640cc0635",
+    "source_scope": "One unaltered public dry cracked asphalt source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+    "state": "EXACT_CC0_ASPHALT04_SOURCE_RESTORED_NO_WET_RENDER_NOT_ART",
+    "zip_crc_pass": true
+  },
+  "source_metric_tile_m": 4.0,
+  "packed_role_bytes": {
+    "diff": 3999385,
+    "nor_gl": 23448987,
+    "rough": 9926232
+  },
+  "affected_counts": {
+    "dry road": 2,
+    "connected damp shoulder": 2,
+    "dry resurfacing": 4,
+    "small rain remnant": 6,
+    "local damp scar": 7
+  },
+  "owners": [
+    {
+      "owner": "Continuous compacted road subgrade",
+      "before": "Asphalt mottled weathered aggregate",
+      "after": "R8 CC0 Asphalt04 dry worn roadway 4m",
+      "mode": "dry road",
+      "shape": {
+        "bounds": [
+          [
+            -27.0,
+            -26.899999618530273,
+            -0.4000000059604645
+          ],
+          [
+            50.0,
+            15.100000381469727,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "owner": "Connected wet asphalt gutter shoulder",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 connected damp shoulder Connected wet asphalt",
+      "mode": "connected damp shoulder",
+      "shape": {
+        "kind": "native authored strip function",
+        "bounds": [
+          [
+            -26.0,
+            -5.462743282318115,
+            0.006000000052154064
+          ],
+          [
+            50.0,
+            -4.615042209625244,
+            0.006000000052154064
+          ]
+        ],
+        "side": 1,
+        "y0": -4.65,
+        "width": 0.48
+      }
+    },
+    {
+      "owner": "Connected wet asphalt gutter shoulder.001",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 connected damp shoulder Connected wet asph",
+      "mode": "connected damp shoulder",
+      "shape": {
+        "kind": "native authored strip function",
+        "bounds": [
+          [
+            -26.0,
+            -7.7249579429626465,
+            0.006000000052154064
+          ],
+          [
+            50.0,
+            -6.907257080078125,
+            0.006000000052154064
+          ]
+        ],
+        "side": -1,
+        "y0": -7.69,
+        "width": 0.45
+      }
+    },
+    {
+      "owner": "Local older asphalt resurfacing patch",
+      "before": "Asphalt weathered patch",
+      "after": "R8 CC0 Asphalt04 resurfaced older darker",
+      "mode": "dry resurfacing",
+      "shape": {
+        "bounds": [
+          [
+            -6.018517971038818,
+            -6.275355339050293,
+            0.008999999612569809
+          ],
+          [
+            -5.128155708312988,
+            -5.88607120513916,
+            0.008999999612569809
+          ]
+        ],
+        "style": "older darker"
+      }
+    },
+    {
+      "owner": "Local older asphalt resurfacing patch.001",
+      "before": "Asphalt weathered patch",
+      "after": "R8 CC0 Asphalt04 resurfaced older darker",
+      "mode": "dry resurfacing",
+      "shape": {
+        "bounds": [
+          [
+            1.534009575843811,
+            -6.426612377166748,
+            0.008999999612569809
+          ],
+          [
+            2.806076765060425,
+            -5.912887096405029,
+            0.008999999612569809
+          ]
+        ],
+        "style": "older darker"
+      }
+    },
+    {
+      "owner": "Local older asphalt resurfacing patch.002",
+      "before": "Asphalt weathered patch",
+      "after": "R8 CC0 Asphalt04 resurfaced recent lighter",
+      "mode": "dry resurfacing",
+      "shape": {
+        "bounds": [
+          [
+            7.734254837036133,
+            -6.2504754066467285,
+            0.008999999612569809
+          ],
+          [
+            9.305815696716309,
+            -5.506163597106934,
+            0.008999999612569809
+          ]
+        ],
+        "style": "recent lighter"
+      }
+    },
+    {
+      "owner": "Local older asphalt resurfacing patch.003",
+      "before": "Asphalt weathered patch",
+      "after": "R8 CC0 Asphalt04 resurfaced recent lighter",
+      "mode": "dry resurfacing",
+      "shape": {
+        "bounds": [
+          [
+            13.4541597366333,
+            -6.467985153198242,
+            0.008999999612569809
+          ],
+          [
+            14.277003288269043,
+            -6.107447624206543,
+            0.008999999612569809
+          ]
+        ],
+        "style": "recent lighter"
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet drain ",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            -6.950402736663818,
+            -4.896161079406738,
+            0.01899999938905239
+          ],
+          [
+            -5.408932209014893,
+            -4.66910457611084,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          -6.1796674728393555,
+          -4.782632827758789
+        ],
+        "radii": [
+          0.7707352638244629,
+          0.11352825164794922
+        ],
+        "smallest_boundary_normalized_radius": 0.4876251345829454
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant.001",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet dra",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            0.1366448849439621,
+            -4.924726486206055,
+            0.01899999938905239
+          ],
+          [
+            1.1792744398117065,
+            -4.682254314422607,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          0.6579596623778343,
+          -4.803490400314331
+        ],
+        "radii": [
+          0.5213147774338722,
+          0.12123608589172363
+        ],
+        "smallest_boundary_normalized_radius": 0.3671406867561007
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant.002",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet dra.001",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            5.483119964599609,
+            -4.926882743835449,
+            0.01899999938905239
+          ],
+          [
+            7.377442836761475,
+            -4.6985273361206055,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          6.430281400680542,
+          -4.812705039978027
+        ],
+        "radii": [
+          0.9471614360809326,
+          0.11417770385742188
+        ],
+        "smallest_boundary_normalized_radius": 0.47708621412059055
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant.003",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet dra.002",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            11.508783340454102,
+            -4.913579940795898,
+            0.01899999938905239
+          ],
+          [
+            12.623310089111328,
+            -4.672257900238037,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          12.066046714782715,
+          -4.792918920516968
+        ],
+        "radii": [
+          0.5572633743286133,
+          0.12066102027893066
+        ],
+        "smallest_boundary_normalized_radius": 0.3883221992906933
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant.004",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet dra.003",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            -3.0216407775878906,
+            -7.693844795227051,
+            0.01899999938905239
+          ],
+          [
+            -1.0097206830978394,
+            -7.442269802093506,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          -2.015680730342865,
+          -7.568057298660278
+        ],
+        "radii": [
+          1.0059600472450256,
+          0.12578749656677246
+        ],
+        "smallest_boundary_normalized_radius": 0.5018476066842613
+      }
+    },
+    {
+      "owner": "Small irregular wet drain remnant.005",
+      "before": "Shallow gutter rain remnants",
+      "after": "R8 CC0 Asphalt04 small rain remnant Small irregular wet dra.004",
+      "mode": "small rain remnant",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            8.591750144958496,
+            -7.65017557144165,
+            0.01899999938905239
+          ],
+          [
+            9.800495147705078,
+            -7.408408164978027,
+            0.01899999938905239
+          ]
+        ],
+        "center": [
+          9.196122646331787,
+          -7.529291868209839
+        ],
+        "radii": [
+          0.604372501373291,
+          0.12088370323181152
+        ],
+        "smallest_boundary_normalized_radius": 0.4164569381015794
+      }
+    },
+    {
+      "owner": "North branch continuous road extension",
+      "before": "Asphalt mottled weathered aggregate",
+      "after": "R8 CC0 Asphalt04 dry worn roadway 4m",
+      "mode": "dry road",
+      "shape": {
+        "bounds": [
+          [
+            3.365000009536743,
+            15.0,
+            -0.4000000059604645
+          ],
+          [
+            18.565000534057617,
+            23.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low spo",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            9.455315589904785,
+            0.20748217403888702,
+            0.014000000432133675
+          ],
+          [
+            9.6580171585083,
+            1.3459991216659546,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          9.556666374206543,
+          0.7767406478524208
+        ],
+        "radii": [
+          0.10135078430175781,
+          0.5692584738135338
+        ],
+        "smallest_boundary_normalized_radius": 0.7599811978880576
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot.001",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low ",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            9.459954261779785,
+            3.3863911628723145,
+            0.014000000432133675
+          ],
+          [
+            9.662214279174805,
+            4.57873010635376,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          9.561084270477295,
+          3.982560634613037
+        ],
+        "radii": [
+          0.10113000869750977,
+          0.5961694717407227
+        ],
+        "smallest_boundary_normalized_radius": 0.6869128323628794
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot.002",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low .001",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            9.461626052856445,
+            6.523880958557129,
+            0.014000000432133675
+          ],
+          [
+            9.66330623626709,
+            7.725962162017822,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          9.562466144561768,
+          7.124921560287476
+        ],
+        "radii": [
+          0.10084009170532227,
+          0.6010406017303467
+        ],
+        "smallest_boundary_normalized_radius": 0.6798470020031894
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot.003",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low .002",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            12.271982192993164,
+            0.20748217403888702,
+            0.014000000432133675
+          ],
+          [
+            12.474684715270996,
+            1.3459991216659546,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          12.37333345413208,
+          0.7767406478524208
+        ],
+        "radii": [
+          0.10135126113891602,
+          0.5692584738135338
+        ],
+        "smallest_boundary_normalized_radius": 0.7599826638034747
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot.004",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low .003",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            12.276620864868164,
+            3.3863911628723145,
+            0.014000000432133675
+          ],
+          [
+            12.478880882263184,
+            4.57873010635376,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          12.377750873565674,
+          3.982560634613037
+        ],
+        "radii": [
+          0.10113000869750977,
+          0.5961694717407227
+        ],
+        "smallest_boundary_normalized_radius": 0.6869128323628794
+      }
+    },
+    {
+      "owner": "Branch localized damp low spot.005",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar Branch localized damp low .004",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            12.278292655944824,
+            6.523880958557129,
+            0.014000000432133675
+          ],
+          [
+            12.479972839355469,
+            7.725962162017822,
+            0.014000000432133675
+          ]
+        ],
+        "center": [
+          12.379132747650146,
+          7.124921560287476
+        ],
+        "radii": [
+          0.10084009170532227,
+          0.6010406017303467
+        ],
+        "smallest_boundary_normalized_radius": 0.6798470020031894
+      }
+    },
+    {
+      "owner": "R6 corner localized damp asphalt scar",
+      "before": "Continuous damp asphalt shoulder",
+      "after": "R8 CC0 Asphalt04 local damp scar R6 corner localized damp asph",
+      "mode": "local damp scar",
+      "shape": {
+        "kind": "measured irregular polygon radius envelope",
+        "bounds": [
+          [
+            11.893333435058594,
+            0.46666666865348816,
+            0.00800000037997961
+          ],
+          [
+            12.443333625793457,
+            1.2766666412353516,
+            0.00800000037997961
+          ]
+        ],
+        "center": [
+          12.168333530426025,
+          0.8716666549444199
+        ],
+        "radii": [
+          0.27500009536743164,
+          0.4049999862909317
+        ],
+        "smallest_boundary_normalized_radius": 0.7236534165387128
+      }
+    }
+  ],
+  "dry": "Source rough map direct .754..99, dry albedo .69 value/sat .72, actual GL normal .48 and inherited bump reduced .13/.010, old crack mask .34",
+  "wet": "Only existing drainage geometry. Same dry shader edge, damp mask color .67/.70/.72, rough .22\u2013.38 from actual map, normal .18; existing tiny rain remnant core .062 rough normal .035 IOR1.333; no metallic or AO, no giant water planes.",
+  "cameras": "Preserved exact saved R7 main/branch/junction; no scene geometry or light edit."
+}

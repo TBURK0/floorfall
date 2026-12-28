@@ -1,0 +1,78 @@
+{
+  "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+  "archive_bytes": 37350867,
+  "archive_sha256": "83d6c17d4bd89eabce8d98ced9f5eadb5a76b68b45b9c7354bc2ba292e826a82",
+  "license": "CC0 1.0",
+  "metallic": "0 dielectric asphalt; no metallic map included",
+  "official_existing_receipt": "https://polyhaven.com/a/asphalt_04",
+  "physical_repeat_m": 4.0,
+  "roles": {
+    "diff": {
+      "actual_sample_linear_luma_p10_p50_p90": [
+        0.19026033434097356,
+        0.2219341738382905,
+        0.2605414699955761
+      ],
+      "actual_unchanged_role_file": true,
+      "bytes": 3999385,
+      "color_space": "sRGB",
+      "file": "asphalt_04_diff_2k.jpg",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_diff_2k.jpg",
+      "prior_bit_depth": 8,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    "nor_gl": {
+      "actual_GL_normal_min_z": 0.29729152361333644,
+      "actual_GL_normal_tilt_deg_p50_p95": [
+        8.456051342338416,
+        25.29256184789593
+      ],
+      "actual_decoded_rgb48be_sha256": "447e7618ea078b7e669a392afd2d68d467a3ebbcd5465b628cd41aa55540291e",
+      "actual_unchanged_role_file": true,
+      "bytes": 23448987,
+      "color_space": "Non-Color",
+      "file": "asphalt_04_nor_gl_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_nor_gl_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "1d18a742f320fc54ab0ee14c488c962b6f2e6411ce98f5d6dbb197640c6e8458"
+    },
+    "rough": {
+      "actual_decoded_rgb48be_sha256": "f4ea3da232b1d35436cb2392719cf30520480fa46bd76e549aebc884ad5231d1",
+      "actual_linear_roughness_p05_p50_p95": [
+        0.8986037994964523,
+        0.9342946517128252,
+        0.9541161211566339
+      ],
+      "actual_mean_roughness": 0.9313554451796123,
+      "actual_min_max_roughness": [
+        0.7542992294193942,
+        0.9907682917524987
+      ],
+      "actual_unchanged_role_file": true,
+      "bytes": 9926232,
+      "color_space": "Non-Color",
+      "file": "asphalt_04_rough_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/asphalt_subset/verified_subset/asphalt_04_rough_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "b22bd2ffb470d17eb66027998cc6d46a64ebd85db5fabf6e75a01de8a7c17b04"
+    }
+  },
+  "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; dry source, wetness authored separately, no render or native admission.",
+  "source_appearance": "Dry, fine aggregate and weathered cracked asphalt. No baked water/wet response claim.",
+  "source_manifest_sha256": "0c71fc43952cffc1dc9e07491c768b33efcee02602c9717d9f3157f640cc0635",
+  "source_scope": "One unaltered public dry cracked asphalt source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+  "state": "EXACT_CC0_ASPHALT04_SOURCE_RESTORED_NO_WET_RENDER_NOT_ART",
+  "zip_crc_pass": true
+}
