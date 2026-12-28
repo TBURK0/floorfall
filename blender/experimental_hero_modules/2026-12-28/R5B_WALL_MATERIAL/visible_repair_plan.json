@@ -1,0 +1,1279 @@
+{
+  "scope": "Native camera visible midtone fields only: scuffed cement local repair; exact rough concrete WALL scan larger selected fields. Nearest original face .08 world-unit/normal>.8.",
+  "input_sha256": "dd48c7067bdcb195ed64874201ea5aca598e1796821bb68b198c3e20be71dbf7",
+  "camera": "Alley eye northbound",
+  "raster": [
+    960,
+    720
+  ],
+  "step": 6,
+  "sample_rays": 19200,
+  "solid_hits": 19082,
+  "eligible_visible_hits": {
+    "True": 207,
+    "False": 2021
+  },
+  "unambiguous_face_mapping_rejects": 303,
+  "dose_budget_hits": {
+    "True": 75,
+    "False": 1375
+  },
+  "selected_sample_hits": {
+    "True": 75,
+    "False": 1374
+  },
+  "baseline_luma_sample_range": [
+    12,
+    105
+  ],
+  "candidate_faces": [
+    [
+      "Load bearing pier",
+      3,
+      401,
+      false
+    ],
+    [
+      "North adjoining low service wing load pier.004",
+      5,
+      168,
+      false
+    ],
+    [
+      "North adjoining low service wing concrete cap beam.001",
+      2,
+      145,
+      false
+    ],
+    [
+      "North adjoining low service wing load pier.004",
+      2,
+      119,
+      false
+    ],
+    [
+      "South attached stack load pier",
+      5,
+      109,
+      false
+    ],
+    [
+      "Reinforced header",
+      3,
+      61,
+      false
+    ],
+    [
+      "North rear stack load pier",
+      5,
+      52,
+      false
+    ],
+    [
+      "North attached service wing load pier.002",
+      5,
+      46,
+      false
+    ],
+    [
+      "North farther stacked tower load pier",
+      5,
+      45,
+      false
+    ],
+    [
+      "Storefront_cast_light_000",
+      20,
+      42,
+      true
+    ],
+    [
+      "Load bearing pier.001",
+      3,
+      40,
+      false
+    ],
+    [
+      "Storefront_cast_light_000",
+      14,
+      35,
+      true
+    ],
+    [
+      "South attached stack load pier",
+      4,
+      31,
+      false
+    ],
+    [
+      "North attached service wing load pier.001",
+      5,
+      30,
+      false
+    ],
+    [
+      "North farther stacked tower load pier.003",
+      5,
+      29,
+      false
+    ],
+    [
+      "Reinforced header.001",
+      3,
+      29,
+      false
+    ],
+    [
+      "South attached stack load pier.003",
+      5,
+      27,
+      false
+    ],
+    [
+      "South attached stack load pier.001",
+      4,
+      25,
+      false
+    ],
+    [
+      "South attached stack load pier.002",
+      4,
+      25,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      86,
+      24,
+      true
+    ],
+    [
+      "Facade_cast_000",
+      2,
+      23,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.007",
+      2,
+      22,
+      false
+    ],
+    [
+      "Facade_cast_000",
+      104,
+      21,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      2,
+      21,
+      true
+    ],
+    [
+      "Structure_cast_000",
+      146,
+      19,
+      false
+    ],
+    [
+      "South attached stack load pier.004",
+      5,
+      17,
+      false
+    ],
+    [
+      "Structure_cast_000",
+      152,
+      17,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      32,
+      16,
+      true
+    ],
+    [
+      "South attached stack actual opening cement field.017",
+      4,
+      15,
+      false
+    ],
+    [
+      "South attached stack structural party return",
+      5,
+      15,
+      false
+    ],
+    [
+      "South distant return load pier.001",
+      5,
+      15,
+      false
+    ],
+    [
+      "South distant return load pier.002",
+      4,
+      15,
+      false
+    ],
+    [
+      "Load bearing pier.002",
+      3,
+      14,
+      false
+    ],
+    [
+      "North attached service wing load pier.003",
+      5,
+      14,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      92,
+      14,
+      true
+    ],
+    [
+      "North attached service wing actual opening cement field.009",
+      2,
+      12,
+      false
+    ],
+    [
+      "South attached stack load pier.004",
+      4,
+      11,
+      false
+    ],
+    [
+      "Structure_cast_000",
+      38,
+      11,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.015",
+      2,
+      10,
+      false
+    ],
+    [
+      "North attached service wing concrete cap beam.002",
+      2,
+      10,
+      false
+    ],
+    [
+      "North attached service wing concrete cap beam.003",
+      2,
+      10,
+      false
+    ],
+    [
+      "South attached stack concrete cap beam.003",
+      4,
+      10,
+      false
+    ],
+    [
+      "Facade_cast_000",
+      122,
+      9,
+      false
+    ],
+    [
+      "Facade_cast_light_000",
+      32,
+      9,
+      true
+    ],
+    [
+      "North rear stack load pier.003",
+      2,
+      9,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.025",
+      4,
+      9,
+      false
+    ],
+    [
+      "South attached stack concrete cap beam.001",
+      4,
+      9,
+      false
+    ],
+    [
+      "Storefront_cast_light_000",
+      8,
+      9,
+      true
+    ],
+    [
+      "Concrete lintel.001",
+      3,
+      8,
+      true
+    ],
+    [
+      "Facade_cast_000",
+      8,
+      8,
+      false
+    ],
+    [
+      "Facade_cast_light_000",
+      2,
+      8,
+      true
+    ],
+    [
+      "South attached stack actual opening cement field.027",
+      4,
+      8,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.035",
+      4,
+      8,
+      false
+    ],
+    [
+      "South attached stack concrete cap beam.004",
+      4,
+      8,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.013",
+      2,
+      7,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.008",
+      2,
+      6,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.021",
+      2,
+      6,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.001",
+      4,
+      6,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.013",
+      4,
+      6,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.019",
+      4,
+      6,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.032",
+      4,
+      6,
+      false
+    ],
+    [
+      "Window jamb panel.003",
+      3,
+      6,
+      true
+    ],
+    [
+      "Facade_cast_000",
+      14,
+      5,
+      false
+    ],
+    [
+      "Facade_cast_000",
+      98,
+      5,
+      false
+    ],
+    [
+      "North adjoining low service wing structural party return.001",
+      5,
+      5,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.010",
+      4,
+      5,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.016",
+      4,
+      5,
+      false
+    ],
+    [
+      "South attached stack concrete cap beam.002",
+      4,
+      5,
+      false
+    ],
+    [
+      "South distant return load pier.003",
+      5,
+      5,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.006",
+      2,
+      4,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.017",
+      2,
+      4,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.023",
+      2,
+      4,
+      false
+    ],
+    [
+      "North attached service wing concrete cap beam.001",
+      2,
+      4,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.019",
+      2,
+      4,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.025",
+      2,
+      4,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.027",
+      2,
+      4,
+      false
+    ],
+    [
+      "North farther stacked tower structural party return",
+      5,
+      4,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.005",
+      4,
+      4,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.011",
+      4,
+      4,
+      false
+    ],
+    [
+      "South attached stack structural party return.001",
+      5,
+      4,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      44,
+      4,
+      true
+    ],
+    [
+      "Window sill spandrel",
+      3,
+      4,
+      true
+    ],
+    [
+      "Facade_cast_000",
+      92,
+      3,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field",
+      2,
+      3,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.001",
+      2,
+      3,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.013",
+      2,
+      3,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.021",
+      2,
+      3,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.033",
+      2,
+      3,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.005",
+      2,
+      3,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.007",
+      2,
+      3,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.031",
+      2,
+      3,
+      false
+    ],
+    [
+      "Side facade_cast_light_000",
+      38,
+      3,
+      true
+    ],
+    [
+      "South attached stack actual opening cement field.015",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.021",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.026",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.029",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.033",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.039",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.045",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.047",
+      4,
+      3,
+      false
+    ],
+    [
+      "South attached stack concrete cap beam.005",
+      4,
+      3,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.017",
+      4,
+      3,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.025",
+      4,
+      3,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.027",
+      4,
+      3,
+      false
+    ],
+    [
+      "South distant return concrete cap beam.004",
+      4,
+      3,
+      false
+    ],
+    [
+      "South distant return load pier.002",
+      5,
+      3,
+      false
+    ],
+    [
+      "Structure_cast_000",
+      158,
+      3,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.003",
+      2,
+      2,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.012",
+      2,
+      2,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.016",
+      2,
+      2,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.020",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.001",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.003",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.007",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.009",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.015",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.001",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.003",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.004",
+      2,
+      2,
+      false
+    ],
+    [
+      "North farther stacked tower load pier.001",
+      5,
+      2,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.025",
+      2,
+      2,
+      false
+    ],
+    [
+      "Side facade_cast_light_000",
+      26,
+      2,
+      true
+    ],
+    [
+      "South attached stack actual opening cement field",
+      4,
+      2,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.002",
+      4,
+      2,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.003",
+      4,
+      2,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.014",
+      4,
+      2,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.031",
+      4,
+      2,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.037",
+      4,
+      2,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.009",
+      4,
+      2,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.015",
+      4,
+      2,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.019",
+      4,
+      2,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.021",
+      4,
+      2,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.029",
+      4,
+      2,
+      false
+    ],
+    [
+      "Load bearing pier.003",
+      3,
+      1,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.002",
+      2,
+      1,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.004",
+      2,
+      1,
+      false
+    ],
+    [
+      "North attached service wing actual opening cement field.005",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.002",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.006",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.008",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower actual opening cement field.020",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.002",
+      2,
+      1,
+      false
+    ],
+    [
+      "North farther stacked tower concrete cap beam.006",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.006",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.013",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack actual opening cement field.019",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack concrete cap beam.002",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack concrete cap beam.003",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack concrete cap beam.004",
+      2,
+      1,
+      false
+    ],
+    [
+      "North rear stack concrete cap beam.005",
+      2,
+      1,
+      false
+    ],
+    [
+      "Side facade_cast_000",
+      8,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.006",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.007",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.008",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.012",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.020",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.022",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.023",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.024",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.028",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.034",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.038",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.044",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack actual opening cement field.046",
+      4,
+      1,
+      false
+    ],
+    [
+      "South attached stack load pier.001",
+      5,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.002",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.003",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.004",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.005",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.008",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.010",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.011",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.016",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.022",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.024",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return actual opening cement field.026",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return concrete cap beam.001",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return concrete cap beam.002",
+      4,
+      1,
+      false
+    ],
+    [
+      "South distant return structural party return.001",
+      5,
+      1,
+      false
+    ],
+    [
+      "Storefront_cast_light_000",
+      2,
+      1,
+      true
+    ],
+    [
+      "Structure_cast_light_000",
+      8,
+      1,
+      true
+    ]
+  ],
+  "selected_faces": [
+    [
+      "Load bearing pier",
+      3,
+      "01 Salt-cured cast concrete \u2022 streaked",
+      "Warm mineral field",
+      401,
+      false
+    ],
+    [
+      "North adjoining low service wing load pier.004",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      168,
+      false
+    ],
+    [
+      "North adjoining low service wing load pier.004",
+      2,
+      "Alley patched cement",
+      "Warm mineral field",
+      119,
+      false
+    ],
+    [
+      "North adjoining low service wing concrete cap beam.001",
+      2,
+      "Alley patched cement",
+      "Ash mineral field",
+      145,
+      false
+    ],
+    [
+      "South attached stack load pier",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      109,
+      false
+    ],
+    [
+      "South attached stack load pier",
+      4,
+      "Alley patched cement",
+      "Warm mineral field",
+      31,
+      false
+    ],
+    [
+      "Reinforced header",
+      3,
+      "01 Salt-cured cast concrete \u2022 streaked",
+      "Ash mineral field",
+      61,
+      false
+    ],
+    [
+      "North rear stack load pier",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      52,
+      false
+    ],
+    [
+      "North attached service wing load pier.002",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      46,
+      false
+    ],
+    [
+      "North farther stacked tower load pier",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      45,
+      false
+    ],
+    [
+      "Storefront_cast_light_000",
+      20,
+      "Cement | repaired precast panel",
+      "Ash repair",
+      42,
+      true
+    ],
+    [
+      "Load bearing pier.001",
+      3,
+      "01 Salt-cured cast concrete \u2022 streaked",
+      "Warm mineral field",
+      40,
+      false
+    ],
+    [
+      "North attached service wing load pier.001",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      30,
+      false
+    ],
+    [
+      "North farther stacked tower load pier.003",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      29,
+      false
+    ],
+    [
+      "Reinforced header.001",
+      3,
+      "01 Salt-cured cast concrete \u2022 streaked",
+      "Warm mineral field",
+      29,
+      false
+    ],
+    [
+      "South attached stack load pier.003",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      27,
+      false
+    ],
+    [
+      "South attached stack load pier.001",
+      4,
+      "Alley patched cement",
+      "Warm mineral field",
+      25,
+      false
+    ],
+    [
+      "Structure_cast_light_000",
+      86,
+      "Cement | repaired precast panel",
+      "Ash repair",
+      24,
+      true
+    ],
+    [
+      "South attached stack load pier.004",
+      5,
+      "Alley patched cement",
+      "Warm mineral field",
+      17,
+      false
+    ],
+    [
+      "Facade_cast_light_000",
+      32,
+      "Cement | repaired precast panel",
+      "Warm wear",
+      9,
+      true
+    ]
+  ]
+}

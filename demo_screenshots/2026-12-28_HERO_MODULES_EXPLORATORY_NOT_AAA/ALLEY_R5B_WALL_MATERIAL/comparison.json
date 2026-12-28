@@ -1,0 +1,150 @@
+{
+  "matched": {
+    "R4_sha256": "673b649cceebc02a57bbe2fae590c615f20f11f128635bb68834d010571ab139",
+    "R5B_sha256": "820e8f832b80ff66c4dcacd8a4200260df04e76cd3b00d31f5c269fd8b02ae08",
+    "size": [
+      960,
+      720
+    ],
+    "whole": {
+      "bbox": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "mean_abs_RGB": 1.1573036909103394,
+      "percent_any_RGB_gt10": 5.007378472222222,
+      "luma_mean_before": 45.59567254369213,
+      "luma_mean_after": 46.57277282175926,
+      "percent_exact": 80.31018518518519
+    },
+    "left_front": {
+      "bbox": [
+        0,
+        130,
+        280,
+        550
+      ],
+      "mean_abs_RGB": 2.8389370441436768,
+      "percent_any_RGB_gt10": 13.224489795918368,
+      "luma_mean_before": 29.08029077721088,
+      "luma_mean_after": 31.702199304421768,
+      "percent_exact": 65.5280612244898
+    },
+    "right_front": {
+      "bbox": [
+        650,
+        120,
+        960,
+        530
+      ],
+      "mean_abs_RGB": 0.5712929368019104,
+      "percent_any_RGB_gt10": 2.4130605822187254,
+      "luma_mean_before": 28.476340805664826,
+      "luma_mean_after": 28.637720185680564,
+      "percent_exact": 87.46184107002361
+    },
+    "road": {
+      "bbox": [
+        440,
+        510,
+        555,
+        700
+      ],
+      "mean_abs_RGB": 0.11159420013427734,
+      "percent_any_RGB_gt10": 0.018306636155606407,
+      "luma_mean_before": 70.90315989016018,
+      "luma_mean_after": 70.96469004118993,
+      "percent_exact": 84.49885583524028
+    },
+    "far": {
+      "bbox": [
+        478,
+        130,
+        510,
+        310
+      ],
+      "mean_abs_RGB": 0.005613425746560097,
+      "percent_any_RGB_gt10": 0.0,
+      "luma_mean_before": 59.009029930555556,
+      "luma_mean_after": 59.01069104166666,
+      "percent_exact": 99.23611111111111
+    },
+    "interpretation": "Same exact saved camera and 16 samples; raw raster rectangles are illustrative; ray selection measured matched eye only. No art pass."
+  },
+  "oblique": {
+    "R4_sha256": "73d7449c1b3383c31815ac7faa1d4f7710179f79a1a72a152a75369ca8e88ebc",
+    "R5B_sha256": "f06bc41e57f79eb4a02ac1dc36ba2d9d49cbbaf9e00a6fc9c8820629c9a7ffee",
+    "size": [
+      960,
+      720
+    ],
+    "whole": {
+      "bbox": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "mean_abs_RGB": 1.2013064622879028,
+      "percent_any_RGB_gt10": 5.248842592592593,
+      "luma_mean_before": 44.29471584635417,
+      "luma_mean_after": 45.27088577488426,
+      "percent_exact": 78.90277777777777
+    },
+    "left_front": {
+      "bbox": [
+        0,
+        130,
+        280,
+        550
+      ],
+      "mean_abs_RGB": 2.8749518394470215,
+      "percent_any_RGB_gt10": 13.479591836734695,
+      "luma_mean_before": 29.392005532312922,
+      "luma_mean_after": 32.083676884353736,
+      "percent_exact": 63.933673469387756
+    },
+    "right_front": {
+      "bbox": [
+        650,
+        120,
+        960,
+        530
+      ],
+      "mean_abs_RGB": 0.7230160236358643,
+      "percent_any_RGB_gt10": 3.1101494885916603,
+      "luma_mean_before": 26.31671548544453,
+      "luma_mean_after": 26.450384369787564,
+      "percent_exact": 85.24232887490165
+    },
+    "road": {
+      "bbox": [
+        440,
+        510,
+        555,
+        700
+      ],
+      "mean_abs_RGB": 0.1054614782333374,
+      "percent_any_RGB_gt10": 0.022883295194508012,
+      "luma_mean_before": 74.45801373913044,
+      "luma_mean_after": 74.51399371167048,
+      "percent_exact": 85.62471395881008
+    },
+    "far": {
+      "bbox": [
+        478,
+        130,
+        510,
+        310
+      ],
+      "mean_abs_RGB": 0.006655092816799879,
+      "percent_any_RGB_gt10": 0.0,
+      "luma_mean_before": 49.09585784722223,
+      "luma_mean_after": 49.09851145833333,
+      "percent_exact": 99.20138888888889
+    },
+    "interpretation": "Same exact saved camera and 16 samples; raw raster rectangles are illustrative; ray selection measured matched eye only. No art pass."
+  }
+}

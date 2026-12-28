@@ -1,0 +1,363 @@
+{
+  "status": "ACTUAL_MATERIAL_ONLY_MODEL_NOT_ART_NOT_AAA",
+  "source_model_sha256": "dd48c7067bdcb195ed64874201ea5aca598e1796821bb68b198c3e20be71dbf7",
+  "native_visible_plan_sha256": "33b3c8f4100ab2f512e093b5af7c70d581a2f76af11292a94ace07b6d0837492",
+  "geometry_originalUV_worldTransforms_cameraLights_fingerprint": "1d4704ac2c82311d280dc0df22aac6fe6bd610e41dc13d82b29754abede5604c",
+  "after": "1d4704ac2c82311d280dc0df22aac6fe6bd610e41dc13d82b29754abede5604c",
+  "same": true,
+  "tile_m": 1.6,
+  "source_role_receipt": {
+    "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+    "archive_bytes": 32645394,
+    "archive_sha256": "7bd541ce3025079de70e96aa7ba45f97a2cb04b56c8fe552d6c74ffb22402e54",
+    "license": "CC0 1.0",
+    "official_existing_receipt": "https://polyhaven.com/a/scuffed_cement",
+    "roles": {
+      "diff": {
+        "actual_unchanged_role_file": true,
+        "bytes": 2354199,
+        "color_space": "sRGB",
+        "file": "scuffed_cement_diff_2k.jpg",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_diff_2k.jpg",
+        "prior_bit_depth": 8,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92"
+      },
+      "nor_gl": {
+        "actual_unchanged_role_file": true,
+        "bytes": 21207947,
+        "color_space": "Non-Color",
+        "file": "scuffed_cement_nor_gl_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_nor_gl_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7"
+      },
+      "rough": {
+        "actual_unchanged_role_file": true,
+        "bytes": 9069878,
+        "color_space": "Non-Color",
+        "file": "scuffed_cement_rough_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_rough_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192"
+      }
+    },
+    "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; no render or native admission.",
+    "source_manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+    "source_scope": "One unaltered official bare-cast concrete source set. Actual source is original worn indoor floor, not scanned wall; visually appropriate for localized troweled cement/repaired substrate, with explicit floor abrasion caveat. No upscale or 1K derivation, no provider MD5/ETag available; local modeled weather not claimed.",
+    "state": "EXACT_CC0_SCUFFED_CEMENT_SOURCE_RESTORED_NOT_ART",
+    "zip_crc_pass": true
+  },
+  "wall_source_role_receipt": {
+    "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+    "archive_bytes": 38071484,
+    "archive_sha256": "73888e1e712d1af9ee2e5bffdc794aa8180ce21414465e66aaf029ba0fee4c90",
+    "license": "CC0 1.0",
+    "official_existing_receipt": "https://polyhaven.com/a/rough_concrete",
+    "physical_repeat_m": 1.2,
+    "roles": {
+      "diff": {
+        "actual_unchanged_role_file": true,
+        "bytes": 4355641,
+        "color_space": "sRGB",
+        "file": "rough_concrete_diff_2k.jpg",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_diff_2k.jpg",
+        "prior_bit_depth": 8,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f"
+      },
+      "nor_gl": {
+        "actual_unchanged_role_file": true,
+        "bytes": 23850159,
+        "color_space": "Non-Color",
+        "file": "rough_concrete_nor_gl_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_nor_gl_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+      },
+      "rough": {
+        "actual_unchanged_role_file": true,
+        "bytes": 9879978,
+        "color_space": "Non-Color",
+        "file": "rough_concrete_rough_2k.png",
+        "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_rough_2k.png",
+        "prior_bit_depth": 16,
+        "prior_official_source_dim": [
+          2048,
+          2048
+        ],
+        "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+      }
+    },
+    "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; no render or native admission.",
+    "source_appearance": "Continuous dry gray rough bare-cast wall; official visually inspected preview has no panel bands or masonry courses. Clean source to be localized weathered later.",
+    "source_manifest_sha256": "76cdc12188b7053ea0d6a25f7b74783e91fbec9ccfaaadbc06a2a506fa9b443a",
+    "source_scope": "One unaltered public seam-free bare-cast wall source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+    "state": "EXACT_CC0_ROUGH_CONCRETE_WALL_SOURCE_RESTORED_NOT_ART",
+    "zip_crc_pass": true
+  },
+  "wall_tile_m": 1.2,
+  "selected_objects": 18,
+  "selected_faces": 20,
+  "original_local_face_area_by_collection": {
+    "HERO | Kestrel service tenement": 3.339349389076233,
+    "A01 | RECLAIMED SERVICE TENEMENT": 14.582399606704712,
+    "CONTEXT ONLY | neighboring architecture": 113.76638889312744
+  },
+  "clones": {
+    "('Cement | repaired precast panel', 'Warm wear')": "Cement | repaired precast panel | CC0 scuffed cement Warm wear",
+    "('01 Salt-cured cast concrete \u2022 streaked', 'Warm mineral field')": "01 Salt-cured cast concrete \u2022 streaked | Warm mineral field C",
+    "('Alley patched cement', 'Ash mineral field')": "Alley patched cement | Ash mineral field CC0 wall",
+    "('Alley patched cement', 'Warm mineral field')": "Alley patched cement | Warm mineral field CC0 wall",
+    "('01 Salt-cured cast concrete \u2022 streaked', 'Ash mineral field')": "01 Salt-cured cast concrete \u2022 streaked | Ash mineral field CC",
+    "('Cement | repaired precast panel', 'Ash repair')": "Cement | repaired precast panel | CC0 scuffed cement Ash repair"
+  },
+  "scope": [
+    {
+      "object": "Facade_cast_light_000",
+      "collection": "HERO | Kestrel service tenement",
+      "faces": 1,
+      "sample_hits": 9,
+      "material_roles": [
+        [
+          "Cement | repaired precast panel",
+          "Warm wear"
+        ]
+      ]
+    },
+    {
+      "object": "Load bearing pier",
+      "collection": "A01 | RECLAIMED SERVICE TENEMENT",
+      "faces": 1,
+      "sample_hits": 401,
+      "material_roles": [
+        [
+          "01 Salt-cured cast concrete \u2022 streaked",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "Load bearing pier.001",
+      "collection": "A01 | RECLAIMED SERVICE TENEMENT",
+      "faces": 1,
+      "sample_hits": 40,
+      "material_roles": [
+        [
+          "01 Salt-cured cast concrete \u2022 streaked",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North adjoining low service wing concrete cap beam.001",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 145,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Ash mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North adjoining low service wing load pier.004",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 2,
+      "sample_hits": 287,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North attached service wing load pier.001",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 30,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North attached service wing load pier.002",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 46,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North farther stacked tower load pier",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 45,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North farther stacked tower load pier.003",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 29,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "North rear stack load pier",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 52,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "Reinforced header",
+      "collection": "A01 | RECLAIMED SERVICE TENEMENT",
+      "faces": 1,
+      "sample_hits": 61,
+      "material_roles": [
+        [
+          "01 Salt-cured cast concrete \u2022 streaked",
+          "Ash mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "Reinforced header.001",
+      "collection": "A01 | RECLAIMED SERVICE TENEMENT",
+      "faces": 1,
+      "sample_hits": 29,
+      "material_roles": [
+        [
+          "01 Salt-cured cast concrete \u2022 streaked",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "South attached stack load pier",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 2,
+      "sample_hits": 140,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "South attached stack load pier.001",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 25,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "South attached stack load pier.003",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 27,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "South attached stack load pier.004",
+      "collection": "CONTEXT ONLY | neighboring architecture",
+      "faces": 1,
+      "sample_hits": 17,
+      "material_roles": [
+        [
+          "Alley patched cement",
+          "Warm mineral field"
+        ]
+      ]
+    },
+    {
+      "object": "Storefront_cast_light_000",
+      "collection": "HERO | Kestrel service tenement",
+      "faces": 1,
+      "sample_hits": 42,
+      "material_roles": [
+        [
+          "Cement | repaired precast panel",
+          "Ash repair"
+        ]
+      ]
+    },
+    {
+      "object": "Structure_cast_light_000",
+      "collection": "HERO | Kestrel service tenement",
+      "faces": 1,
+      "sample_hits": 24,
+      "material_roles": [
+        [
+          "Cement | repaired precast panel",
+          "Ash repair"
+        ]
+      ]
+    }
+  ],
+  "AO": "absent, not synthesized",
+  "packed": {
+    "diff": 2354199,
+    "nor_gl": 21207947,
+    "rough": 9069878
+  },
+  "packed_wall": {
+    "diff": 4355641,
+    "nor_gl": 23850159,
+    "rough": 9879978
+  },
+  "color_response": "Exact scuffed source local repair only; broader measured midtone selected surfaces use actual CC0 rough concrete wall (1.2m). Ash sat.48/value.92/.75 blend; warm sat.72/value.72/.68 blend; actual roughness .48 blend; restrained GL normal .28/.23 layering existing bump. No floor scan on broad cast."
+}

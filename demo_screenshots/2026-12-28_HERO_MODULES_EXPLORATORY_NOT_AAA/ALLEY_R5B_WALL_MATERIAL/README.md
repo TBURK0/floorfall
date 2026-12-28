@@ -1,0 +1,5 @@
+# R5B visible real wall scan variant — exploratory
+
+[Matched eye](matched_eye.png) · [Oblique eye](oblique_eye.png) · [Close-up](pier_close.png) · [Independent review](REVIEW.md) · [Pixel comparison](comparison.json)
+
+Exact R4 geometry/UV/camera/light preserved; original CC0 2K rough-cast concrete (1.2m repeat) on 17 visible broad cast surfaces, real scuffed cement only local repair. 18 owners/20 faces total, source scan normal deliberately restrained. Both exact 3-channel-map sets verified/packed; no fabricated AO. Matched whole 5.007% pixels RGB difference>10, near pier ROI55.117%, oblique whole5.249%. Visible mineral contrast improvement locally but overall **49/70 REJECT unchanged**. Closeup is a separate transient view, not matched baseline. Full packed editable source archive 72,233,497 B SHA ffc486f1462af4679e9f0fceedab45fdf41cc88ddd8303e96c7db074edb5282a preserved in project Library; [source/receipt](../../../blender/experimental_hero_modules/2026-12-28/R5B_WALL_MATERIAL) in repo. No production admission.

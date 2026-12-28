@@ -1,0 +1,55 @@
+{
+  "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+  "archive_bytes": 38071484,
+  "archive_sha256": "73888e1e712d1af9ee2e5bffdc794aa8180ce21414465e66aaf029ba0fee4c90",
+  "license": "CC0 1.0",
+  "official_existing_receipt": "https://polyhaven.com/a/rough_concrete",
+  "physical_repeat_m": 1.2,
+  "roles": {
+    "diff": {
+      "actual_unchanged_role_file": true,
+      "bytes": 4355641,
+      "color_space": "sRGB",
+      "file": "rough_concrete_diff_2k.jpg",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_diff_2k.jpg",
+      "prior_bit_depth": 8,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f"
+    },
+    "nor_gl": {
+      "actual_unchanged_role_file": true,
+      "bytes": 23850159,
+      "color_space": "Non-Color",
+      "file": "rough_concrete_nor_gl_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_nor_gl_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40"
+    },
+    "rough": {
+      "actual_unchanged_role_file": true,
+      "bytes": 9879978,
+      "color_space": "Non-Color",
+      "file": "rough_concrete_rough_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/rough_concrete_subset/verified_subset/rough_concrete_rough_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+    }
+  },
+  "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; no render or native admission.",
+  "source_appearance": "Continuous dry gray rough bare-cast wall; official visually inspected preview has no panel bands or masonry courses. Clean source to be localized weathered later.",
+  "source_manifest_sha256": "76cdc12188b7053ea0d6a25f7b74783e91fbec9ccfaaadbc06a2a506fa9b443a",
+  "source_scope": "One unaltered public seam-free bare-cast wall source set, 3 files, no upscale or derivation; source bytes preserved. Official public delivery endpoint worked; no provider files API requested for this set after prior separate API403. Provider Content-MD5/ETag unavailable where null. Computed MD5 is local and is not a provider assertion.",
+  "state": "EXACT_CC0_ROUGH_CONCRETE_WALL_SOURCE_RESTORED_NOT_ART",
+  "zip_crc_pass": true
+}
