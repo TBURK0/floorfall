@@ -1,0 +1,149 @@
+{
+  "bounded_post_install_routes": [
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_walk": 9
+      },
+      "name": "fresh_west_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_fore_westW": 9
+      },
+      "name": "fresh_west_fore_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side": 9
+      },
+      "name": "fresh_east_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side_extension": 9
+      },
+      "name": "fresh_east_walk_extension"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_N_midwest_walk": 9
+      },
+      "name": "fresh_north_midwest_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Street_side_contiguous_lane": 9
+      },
+      "name": "fresh_south_side_lane"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_west_lane": 9
+      },
+      "name": "fresh_north_side_lane"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_receiver_foundation": 3,
+        "R6_ground_west_walk": 6
+      },
+      "name": "fresh_W_close_entry"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_fore_westW": 6,
+        "R6_ground_west_walk": 3
+      },
+      "name": "fresh_joint_west_walk_to_fore"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side": 3,
+        "Sidewalk_side_extension": 6
+      },
+      "name": "fresh_joint_east_walk_to_extension"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_N_midwest_walk": 3,
+        "R6_ground_north_fore_westE": 3,
+        "Sidewalk_side_extension": 3
+      },
+      "name": "fresh_joint_east_extension_to_north"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_west_lane": 6,
+        "Street_side_contiguous_lane": 3
+      },
+      "name": "fresh_joint_lane_south_to_north"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_walk": 9
+      },
+      "name": "fresh_joint_W_close_door_turn"
+    }
+  ],
+  "candidate_count": 31,
+  "candidate_sha256": "e5258635f8ab0b74ce15795cf6589763accf2fd93835db4cf4d83502a1f99a0b",
+  "candidate_texture_adapter_included": false,
+  "candidate_triangles": 380,
+  "diagnostic_seal_sha256": "4bab354d669e72edde9f3ada945c26dffdeb9f6a32944462b64e945a32dc1ab0",
+  "fallback_materials_not_final": true,
+  "historical_route_recertification": false,
+  "installed_runtime_sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+  "integration_driver_sha256": "d39f1ca3de21cdfded3f795419aae65c28acf71fd1ba06e81b0f354d9d86cd09",
+  "mode": "reopen",
+  "official_runtime_recertified": false,
+  "original_model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "runtime_media_missing_names": [
+    "R14B_CC0_Trashbag_arm",
+    "R14B_CC0_Trashbag_diff",
+    "R14B_CC0_Trashbag_normal",
+    "asphalt_04_diff_2k.jpg",
+    "asphalt_04_nor_gl_2k.png",
+    "asphalt_04_rough_2k.png",
+    "concrete_slab_wall_02_diff_2k.jpg",
+    "concrete_slab_wall_02_nor_gl_2k.png",
+    "concrete_slab_wall_02_rough_2k.png",
+    "rough_concrete_diff_2k.jpg",
+    "rough_concrete_nor_gl_2k.png",
+    "rough_concrete_rough_2k.png",
+    "rusty_metal_04_diff_2k.jpg",
+    "rusty_metal_04_metal_2k.png",
+    "rusty_metal_04_nor_gl_2k.png",
+    "rusty_metal_04_rough_2k.png",
+    "scuffed_cement_diff_2k.jpg",
+    "scuffed_cement_nor_gl_2k.png",
+    "scuffed_cement_rough_2k.png"
+  ],
+  "save_receipt_sha256": "8608837e1daa6b28067998116e4dfc9fd9cecd0856575c5f3f0fbea6b4ec0661",
+  "state": "R16E_EXPERIMENTAL_31_INSTALLED_BUILD_GEOMETRY_ONLY_NOT_CANONICAL_NOT_ART"
+}
