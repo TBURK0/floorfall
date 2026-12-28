@@ -1,0 +1,352 @@
+{
+  "scope": "R5 experimental, no AAA/game-ready",
+  "input_sha": "dd48c7067bdcb195ed64874201ea5aca598e1796821bb68b198c3e20be71dbf7",
+  "new_context_count": 559,
+  "new_context_triangles": 24220,
+  "new_max_chunk_tris": 44,
+  "removed_exact_north_wing_context_count": 128,
+  "partitioned_coplanar_old_return_objects": [
+    {
+      "object": "North adjoining low service wing rear shell",
+      "floors": 3,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        10.800000190734863
+      ]
+    },
+    {
+      "object": "North adjoining low service wing structural party return",
+      "floors": 3,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        10.800000190734863
+      ]
+    },
+    {
+      "object": "North adjoining low service wing structural party return.001",
+      "floors": 3,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        10.800000190734863
+      ]
+    },
+    {
+      "object": "North farther stacked tower rear shell",
+      "floors": 7,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        25.200000762939453
+      ]
+    },
+    {
+      "object": "North farther stacked tower structural party return",
+      "floors": 7,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        25.200000762939453
+      ]
+    },
+    {
+      "object": "North farther stacked tower structural party return.001",
+      "floors": 7,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        25.200000762939453
+      ]
+    },
+    {
+      "object": "North rear stack rear shell",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "North rear stack structural party return",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "North rear stack structural party return.001",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "South attached stack rear shell",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "South attached stack structural party return",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "South attached stack structural party return.001",
+      "floors": 6,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        21.600000381469727
+      ]
+    },
+    {
+      "object": "South distant return rear shell",
+      "floors": 5,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        18.0
+      ]
+    },
+    {
+      "object": "South distant return structural party return",
+      "floors": 5,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        18.0
+      ]
+    },
+    {
+      "object": "South distant return structural party return.001",
+      "floors": 5,
+      "interval_half_slab": 0.14,
+      "source_interval": [
+        0.0,
+        18.0
+      ]
+    },
+    {
+      "object": "Cross-street structural side wall",
+      "floors": 4,
+      "interval_half_slab": 0.125,
+      "source_interval": [
+        0.0,
+        13.680000305175781
+      ]
+    },
+    {
+      "object": "Cross-street structural side wall.001",
+      "floors": 4,
+      "interval_half_slab": 0.125,
+      "source_interval": [
+        0.0,
+        13.680000305175781
+      ]
+    },
+    {
+      "object": "Cross-street rear enclosing wall",
+      "floors": 4,
+      "interval_half_slab": 0.125,
+      "source_interval": [
+        0.0,
+        13.680000305175781
+      ]
+    }
+  ],
+  "carved_exact_stage_sidewalk_pieces": [
+    {
+      "object": "A planted sidewalk slab.017",
+      "bounds": [
+        [
+          8.020000457763672,
+          -4.579999923706055,
+          0.0
+        ],
+        [
+          9.979999542236328,
+          -3.0399999618530273,
+          0.2160000056028366
+        ]
+      ]
+    },
+    {
+      "object": "A drain edge curb.017",
+      "bounds": [
+        [
+          8.020000457763672,
+          -4.635000228881836,
+          0.0
+        ],
+        [
+          9.979999542236328,
+          -4.40500020980835,
+          0.23999999463558197
+        ]
+      ]
+    },
+    {
+      "object": "A planted sidewalk slab.018",
+      "bounds": [
+        [
+          10.020000457763672,
+          -4.579999923706055,
+          0.0
+        ],
+        [
+          11.979999542236328,
+          -3.0399999618530273,
+          0.2160000056028366
+        ]
+      ]
+    },
+    {
+      "object": "A drain edge curb.018",
+      "bounds": [
+        [
+          10.020000457763672,
+          -4.635000228881836,
+          0.0
+        ],
+        [
+          11.979999542236328,
+          -4.40500020980835,
+          0.23999999463558197
+        ]
+      ]
+    },
+    {
+      "object": "A planted sidewalk slab.019",
+      "bounds": [
+        [
+          12.020000457763672,
+          -4.579999923706055,
+          0.0
+        ],
+        [
+          13.979999542236328,
+          -3.0399999618530273,
+          0.2160000056028366
+        ]
+      ]
+    },
+    {
+      "object": "A drain edge curb.019",
+      "bounds": [
+        [
+          12.020000457763672,
+          -4.635000228881836,
+          0.0
+        ],
+        [
+          13.979999542236328,
+          -4.40500020980835,
+          0.23999999463558197
+        ]
+      ]
+    }
+  ],
+  "new_branch_bounds_x": [
+    8.886666666666667,
+    13.043333333333333
+  ],
+  "clear_branch_width_design": 2.916666666666666,
+  "bridge_support_retained": true,
+  "original_hero_collections_not_edited": true,
+  "actual_cc0_wall_binding": {
+    "source": "https://polyhaven.com/a/rough_concrete",
+    "license": "CC0 1.0",
+    "scope": "New R5 context coarse cement role only; not original heroes or other material roles",
+    "packed_unchanged_roles": {
+      "diff": "1c20c0ae8622ff673f6ed76a282f07427fdaaf8c0c073558013fa5c5f3ddbf1f",
+      "nor_gl": "1200234476b95161bda8deff98015b9308bce10da0f76edb9fc3e9e750c1fe40",
+      "rough": "04f4400516249b79da9ef25d0567f4d9142da431152096ed99b5fab68cd4eca5"
+    },
+    "objects": [
+      "Near branch retained bay back partition",
+      "Near branch retained bay branch side jamb",
+      "Near branch retained bay branch side jamb.001",
+      "Near branch retained bay branch side jamb.002",
+      "Near branch retained bay branch side jamb.003",
+      "Near branch retained bay branch side jamb.004",
+      "Near branch retained bay branch side jamb.005",
+      "Near branch retained bay back partition.001",
+      "Near branch retained bay branch side jamb.006",
+      "Near branch retained bay branch side jamb.007",
+      "Near branch retained bay branch side jamb.008",
+      "Near branch retained bay branch side jamb.009",
+      "Near branch retained bay branch side jamb.010",
+      "Near branch retained bay branch side jamb.011",
+      "Near branch retained bay street aperture cement field.003",
+      "Near branch retained bay back partition.002",
+      "Near branch retained bay branch side jamb.012",
+      "Near branch retained bay branch side jamb.013",
+      "Near branch retained bay branch side jamb.014",
+      "Near branch retained bay branch side jamb.015",
+      "Near branch retained bay branch side jamb.016",
+      "Near branch retained bay branch side jamb.017",
+      "Far branch retained bay back partition",
+      "Far branch retained bay branch side jamb",
+      "Far branch retained bay branch side jamb.001",
+      "Far branch retained bay branch side jamb.002",
+      "Far branch retained bay branch side jamb.003",
+      "Far branch retained bay branch side jamb.004",
+      "Far branch retained bay branch side jamb.005",
+      "Far branch retained bay back partition.001",
+      "Far branch retained bay branch side jamb.006",
+      "Far branch retained bay branch side jamb.007",
+      "Far branch retained bay branch side jamb.008",
+      "Far branch retained bay branch side jamb.009",
+      "Far branch retained bay branch side jamb.010",
+      "Far branch retained bay branch side jamb.011",
+      "Far branch retained bay street aperture cement field.003",
+      "Far branch retained bay back partition.002",
+      "Far branch retained bay branch side jamb.012",
+      "Far branch retained bay branch side jamb.013",
+      "Far branch retained bay branch side jamb.014",
+      "Far branch retained bay branch side jamb.015",
+      "Far branch retained bay branch side jamb.016",
+      "Far branch retained bay branch side jamb.017",
+      "Far branch retained bay back partition.003",
+      "Far branch retained bay branch side jamb.018",
+      "Far branch retained bay branch side jamb.019",
+      "Far branch retained bay branch side jamb.020",
+      "Far branch retained bay branch side jamb.021",
+      "Far branch retained bay branch side jamb.022",
+      "Far branch retained bay branch side jamb.023",
+      "Far branch retained bay back partition.004",
+      "Far branch retained bay branch side jamb.024",
+      "Far branch retained bay branch side jamb.025",
+      "Far branch retained bay branch side jamb.026",
+      "Far branch retained bay branch side jamb.027",
+      "Far branch retained bay branch side jamb.028",
+      "Far branch retained bay branch side jamb.029",
+      "Branch market return party segment",
+      "Branch market return party segment.001",
+      "Branch market return back segment",
+      "Branch market return party segment.002",
+      "Branch market return party segment.003",
+      "Branch market return back segment.001",
+      "Branch market return party segment.004",
+      "Branch market return party segment.005",
+      "Branch market return back segment.002"
+    ],
+    "physical_repeat_common_units": 1.2,
+    "normal_strength": 0.26
+  }
+}
