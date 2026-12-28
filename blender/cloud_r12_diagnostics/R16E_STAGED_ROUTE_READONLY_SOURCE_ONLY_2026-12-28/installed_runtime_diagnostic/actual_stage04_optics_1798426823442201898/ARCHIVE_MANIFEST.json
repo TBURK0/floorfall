@@ -1,0 +1,57 @@
+{
+  "state": "ACTUAL_INSTALLED_RUNTIME_STAGE04_OPTICS_NATURAL0_NOT_OFFICIAL_NOT_ART",
+  "files": {
+    "natural_exit.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "FRESH_GUARD.json": {
+      "sha256": "8e0a80fc944394f462c1f27f68036281897d122445375e9182b49e65156df7c7",
+      "bytes": 1019
+    },
+    "stdout.log": {
+      "sha256": "be1176ebd20f9f4aae4eb6e3422bdc5766caea6363c526670fc197094231c002",
+      "bytes": 376
+    },
+    "stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "STAGE_04_OPTICS.json.gz.b64": {
+      "sha256": "42cf7b6ba5bc6b0561997b6234f867f3e3d94cd2498bb30f0759750032837b1d",
+      "bytes": 60912
+    }
+  },
+  "raw_full_receipt": {
+    "sha256": "ce4986c6a8a593c1f405ede0a355c238ed563b8d18f8bc42e5853e1e14d07f4c",
+    "bytes": 425074,
+    "gzip_bytes": 45682,
+    "gzip_sha256": "2167e66c5f0267afbc19f0dfb38e9909b312a2ff65d42db38b9961a2941edec7"
+  },
+  "restore_raw_receipt": "Read STAGE_04_OPTICS.json.gz.b64 exact ASCII, decode Base64 then decompress gzip; verify raw_full_receipt SHA and bytes before using. No content removed.",
+  "local_partial_hashes_not_separate_archive_files": {
+    "PARTIAL_OPTICS_CANYON_STREET_0064.json": "ca63c2fc8ec532dc0750bf79114120df270ecc5122209130fc6ec155a97799e7",
+    "PARTIAL_OPTICS_CANYON_STREET_0128.json": "2781939531051bf818d826accaaffd75efa112a24a1b847f916e008e0dd11af5",
+    "PARTIAL_OPTICS_CANYON_STREET_0192.json": "097a1936849ebf22332b839b28533f65ac2847f83fd8e06a8f135f0e343b2d85",
+    "PARTIAL_OPTICS_CANYON_STREET_0256.json": "c55ffbcc352f89a0fed8ea590c652ff7dc5e7b1e169e8b0ffe6897aab647e2b6",
+    "PARTIAL_OPTICS_CANYON_STREET_0320.json": "0451159288a4a43265dc91ebda48786925df8c3a5f084a467cfaebf1713042e6",
+    "PARTIAL_OPTICS_CANYON_STREET_0384.json": "f7d008a0e65af87278a886603614cbd07c1367226a791182e43250cc6eb6d6e0",
+    "PARTIAL_OPTICS_CANYON_STREET_0448.json": "db6e58a5d8cc28d1261ba954857d1984303efa76f4c2eac14b81015d338aafa9",
+    "PARTIAL_OPTICS_CANYON_STREET_0512.json": "8bbfe0ab9f91a23beb9ac7494c74f286d890a5a64e99a2f59d96728d87640571",
+    "PARTIAL_OPTICS_CANYON_STREET_0576.json": "5a96928eaa1a762bd79825d41095b48d929785bce80224c4ccc572682cbbd22f",
+    "PARTIAL_OPTICS_CANYON_STREET_0640.json": "69bbc914c0ebd4bb27384eb0eb5ffb2e9dfd2909e937b43df2f267be88f9fa4e",
+    "PARTIAL_OPTICS_CANYON_STREET_0704.json": "a3f2c6732cc826d6e947c1c50ac8531c82fc51710e02bda08d8c23aa988be837",
+    "PARTIAL_OPTICS_CANYON_STREET_0768.json": "9b4e8cc917db8ec489876565fb32557d06fb725877424c0d06a0156aae39b541",
+    "PARTIAL_OPTICS_CANYON_STREET_FINAL.json": "7b6e05b6352dc13ec10b9abe6f470af0e3cf72a9142f545ce27d1de263554f22",
+    "PARTIAL_OPTICS_STREET_EYE_0064.json": "1b2fca0e03067fbb871b080a1cd3012016a58e8ad498149d5432e18fe735b668",
+    "PARTIAL_OPTICS_STREET_EYE_FINAL.json": "84ea61bf5e74f49ca2ce18cbda84d0d17a1c824b5d1b194485ab90f8a04e4fc5"
+  },
+  "complete_rows_in_stage_receipt": true,
+  "summary": {
+    "CANYON_STREET": 782,
+    "STREET_EYE": 64
+  },
+  "official_runtime_recertified": false,
+  "historical_route_recertification": false,
+  "candidate_native_installed": false
+}
