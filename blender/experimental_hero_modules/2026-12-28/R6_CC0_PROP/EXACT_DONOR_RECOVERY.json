@@ -1,0 +1,116 @@
+{
+  "state": "R2_ACTUAL_EDITABLE_SOURCE_ARCHIVE_RECOVERED_NO_NEW_BLENDER_VALIDATION",
+  "r2_archive_sha256": "ff2f38b5a6a0b7f8f3fa3befbbce3a3e8d082663db58cc95c588da97785fe25c",
+  "r2_archive_bytes": 5469955,
+  "prior_manifest_members_sha256_pass": 32,
+  "r2_archive_crc_pass": true,
+  "official_archive_crc_pass": true,
+  "source_role_image_hashes_match_prior_actual": true,
+  "paths": [
+    {
+      "path": "ARCHIVE_MANIFEST.json",
+      "bytes": 5213,
+      "sha256": "e31c79a22745798179572dee892fc25a52a886e2d5494e585a3634389b42eaa3"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 3367,
+      "sha256": "d35f23a26cf37b8d5cdcb56bee2cd0c7bb3be9b49104dd23dc202ddc3b89add6"
+    },
+    {
+      "path": "actual_R2/trashbag_R2_editable.blend",
+      "bytes": 971880,
+      "sha256": "20370fc0f0b8c59ef197ff77ee129b51d491d8e782d73fb6e30bbe6c835155aa"
+    },
+    {
+      "path": "actual_R2/ACTUAL_SOURCE_AND_STAGE.json",
+      "bytes": 6721,
+      "sha256": "f0ca2d7d71abb034293d5b6c1ab89224c30bba063b7a3e29f72eba054d085e21"
+    },
+    {
+      "path": "actual_R2/ACTUAL_RENDER_RECEIPT.json",
+      "bytes": 966,
+      "sha256": "fb6021d2b9547b7d6e6a598d1e55c6f82c849868a0be9ed65de653d2fc98a96c"
+    },
+    {
+      "path": "actual_R2/INDEPENDENT_FRAME_DECODE_RECEIPT.json",
+      "bytes": 877,
+      "sha256": "5bdad707e0d219e664b9d6c2a20f41c66bb822526a5f90a5c0d7818a031e7bc9"
+    },
+    {
+      "path": "driver_R2/SOURCE_PLAN.json",
+      "bytes": 6411,
+      "sha256": "43dd0e85dd43c6a14ee2079aca94426d7b5e9159ca22399a389002478f2b76ba"
+    },
+    {
+      "path": "driver_R2/review_exact.py",
+      "bytes": 16261,
+      "sha256": "10cfd6e246f484642952a6810f845325c50c86ad2f5df32f89e22cf463c677fd"
+    },
+    {
+      "path": "legal_source/EXACT_SUPPLIER_MANIFEST.json",
+      "bytes": 3375,
+      "sha256": "96c56a8034c0a8ba65372a7a64fa1bf3ce942feb4dd6de980a28e0019d04710f"
+    },
+    {
+      "path": "legal_source/GLTF_SOURCE_AUDIT.json",
+      "bytes": 3730,
+      "sha256": "41a0af20e4198355f0f9456a096f26e3473db08d740737e73d952db10e41de61"
+    },
+    {
+      "path": "source_R1/SOURCE_TRASHBAG_REPAIR.json",
+      "bytes": 7824,
+      "sha256": "dca9e71069aa4500e1eb5b02233f6e2cc0ecac4afac295c9632cb93c23516e63"
+    },
+    {
+      "path": "source_R1/TRASHBAG_SOURCE.npz",
+      "bytes": 133199,
+      "sha256": "57efab5d12e332eced890133531b0de62f3350fcfba159a0ad6305863e665e37"
+    },
+    {
+      "path": "source_R2/SOURCE_TRASHBAG_R2_FACE_ISOLATION.json",
+      "bytes": 7763,
+      "sha256": "57d81183b4e87bfc374e26e73d9c232fd77c33c608ecc1ffdb90e41c1300983c"
+    },
+    {
+      "path": "source_R2/TRASHBAG_FACE_ISOLATION_ONLY.npz",
+      "bytes": 33988,
+      "sha256": "f76aa1bb06f9f4e772226dda0bcbd6e6c9ff2cd4d0ed6d248d4156e3a280c578"
+    },
+    {
+      "path": "textures/trashbag_diff_2k.jpg",
+      "bytes": 1142564,
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8"
+    },
+    {
+      "path": "textures/trashbag_nor_gl_2k.exr",
+      "bytes": 3132429,
+      "sha256": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37"
+    },
+    {
+      "path": "textures/trashbag_rough_2k.exr",
+      "bytes": 2391380,
+      "sha256": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4"
+    }
+  ],
+  "source_license": "CC0 https://polyhaven.com/license",
+  "role_images": {
+    "diff": {
+      "relative": "textures/trashbag_diff_2k.jpg",
+      "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+      "colorspace": "sRGB"
+    },
+    "normal": {
+      "relative": "textures/trashbag_nor_gl_2k.exr",
+      "sha256": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37",
+      "colorspace": "Non-Color"
+    },
+    "rough": {
+      "relative": "textures/trashbag_rough_2k.exr",
+      "sha256": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4",
+      "colorspace": "Non-Color"
+    }
+  },
+  "actual_blend_sha256": "20370fc0f0b8c59ef197ff77ee129b51d491d8e782d73fb6e30bbe6c835155aa",
+  "prior_readback_sha256": "f0ca2d7d71abb034293d5b6c1ab89224c30bba063b7a3e29f72eba054d085e21"
+}

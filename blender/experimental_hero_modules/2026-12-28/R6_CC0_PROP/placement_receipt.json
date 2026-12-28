@@ -1,0 +1,103 @@
+{
+  "status": "ACTUAL R6 RESERVED POCKET BAG PLACEMENT EXPERIMENT NOT AAA",
+  "source_model_sha256": "7fb54bfaf876681998b3986ef6afd70fde3d388b0eab3d11ddd4c53d76627cec",
+  "corrected_donor_blend_sha256": "20370fc0f0b8c59ef197ff77ee129b51d491d8e782d73fb6e30bbe6c835155aa",
+  "official_CC0": "https://polyhaven.com/a/trashbag",
+  "author": {
+    "Benny Weimer": "All"
+  },
+  "removed_procedural_objects": [
+    "Bag tied twisted closure",
+    "Bag tied twisted closure.001",
+    "Collapsed tied rubbish bag",
+    "Second sagging bag"
+  ],
+  "donor_dimensions": [
+    0.5280700922012329,
+    0.462893009185791,
+    0.5749993920326233
+  ],
+  "donor_triangles": 4482,
+  "donor_original_native_graph_rebound": {
+    "diff": 1,
+    "nor": 1,
+    "rough": 1
+  },
+  "packed_role_sha256": {
+    "diff": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+    "nor": "47fd1b3c5e658b89c4eece566808c35ecf2db31bbef7cfa50562961b7a7abf37",
+    "rough": "2276ed89b19ce61da62041f4c3ad386ee672b529c906c569d74a20d1759dbad4"
+  },
+  "unchanged_scene_except_4_procedural_bag_objects_fingerprint": "175c8822fa18256cd937a33a7c45ceeeb12d422c832040a7ac8eda9d319a24c0",
+  "actual_after": "175c8822fa18256cd937a33a7c45ceeeb12d422c832040a7ac8eda9d319a24c0",
+  "sidewalk_wall_front": -3.1500000953674316,
+  "sidewalk_curb_inner": -4.40500020980835,
+  "source_original_bags_bounds": [
+    [
+      [
+        8.063461303710938,
+        -3.9629006385803223,
+        0.21796143054962158
+      ],
+      [
+        8.496993064880371,
+        -3.598414421081543,
+        0.6316287517547607
+      ]
+    ],
+    [
+      [
+        8.377958297729492,
+        -3.91614031791687,
+        0.21732285618782043
+      ],
+      [
+        8.741167068481445,
+        -3.5838558673858643,
+        0.49630776047706604
+      ]
+    ]
+  ],
+  "bounded_reject_diagnostics": {
+    "support_height": 19,
+    "support_obj": 2
+  },
+  "placement": [
+    {
+      "name": "CC0 R2 trashbag placement 1",
+      "pocket": "recess return pocket near drain",
+      "scale": 0.68,
+      "yaw_degrees": 0.0,
+      "support_hits": 20,
+      "ground_minmax": [
+        0.18799996376037598,
+        0.18800008296966553
+      ],
+      "route_separation_common_units": 0.7204569117228186,
+      "bbox": [
+        [
+          13.143790245056152,
+          0.10928305983543396,
+          0.18900008499622345
+        ],
+        [
+          13.502877235412598,
+          0.42405030131340027,
+          0.5799996852874756
+        ]
+      ],
+      "specific_elbow_narrow_phase": {
+        "native_elbow_triangle_count": 512,
+        "triangle_AABB_positive_or_touching_2mm": 0,
+        "scope": "only exact documented elbow object; no blanket waiver"
+      }
+    }
+  ],
+  "main_route_clear_x": [
+    9.5066666667,
+    12.423333333333334
+  ],
+  "minimum_separation_from_main_route_common_units": 0.7204569117228186,
+  "pocket_manifest_sha256": "8be27f32523dc8a4f83f91c59bb6c399d41516020e71ec470a73cc3ab8c8a03d",
+  "note": "No real Roblox avatar/nav clearance certification. Geometry bounding boxes and low-contact native downward rays only; no prior corrected normals redone or changed. A single donor is acceptable if second is blocked. The two R6 measured reserved envelopes are separate from the original main-alley procedural bag sites. Original provisional pair removed."
+}
