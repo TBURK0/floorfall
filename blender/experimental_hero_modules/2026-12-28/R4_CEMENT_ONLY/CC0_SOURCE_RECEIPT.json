@@ -1,0 +1,53 @@
+{
+  "AO": "NOT_INCLUDED_IN_EXACT_ARCHIVE",
+  "archive_bytes": 32645394,
+  "archive_sha256": "7bd541ce3025079de70e96aa7ba45f97a2cb04b56c8fe552d6c74ffb22402e54",
+  "license": "CC0 1.0",
+  "official_existing_receipt": "https://polyhaven.com/a/scuffed_cement",
+  "roles": {
+    "diff": {
+      "actual_unchanged_role_file": true,
+      "bytes": 2354199,
+      "color_space": "sRGB",
+      "file": "scuffed_cement_diff_2k.jpg",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_diff_2k.jpg",
+      "prior_bit_depth": 8,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "cda460c775a29e86014ee8066db126f175053d9543965292cb46bcb95bb25e92"
+    },
+    "nor_gl": {
+      "actual_unchanged_role_file": true,
+      "bytes": 21207947,
+      "color_space": "Non-Color",
+      "file": "scuffed_cement_nor_gl_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_nor_gl_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "b950e4a4de580c31935184038f4b19f9ea70286bfc90bc474ea1be09b52be8f7"
+    },
+    "rough": {
+      "actual_unchanged_role_file": true,
+      "bytes": 9069878,
+      "color_space": "Non-Color",
+      "file": "scuffed_cement_rough_2k.png",
+      "path": "/workspace/scratch/3b1378119077/r16e_material_restore/scuffed_cement_subset/verified_subset/scuffed_cement_rough_2k.png",
+      "prior_bit_depth": 16,
+      "prior_official_source_dim": [
+        2048,
+        2048
+      ],
+      "sha256": "6a7fa27d9fe0dd0f1f471448d9820ac32e74a72e4d4c9b0a7d690c7cdbf2b192"
+    }
+  },
+  "scope": "Three existing original 2K files only; role bytes match both archived official source manifest and R16D native source image receipt; no render or native admission.",
+  "source_manifest_sha256": "8e08c54f495535017740f07f7c42fab52e2013dda409e6d1bd8d4d39d01d1dd4",
+  "source_scope": "One unaltered official bare-cast concrete source set. Actual source is original worn indoor floor, not scanned wall; visually appropriate for localized troweled cement/repaired substrate, with explicit floor abrasion caveat. No upscale or 1K derivation, no provider MD5/ETag available; local modeled weather not claimed.",
+  "state": "EXACT_CC0_SCUFFED_CEMENT_SOURCE_RESTORED_NOT_ART",
+  "zip_crc_pass": true
+}
