@@ -1,0 +1,1145 @@
+{
+  "bounded_post_install_routes": [
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_walk": 9
+      },
+      "name": "fresh_west_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_fore_westW": 9
+      },
+      "name": "fresh_west_fore_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side": 9
+      },
+      "name": "fresh_east_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side_extension": 9
+      },
+      "name": "fresh_east_walk_extension"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_N_midwest_walk": 9
+      },
+      "name": "fresh_north_midwest_walk"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Street_side_contiguous_lane": 9
+      },
+      "name": "fresh_south_side_lane"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_west_lane": 9
+      },
+      "name": "fresh_north_side_lane"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_receiver_foundation": 3,
+        "R6_ground_west_walk": 6
+      },
+      "name": "fresh_W_close_entry"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_fore_westW": 6,
+        "R6_ground_west_walk": 3
+      },
+      "name": "fresh_joint_west_walk_to_fore"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "Sidewalk_side": 3,
+        "Sidewalk_side_extension": 6
+      },
+      "name": "fresh_joint_east_walk_to_extension"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_N_midwest_walk": 3,
+        "R6_ground_north_fore_westE": 3,
+        "Sidewalk_side_extension": 3
+      },
+      "name": "fresh_joint_east_extension_to_north"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_north_west_lane": 6,
+        "Street_side_contiguous_lane": 3
+      },
+      "name": "fresh_joint_lane_south_to_north"
+    },
+    {
+      "body_rays": 9,
+      "grade_headroom_pairs": 9,
+      "grade_owners": {
+        "R6_ground_west_walk": 9
+      },
+      "name": "fresh_joint_W_close_door_turn"
+    }
+  ],
+  "candidate_meshes": {
+    "R16C_Canopy_Lamp_Housing": {
+      "VFU_sha256": [
+        "86e705bbe49e3a22b22fd535207b626546710a6f7a9df0a09efcd491f2483d9e",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "32baf10a5784409bc63b7ba362afbdcf9c544508012215baf1797c4aa2c219c8"
+      ],
+      "bounds": [
+        [
+          -9.077190399169922,
+          0.5658000111579895,
+          2.3519999980926514
+        ],
+        [
+          -8.857190132141113,
+          1.2441999912261963,
+          2.4200000762939453
+        ]
+      ],
+      "material": "Corner_dark_frame",
+      "procedural_material_fallback": false,
+      "role": "dark_frame",
+      "triangles": 12
+    },
+    "R16C_Canopy_Lamp_Lens": {
+      "VFU_sha256": [
+        "858767ac1052ffcc74669f8a244504a45388842838d35a93e90a5d2c7887793b",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "4efdab907428455a0b93bb559a19fdc278b1328a1cd8cb0fcbf1b06ea3ee5441"
+      ],
+      "bounds": [
+        [
+          -9.052189826965332,
+          0.5997999906539917,
+          2.324000120162964
+        ],
+        [
+          -8.882190704345703,
+          1.2101999521255493,
+          2.3519999980926514
+        ]
+      ],
+      "material": "Corner_lantern_lens",
+      "procedural_material_fallback": false,
+      "role": "lantern_lens",
+      "triangles": 12
+    },
+    "R16C_North_Service_Back": {
+      "VFU_sha256": [
+        "e0bcfecfb14e1433e8fc7b69fbb18cad82d262ff8fc40f8f7b0dcb9fb69a4663",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "f6372b78323ed8b32c1da0d6a0ab93f3f299f6839b3a8cba267187dcca1717be"
+      ],
+      "bounds": [
+        [
+          -3.0480000972747803,
+          10.054400444030762,
+          0.7140000462532043
+        ],
+        [
+          -3.0,
+          10.974400520324707,
+          2.312000036239624
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "panel_metal",
+      "triangles": 12
+    },
+    "R16C_North_Service_Cheek_A": {
+      "VFU_sha256": [
+        "da4bcfc3f5e2711f8124a6f884fb1d566a3ab095494a3822b301f288d64dcef1",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "47cb8b1d46e04a069f88d815802bed1b14e1e6b7266f9b47204967f8623c5e68"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.054400444030762,
+          0.7140000462532043
+        ],
+        [
+          -3.0480000972747803,
+          10.092400550842285,
+          2.312000036239624
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_North_Service_Cheek_B": {
+      "VFU_sha256": [
+        "2f2ffff0151d85fab15709bcf3ad3e0814b8b17c968e1b6ec5b3b242f616a9f0",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "47cb8b1d46e04a069f88d815802bed1b14e1e6b7266f9b47204967f8623c5e68"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.936400413513184,
+          0.7140000462532043
+        ],
+        [
+          -3.0480000972747803,
+          10.974400520324707,
+          2.312000036239624
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_North_Service_FoldedLower": {
+      "VFU_sha256": [
+        "15a705651d4f90f7415a064e5a6c5ba11524d93d6df72b441e8b4856d44d656a",
+        "287fe908ca51e43e6ff54b74890c58581f574e9da07205d59f26edd0b2687f1c",
+        "3af49735f3c9176f0d069b22366d664e39f4e18dc9190bfacb107cb23d645d06"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.092400550842285,
+          0.7140000462532043
+        ],
+        [
+          -3.0480000972747803,
+          10.936400413513184,
+          1.583880066871643
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "panel_metal",
+      "triangles": 16
+    },
+    "R16C_North_Service_Shadow": {
+      "VFU_sha256": [
+        "2ce2a2e8b5b7e9c6fe7be4e80b59903da2eba8658ef7663fc3c2a603f3f5e149",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "8f9ec6ed8f53d30586cb45b614a420d112ffb1752fb8d0075243514ef42c4e83"
+      ],
+      "bounds": [
+        [
+          -3.061000108718872,
+          10.092400550842285,
+          1.6088800430297852
+        ],
+        [
+          -3.0480000972747803,
+          10.936400413513184,
+          2.312000036239624
+        ]
+      ],
+      "material": "Corner_dark_frame",
+      "procedural_material_fallback": false,
+      "role": "dark_frame",
+      "triangles": 12
+    },
+    "R16C_North_Service_Vane0": {
+      "VFU_sha256": [
+        "2368e4655bdcf5ae1bbf741e0074a389a2319d7a75ee0d348ed3a8036a474a87",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "98b5385894e3704a8aedbfda9117c868fce8536dbc3b12739581edeab7123626"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.092400550842285,
+          1.6398800611495972
+        ],
+        [
+          -3.061000108718872,
+          10.936400413513184,
+          1.681879997253418
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_North_Service_Vane1": {
+      "VFU_sha256": [
+        "963f25e362e3de57969911dbafbddf296e0aeec9ed29ee9ad2399673c70aab21",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "e2cc6d9fb89c37c86e9e06d4908184b7a82533d7db1fb68f502df204eb9e10a7"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.092400550842285,
+          1.796910047531128
+        ],
+        [
+          -3.061000108718872,
+          10.936400413513184,
+          1.8389101028442383
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_North_Service_Vane2": {
+      "VFU_sha256": [
+        "70011b96dcb7a0ea54f5813085ab17f610cde704751823e62726ba93542acee9",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "e2cc6d9fb89c37c86e9e06d4908184b7a82533d7db1fb68f502df204eb9e10a7"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.092400550842285,
+          1.9539400339126587
+        ],
+        [
+          -3.061000108718872,
+          10.936400413513184,
+          1.995940089225769
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_North_Service_Vane3": {
+      "VFU_sha256": [
+        "0ca1444655aad959c335557acd1036dad38de2ce01cc1c7f3d1917e6a3f180d7",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "e4cc6df52668b32d1043e6e7f92f7ea29ca18fe68b8e1059c58169f1655edcd1"
+      ],
+      "bounds": [
+        [
+          -3.1070001125335693,
+          10.092400550842285,
+          2.1109700202941895
+        ],
+        [
+          -3.061000108718872,
+          10.936400413513184,
+          2.1529700756073
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Storm_Fold0": {
+      "VFU_sha256": [
+        "15dc02893b21e51e0e477e702e90391777498c916370ef27be6746fbbe79a6fa",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "6469675c370049b538f68bd59706046e84491d8a0786dccca79e2e40f4632dca"
+      ],
+      "bounds": [
+        [
+          -9.220000267028809,
+          2.306776762008667,
+          0.8569999933242798
+        ],
+        [
+          -9.206000328063965,
+          2.3387768268585205,
+          1.5369999408721924
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Storm_Fold1": {
+      "VFU_sha256": [
+        "72202e13f7f6803a603f1c0987f3b02be30d21246a21527880278fe6db69f91e",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "2a9e41f846209e6f084084eee7b0fc14df88f731bedbfad80ef7ad2983e234b3"
+      ],
+      "bounds": [
+        [
+          -9.220000267028809,
+          2.4855096340179443,
+          0.8569999933242798
+        ],
+        [
+          -9.206000328063965,
+          2.517509698867798,
+          1.5369999408721924
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Storm_Fold2": {
+      "VFU_sha256": [
+        "c58573ab1d2cbb9bc8e034fde0c8787f7bf0f8b1c3b2b3bce41b8aee813c2520",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "6469675c370049b538f68bd59706046e84491d8a0786dccca79e2e40f4632dca"
+      ],
+      "bounds": [
+        [
+          -9.220000267028809,
+          2.686583995819092,
+          0.8569999933242798
+        ],
+        [
+          -9.206000328063965,
+          2.7185840606689453,
+          1.5369999408721924
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Storm_Fold3": {
+      "VFU_sha256": [
+        "7154c35940a8b4b73032112a57884b2aac33cf680fc6f3bdc75c75f34e5f1461",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "2a9e41f846209e6f084084eee7b0fc14df88f731bedbfad80ef7ad2983e234b3"
+      ],
+      "bounds": [
+        [
+          -9.220000267028809,
+          2.82063364982605,
+          0.8569999933242798
+        ],
+        [
+          -9.206000328063965,
+          2.8526337146759033,
+          1.5369999408721924
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Storm_Lower_Sheet": {
+      "VFU_sha256": [
+        "a4209b217e6968dc3cd4ee291dc47078b13194840f4eff416431aeaf00049781",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "4bf7d896fde7ca7cf89f989655c9f1e48e2dd1b622a000d820d69122bdeb16c8"
+      ],
+      "bounds": [
+        [
+          -9.251999855041504,
+          2.1812801361083984,
+          0.8319999575614929
+        ],
+        [
+          -9.220000267028809,
+          2.9260001182556152,
+          1.562000036239624
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "panel_metal",
+      "triangles": 12
+    },
+    "R16C_Upper_Vent_Fold0": {
+      "VFU_sha256": [
+        "74d5856ccffbcbec731abd5da2c2978eae7fb88035faa748e5784d93068747cd",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "a01b1aaee07518a77edbbde84a7edf1305a887e509958de4fe2246c22764c05a"
+      ],
+      "bounds": [
+        [
+          -9.434000015258789,
+          1.002020001411438,
+          4.041999816894531
+        ],
+        [
+          -9.389999389648438,
+          1.968999981880188,
+          4.085000038146973
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Upper_Vent_Fold1": {
+      "VFU_sha256": [
+        "2ae5d0dc3258ae2d6e612f299b0ed193eb075fef870bd816ea7d056a4f4002aa",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "edc851ee55f26aff2d746c8bf7dbf652062160849f564839bd7ee3ceccc9f09f"
+      ],
+      "bounds": [
+        [
+          -9.434000015258789,
+          1.002020001411438,
+          4.144500255584717
+        ],
+        [
+          -9.389999389648438,
+          1.968999981880188,
+          4.1875
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Upper_Vent_Fold2": {
+      "VFU_sha256": [
+        "8f2bc2324214386ff4859de64d2bdd8cfd3b883b855af848549865ebc4ec25b2",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "edc851ee55f26aff2d746c8bf7dbf652062160849f564839bd7ee3ceccc9f09f"
+      ],
+      "bounds": [
+        [
+          -9.434000015258789,
+          1.002020001411438,
+          4.247000217437744
+        ],
+        [
+          -9.389999389648438,
+          1.968999981880188,
+          4.289999961853027
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Upper_Vent_Fold3": {
+      "VFU_sha256": [
+        "04c81c2f5926ad90850275ca71a81af30ac1816503b4bec5553abaafb5cb40e9",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "379a3b3e0b2259d3847ab9f8b28025a1484fa2b367457d660fe19393a1632ca7"
+      ],
+      "bounds": [
+        [
+          -9.434000015258789,
+          1.002020001411438,
+          4.3495001792907715
+        ],
+        [
+          -9.389999389648438,
+          1.968999981880188,
+          4.392499923706055
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_Upper_Vent_Recess": {
+      "VFU_sha256": [
+        "37239e7dd3902e3a87cf312a76a34f72eabc9fe777fb9018989747d08f975e8e",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "ae7189c80420cdd65e512d25e2f403e2822b60ecc45208c02d9d99b33a9499cc"
+      ],
+      "bounds": [
+        [
+          -9.45199966430664,
+          0.9820200204849243,
+          4.017000198364258
+        ],
+        [
+          -9.434000015258789,
+          1.9889999628067017,
+          4.486999988555908
+        ]
+      ],
+      "material": "Corner_dark_frame",
+      "procedural_material_fallback": false,
+      "role": "dark_frame",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Back": {
+      "VFU_sha256": [
+        "232b23a332d8ea3335278ac220af29fa8b04a6d21f16a0ac780b3f7a51ea9c8d",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "3512591f6cd73d5f51caf80ee47f64417ca4b4ab02d0663a7d647ad1b447331a"
+      ],
+      "bounds": [
+        [
+          -9.399999618530273,
+          0.4141499996185303,
+          3.2674999237060547
+        ],
+        [
+          -9.355999946594238,
+          1.9288500547409058,
+          3.8007500171661377
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "panel_metal",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Cheek_A": {
+      "VFU_sha256": [
+        "7abce2cf4ca44901e3f056406abe5d5a509ee528d76440d76d1df069a48e4d06",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "b2489645e9c44b664f19cb39e9697a1fbda66093b83132617ea688e5e910c0dd"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          0.4141499996185303,
+          3.2674999237060547
+        ],
+        [
+          -9.304999351501465,
+          0.449150025844574,
+          3.8007500171661377
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Cheek_B": {
+      "VFU_sha256": [
+        "5742185230a4f4a34a58038fd5a46d238589c7bcf70cdbaca75db51b1d4ef5a8",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "d2111f1fe34660ffc3b67b0a5e1579755c90042ebf579dabcb503065aae296c4"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          1.8938499689102173,
+          3.2674999237060547
+        ],
+        [
+          -9.304999351501465,
+          1.9288500547409058,
+          3.8007500171661377
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_DeepSlot": {
+      "VFU_sha256": [
+        "f15fb44542dde53e9e87524e3051193c6635d4b16433a4ac07cfb496893f560a",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "2be04db73af1048807fc9601e4df259b70a6e44a40713692272b50d8bae3e2e2"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          1.375411033630371,
+          3.307500123977661
+        ],
+        [
+          -9.343999862670898,
+          1.8938499689102173,
+          3.7607500553131104
+        ]
+      ],
+      "material": "Corner_dark_frame",
+      "procedural_material_fallback": false,
+      "role": "dark_frame",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_FoldedPanel": {
+      "VFU_sha256": [
+        "6bf539ba9a390c7cd86d71f00af71e6ca69a56131817d17223c2ce8bd053471a",
+        "287fe908ca51e43e6ff54b74890c58581f574e9da07205d59f26edd0b2687f1c",
+        "c01b5132fe01379c2cf466fc181557422ef135df3c59606b23ef9cf9508cf2d9"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          0.449150025844574,
+          3.307500123977661
+        ],
+        [
+          -9.287999153137207,
+          1.3614109754562378,
+          3.7607500553131104
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "panel_metal",
+      "triangles": 16
+    },
+    "R16C_West_Cassette_Rail_High": {
+      "VFU_sha256": [
+        "3b2754aa441b69090051e08854ed8f5a0e67571fc9ed0f38172a9434c775cafc",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "e7f39b645659b0e301901862733e717050959bc57a8ac456e1c22fccbb08ba61"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          0.449150025844574,
+          3.7607500553131104
+        ],
+        [
+          -9.295000076293945,
+          1.8938499689102173,
+          3.8007500171661377
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Rail_Low": {
+      "VFU_sha256": [
+        "6b78d136716b9758f0765caa49f400b94c0384e936113ca7a4ff3ea77284f48d",
+        "539ebd681dd0348eefb17a4350425509a9377e15284a0f44a4d5e7d9aee3f9e4",
+        "27cae30544fb33195599ee4ccd287db3e0a3f74015a427504766ad167d5c8c45"
+      ],
+      "bounds": [
+        [
+          -9.355999946594238,
+          0.449150025844574,
+          3.2674999237060547
+        ],
+        [
+          -9.295000076293945,
+          1.8938499689102173,
+          3.307500123977661
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Vane0": {
+      "VFU_sha256": [
+        "21495c2e56c4916daccff002d3a80cda3d5340e4b0b37fca5e9a1e4a0a060d7d",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "15ffa25ccc514b5f7f8491ad809915c5b721af1cc9f507449ba740f59b6a0351"
+      ],
+      "bounds": [
+        [
+          -9.343999862670898,
+          1.375411033630371,
+          3.320500135421753
+        ],
+        [
+          -9.297999382019043,
+          1.8938499689102173,
+          3.3554999828338623
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Vane1": {
+      "VFU_sha256": [
+        "e72e13b149b4ff85a4a818d6040bb017842ba579b57ab1aba4440d242878f6e4",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "45a1b5db5c44ba1c5d7d3448810452f9bd998cb08be0a8ef09c84b29aefb2558"
+      ],
+      "bounds": [
+        [
+          -9.343999862670898,
+          1.375411033630371,
+          3.461583375930786
+        ],
+        [
+          -9.297999382019043,
+          1.8938499689102173,
+          3.4965834617614746
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    },
+    "R16C_West_Cassette_Vane2": {
+      "VFU_sha256": [
+        "da6d1df788cdd8ecc334e18ca5363ddff31dad3d70b7856e3dc141b39851b68f",
+        "1917cdc365b324e04cfa93a93d56ba69ed77c993012eee53daaba1c8a828a7e0",
+        "45a1b5db5c44ba1c5d7d3448810452f9bd998cb08be0a8ef09c84b29aefb2558"
+      ],
+      "bounds": [
+        [
+          -9.343999862670898,
+          1.375411033630371,
+          3.6026666164398193
+        ],
+        [
+          -9.297999382019043,
+          1.8938499689102173,
+          3.637666702270508
+        ]
+      ],
+      "material": "Corner_tank_metal",
+      "procedural_material_fallback": true,
+      "role": "steel",
+      "triangles": 12
+    }
+  },
+  "candidate_path": "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/corner/r16e_fresh_route_native_probe_SOURCE_ONLY/actual_experimental31_save_1798427295294888854/R16E_31_Experimental_ProceduralFallback_NOT_ART.blend",
+  "candidate_sha256": "e5258635f8ab0b74ce15795cf6589763accf2fd93835db4cf4d83502a1f99a0b",
+  "candidate_texture_adapter_included": false,
+  "diagnostic_seal_sha256": "4bab354d669e72edde9f3ada945c26dffdeb9f6a32944462b64e945a32dc1ab0",
+  "fallback_materials_not_final": true,
+  "historical_route_recertification": false,
+  "installed_runtime_sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+  "integration_driver_sha256": "d39f1ca3de21cdfded3f795419aae65c28acf71fd1ba06e81b0f354d9d86cd09",
+  "mode": "save",
+  "new_actual_light_count": 0,
+  "official_runtime_recertified": false,
+  "original_material_users": {
+    "Corner_dark_frame": 2026,
+    "Corner_lantern_lens": 3,
+    "Corner_tank_metal": 11
+  },
+  "original_model_sha256": "6a4d5558e4eb2fb825b512499c001f94cf9d633f82b6d23849b03bed0cac27d4",
+  "original_scene_manifest": {
+    "camera": "STREET_EYE",
+    "images": [
+      [
+        "R10_AgingMask_ladder_receiver",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/corner/r9_structural_aging_source/ladder_receiver_RGB16.png",
+        true
+      ],
+      [
+        "R10_AgingMask_pipe_pier",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/corner/r9_structural_aging_source/pipe_pier_RGB16.png",
+        true
+      ],
+      [
+        "R10_AgingMask_shutter_threshold",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/corner/r9_structural_aging_source/shutter_threshold_RGB16.png",
+        true
+      ],
+      [
+        "R14B_CC0_Trashbag_arm",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_arm_2k.jpg",
+        false
+      ],
+      [
+        "R14B_CC0_Trashbag_diff",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_diff_2k.jpg",
+        false
+      ],
+      [
+        "R14B_CC0_Trashbag_normal",
+        "FILE",
+        "/workspace/scratch/3b1378119077/floorfall_recovery_dec27/materials/raw/Floorfall_Trashbag_PolyHaven_Official2K_CC0_Source/textures/trashbag_nor_gl_2k.jpg",
+        false
+      ],
+      [
+        "asphalt_04_diff_2k.jpg",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_diff_2k.jpg",
+        false
+      ],
+      [
+        "asphalt_04_nor_gl_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_nor_gl_2k.png",
+        false
+      ],
+      [
+        "asphalt_04_rough_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_Asphalt04_Exact_Source_Backup/asphalt_04/asphalt_04_rough_2k.png",
+        false
+      ],
+      [
+        "concrete_slab_wall_02_diff_2k.jpg",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_diff_2k.jpg",
+        false
+      ],
+      [
+        "concrete_slab_wall_02_nor_gl_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_2k.png",
+        false
+      ],
+      [
+        "concrete_slab_wall_02_rough_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/concrete_slab_wall_02/concrete_slab_wall_02_rough_2k.png",
+        false
+      ],
+      [
+        "rough_concrete_diff_2k.jpg",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_diff_2k.jpg",
+        false
+      ],
+      [
+        "rough_concrete_nor_gl_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_nor_gl_2k.png",
+        false
+      ],
+      [
+        "rough_concrete_rough_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_RoughConcrete_Exact_Source_Backup/rough_concrete/rough_concrete_rough_2k.png",
+        false
+      ],
+      [
+        "rusty_metal_04_diff_2k.jpg",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+        false
+      ],
+      [
+        "rusty_metal_04_metal_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_metal_2k.png",
+        false
+      ],
+      [
+        "rusty_metal_04_nor_gl_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_nor_gl_2k.png",
+        false
+      ],
+      [
+        "rusty_metal_04_rough_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_2K_Exact_Source_Backup_R12/rusty_metal_04/rusty_metal_04_rough_2k.png",
+        false
+      ],
+      [
+        "scuffed_cement_diff_2k.jpg",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_diff_2k.jpg",
+        false
+      ],
+      [
+        "scuffed_cement_nor_gl_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_nor_gl_2k.png",
+        false
+      ],
+      [
+        "scuffed_cement_rough_2k.png",
+        "FILE",
+        "//../../../materials/raw/Floorfall_CC0_ScuffedCement_Exact_Source_Backup/scuffed_cement/scuffed_cement_rough_2k.png",
+        false
+      ]
+    ],
+    "materials": [
+      "Corner_R14B_CC0_Trashbag",
+      "Corner_R14B_RootMoss",
+      "Corner_asphalt",
+      "Corner_asphalt_metric_00",
+      "Corner_asphalt_metric_01",
+      "Corner_asphalt_metric_02",
+      "Corner_asphalt_metric_03",
+      "Corner_asphalt_metric_04",
+      "Corner_asphalt_metric_05",
+      "Corner_asphalt_metric_06",
+      "Corner_asphalt_metric_07",
+      "Corner_asphalt_metric_08",
+      "Corner_asphalt_metric_09",
+      "Corner_asphalt_metric_10",
+      "Corner_asphalt_metric_11",
+      "Corner_cast_fine",
+      "Corner_cast_fine_runoff",
+      "Corner_cast_gray",
+      "Corner_cast_gray_runoff",
+      "Corner_cast_gray_slabperiod",
+      "Corner_cast_ground",
+      "Corner_cast_mineral",
+      "Corner_cast_rough",
+      "Corner_cast_slab",
+      "Corner_dark_frame",
+      "Corner_glass",
+      "Corner_glass_frosted",
+      "Corner_lantern_lens",
+      "Corner_panel_metal",
+      "Corner_sign_paint",
+      "Corner_steel",
+      "Corner_tank_metal",
+      "Material",
+      "R10_Aging_ladder_receiver_Pn3000",
+      "R10_Aging_pipe_pier_Pp0",
+      "R10_Aging_shutter_threshold_Pp112",
+      "R10_Aging_shutter_threshold_Pp38",
+      "R10_Aging_shutter_threshold_Pp44",
+      "R10_Aging_shutter_threshold_Pp70",
+      "R10_Front_Asphalt_Three_Bounded_Repair_Patches"
+    ],
+    "nonmesh": [
+      [
+        "CANYON_HIGH",
+        "CAMERA",
+        "CANYON_HIGH"
+      ],
+      [
+        "CANYON_STREET",
+        "CAMERA",
+        "CANYON_STREET"
+      ],
+      [
+        "Diffuse daylight sun",
+        "LIGHT",
+        "Diffuse daylight sun"
+      ],
+      [
+        "EAST_HIGH",
+        "CAMERA",
+        "EAST_HIGH"
+      ],
+      [
+        "EAST_LANE",
+        "CAMERA",
+        "EAST_LANE"
+      ],
+      [
+        "FULL_FIT_AERIAL",
+        "CAMERA",
+        "FULL_FIT_AERIAL"
+      ],
+      [
+        "FULL_FIT_STREET",
+        "CAMERA",
+        "FULL_FIT_STREET"
+      ],
+      [
+        "Lantern_Entry_physical_area",
+        "LIGHT",
+        "Lantern_Entry_physical_area"
+      ],
+      [
+        "R8_visible_market_west_practical",
+        "LIGHT",
+        "R8_visible_market_west_practical"
+      ],
+      [
+        "R9_visible_T_service_practical",
+        "LIGHT",
+        "R9_visible_T_service_practical"
+      ],
+      [
+        "REAR_DISTRICT_FULLFIT_HIGH",
+        "CAMERA",
+        "REAR_DISTRICT_FULLFIT_HIGH"
+      ],
+      [
+        "ROAD_DETAIL",
+        "CAMERA",
+        "ROAD_DETAIL"
+      ],
+      [
+        "STREET_EYE",
+        "CAMERA",
+        "STREET_EYE"
+      ],
+      [
+        "THREE_QUARTER",
+        "CAMERA",
+        "THREE_QUARTER"
+      ],
+      [
+        "T_GRADE",
+        "CAMERA",
+        "T_GRADE"
+      ],
+      [
+        "T_HIGH",
+        "CAMERA",
+        "T_HIGH"
+      ],
+      [
+        "T_STREET",
+        "CAMERA",
+        "T_STREET"
+      ],
+      [
+        "WING_FULL_HIGH",
+        "CAMERA",
+        "WING_FULL_HIGH"
+      ],
+      [
+        "WING_FULL_STREET",
+        "CAMERA",
+        "WING_FULL_STREET"
+      ]
+    ],
+    "world": "Neutral overcast daylight"
+  },
+  "runtime_media_missing_names": [
+    "R14B_CC0_Trashbag_arm",
+    "R14B_CC0_Trashbag_diff",
+    "R14B_CC0_Trashbag_normal",
+    "asphalt_04_diff_2k.jpg",
+    "asphalt_04_nor_gl_2k.png",
+    "asphalt_04_rough_2k.png",
+    "concrete_slab_wall_02_diff_2k.jpg",
+    "concrete_slab_wall_02_nor_gl_2k.png",
+    "concrete_slab_wall_02_rough_2k.png",
+    "rough_concrete_diff_2k.jpg",
+    "rough_concrete_nor_gl_2k.png",
+    "rough_concrete_rough_2k.png",
+    "rusty_metal_04_diff_2k.jpg",
+    "rusty_metal_04_metal_2k.png",
+    "rusty_metal_04_nor_gl_2k.png",
+    "rusty_metal_04_rough_2k.png",
+    "scuffed_cement_diff_2k.jpg",
+    "scuffed_cement_nor_gl_2k.png",
+    "scuffed_cement_rough_2k.png"
+  ],
+  "state": "R16E_EXPERIMENTAL_31_INSTALLED_BUILD_GEOMETRY_ONLY_NOT_CANONICAL_NOT_ART"
+}
